@@ -1,0 +1,54 @@
+{
+ "id": "n5218796193",
+ "name": "Great American Video & Espresso",
+ "hours": [
+  [
+   [
+    510,
+    1260
+   ]
+  ],
+  [
+   [
+    510,
+    1260
+   ]
+  ],
+  [
+   [
+    510,
+    1260
+   ]
+  ],
+  [
+   [
+    510,
+    1260
+   ]
+  ],
+  [
+   [
+    510,
+    1290
+   ]
+  ],
+  [
+   [
+    510,
+    1290
+   ]
+  ],
+  [
+   [
+    510,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:30-21:00; Fr-Sa 08:30-21:30; Su 08:30-21:00",
+ "src": "shop",
+ "source": "https://www.greatamericanvideoandespresso.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 06:00-22:00, Fr 06:00-23:00, Sa 07:00-23:00, Su 07:30-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 06:00-22:00, Fr 06:00-23:00, Sa 07:00-23:00, Su 07:30-22:00\"; the shop's own source wins. Read: Hours: Monday-Thursday 6:00 am - 9:30 pm Friday 6:00 am - 10:00 pm Saturday 7:00 am - 10:00 pm Sunday 7:30 am - 9:30 pm Drive-thru hours only. Inside opens at 8:30am and closes 30 mins prior to drive-thru. ... 6130 SE King Rd. (503) 653-2680 Read with tools/harvest.py on 2026-11-29. The table is the drive-thru's; the walk-in hours are worked out from the page's own rule (inside opens 8:30am and closes 30 minutes before the drive-thru). The page's script data and schema.org (to 22:00, 23:00 Fri-Sat) equal OSM's and are not visible text; the visible text wins. Coffee, ice cream and movie rentals."
+}

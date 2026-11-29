@@ -1,0 +1,54 @@
+{
+ "id": "n324207480",
+ "name": "Portal Tea",
+ "hours": [
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-21:00",
+ "src": "shop",
+ "source": "https://www.portaltea.co/locations/northwestavenue",
+ "checked": "2026-11-29",
+ "osm_hours": "10:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: North West 23rd Avenue ... Phone 503-770-0812 Address 734 NW 23rd Ave. Portland, Or 97210 Hours Sunday-Saturday: 10am to 9 pm Read with curl on 2026-11-29: the shop's own page, linked from the site's Locations page; the front page (read with tools/harvest_browser.mjs) has no hours. Matched by street address. Portal Tea (formerly Tea Chai Te) has three tea shops, one in Eugene."
+}

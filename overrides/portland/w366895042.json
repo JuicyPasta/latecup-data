@@ -1,0 +1,54 @@
+{
+ "id": "w366895042",
+ "name": "Daydreamer Coffee & Public House",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-21:00; Sa-Su 07:00-16:00",
+ "src": "shop",
+ "source": "https://daydreamercoffeepdx.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Fr 07:00-21:00; Sa-Su 07:00-16:00",
+ "note": "Agrees with OpenStreetMap. Read: Daydreamer Coffee & Public House 7315 N. Fessenden St. St. Johns, Portland Oregon (503) 206-4170 ... Monday: 7:00am - 9:00pm ... Friday: 7:00am - 9:00pm Saturday: 7:00am - 4:00pm Sunday: 7:00am - 4:00pm Read with tools/harvest.py on 2026-11-29. Tuesday to Thursday are listed one by one, each 7:00am - 9:00pm."
+}

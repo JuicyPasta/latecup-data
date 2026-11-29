@@ -1,0 +1,54 @@
+{
+ "id": "n3855626164",
+ "name": "Slow Pour Coffee + Bar",
+ "hours": [
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo 07:00-16:00; Tu-Sa 07:00-21:00; Su 07:00-16:00",
+ "src": "shop",
+ "source": "https://www.slowpourcoffeebar.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Tu-Sa 07:00-21:00; Su-Mo 07:00-16:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours Monday 7am-4pm Tuesday 7am-9pm Wednesday 7am-9pm Thursday 7am-9pm Friday 7am-9pm Saturday 7am-9pm Sunday 7am-4pm ... 7727 SE 13th Ave Portland, Oregon 97202 (503) 288-2197 Read with tools/harvest.py on 2026-11-29. Coffee and a bar in one room."
+}

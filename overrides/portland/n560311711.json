@@ -1,0 +1,54 @@
+{
+ "id": "n560311711",
+ "name": "Insomnia Coffee Co.",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 06:00-20:00; Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://insomniacoffee.co/baseline",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 06:00-20:00; Su 08:00-22:00; Su 08:00-17:00",
+ "note": "Agrees with OpenStreetMap. Read: Baseline ... Mon-Sat 6am-8pm Sun 8am-5pm ... Dine in/to go and drive-thru 5389 E Main Street Hillsboro, Oregon 97123 (503) 601-4314 Read with curl on 2026-11-29: the shop's own page, linked from insomniacoffee.co/locations. Matched by street address and phone. The home page (read with tools/harvest.py) gives the same hours for 'BASELINE / TANASBOURNE / 3RD & MAIN / MURRAYHILL / CEDAR MILL'. OSM's table had two Sunday rules. Insomnia runs 5 or more shops in the area (a chain by the 5-location rule)."
+}

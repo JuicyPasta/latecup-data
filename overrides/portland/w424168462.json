@@ -1,0 +1,54 @@
+{
+ "id": "w424168462",
+ "name": "Fresh Pot",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-19:00",
+ "src": "shop",
+ "source": "https://www.thefreshpot.com/hawthorne",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 06:30-22:00; Fr 06:30-23:00; Sa 07:00-23:00; Su 07:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Th 06:30-22:00; Fr 06:30-23:00; Sa 07:00-23:00; Su 07:00-18:00\"; the shop's own source wins. Read: HAWTHORNE 3729 SE Hawthorne Blvd WE ARE OPEN for online and in-person to-go orders 7 days a week from 7AM - 7PM! Our SE Hawthorne Cafe Opened in 1997, and is The Original Fresh Pot Location Read with tools/harvest_browser.mjs on 2026-11-29. The shop's own Hawthorne page, linked from the front page (which has no hours) and read with a one-place candidates file. Its Square location data says the same (07:00-19:00 every day). Closes before 20:00 every day: leaves the late map. The wording ('in-person to-go orders') may be an old notice; OSM had to 22:00 (23:00 Fri-Sa)."
+}

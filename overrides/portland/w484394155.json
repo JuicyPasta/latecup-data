@@ -1,0 +1,54 @@
+{
+ "id": "w484394155",
+ "name": "Ava Rosteria",
+ "hours": [
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-18:00; Sa-Su 07:00-18:00",
+ "src": "shop",
+ "source": "https://www.avaroasteria.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "24/7",
+ "note": "OpenStreetMap said \"24/7\"; the shop's own source wins. Read: LAKE OSWEGO 4847 Meadows Rd #147, Lake Oswego, OR 97035 Open Monday - Friday 6:00 AM - 6:00 PM Open Saturday & Sunday 7:00 AM - 6:00 PM (503) 305-6328 Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries; this one matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 24/7. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+}

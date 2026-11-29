@@ -1,0 +1,54 @@
+{
+ "id": "n7929784307",
+ "name": "Bold Coffee and Books",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-19:00; Fr-Sa 07:00-21:00; Su 07:00-16:00",
+ "src": "shop",
+ "source": "https://boldcoffeeandbooks.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 07:00-19:00; Fr-Sa 07:00-21:00; Su 07:00-16:00",
+ "note": "Agrees with OpenStreetMap. Read: Bold Coffee & Books 1755 Southwest Jefferson Street Portland, OR 97205 ... Hours Monday-Thursday 7:00 a.m.-7:00 p.m. Friday-Saturday 7:00 a.m.-9:00 p.m. Sunday 7:00 a.m.-4:00 p.m. Read with tools/harvest.py on 2026-11-29. A bookshop with a cafe. The holiday list under the hours (Thanksgiving closed, Black Friday 7-4, Small Business Saturday open all day, and so on) was not used."
+}

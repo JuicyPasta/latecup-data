@@ -1,0 +1,9 @@
+{
+ "id": "n6442437041",
+ "name": "Red Robe Tea House & Cafe",
+ "closed": true,
+ "source": "https://www.redrobeteahouse.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Fr 11:00-20:00; Sa 12:00-20:00",
+ "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The shop's own site: the tea house (310 NW Davis St) has closed for good; the site now sells tea online only. Read: Red Robe has officially closed its physical store. You can still purchase our teas and tea ware online!"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n10726218334",
+ "name": "Mikiko Mochi Donuts",
+ "hours": [
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 08:00-16:00; We-Sa 08:00-20:00; Su 08:00-16:00",
+ "src": "shop",
+ "source": "https://www.mikikodonuts.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 08:00-20:00; Su 08:00-16:00",
+ "note": "OpenStreetMap said \"Mo-Sa 08:00-20:00; Su 08:00-16:00\"; the shop's own source wins. Read: 300 NE 28th Ave, Portland Weds-Sat: 8am - 8pm Sun-Tues: 8am-4pm ... Shop Locations & Hours 7319 SW Bridgeport Rd, Portland Mon-Thurs: 10am - 8pm Fri-Sat: 10am - 10pm Sun: 10am - 6pm Read with tools/harvest.py on 2026-11-29. Two shops on the locations page, each address followed by its own hours; this block matched by street address. OSM had Monday and Tuesday to 20:00."
+}

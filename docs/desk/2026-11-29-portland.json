@@ -1,0 +1,535 @@
+[
+ {
+  "id": "n10726218334",
+  "name": "Mikiko Mochi Donuts",
+  "status": "confirmed",
+  "source": "https://www.mikikodonuts.com/locations",
+  "evidence": "300 NE 28th Ave, Portland Weds-Sat: 8am - 8pm Sun-Tues: 8am-4pm ... Shop Locations & Hours 7319 SW Bridgeport Rd, Portland Mon-Thurs: 10am - 8pm Fri-Sat: 10am - 10pm Sun: 10am - 6pm",
+  "hours": "Mo-Tu 08:00-16:00; We-Sa 08:00-20:00; Su 08:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two shops on the locations page, each address followed by its own hours; this block matched by street address. OSM had Monday and Tuesday to 20:00."
+ },
+ {
+  "id": "n10771330276",
+  "name": "Bobacat Tea House",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.bobacatteahouse.com/",
+  "note": "bobacat.square.site leads to www.bobacatteahouse.com, a Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+ },
+ {
+  "id": "n10963848676",
+  "name": "Insomnia Coffee Co.",
+  "status": "confirmed",
+  "source": "https://insomniacoffee.co/murrayhill",
+  "evidence": "murrayhill ... Mon-Sat 6am-8pm Sun 8am-5pm ... Dine in/to go, mobile order, and delivery (DoorDash) 14723 SW Teal Blvd. Beaverton, OR 97007 (971) 330-2538",
+  "hours": "Mo-Sa 06:00-20:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-29: the shop's own page, linked from insomniacoffee.co/locations. Matched by street address and phone. The home page (read with tools/harvest.py) gives the same hours for 'BASELINE / TANASBOURNE / 3RD & MAIN / MURRAYHILL / CEDAR MILL'. Insomnia runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n11902187519",
+  "name": "Above GRND",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "http://www.abovegrndcoffee.com/",
+  "note": "Redirects to startupera-in.com, an Indonesian slot-betting page, in the harvest and in the browser. Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n324207480",
+  "name": "Portal Tea",
+  "status": "confirmed",
+  "source": "https://www.portaltea.co/locations/northwestavenue",
+  "evidence": "North West 23rd Avenue ... Phone 503-770-0812 Address 734 NW 23rd Ave. Portland, Or 97210 Hours Sunday-Saturday: 10am to 9 pm",
+  "hours": "Mo-Su 10:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-29: the shop's own page, linked from the site's Locations page; the front page (read with tools/harvest_browser.mjs) has no hours. Matched by street address. Portal Tea (formerly Tea Chai Te) has three tea shops, one in Eugene."
+ },
+ {
+  "id": "n3293194839",
+  "name": "The Mezz",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.wholefoodsmarket.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. OSM links Whole Foods Market's front page, not a store page (OSM's operator: Whole Foods); in the browser it shows only 'Something went wrong. Please refresh and try again'. A cafe in a chain grocery, not an independent."
+ },
+ {
+  "id": "n3719248003",
+  "name": "Rose City Coffee Company",
+  "status": "confirmed",
+  "source": "https://www.rosecitycoffeecompany.com/visit-us.html",
+  "evidence": "3370 SE Milwaukie Avenue ... Hours Open 24 Hours",
+  "hours": "24/7",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29."
+ },
+ {
+  "id": "n3728952318",
+  "name": "Coffee Beer",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.coffeebeer.me/pages/location",
+  "note": "The page's 'LOCATION & HOURS' section says only 'Check out our Google Business Page for current hours!'. Google is not a source."
+ },
+ {
+  "id": "n3855626164",
+  "name": "Slow Pour Coffee + Bar",
+  "status": "confirmed",
+  "source": "https://www.slowpourcoffeebar.com/",
+  "evidence": "Hours Monday 7am-4pm Tuesday 7am-9pm Wednesday 7am-9pm Thursday 7am-9pm Friday 7am-9pm Saturday 7am-9pm Sunday 7am-4pm ... 7727 SE 13th Ave Portland, Oregon 97202 (503) 288-2197",
+  "hours": "Mo 07:00-16:00; Tu-Sa 07:00-21:00; Su 07:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Coffee and a bar in one room."
+ },
+ {
+  "id": "n4006266588",
+  "name": "Brewed",
+  "status": "confirmed",
+  "source": "https://www.brewedcafepub.com/location",
+  "evidence": "Brewed Cafe & Pub 603 Main Street Vancouver, WA 98664 Our Hours Monday - Saturday: 7a -9p Sunday: 7:30a - 3p Contact Us (1) 360 597 3386",
+  "hours": "Mo-Sa 07:00-21:00; Su 07:30-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. 'Brewed Cafe & Pub': a cafe and pub in one."
+ },
+ {
+  "id": "n4123993190",
+  "name": "AVA Roasteria",
+  "status": "confirmed",
+  "source": "https://www.avaroasteria.com/locations",
+  "evidence": "936 NE Orenco Station Loop, Hillsboro, OR 97124 Open Daily 6:00 AM - 12:00 AM (971) 713-2136",
+  "hours": "Mo-Su 06:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries, each address followed by its hours and phone; this one matched by street address. OSM had 09:00-22:00. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n4927313195",
+  "name": "Guilder",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.guildercafe.com/",
+  "note": "Redirects to bit.ly/m/koi-toto, a lottery-betting (togel) link page, in the harvest and in the browser. Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n5122764421",
+  "name": "Prince Coffee",
+  "status": "confirmed",
+  "source": "https://princecoffee.com/pages/locations",
+  "evidence": "NORTHWEST 915A NW 19th Ave Portland, OR 97209 Everyday (7A-8P) Coffee Tea Wine Breakfast & Snacks Objects",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. princecoffeepdx.com leads to princecoffee.com, the shop's own site ('a woman-owned specialty coffee shop and natural wine bar in NE and NW Portland'). Three shops listed; this one matched by street address. The page's banner says the same (NORTHWEST 7A - 8P)."
+ },
+ {
+  "id": "n5218796193",
+  "name": "Great American Video & Espresso",
+  "status": "confirmed",
+  "source": "https://www.greatamericanvideoandespresso.com/",
+  "evidence": "Hours: Monday-Thursday 6:00 am - 9:30 pm Friday 6:00 am - 10:00 pm Saturday 7:00 am - 10:00 pm Sunday 7:30 am - 9:30 pm Drive-thru hours only. Inside opens at 8:30am and closes 30 mins prior to drive-thru. ... 6130 SE King Rd. (503) 653-2680",
+  "hours": "Mo-Th 08:30-21:00; Fr-Sa 08:30-21:30; Su 08:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The table is the drive-thru's; the walk-in hours are worked out from the page's own rule (inside opens 8:30am and closes 30 minutes before the drive-thru). The page's script data and schema.org (to 22:00, 23:00 Fri-Sat) equal OSM's and are not visible text; the visible text wins. Coffee, ice cream and movie rentals."
+ },
+ {
+  "id": "n5314038441",
+  "name": "Cafe Yaffe",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.atelieryaffe.com/cafe",
+  "note": "The cafe and contact pages of atelieryaffe.com give the address ('111 NEW MLK BLVD') and no hours."
+ },
+ {
+  "id": "n5330112057",
+  "name": "Braganza Tea",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.braganzatea.com/pages/locations.php",
+  "note": "The locations page lists '12000 SE 82nd Ave #1093, Happy Valley, OR 97086, (503) 786-7117' and the other shops with no hours; the front page has none either."
+ },
+ {
+  "id": "n5360109564",
+  "name": "Milk + T (Mini)",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.milkandt.com/locations",
+  "note": "No hours in the locations page's text. Its page data holds hours (11:30-22:00) with no address, and its schema.org is the Los Angeles shop's (310 E 2nd St); neither ties to 827 SW 2nd Ave. Not in this pass's browser batch."
+ },
+ {
+  "id": "n560311711",
+  "name": "Insomnia Coffee Co.",
+  "status": "confirmed",
+  "source": "https://insomniacoffee.co/baseline",
+  "evidence": "Baseline ... Mon-Sat 6am-8pm Sun 8am-5pm ... Dine in/to go and drive-thru 5389 E Main Street Hillsboro, Oregon 97123 (503) 601-4314",
+  "hours": "Mo-Sa 06:00-20:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-29: the shop's own page, linked from insomniacoffee.co/locations. Matched by street address and phone. The home page (read with tools/harvest.py) gives the same hours for 'BASELINE / TANASBOURNE / 3RD & MAIN / MURRAYHILL / CEDAR MILL'. OSM's table had two Sunday rules. Insomnia runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n5783074154",
+  "name": "Insomnia Coffee Co.",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://insomniacoffee.co/",
+  "note": "The home page gives 'mon-sat 6am-8pm, sun 8am-5pm' for 'BASELINE / TANASBOURNE / 3RD & MAIN / MURRAYHILL / CEDAR MILL' with no addresses. The two shop pages read (murrayhill, baseline) are other addresses; the rest (3rd-main, tanasbourne, cedar-mill, reeds-crossing) were not read: three extra pages per site. OSM: 9355 NE Windsor St, (503) 352-5371."
+ },
+ {
+  "id": "n6061493428",
+  "name": "Sesame Donuts",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.sesamedonuts.com/",
+  "note": "The front page, the only page read, shows no hours; its script data holds only a 2018 timestamp."
+ },
+ {
+  "id": "n6307079427",
+  "name": "Farina Bakery",
+  "status": "skipped",
+  "reason": "two spots disagree",
+  "page": "https://www.farinabakery.com/",
+  "note": "The front page says 'Visit Our Hawthorne Cafe 1844 SE Hawthorne Blvd Mon-Wed: 8 AM - 7 PM Thu-Sun: 8 AM - 10 PM' (with 'Late-night desserts, full coffee bar, and free live jazz'); the contact page says 'REGULAR HOURS Monday - Sunday 8 am to 7 pm', as does schema.org (for 1852 SE Hawthorne Blvd). OSM: Mo-We,Su 08:00-19:00; Th-Sa 09:00-22:00."
+ },
+ {
+  "id": "n6330195141",
+  "name": "Tea Bar",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.iloveyousomatcha.com/",
+  "note": "iloveyousomatcha.com does not resolve (no DNS) in the browser; a connection error in the harvest. Not proof the shop closed."
+ },
+ {
+  "id": "n6380225408",
+  "name": "Honey Pearl Cafe",
+  "status": "confirmed",
+  "source": "https://www.honeypearlcafepdx.com/",
+  "evidence": "408 SW 12th Ave Portland, OR 97205 ... (503) 954-2019 ... Opening Hours Sun-Thurs Fri & Sat 12:00 - 7:00 pm 12:00 - 8:00 pm ... Check our Instagram @HoneyPearlCafePDX for live updates on hours & current stock",
+  "hours": "Mo-Th 12:00-19:00; Fr-Sa 12:00-20:00; Su 12:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A day column and a time column, in order."
+ },
+ {
+  "id": "n6442437041",
+  "name": "Red Robe Tea House & Cafe",
+  "status": "closed",
+  "source": "https://www.redrobeteahouse.com/",
+  "evidence": "Red Robe has officially closed its physical store. You can still purchase our teas and tea ware online!",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The shop's own site: the tea house (310 NW Davis St) has closed for good; the site now sells tea online only."
+ },
+ {
+  "id": "n6588309770",
+  "name": "Yours Truly",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.yourstrulypdx.com/",
+  "note": "The front page, the only page read, gives the address (7834 SE 13th Ave) and no hours."
+ },
+ {
+  "id": "n7929784307",
+  "name": "Bold Coffee and Books",
+  "status": "confirmed",
+  "source": "https://boldcoffeeandbooks.com/",
+  "evidence": "Bold Coffee & Books 1755 Southwest Jefferson Street Portland, OR 97205 ... Hours Monday-Thursday 7:00 a.m.-7:00 p.m. Friday-Saturday 7:00 a.m.-9:00 p.m. Sunday 7:00 a.m.-4:00 p.m.",
+  "hours": "Mo-Th 07:00-19:00; Fr-Sa 07:00-21:00; Su 07:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A bookshop with a cafe. The holiday list under the hours (Thanksgiving closed, Black Friday 7-4, Small Business Saturday open all day, and so on) was not used."
+ },
+ {
+  "id": "n928634914",
+  "name": "BobaTale Tea House",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://bobataleteahouse.square.site/",
+  "note": "Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+ },
+ {
+  "id": "n9805185631",
+  "name": "Hostel Cafe",
+  "status": "confirmed",
+  "source": "https://www.hostelcafepdx.com/",
+  "evidence": "1810 NW Glisan Street Portland, OR 97209 ... (503) 417-8143 ... HOURS OF OPERATION: Open 7 Days a Week Hours: 7am - 10pm ... Hours of Operation: Open 7 Days a Week Summer Hours: 7am - 11pm Winter Hours: 7am - 10pm",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The winter hours, in force now (until summer; the page gives no dates). The page's schema.org and script data (to midnight Mon-Sat) are not visible text and were not used. The hostel's cafe: breakfast, lunch and dinner, live music and soccer viewing parties; possibly more restaurant than cafe, left for the coordinator."
+ },
+ {
+  "id": "n9873787786",
+  "name": "Compass Coffee Roasting",
+  "status": "skipped",
+  "reason": "two spots disagree",
+  "page": "https://www.compasscoffeeroasting.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The front page says 'Downtown Cafe 817 Washington St. Vancouver, WA Open 6 am til 7 pm 7 days a week' and, lower down under 'Visit', 'Downtown Cafe 817 Washington St. Vancouver, WA Sat-Wed 6am - 7pm Thur-Fri 6am - 9pm'. The roastery's two lines disagree as well. OSM: 06:00-20:00 every day."
+ },
+ {
+  "id": "n9873787796",
+  "name": "Softea",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.softea.com",
+  "note": "Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+ },
+ {
+  "id": "n9982817851",
+  "name": "IC Bingsu",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://icbingsu.com/",
+  "note": "SSL error in the harvest; the connection is reset in the browser. Not proof the shop closed."
+ },
+ {
+  "id": "w1051965954",
+  "name": "Insomnia Coffee Company",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://insomniacoffee.co/",
+  "note": "The home page gives 'mon-sat 6am-8pm, sun 8am-5pm' for five named shops (Baseline, Tanasbourne, 3rd & Main, Murrayhill, Cedar Mill) with no addresses; the locations page also shows Reed's Crossing and Cannon Beach. The shop pages read (murrayhill, baseline) are other addresses; the rest were not read: three extra pages per site. OSM: 7665 SE Blanton St, (971) 495-2104."
+ },
+ {
+  "id": "w1323977950",
+  "name": "Red Straw",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://redstrawteabar.com/visit",
+  "note": "The visit page has the heading 'Hours and Directions' and the address (7519 SE Blanton St) but no hours in its text: probably drawn by a script or shown in an image. Not in this pass's browser batch."
+ },
+ {
+  "id": "w1454309303",
+  "name": "The Alley",
+  "status": "confirmed",
+  "source": "https://www.the-alley.us/",
+  "evidence": "The Alley Beaverton | Address: 14795 SW Murray Scholls Dr #104, Beaverton, OR 97007 | OPEN: Monday - Sunday 11:00am - 8:00pm",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list, on its home page; matched by street, city and suite: OSM's house number, 104, is the suite. A chain (The Alley), not an independent.",
+  "addr": "14795 SW Murray Scholls Dr #104"
+ },
+ {
+  "id": "w199348733",
+  "name": "Bobadochi",
+  "status": "confirmed",
+  "source": "https://bobadochi.com/locations/",
+  "evidence": "7122 SW Hazel Fern Rd, Tigard, OR 97224 EVERYDAY: 10am - 8pm (503) 773-6688",
+  "hours": "Mo-Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Six shops on the locations page, each address followed by its hours and phone; this one matched by street address and phone. OSM had to 21:00 (22:00 Fri-Sat). Bobadochi has six shops in Oregon, four around Portland."
+ },
+ {
+  "id": "w298020354",
+  "name": "Ava Roasteria",
+  "status": "confirmed",
+  "source": "https://www.avaroasteria.com/locations",
+  "evidence": "4655 SW Hall Blvd, Beaverton, OR 97005 Open Daily 6:00 AM - 12:00 AM (503) 641-7270",
+  "hours": "Mo-Su 06:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries, each address followed by its hours and phone; this one matched by street address. The home page's hours (Mon-Sun 6am - 12am) and its schema.org data (for 4665 SW Hall Blvd) say the same. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "w315017980",
+  "name": "Heavenly Doughnuts",
+  "status": "confirmed",
+  "source": "https://www.heavenlydonut.com/contact-locations",
+  "evidence": "All locations are open 24 hours with dozens of DELICIOUS DONUT choices! ... Gladstone, OR 19500 McLoughlin Blvd. Gladstone, OR 97027 (503) 657-3197",
+  "hours": "24/7",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page lists the shops (Oregon, Washington, California) with address and phone and one line of hours for all; this one matched by street address and phone."
+ },
+ {
+  "id": "w325462096",
+  "name": "Bipartisan Cafe",
+  "status": "confirmed",
+  "source": "https://bipartisancafe.com/",
+  "evidence": "7901 SE STARK ST. ... Hours Every Day 6:30am - 6:00pm ... 503.253.1051",
+  "hours": "Mo-Su 06:30-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The contact page says the same. Closes before 20:00 every day: leaves the late map. OSM had to 21:00 (22:00 Fri-Sat)."
+ },
+ {
+  "id": "w333373425",
+  "name": "Rimsky-Korsakoffee House",
+  "status": "skipped",
+  "reason": "host not the shop's own site",
+  "page": "https://rimskykorsakoffeehouse.shop/",
+  "note": "rimskykorsakoffeehouse.shop leads to rimsky-korsakoffee-house.placejoys.com, a generated listing page ('Hours may vary on public holidays', 'Hours Today'), not the shop's own site. Its Wednesday-Sunday 7 PM - 12 AM equals OSM's. Not used."
+ },
+ {
+  "id": "w335994736",
+  "name": "Portal Tea Company",
+  "status": "confirmed",
+  "source": "https://www.portaltea.co/locations/sellwoodcaboose",
+  "evidence": "Sellwood Caboose ... Phone 503-770-0812 Address 7983 SE 13th Ave, Portland, OR 97202 Hours Sunday-Saturday: 9 am to 8 pm",
+  "hours": "Mo-Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-29: the shop's own page, linked from the site's Locations page; the front page (read with tools/harvest_browser.mjs) has no hours. Matched by street address and phone. A tea shop in a 1920 railroad caboose."
+ },
+ {
+  "id": "w353116397",
+  "name": "Symposium Coffee",
+  "status": "confirmed",
+  "source": "https://www.symposiumcoffee.com/visit",
+  "evidence": "22461 SW Pine St, Sherwood, OR 97140 Monday- Thursday: 7am-6pm Friday: 7am-10pm Saturday: 7am-6pm Sunday 8am-3pm Main Street Tigard, OR 97223 Monday-Saturday: 7am-6pm Sunday 8am-3pm",
+  "hours": "Mo-Th 07:00-18:00; Fr 07:00-22:00; Sa 07:00-18:00; Su 08:00-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two shops on the visit page, each address followed by its hours; this block matched by street address. An older notice in the page's script data (both shops 7am-5pm; whiskey and pie nights Thursday to Saturday) is not visible text and was not used."
+ },
+ {
+  "id": "w354908779",
+  "name": "Ava Roasteria",
+  "status": "confirmed",
+  "source": "https://www.avaroasteria.com/locations",
+  "evidence": "15135 SW Barrows Road #137 Beaverton, OR 97008 Open Monday - Friday 6:00 AM - 12:00 AM Open Saturday & Sunday 7:00 AM - 12:00 AM (503) 352-5420",
+  "hours": "Mo-Fr 06:00-24:00; Sa-Su 07:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries, each address followed by its hours and phone; this one matched by street address and phone. OSM had 24/7. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "w366895042",
+  "name": "Daydreamer Coffee & Public House",
+  "status": "confirmed",
+  "source": "https://daydreamercoffeepdx.com/",
+  "evidence": "Daydreamer Coffee & Public House 7315 N. Fessenden St. St. Johns, Portland Oregon (503) 206-4170 ... Monday: 7:00am - 9:00pm ... Friday: 7:00am - 9:00pm Saturday: 7:00am - 4:00pm Sunday: 7:00am - 4:00pm",
+  "hours": "Mo-Fr 07:00-21:00; Sa-Su 07:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Tuesday to Thursday are listed one by one, each 7:00am - 9:00pm."
+ },
+ {
+  "id": "w368087058",
+  "name": "Enthea Teahouse",
+  "status": "confirmed",
+  "source": "https://www.rabbitsmoontea.com/",
+  "evidence": "Hours: Monday - Tuesday: Closed Wednesday - Sunday: Open 1pm-9pm ... Hours Wednesday - Sunday 1pm - 9pm Enthea Teahouse 3533 SE Milwaukie Ave",
+  "hours": "Mo-Tu off; We-Su 13:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The teahouse's own site (rabbitsmoontea.com). The Friday 'SpeakTeasy Community Night' (7pm-10pm) is an event, not the week's hours. schema.org says the same."
+ },
+ {
+  "id": "w368560851",
+  "name": "Heavenly Donuts",
+  "status": "confirmed",
+  "source": "https://www.heavenlydonut.com/contact-locations",
+  "evidence": "All locations are open 24 hours with dozens of DELICIOUS DONUT choices! ... 504 NE 102nd Ave. Portland, OR 97220 (503) 253-4439",
+  "hours": "24/7",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page lists the shops (Oregon, Washington, California) with address and phone and one line of hours for all; this one matched by street address and phone."
+ },
+ {
+  "id": "w39443743",
+  "name": "Floyd's Coffee House & Wine Bar",
+  "status": "confirmed",
+  "source": "https://www.floyds.coffee/",
+  "evidence": "HOURS MON - TUES 8AM - 5PM WED - SUN 8AM - 10PM 1996 SE LADD AVE ... 1996 SE Ladd Ave, Portland, OR 97214",
+  "hours": "Mo-Tu 08:00-17:00; We-Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A coffee house and wine bar in one."
+ },
+ {
+  "id": "w421511784",
+  "name": "Braking Cycles Coffee & Bikes",
+  "status": "confirmed_second_look",
+  "source": "https://www.brakingcycles.org/",
+  "evidence": "CONTACT US 971.229.1674 3354 SE Powell Blvd, Portland, OR 97202 Tuesday - Friday: 8:00am - 4:00pm Saturday: 9:00am - 2:00pm Sunday-Monday: Closed",
+  "hours": "Mo off; Tu-Fr 08:00-16:00; Sa 09:00-14:00; Su off",
+  "src": "shop",
+  "late": false,
+  "guard": "open days differ from OpenStreetMap's: Mo,Su",
+  "second_look": "2026-11-29",
+  "note": "Read with tools/harvest.py on 2026-11-29. The contact page and the page's script data say the same. A non-profit coffee shop and bike shop. Closes before 20:00 every day: leaves the late map. OSM had all seven days, to 21:00 Mon-We. The page's phone is 971.229.1674 (OSM's 503-496-6941). The second reading, for the publish guard, was with curl and says the same."
+ },
+ {
+  "id": "w424168462",
+  "name": "Fresh Pot",
+  "status": "confirmed",
+  "source": "https://www.thefreshpot.com/hawthorne",
+  "evidence": "HAWTHORNE 3729 SE Hawthorne Blvd WE ARE OPEN for online and in-person to-go orders 7 days a week from 7AM - 7PM! Our SE Hawthorne Cafe Opened in 1997, and is The Original Fresh Pot Location",
+  "hours": "Mo-Su 07:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The shop's own Hawthorne page, linked from the front page (which has no hours) and read with a one-place candidates file. Its Square location data says the same (07:00-19:00 every day). Closes before 20:00 every day: leaves the late map. The wording ('in-person to-go orders') may be an old notice; OSM had to 22:00 (23:00 Fri-Sa)."
+ },
+ {
+  "id": "w428552068",
+  "name": "Common Grounds",
+  "status": "confirmed",
+  "source": "https://commongroundspdx.com/",
+  "evidence": "4321 SE Hawthorne Blvd Portland OR Established 1991 Open everyday: 7 AM to 9 PM CLOSING AT 3 PM ON THANKSGIVING (THU 11/26) Offering indoor & outdoor seating and takeout.",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The Thanksgiving line was not used. OSM had 20:00."
+ },
+ {
+  "id": "w428552073",
+  "name": "Fat Straw",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "http://fatstrawpdx.com/",
+  "note": "HTTP 522 (the site's server does not answer its host) in the harvest and in the browser. Not proof the shop closed."
+ },
+ {
+  "id": "w479662627",
+  "name": "Pico Berry",
+  "status": "skipped",
+  "reason": "hours only in schema.org, and they differ from OSM",
+  "page": "https://www.picoberry.com/",
+  "note": "No hours in the text of the front or locations page. Their schema.org and script data, under the name 'Squish Tea' at 17105 SE Sunnyside Road, say 12pm-8pm every day; OSM says 11:00-21:00 (17015 SE Sunnyside Rd). Not taken (docs/accuracy.md). The site may now be another shop's."
+ },
+ {
+  "id": "w484394155",
+  "name": "Ava Rosteria",
+  "status": "confirmed",
+  "source": "https://www.avaroasteria.com/locations",
+  "evidence": "LAKE OSWEGO 4847 Meadows Rd #147, Lake Oswego, OR 97035 Open Monday - Friday 6:00 AM - 6:00 PM Open Saturday & Sunday 7:00 AM - 6:00 PM (503) 305-6328",
+  "hours": "Mo-Fr 06:00-18:00; Sa-Su 07:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries; this one matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 24/7. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+ },
+ {
+  "id": "w520458965",
+  "name": "Triumph Coffee",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.triumphcoffeepdx.com/",
+  "note": "The front page answers HTTP 404 in the harvest and in the browser. Not proof the shop closed."
+ },
+ {
+  "id": "w531110142",
+  "name": "Fly Awake",
+  "status": "confirmed",
+  "source": "http://flyawakepdx.com/",
+  "evidence": "Fly Awake Tea House is located at 909 N Beech St., Portland, OR 97227 tel: 503-867-8905 We are just off N Mississippi Ave, tucked in an alley next to SheBop Hours: Open daily from noon until 7pm.",
+  "hours": "Mo-Su 12:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page's schema.org and script data say 12pm-8pm (OSM's hours); they are not visible text, and the visible text (noon until 7pm) wins. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "w81348220",
+  "name": "Corner Bakery",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://cornerbakerycafe.com/location/corner-bakery-cafe-tanasbourne/",
+  "note": "The chain's store page (Hillsboro, (503) 536-2375) has no hours in its HTML; the ordering page read after it has none either. Would be src brand. A national chain (Corner Bakery Cafe, a bakery-cafe restaurant), not an independent."
+ }
+]

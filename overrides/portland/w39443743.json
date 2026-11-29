@@ -1,0 +1,54 @@
+{
+ "id": "w39443743",
+ "name": "Floyd's Coffee House & Wine Bar",
+ "hours": [
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 08:00-17:00; We-Su 08:00-22:00",
+ "src": "shop",
+ "source": "https://www.floyds.coffee/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Tu 08:00-17:00; We-Su 08:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: HOURS MON - TUES 8AM - 5PM WED - SUN 8AM - 10PM 1996 SE LADD AVE ... 1996 SE Ladd Ave, Portland, OR 97214 Read with tools/harvest.py on 2026-11-29. A coffee house and wine bar in one."
+}

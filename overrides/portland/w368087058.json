@@ -1,0 +1,44 @@
+{
+ "id": "w368087058",
+ "name": "Enthea Teahouse",
+ "hours": [
+  [],
+  [],
+  [
+   [
+    780,
+    1260
+   ]
+  ],
+  [
+   [
+    780,
+    1260
+   ]
+  ],
+  [
+   [
+    780,
+    1260
+   ]
+  ],
+  [
+   [
+    780,
+    1260
+   ]
+  ],
+  [
+   [
+    780,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu off; We-Su 13:00-21:00",
+ "src": "shop",
+ "source": "https://www.rabbitsmoontea.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "We-Su 13:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours: Monday - Tuesday: Closed Wednesday - Sunday: Open 1pm-9pm ... Hours Wednesday - Sunday 1pm - 9pm Enthea Teahouse 3533 SE Milwaukie Ave Read with tools/harvest.py on 2026-11-29. The teahouse's own site (rabbitsmoontea.com). The Friday 'SpeakTeasy Community Night' (7pm-10pm) is an event, not the week's hours. schema.org says the same."
+}

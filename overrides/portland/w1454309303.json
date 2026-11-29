@@ -1,0 +1,55 @@
+{
+ "id": "w1454309303",
+ "name": "The Alley",
+ "addr": "14795 SW Murray Scholls Dr #104",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-20:00",
+ "src": "brand",
+ "source": "https://www.the-alley.us/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-20:00",
+ "note": "Agrees with OpenStreetMap. Address from the shop's page: 14795 SW Murray Scholls Dr #104 (OpenStreetMap has 104 Southwest Murray Scholls Dr). Read: The Alley Beaverton | Address: 14795 SW Murray Scholls Dr #104, Beaverton, OR 97007 | OPEN: Monday - Sunday 11:00am - 8:00pm Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list, on its home page; matched by street, city and suite: OSM's house number, 104, is the suite. A chain (The Alley), not an independent."
+}

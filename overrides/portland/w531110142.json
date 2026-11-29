@@ -1,0 +1,54 @@
+{
+ "id": "w531110142",
+ "name": "Fly Awake",
+ "hours": [
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 12:00-19:00",
+ "src": "shop",
+ "source": "http://flyawakepdx.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "12:00-20:00",
+ "note": "OpenStreetMap said \"12:00-20:00\"; the shop's own source wins. Read: Fly Awake Tea House is located at 909 N Beech St., Portland, OR 97227 tel: 503-867-8905 We are just off N Mississippi Ave, tucked in an alley next to SheBop Hours: Open daily from noon until 7pm. Read with tools/harvest.py on 2026-11-29. The page's schema.org and script data say 12pm-8pm (OSM's hours); they are not visible text, and the visible text (noon until 7pm) wins. Closes before 20:00 every day: leaves the late map."
+}

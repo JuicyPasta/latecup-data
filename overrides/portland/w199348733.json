@@ -1,0 +1,54 @@
+{
+ "id": "w199348733",
+ "name": "Bobadochi",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://bobadochi.com/locations/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 10:00-21:00; Fr-Sa 10:00-22:00",
+ "note": "OpenStreetMap said \"Su-Th 10:00-21:00; Fr-Sa 10:00-22:00\"; the shop's own source wins. Read: 7122 SW Hazel Fern Rd, Tigard, OR 97224 EVERYDAY: 10am - 8pm (503) 773-6688 Read with tools/harvest.py on 2026-11-29. Six shops on the locations page, each address followed by its hours and phone; this one matched by street address and phone. OSM had to 21:00 (22:00 Fri-Sat). Bobadochi has six shops in Oregon, four around Portland."
+}

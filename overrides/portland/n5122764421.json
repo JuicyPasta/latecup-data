@@ -1,0 +1,54 @@
+{
+ "id": "n5122764421",
+ "name": "Prince Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://princecoffee.com/pages/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: NORTHWEST 915A NW 19th Ave Portland, OR 97209 Everyday (7A-8P) Coffee Tea Wine Breakfast & Snacks Objects Read with tools/harvest_browser.mjs on 2026-11-29. princecoffeepdx.com leads to princecoffee.com, the shop's own site ('a woman-owned specialty coffee shop and natural wine bar in NE and NW Portland'). Three shops listed; this one matched by street address. The page's banner says the same (NORTHWEST 7A - 8P)."
+}

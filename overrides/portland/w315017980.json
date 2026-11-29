@@ -1,0 +1,54 @@
+{
+ "id": "w315017980",
+ "name": "Heavenly Doughnuts",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "shop",
+ "source": "https://www.heavenlydonut.com/contact-locations",
+ "checked": "2026-11-29",
+ "osm_hours": "24/7",
+ "note": "Agrees with OpenStreetMap. Read: All locations are open 24 hours with dozens of DELICIOUS DONUT choices! ... Gladstone, OR 19500 McLoughlin Blvd. Gladstone, OR 97027 (503) 657-3197 Read with tools/harvest.py on 2026-11-29. The page lists the shops (Oregon, Washington, California) with address and phone and one line of hours for all; this one matched by street address and phone."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "w354908779",
+ "name": "Ava Roasteria",
+ "hours": [
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-24:00; Sa-Su 07:00-24:00",
+ "src": "shop",
+ "source": "https://www.avaroasteria.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "24/7",
+ "note": "OpenStreetMap said \"24/7\"; the shop's own source wins. Read: 15135 SW Barrows Road #137 Beaverton, OR 97008 Open Monday - Friday 6:00 AM - 12:00 AM Open Saturday & Sunday 7:00 AM - 12:00 AM (503) 352-5420 Read with tools/harvest.py on 2026-11-29. The locations page lists seven entries, each address followed by its hours and phone; this one matched by street address and phone. OSM had 24/7. Ava Roasteria runs 5 or more shops in the area (a chain by the 5-location rule)."
+}

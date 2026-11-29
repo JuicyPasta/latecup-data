@@ -1,0 +1,54 @@
+{
+ "id": "n10963848676",
+ "name": "Insomnia Coffee Co.",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 06:00-20:00; Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://insomniacoffee.co/murrayhill",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 06:00-20:00; Su 08:00-17:00",
+ "note": "Agrees with OpenStreetMap. Read: murrayhill ... Mon-Sat 6am-8pm Sun 8am-5pm ... Dine in/to go, mobile order, and delivery (DoorDash) 14723 SW Teal Blvd. Beaverton, OR 97007 (971) 330-2538 Read with curl on 2026-11-29: the shop's own page, linked from insomniacoffee.co/locations. Matched by street address and phone. The home page (read with tools/harvest.py) gives the same hours for 'BASELINE / TANASBOURNE / 3RD & MAIN / MURRAYHILL / CEDAR MILL'. Insomnia runs 5 or more shops in the area (a chain by the 5-location rule)."
+}

@@ -1,0 +1,45 @@
+{
+ "id": "w421511784",
+ "name": "Braking Cycles Coffee & Bikes",
+ "hours": [
+  [],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    540,
+    840
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo off; Tu-Fr 08:00-16:00; Sa 09:00-14:00; Su off",
+ "src": "shop",
+ "source": "https://www.brakingcycles.org/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-We 14:00-21:00; Th 12:00-18:00; Fr-Su 10:00-18:00",
+ "note": "OpenStreetMap said \"Mo-We 14:00-21:00; Th 12:00-18:00; Fr-Su 10:00-18:00\"; the shop's own source wins. Read: CONTACT US 971.229.1674 3354 SE Powell Blvd, Portland, OR 97202 Tuesday - Friday: 8:00am - 4:00pm Saturday: 9:00am - 2:00pm Sunday-Monday: Closed Read with tools/harvest.py on 2026-11-29. The contact page and the page's script data say the same. A non-profit coffee shop and bike shop. Closes before 20:00 every day: leaves the late map. OSM had all seven days, to 21:00 Mon-We. The page's phone is 971.229.1674 (OSM's 503-496-6941). The second reading, for the publish guard, was with curl and says the same. Held by the publish guard (open days differ from OpenStreetMap's: Mo,Su); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

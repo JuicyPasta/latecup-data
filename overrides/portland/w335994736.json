@@ -1,0 +1,54 @@
+{
+ "id": "w335994736",
+ "name": "Portal Tea Company",
+ "hours": [
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 09:00-20:00",
+ "src": "shop",
+ "source": "https://www.portaltea.co/locations/sellwoodcaboose",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 09:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Sellwood Caboose ... Phone 503-770-0812 Address 7983 SE 13th Ave, Portland, OR 97202 Hours Sunday-Saturday: 9 am to 8 pm Read with curl on 2026-11-29: the shop's own page, linked from the site's Locations page; the front page (read with tools/harvest_browser.mjs) has no hours. Matched by street address and phone. A tea shop in a 1920 railroad caboose."
+}

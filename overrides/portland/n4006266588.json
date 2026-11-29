@@ -1,0 +1,54 @@
+{
+ "id": "n4006266588",
+ "name": "Brewed",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 07:00-21:00; Su 07:30-15:00",
+ "src": "shop",
+ "source": "https://www.brewedcafepub.com/location",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 07:00-21:00; Su 07:30-15:00",
+ "note": "Agrees with OpenStreetMap. Read: Brewed Cafe & Pub 603 Main Street Vancouver, WA 98664 Our Hours Monday - Saturday: 7a -9p Sunday: 7:30a - 3p Contact Us (1) 360 597 3386 Read with tools/harvest.py on 2026-11-29. 'Brewed Cafe & Pub': a cafe and pub in one."
+}

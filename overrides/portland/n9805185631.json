@@ -1,0 +1,54 @@
+{
+ "id": "n9805185631",
+ "name": "Hostel Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://www.hostelcafepdx.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su,PH 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: 1810 NW Glisan Street Portland, OR 97209 ... (503) 417-8143 ... HOURS OF OPERATION: Open 7 Days a Week Hours: 7am - 10pm ... Hours of Operation: Open 7 Days a Week Summer Hours: 7am - 11pm Winter Hours: 7am - 10pm Read with tools/harvest.py on 2026-11-29. The winter hours, in force now (until summer; the page gives no dates). The page's schema.org and script data (to midnight Mon-Sat) are not visible text and were not used. The hostel's cafe: breakfast, lunch and dinner, live music and soccer viewing parties; possibly more restaurant than cafe, left for the coordinator."
+}

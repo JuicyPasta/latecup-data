@@ -1,0 +1,54 @@
+{
+ "id": "n3719248003",
+ "name": "Rose City Coffee Company",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "shop",
+ "source": "https://www.rosecitycoffeecompany.com/visit-us.html",
+ "checked": "2026-11-29",
+ "osm_hours": "24/7",
+ "note": "Agrees with OpenStreetMap. Read: 3370 SE Milwaukie Avenue ... Hours Open 24 Hours Read with tools/harvest.py on 2026-11-29."
+}

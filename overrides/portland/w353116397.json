@@ -1,0 +1,54 @@
+{
+ "id": "w353116397",
+ "name": "Symposium Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-18:00; Fr 07:00-22:00; Sa 07:00-18:00; Su 08:00-15:00",
+ "src": "shop",
+ "source": "https://www.symposiumcoffee.com/visit",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th,Sa 07:00-18:00; Fr 07:00-22:00; Su 08:00-15:00",
+ "note": "Agrees with OpenStreetMap. Read: 22461 SW Pine St, Sherwood, OR 97140 Monday- Thursday: 7am-6pm Friday: 7am-10pm Saturday: 7am-6pm Sunday 8am-3pm Main Street Tigard, OR 97223 Monday-Saturday: 7am-6pm Sunday 8am-3pm Read with tools/harvest.py on 2026-11-29. Two shops on the visit page, each address followed by its hours; this block matched by street address. An older notice in the page's script data (both shops 7am-5pm; whiskey and pie nights Thursday to Saturday) is not visible text and was not used."
+}

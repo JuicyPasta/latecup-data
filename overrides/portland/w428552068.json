@@ -1,0 +1,54 @@
+{
+ "id": "w428552068",
+ "name": "Common Grounds",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://commongroundspdx.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-20:00\"; the shop's own source wins. Read: 4321 SE Hawthorne Blvd Portland OR Established 1991 Open everyday: 7 AM to 9 PM CLOSING AT 3 PM ON THANKSGIVING (THU 11/26) Offering indoor & outdoor seating and takeout. Read with tools/harvest.py on 2026-11-29. The Thanksgiving line was not used. OSM had 20:00."
+}

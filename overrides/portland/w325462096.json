@@ -1,0 +1,54 @@
+{
+ "id": "w325462096",
+ "name": "Bipartisan Cafe",
+ "hours": [
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ],
+  [
+   [
+    390,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:30-18:00",
+ "src": "shop",
+ "source": "https://bipartisancafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 06:30-21:00; Fr 06:30-22:00; Sa 07:00-22:00; Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Th 06:30-21:00; Fr 06:30-22:00; Sa 07:00-22:00; Su 07:00-21:00\"; the shop's own source wins. Read: 7901 SE STARK ST. ... Hours Every Day 6:30am - 6:00pm ... 503.253.1051 Read with tools/harvest.py on 2026-11-29. The contact page says the same. Closes before 20:00 every day: leaves the late map. OSM had to 21:00 (22:00 Fri-Sat)."
+}
