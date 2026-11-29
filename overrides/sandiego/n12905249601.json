@@ -1,0 +1,54 @@
+{
+ "id": "n12905249601",
+ "name": "Extraordinary Desserts",
+ "hours": [
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-21:00; Fr 10:00-22:00; Sa 09:00-22:00; Su 09:00-21:00",
+ "src": "shop",
+ "source": "https://www.extraordinarydesserts.com/about-our-locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Fr-Sa 10:00-22:00; Su-Th 10:00-21:00",
+ "note": "OpenStreetMap said \"Fr-Sa 10:00-22:00; Su-Th 10:00-21:00\"; the shop's own source wins. Read: BANKERS HILL | 2870 Fourth | San Diego, CA 92103 | Tel: 619.294.2132 | STORE HOURS | Monday - Thursday 10 am - 9 pm | Friday 10 am - 10 pm | Saturday 9 am - 10 pm | Sunday 9 am - 9 pm | KITCHEN SERVICE ... Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Two shops on the page (Bankers Hill, Little Italy); this block matched by street address and phone. The store's hours, not the kitchen's. The page's Square data for the same address has other hours (pickup); the visible store hours win."
+}

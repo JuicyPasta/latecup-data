@@ -1,0 +1,54 @@
+{
+ "id": "n9284557473",
+ "name": "The Boba Co.",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 11:00-20:00; Su 11:00-19:00",
+ "src": "shop",
+ "source": "https://www.thebobaco.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 11:00-20:00; Su 11:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours | The Boba Co. | 13526 Poway Rd. Suite A | POWAY, California 92064-2233 | (858) 842-2205 (no hours in the visible text); its own Square location data: business hours SUN 11:00-19:00, MON-SAT 11:00-20:00 Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. No hours in the visible text. The shop's own Square location data (business hours, fetched again by the coordinator) is taken alone because it equals OpenStreetMap's hours, the rule docs/accuracy.md has for schema.org."
+}

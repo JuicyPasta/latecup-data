@@ -1,0 +1,54 @@
+{
+ "id": "n928634914",
+ "name": "BobaTale Tea House",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://bobataleteahouse.square.site/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours | BOBATALE TEA HOUSE | 1411 NE Broadway | Portland, Oregon 97232-1485 | (971) 350-1411 | Monday 11:00 am - 9:00 pm ... Sunday 11:00 am - 9:00 pm Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Square's sample office hours in the page's data are not this shop's. Matched by street address and phone."
+}

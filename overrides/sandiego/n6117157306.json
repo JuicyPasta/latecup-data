@@ -1,0 +1,54 @@
+{
+ "id": "n6117157306",
+ "name": "Matcha Cafe Maiko",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 11:00-21:00; Th-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.matchasd.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 11:00-21:00; Fr-Su 11:00-22:00\"; the shop's own source wins. Read: Mira Mesa Location & Hours | Matcha Cafe Maiko Mira Mesa | 8270 Mira Mesa Boulevard Suite C | San Diego, CA 92126 | (858) 860-5086 | Monday 11:00am - 9:00pm ... Thursday 11:00am -10:00pm | Friday 11:00am - 10:00pm | Saturday 11:00am - 10:00pm | Sunday 11:00am - 9:00pm Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Three shops on the page (Clairemont, Escondido, Mira Mesa); this block matched by street address and phone. Square's sample office hours in the page's data are not this shop's; its online-order data (11:00-20:30) is a pickup window."
+}

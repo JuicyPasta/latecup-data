@@ -204,10 +204,13 @@
  {
   "id": "n12905249601",
   "name": "Extraordinary Desserts",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://www.extraordinarydesserts.com",
-  "note": "Read with tools/harvest.py on 2026-11-29. No visible text. The page's scripts hold five weeks with no address ('Monday - Thursday 10 am - 9 pm Friday 10 am - 10 pm Saturday 9 am - 10 pm Sunday 9 am - 9 pm' and others); none equals OpenStreetMap's and the shop has more than one place, so none taken. It was not in today's browser batch."
+  "status": "confirmed",
+  "source": "https://www.extraordinarydesserts.com/about-our-locations",
+  "evidence": "BANKERS HILL | 2870 Fourth | San Diego, CA 92103 | Tel: 619.294.2132 | STORE HOURS | Monday - Thursday 10 am - 9 pm | Friday 10 am - 10 pm | Saturday 9 am - 10 pm | Sunday 9 am - 9 pm | KITCHEN SERVICE ...",
+  "hours": "Mo-Th 10:00-21:00; Fr 10:00-22:00; Sa 09:00-22:00; Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Two shops on the page (Bankers Hill, Little Italy); this block matched by street address and phone. The store's hours, not the kitchen's. The page's Square data for the same address has other hours (pickup); the visible store hours win."
  },
  {
   "id": "n12920839713",
@@ -377,10 +380,13 @@
  {
   "id": "n6117157306",
   "name": "Matcha Cafe Maiko",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://www.matchasd.com/",
-  "note": "Read with tools/harvest.py on 2026-11-29. A Square Online site: no visible text. Its page data has a week near 8270 Mira Mesa Boulevard ('Monday 11:00am - 9:00pm ... Thursday 11:00am -10:00pm ... Sunday 11:00am - 9:00pm') that differs from OpenStreetMap's (Thursday to 21:00, Sunday to 22:00), so not taken; the rest is Square's template placeholder. It was not in today's browser batch."
+  "status": "confirmed",
+  "source": "https://www.matchasd.com/",
+  "evidence": "Mira Mesa Location & Hours | Matcha Cafe Maiko Mira Mesa | 8270 Mira Mesa Boulevard Suite C | San Diego, CA 92126 | (858) 860-5086 | Monday 11:00am - 9:00pm ... Thursday 11:00am -10:00pm | Friday 11:00am - 10:00pm | Saturday 11:00am - 10:00pm | Sunday 11:00am - 9:00pm",
+  "hours": "Mo-We 11:00-21:00; Th-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Three shops on the page (Clairemont, Escondido, Mira Mesa); this block matched by street address and phone. Square's sample office hours in the page's data are not this shop's; its online-order data (11:00-20:30) is a pickup window."
  },
  {
   "id": "n6193798833",
@@ -420,10 +426,13 @@
  {
   "id": "n9284557473",
   "name": "The Boba Co.",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://www.thebobaco.com/",
-  "note": "Read with tools/harvest.py on 2026-11-29. A Square Online site: no visible text, and the only hours in its data are Square's template placeholder (1455 Market St, San Francisco, Monday to Friday 9 to 5), not this shop's. It was not in today's browser batch."
+  "status": "confirmed",
+  "source": "https://www.thebobaco.com/",
+  "evidence": "Location & Hours | The Boba Co. | 13526 Poway Rd. Suite A | POWAY, California 92064-2233 | (858) 842-2205 (no hours in the visible text); its own Square location data: business hours SUN 11:00-19:00, MON-SAT 11:00-20:00",
+  "hours": "Mo-Sa 11:00-20:00; Su 11:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. No hours in the visible text. The shop's own Square location data (business hours, fetched again by the coordinator) is taken alone because it equals OpenStreetMap's hours, the rule docs/accuracy.md has for schema.org."
  },
  {
   "id": "n9968736670",

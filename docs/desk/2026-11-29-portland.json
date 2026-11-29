@@ -13,10 +13,13 @@
  {
   "id": "n10771330276",
   "name": "Bobacat Tea House",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://www.bobacatteahouse.com/",
-  "note": "bobacat.square.site leads to www.bobacatteahouse.com, a Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+  "status": "confirmed",
+  "source": "https://www.bobacatteahouse.com/",
+  "evidence": "Location & Hours | 1924 SW Broadway | Portland, Oregon 97201-3119 | (971) 678-6569 | Monday 11:00 am - 9:00 pm | Tuesday ... Saturday 11:00 am - 9:00 pm | Sunday 11:00 am - 9:00 pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. bobacat.square.site, the site OpenStreetMap names, leads to the shop's own Square site www.bobacatteahouse.com. Matched by street address (the page's phone differs from OSM's). Square's sample office hours in the page's data are not this shop's; its own location data says the same as the visible week."
  },
  {
   "id": "n10963848676",
@@ -157,10 +160,10 @@
  {
   "id": "n5360109564",
   "name": "Milk + T (Mini)",
-  "status": "needs_browser",
-  "reason": "needs a browser",
+  "status": "skipped",
+  "reason": "branch not matched",
   "page": "https://www.milkandt.com/locations",
-  "note": "No hours in the locations page's text. Its page data holds hours (11:30-22:00) with no address, and its schema.org is the Los Angeles shop's (310 E 2nd St); neither ties to 827 SW 2nd Ave. Not in this pass's browser batch."
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Still no hours in the visible text. The page data holds one week (11:30-22:00) with no address, and its schema.org names the Los Angeles shop (310 E 2nd St)."
  },
  {
   "id": "n560311711",
@@ -246,10 +249,13 @@
  {
   "id": "n928634914",
   "name": "BobaTale Tea House",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://bobataleteahouse.square.site/",
-  "note": "Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+  "status": "confirmed",
+  "source": "https://bobataleteahouse.square.site/",
+  "evidence": "Location & Hours | BOBATALE TEA HOUSE | 1411 NE Broadway | Portland, Oregon 97232-1485 | (971) 350-1411 | Monday 11:00 am - 9:00 pm ... Sunday 11:00 am - 9:00 pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. Square's sample office hours in the page's data are not this shop's. Matched by street address and phone."
  },
  {
   "id": "n9805185631",
@@ -273,10 +279,10 @@
  {
   "id": "n9873787796",
   "name": "Softea",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://www.softea.com",
-  "note": "Square Online site: no text in the HTML, and the only hours in its data are Square's sample office (1455 Market St, San Francisco, 9 to 5). Not in this pass's browser batch."
+  "status": "skipped",
+  "reason": "page data only, disagrees with OpenStreetMap",
+  "page": "https://www.softea.com/",
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. No hours in the visible text (the menu, 'Pickup from 808 Main Street', the address). Its own Square data has two sets for 808 Main Street, SUN-THU 11:00-19:30 with FRI-SAT 11:00-20:30, and 00:00-23:59 every day (an ordering window); OSM has Mo-Fr 12:00-20:00, Sa-Su 12:00-21:00."
  },
  {
   "id": "n9982817851",
@@ -298,9 +304,9 @@
   "id": "w1323977950",
   "name": "Red Straw",
   "status": "needs_browser",
-  "reason": "needs a browser",
+  "reason": "nothing on the page in a browser either",
   "page": "https://redstrawteabar.com/visit",
-  "note": "The visit page has the heading 'Hours and Directions' and the address (7519 SE Blanton St) but no hours in its text: probably drawn by a script or shown in an image. Not in this pass's browser batch."
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. The visit page shows 'Hours and Directions' and 7519 SE Blanton St, and no hours, in a browser too."
  },
  {
   "id": "w1454309303",
@@ -527,9 +533,9 @@
  {
   "id": "w81348220",
   "name": "Corner Bakery",
-  "status": "needs_browser",
-  "reason": "needs a browser",
-  "page": "https://cornerbakerycafe.com/location/corner-bakery-cafe-tanasbourne/",
-  "note": "The chain's store page (Hillsboro, (503) 536-2375) has no hours in its HTML; the ordering page read after it has none either. Would be src brand. A national chain (Corner Bakery Cafe, a bakery-cafe restaurant), not an independent."
+  "status": "skipped",
+  "reason": "only today's status",
+  "page": "https://order.cornerbakerycafe.com/menu/corner-bakery-cafe-tanasbourne",
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. The chain's store page has no hours in a browser either; its ordering page says only 'Open til 7pm' today, at 19325 NW Emma Way (OSM has 10087 NE Emma Way)."
  }
 ]

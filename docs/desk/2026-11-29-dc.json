@@ -231,9 +231,9 @@
   "id": "n2387758798",
   "name": "Corner Bakery",
   "status": "needs_browser",
-  "reason": "needs a browser",
+  "reason": "nothing on the page in a browser either",
   "page": "https://cornerbakerycafe.com/location/capitol-hill/",
-  "note": "Read with tools/harvest.py on 2026-11-29. The chain's store page shows the address ('500 N Capital St NW') and no hours in the HTML (drawn by script); the browser batch did not include it. Corner Bakery is a national chain (OSM's brand tag): would be src brand."
+  "note": "Read again with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving) by the coordinator, after the first reader marked it as needing a browser. The chain's store page shows the address (500 N Capital St NW) and no hours in a browser either."
  },
  {
   "id": "n2598575332",
