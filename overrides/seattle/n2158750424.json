@@ -1,0 +1,44 @@
+{
+ "id": "n2158750424",
+ "name": "Coché Valley Dessert Cafe",
+ "hours": [
+  [],
+  [],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu off; We-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.cochevalleydessertcafe.com/contact-us",
+ "checked": "2026-11-29",
+ "osm_hours": "We-Sa 11:00-22:00; Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours: Coche Valley Dessert Cafe, 1424 E Pine St, Seattle, Washington 98122-4032, (206) 695-2243 ... Monday Closed, Tuesday Closed, Wednesday 11:00 am - 10:00 pm ... Saturday 11:00 am - 10:00 pm, Sunday 11:00 am - 9:00 pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The contact page's block, matched by address and phone. Square's sample office sits in the page's data, not in this block; the site's location data says the same as the block."
+}

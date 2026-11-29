@@ -1,0 +1,54 @@
+{
+ "id": "n13765260101",
+ "name": "The Clove Cafe",
+ "hours": [
+  [
+   [
+    360,
+    1050
+   ]
+  ],
+  [
+   [
+    360,
+    1050
+   ]
+  ],
+  [
+   [
+    360,
+    1050
+   ]
+  ],
+  [
+   [
+    360,
+    1050
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 06:00-17:30; Fr-Sa 06:00-19:00; Su 08:00-19:00",
+ "src": "shop",
+ "source": "https://www.theclovecafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 06:30-18:30; Fr-Su 06:30-20:00",
+ "note": "OpenStreetMap said \"Mo-Th 06:30-18:30; Fr-Su 06:30-20:00\"; the shop's own source wins. Read: The Clove Cafe, 973 Melbourne Rd, Hurst, Texas 76053-4632, (682) 626-5176 ... Monday 6:00 am - 5:30 pm ... Thursday 6:00 am - 5:30 pm, Friday 6:00 am - 7:00 pm, Saturday 6:00 am - 7:00 pm, Sunday 8:00 am - 7:00 pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address matched (its phone, 682-626-5176, differs from OSM's 682-626-5146 by one digit). Closes before 20:00 every day: leaves the late map. The location data has other times (06:00-17:55, Fr 06:00-18:55, Sa-Su 07:00-18:55), also never past 19:00; the visible block wins. Square's sample office sits in the page's data."
+}

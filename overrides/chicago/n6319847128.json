@@ -1,0 +1,54 @@
+{
+ "id": "n6319847128",
+ "name": "Kung Fu Tea",
+ "hours": [
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1439
+   ]
+  ],
+  [
+   [
+    660,
+    1439
+   ]
+  ],
+  [
+   [
+    660,
+    1439
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-23:00; Fr-Su 11:00-23:59",
+ "src": "brand",
+ "source": "https://www.kungfutea.com/location/?l=chicago-chinatown-20425727",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 10:00-21:00; Su 10:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 10:00-21:00; Su 10:00-20:00\"; the shop's own source wins. Read: Chicago Chinatown, 2126B S Archer Ave, Chicago, IL 60616 ... Hours: Monday 12:00 pm - 11:00 pm ... Thursday 12:00 pm - 11:00 pm, Friday 11:00 am - 11:59 pm, Saturday 11:00 am - 11:59 pm, Sunday 11:00 am - 11:59 pm, 312-255-7331 Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). Kung Fu Tea's own store page, one extra read from the locator's 'See Details' for this store (the locator lists it with no hours); matched by address and phone. The closing time is written as the page has it (11:59 pm). The page's Storepoint data says the same. A national chain."
+}

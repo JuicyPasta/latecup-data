@@ -1,0 +1,54 @@
+{
+ "id": "n13600683602",
+ "name": "Molly Tea Bellevue",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://usa.mollytea.com/store-map-address-search/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Molly Tea Bellevue, 103 Bellevue Way NE, Bellevue, WA 98004, Seattle, 1(425)620-5035 ... 11:00 AM - 10:00 PM, Mon, Tues, Wed, Thur, Fri, Sat, Sun Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The reader took the home and contact pages; one extra read of the chain's own store locator (the site's 'Store Map & Address Search', 49 shops) found this block, matched by street address and phone. The locator's data says the same. Molly Tea is a chain."
+}

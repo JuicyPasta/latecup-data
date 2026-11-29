@@ -1,0 +1,54 @@
+{
+ "id": "n8786523610",
+ "name": "Craft Boba Tea",
+ "hours": [
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-21:30",
+ "src": "shop",
+ "source": "https://www.craftbobatea.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 11:00-21:00; Fr-Sa 11:00-21:30",
+ "note": "OpenStreetMap said \"Su-Th 11:00-21:00; Fr-Sa 11:00-21:30\"; the shop's own source wins. Read: Locations & Hours: Upper Greenville: 6105 Greenville Avenue, Dallas, TX 75206, Daily Hours: 10:00am - 9:30pm; Bishop Arts: 408 N Bishop Ave # 104 ... 11:00am - 9:30pm; Trinity Groves: 320 Singleton Blvd #180 ... 11:00am - 9:30pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). Three shops on the brand's own Square site; this one matched by street address. The location data for 6105 Greenville Ave has 10:30-21:00 daily, and Square's sample office sits in the data too; the visible block wins. 'TAPIOCA BOBA READY AT 11:00AM DAILY' is about the boba, not the door. OSM had 11:00-21:00 (Fr-Sa 21:30)."
+}

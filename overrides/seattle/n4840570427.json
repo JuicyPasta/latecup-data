@@ -1,0 +1,54 @@
+{
+ "id": "n4840570427",
+ "name": "Boba Buddies",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.bobabuddiespnw.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours: boba buddies, 8551 Greenwood Ave N Unit 2, Seattle, Washington 98103-3665 ... Monday 11:00 am - 9:00 pm ... Sunday 11:00 am - 9:00 pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address matched. Square's sample office sits in the page's data, not in this block. The ordering data has pickup 11:15-20:30 daily, inside these hours."
+}

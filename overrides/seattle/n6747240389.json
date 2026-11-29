@@ -1,0 +1,54 @@
+{
+ "id": "n6747240389",
+ "name": "Homegrown",
+ "hours": [
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-14:00",
+ "src": "brand",
+ "source": "https://eathomegrown.com/locations?location=mercer-island",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-20:00\"; the shop's own source wins. Read: Mercer Island, 3016 78th Ave SE, Mercer Island, WA 98040, Get Directions, 206-774-3656, Regular hours: Mon-Sun 10 am - 2pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The chain's own locations page for Mercer Island; matched by street address (OSM has no phone). Closes at 14:00 every day: leaves the late map. OSM had 07:00-20:00. The site calls itself 'Homegrown Sustainable Sandwiches: our sandwiches, salads and soups' (OSM cuisine=sandwich): left for the coordinator if it belongs on the map at all."
+}

@@ -1,0 +1,49 @@
+{
+ "id": "n13296710888",
+ "name": "Hoshi Japanese Cafe",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo 11:00-20:00; Tu off; We-Sa 11:00-20:00; Su 11:00-18:00",
+ "src": "shop",
+ "source": "https://www.hoshijapanesesweets.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo,We,Th 11:00-20:00; Fr,Sa 11:00-21:00; Su 11:00-18:00",
+ "note": "OpenStreetMap said \"Mo,We,Th 11:00-20:00; Fr,Sa 11:00-21:00; Su 11:00-18:00\"; the shop's own source wins. Read: Location & Hours: Hoshi Japanese Cafe, 3304 Coit Rd, Plano, Texas 75023-6146, (214) 501-3733 ... Monday 11:00 am - 8:00 pm, Tuesday Closed, Wednesday 11:00 am - 8:00 pm ... Saturday 11:00 am - 8:00 pm, Sunday 11:00 am - 6:00 pm Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address and phone matched. The visible block wins: the ordering data has pickup to 19:45 (Mo, We, Th), 20:45 (Fr, Sa) and 17:45 (Su), so Friday and Saturday pickup runs past the block's 8 pm, and OSM had Fr-Sa to 21:00. Square's sample office sits in the page's data. An old 'SPECIAL HOURS JULY 4TH' line was ignored."
+}

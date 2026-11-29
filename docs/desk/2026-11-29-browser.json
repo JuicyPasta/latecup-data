@@ -1,0 +1,398 @@
+[
+ {
+  "id": "n10877007080",
+  "name": "Heytea",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "no US store on the brand's page",
+  "page": "https://www.heytea.com/stores",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). heytea.com/stores shows four flagship stores (Hong Kong, Guangzhou, Shanghai) and no store list; nothing for 11020 NE 6th St or any US store. Would be src brand."
+ },
+ {
+  "id": "n11232776280",
+  "name": "Sweet Moon",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "only today's status",
+  "page": "https://www.ordertogo.com/restaurants/sweetmoon/mesh",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The OrderToGo page shows 'Sweet Moon Journey Through Dessert, (425) 361-1943, closed, 2902 164TH ST SW Suite C5, Lynnwood' (read at 10:30 in Seattle; OSM opens at 11:30) and no week. The hours in its data are other OrderToGo restaurants', not this one's."
+ },
+ {
+  "id": "n12786894083",
+  "name": "Hyson Boba & Tea",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "no hours on the site",
+  "page": "https://hysonbobateacafe.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The page renders one line ('Freshly Brewed Organic Milk Tea, Banh mi & Coffee'), 'Online Order' and 'View more'; no hours. The order link is its Toast page (order.toasttab.com/online/hyson-tra-banh-mi-2207-e-madison-street), another host, which refused fetches in the first pass."
+ },
+ {
+  "id": "n13085553684",
+  "name": "HEYTEA (South Lake Union)",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "no US store on the brand's page",
+  "page": "https://www.heytea.com/stores",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). heytea.com/stores shows four flagship stores (Hong Kong, Guangzhou, Shanghai) and no store list; nothing for 910 John St or any US store. Would be src brand."
+ },
+ {
+  "id": "n13201935206",
+  "name": "Hasel Cafe",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.haselcafe.us/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through."
+ },
+ {
+  "id": "n13436987499",
+  "name": "Qamaria Yemeni Coffee Co.",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The reader took the home and contact pages (the contact page has only the roastery in Dearborn, MI); one extra read of the cafés page ('Find a Qamaria Café Near You!', a Storepoint map) rendered no cafés or hours. Nothing for 17585 NE 67th Ct. Would be src brand."
+ },
+ {
+  "id": "n13600683602",
+  "name": "Molly Tea Bellevue",
+  "area": "seattle",
+  "status": "confirmed",
+  "source": "https://usa.mollytea.com/store-map-address-search/",
+  "evidence": "Molly Tea Bellevue, 103 Bellevue Way NE, Bellevue, WA 98004, Seattle, 1(425)620-5035 ... 11:00 AM - 10:00 PM, Mon, Tues, Wed, Thur, Fri, Sat, Sun",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The reader took the home and contact pages; one extra read of the chain's own store locator (the site's 'Store Map & Address Search', 49 shops) found this block, matched by street address and phone. The locator's data says the same. Molly Tea is a chain."
+ },
+ {
+  "id": "n14134106901",
+  "name": "The Alley",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://thealleyuw.cloveronline.com/menu/all",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The Clover page for The Alley UW (4515 Brooklyn Avenue Northeast, (206) 513-9358) shows 'Open today 11:00 AM - 10:00 PM PST' and no week. Today's 10 PM and Friday's 11 PM (first pass) agree with OpenStreetMap. The Alley is a chain."
+ },
+ {
+  "id": "n14389525801",
+  "name": "Labean",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://labeann.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through."
+ },
+ {
+  "id": "n2158750424",
+  "name": "Coché Valley Dessert Cafe",
+  "area": "seattle",
+  "status": "confirmed",
+  "source": "https://www.cochevalleydessertcafe.com/contact-us",
+  "evidence": "Location & Hours: Coche Valley Dessert Cafe, 1424 E Pine St, Seattle, Washington 98122-4032, (206) 695-2243 ... Monday Closed, Tuesday Closed, Wednesday 11:00 am - 10:00 pm ... Saturday 11:00 am - 10:00 pm, Sunday 11:00 am - 9:00 pm",
+  "hours": "Mo-Tu off; We-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The contact page's block, matched by address and phone. Square's sample office sits in the page's data, not in this block; the site's location data says the same as the block."
+ },
+ {
+  "id": "n2158750791",
+  "name": "Comebuytea",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://comebuytea-usa.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). GoDaddy page for 824 East Pike Street, 1 (206) 644-8023: 'Hours 今日營業 下午12:00 - 下午10:00' (open today 12:00 PM - 10:00 PM, as on Friday); the week opens only on a click. Today's hours agree with OpenStreetMap. Comebuy is a chain."
+ },
+ {
+  "id": "n2400948704",
+  "name": "Far Eats Cafe",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://fareatscafe.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through."
+ },
+ {
+  "id": "n2464038952",
+  "name": "Ding Tea",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://ding-tea-seattle-seattle-2.cloveronline.com/menu/all",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). clover.com led to the store's Clover page (DING TEA SEATTLE, 4725 UNIVERSITY WAY NE, (206) 456-7192): 'Open today 12:00 PM - 9:30 PM PST' and no week. Today's hours agree with OpenStreetMap's Sunday. Ding Tea is a chain."
+ },
+ {
+  "id": "n3311160763",
+  "name": "Retreat",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://retreat-greenlake.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through. OSM also lists an Instagram (retreatgreenlake), not read in this pass."
+ },
+ {
+  "id": "n3461919193",
+  "name": "Master Bing",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://order.toasttab.com/online/master-bing-uw",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through. It is the shop's Toast ordering page."
+ },
+ {
+  "id": "n471973084",
+  "name": "Coco",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.cocofreshtea.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through. CoCo is a chain; would be src brand."
+ },
+ {
+  "id": "n4840570427",
+  "name": "Boba Buddies",
+  "area": "seattle",
+  "status": "confirmed",
+  "source": "https://www.bobabuddiespnw.com/",
+  "evidence": "Location & Hours: boba buddies, 8551 Greenwood Ave N Unit 2, Seattle, Washington 98103-3665 ... Monday 11:00 am - 9:00 pm ... Sunday 11:00 am - 9:00 pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address matched. Square's sample office sits in the page's data, not in this block. The ordering data has pickup 11:15-20:30 daily, inside these hours."
+ },
+ {
+  "id": "n5327686999",
+  "name": "Chicha San Chen",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "store map needs a selection",
+  "page": "https://www.chichasanchen.com/en/store/map.php",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The chain's 'Global Store LOCATION' page shows only a picker ('Global Location / Plase Select'); no store appears until one is chosen, which was not done. Would be src brand."
+ },
+ {
+  "id": "n5706976227",
+  "name": "Sunlight Cafe",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://sunlightcafevegetarian.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through."
+ },
+ {
+  "id": "n6747240389",
+  "name": "Homegrown",
+  "area": "seattle",
+  "status": "confirmed",
+  "source": "https://eathomegrown.com/locations?location=mercer-island",
+  "evidence": "Mercer Island, 3016 78th Ave SE, Mercer Island, WA 98040, Get Directions, 206-774-3656, Regular hours: Mon-Sun 10 am - 2pm",
+  "hours": "Mo-Su 10:00-14:00",
+  "src": "brand",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The chain's own locations page for Mercer Island; matched by street address (OSM has no phone). Closes at 14:00 every day: leaves the late map. OSM had 07:00-20:00. The site calls itself 'Homegrown Sustainable Sandwiches: our sandwiches, salads and soups' (OSM cuisine=sandwich): left for the coordinator if it belongs on the map at all."
+ },
+ {
+  "id": "n9211179006",
+  "name": "Meetea",
+  "area": "seattle",
+  "status": "skipped",
+  "reason": "only today's status",
+  "page": "https://www.ordertogo.com/MeeteaCafe",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The OrderToGo page lists three Meetea shops with today's status only: 'Meetea Cafe Redmond, (425) 898-4134, closed, 16180 NE 80th St Suite 100' (read at 10:30 in Seattle; OSM opens at 12:00), Capitol Hill '10:00-17:00', Southcenter 'closed'. No week."
+ },
+ {
+  "id": "n9548198701",
+  "name": "Gong Cha",
+  "area": "seattle",
+  "status": "needs_browser",
+  "reason": "a consent banner, not clicked",
+  "page": "https://www.gong-cha.com/store-finder",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The home page and the store finder show a cookie banner ('We value your privacy ... Accept All') and the store finder renders nothing behind it. Gong Cha is a chain; would be src brand."
+ },
+ {
+  "id": "n10213368548",
+  "name": "FROTH",
+  "area": "chicago",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://www.froth.cafe/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). No visible hours on the home or contact page. The Square location data for 1515 W Monroe St has two tables (Mo-We 07:00-19:00 with Th-Su 07:00-17:00, and 08:00-19:00 daily); OSM says Th-Sa 08:00-23:00, Su-We 08:00-19:00. Neither table runs past 19:00: worth a look."
+ },
+ {
+  "id": "n13685743101",
+  "name": "Qamaria Yemeni Coffee",
+  "area": "chicago",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The reader took the home and contact pages (the contact page has only the roastery in Dearborn, MI); one extra read of the cafés page ('Find a Qamaria Café Near You!', a Storepoint map, read once for both Qamaria places) rendered no cafés or hours. Nothing for 8716 Harlem Ave. Would be src brand."
+ },
+ {
+  "id": "n13911016338",
+  "name": "Nubar Cafe",
+  "area": "chicago",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://www.thenubar.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The Square ordering page shows 'Pickup from 3200 W Lawrence Ave, Today: 12:33 PM - 9:00 PM' and menu windows ('Available 8:00 am - 8:00 pm'); 'Store info' was not clicked. The location data has Su-Th 08:00-21:00, Fr-Sa 08:00-22:00; OSM says 08:00-22:00 daily."
+ },
+ {
+  "id": "n14148951959",
+  "name": "MATCH | A",
+  "area": "chicago",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.toasttab.com/local/order/match-a-chicago",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 with a bot check; it was not gone through. It is the shop's Toast ordering page."
+ },
+ {
+  "id": "n5452994604",
+  "name": "Do-Rite Donuts & Coffee",
+  "area": "chicago",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://doritedonuts.com/locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The locations page draws no stores in the visible text (a cookie banner sits on it). The locator's data (Storepoint) has '181 N Morgan St., Chicago IL 60607' at 6:00AM - 2:00PM every day; OSM says to 19:00, and to 01:00 on Friday and Saturday. Worth a look: it may not be late at all. Do-Rite is a small chain."
+ },
+ {
+  "id": "n6319847128",
+  "name": "Kung Fu Tea",
+  "area": "chicago",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=chicago-chinatown-20425727",
+  "evidence": "Chicago Chinatown, 2126B S Archer Ave, Chicago, IL 60616 ... Hours: Monday 12:00 pm - 11:00 pm ... Thursday 12:00 pm - 11:00 pm, Friday 11:00 am - 11:59 pm, Saturday 11:00 am - 11:59 pm, Sunday 11:00 am - 11:59 pm, 312-255-7331",
+  "hours": "Mo-Th 12:00-23:00; Fr-Su 11:00-23:59",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). Kung Fu Tea's own store page, one extra read from the locator's 'See Details' for this store (the locator lists it with no hours); matched by address and phone. The closing time is written as the page has it (11:59 pm). The page's Storepoint data says the same. A national chain."
+ },
+ {
+  "id": "w1245108695",
+  "name": "Melt n Dip",
+  "area": "chicago",
+  "status": "skipped",
+  "reason": "hours only from Google",
+  "page": "https://meltndip.com/select-location/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The chain's location list has 'Melt n Dip, 8258 S Harlem, Bridgeview, IL' with Order Online, Get Directions and View Details, and no hours. View Details fills its hours from Google's place data (the page's script asks Google Places for opening_hours), which is not a source. Would be src brand."
+ },
+ {
+  "id": "n12145420417",
+  "name": "Tea Town",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "site refused",
+  "page": "https://teatowntexas.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). HTTP 403 to the browser (the first pass had Cloudflare's 403 too)."
+ },
+ {
+  "id": "n11910484698",
+  "name": "Okaeri Cafe",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://okaericafe.square.site/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The Square site shows no hours, only favorites (Okonomi Doggu, Tonkatsu Bento, Japanese Sausage Curry and the like). The location data for 312 N Greenville has 10:45-20:00 daily; OSM says Mo-Sa 08:00-20:00, Su 10:00-20:00."
+ },
+ {
+  "id": "n13296710888",
+  "name": "Hoshi Japanese Cafe",
+  "area": "dfw",
+  "status": "confirmed",
+  "source": "https://www.hoshijapanesesweets.com/",
+  "evidence": "Location & Hours: Hoshi Japanese Cafe, 3304 Coit Rd, Plano, Texas 75023-6146, (214) 501-3733 ... Monday 11:00 am - 8:00 pm, Tuesday Closed, Wednesday 11:00 am - 8:00 pm ... Saturday 11:00 am - 8:00 pm, Sunday 11:00 am - 6:00 pm",
+  "hours": "Mo 11:00-20:00; Tu off; We-Sa 11:00-20:00; Su 11:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address and phone matched. The visible block wins: the ordering data has pickup to 19:45 (Mo, We, Th), 20:45 (Fr, Sa) and 17:45 (Su), so Friday and Saturday pickup runs past the block's 8 pm, and OSM had Fr-Sa to 21:00. Square's sample office sits in the page's data. An old 'SPECIAL HOURS JULY 4TH' line was ignored."
+ },
+ {
+  "id": "n13765260101",
+  "name": "The Clove Cafe",
+  "area": "dfw",
+  "status": "confirmed",
+  "source": "https://www.theclovecafe.com/",
+  "evidence": "The Clove Cafe, 973 Melbourne Rd, Hurst, Texas 76053-4632, (682) 626-5176 ... Monday 6:00 am - 5:30 pm ... Thursday 6:00 am - 5:30 pm, Friday 6:00 am - 7:00 pm, Saturday 6:00 am - 7:00 pm, Sunday 8:00 am - 7:00 pm",
+  "hours": "Mo-Th 06:00-17:30; Fr-Sa 06:00-19:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). One shop on its own Square site; address matched (its phone, 682-626-5176, differs from OSM's 682-626-5146 by one digit). Closes before 20:00 every day: leaves the late map. The location data has other times (06:00-17:55, Fr 06:00-18:55, Sa-Su 07:00-18:55), also never past 19:00; the visible block wins. Square's sample office sits in the page's data."
+ },
+ {
+  "id": "n13816354201",
+  "name": "Melby's Coffee & Tea House",
+  "area": "dfw",
+  "status": "confirmed",
+  "source": "https://www.melbytx.com/",
+  "evidence": "Location data of the shop's own Square site for 8420 Denton Hwy Ste 111: MON-SAT open 08:00 close 20:00, SUN open 09:00 close 19:00; the page shows 'ADDRESS: 8420 Denton Hwy #111, Watauga, TX 76148 ... PHONE: (817) 479 - 3211'",
+  "hours": "Mo-Sa 08:00-20:00; Su 09:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). No hours in the visible text (address, phone, Instagram). The page's data alone is taken because it equals OpenStreetMap's hours, the rule docs/accuracy.md has for schema.org."
+ },
+ {
+  "id": "n8786523610",
+  "name": "Craft Boba Tea",
+  "area": "dfw",
+  "status": "confirmed",
+  "source": "https://www.craftbobatea.com/",
+  "evidence": "Locations & Hours: Upper Greenville: 6105 Greenville Avenue, Dallas, TX 75206, Daily Hours: 10:00am - 9:30pm; Bishop Arts: 408 N Bishop Ave # 104 ... 11:00am - 9:30pm; Trinity Groves: 320 Singleton Blvd #180 ... 11:00am - 9:30pm",
+  "hours": "Mo-Su 10:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). Three shops on the brand's own Square site; this one matched by street address. The location data for 6105 Greenville Ave has 10:30-21:00 daily, and Square's sample office sits in the data too; the visible block wins. 'TAPIOCA BOBA READY AT 11:00AM DAILY' is about the boba, not the door. OSM had 11:00-21:00 (Fr-Sa 21:30)."
+ },
+ {
+  "id": "n14097992501",
+  "name": "Savor Coffee Bar",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://www.savorcoffeebar.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The domain frames savorcoffeebar.square.site; its front page shows the drinks menu and no hours (its 'contact' page was not followed). The location data for 1101 E Bardin Rd Ste 101 has two tables, both closing by 18:00 (07:00-18:00, Sa-Su from 08:00; and 07:45-17:00 with Tu-We to 14:30); OSM says to 20:00, Fr-Sa 21:00. Worth a look."
+ },
+ {
+  "id": "n12505011761",
+  "name": "Parterre",
+  "area": "dfw",
+  "status": "needs_browser",
+  "reason": "no hours on the site",
+  "page": "https://www.parterredallas.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The home and events pages render in full (1601 Elm St, STE 120; 945-209-0709) and give no hours. Its 'pickup & delivery' link is its Toast page (order.toasttab.com/online/parterre-1601-elm-st), another host, which refused fetches in the first pass."
+ },
+ {
+  "id": "n14418146201",
+  "name": "Latte Factory",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.lattefactory.net/locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The chain's list has 'Arlington, TX (Parks Mall food court) Hours: Monday -Thursday 10:00am - 8:00pm Friday - Saturday 10:00am - 9:00pm Sunday 11:00am - 6:00pm' (as OSM), but no street address or phone, so it cannot be tied to 3811 South Cooper St by the page alone. A chain of mall kiosks."
+ },
+ {
+  "id": "n14098035001",
+  "name": "Chill Coffee and Wine Bar",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://chillcoffeewine.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The page shows 'Arlington, (469) 690-9749, Open Today, 3990 N Collins St, 100' and no times. The ordering data (Rushable) has 08:00-22:00 daily; OSM says 08:00-21:00."
+ },
+ {
+  "id": "w641374922",
+  "name": "White Rhino Coffee",
+  "area": "dfw",
+  "status": "needs_browser",
+  "reason": "no hours on the site",
+  "page": "https://whiterhinocoffee.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). The home and about pages show coffee and merchandise, no store or hours, nothing for 401 East Border St. Its Locations links go to its ordering apps (order.incentivio.com and a Toast locations page), other hosts, not read. A small Texas chain."
+ },
+ {
+  "id": "n10659686247",
+  "name": "Swig Drinks",
+  "area": "dfw",
+  "status": "skipped",
+  "reason": "data only, disagrees with OpenStreetMap",
+  "page": "https://swig.com/findaswig",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29 (the Sunday after Thanksgiving). OSM's store link redirects to the chain's locator, which shows 12 of 189 stores (not this one) with today's status. Its data has 7004 North Blue Mound Road at Mo-Th 08:00-21:00, Fr 08:00-22:00, Sa 09:00-22:00, Su 11:00-19:00; OSM has Sunday 09:30-21:00. A chain of drive-thru soda shops (OSM cuisine=soda)."
+ }
+]
