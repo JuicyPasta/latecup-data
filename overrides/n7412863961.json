@@ -1,0 +1,53 @@
+{
+ "id": "n7412863961",
+ "hours": [
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ],
+  [
+   [
+    630,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:30-19:30",
+ "src": "brand",
+ "source": "https://www.kungfutea.com/location/?l=queens-crossing-mall--20425778",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-20:00",
+ "note": "Kung Fu Tea's own store page for Queens Crossing Mall (136-20 38th Ave #7), visible text: Monday-Sunday 10:30 am - 7:30 pm. OpenStreetMap's node says 136-17 39th Ave; NYC's address directory (GeoSearch/PAD) puts 136-17 39th Ave and 136-20 38th Ave on one tax lot (BBL 4049787501), the mall, and the locator's pin is 27 m from the node. Closes at 19:30, so it leaves the late map."
+}

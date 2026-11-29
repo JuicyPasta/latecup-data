@@ -1,0 +1,59 @@
+{
+ "id": "x-moge-tee-williamsburg",
+ "name": "Möge Tee",
+ "lat": 40.717295,
+ "lon": -73.961643,
+ "addr": "76 N 4th St",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-21:00; Fr-Su 11:00-21:00",
+ "src": "brand",
+ "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+ "checked": "2026-11-29",
+ "web": "https://www.mogeteeusa.com/store-locations-1/ny",
+ "phone": "+16315612988",
+ "note": "Not in OpenStreetMap on 2026-11-29 (no Möge Tee near it). Read: Moge Tee Williamsburg / 76 N 4th St, Brooklyn, NY 11249, USA / (631) 561-2988 / Open Hours> Mon-Thur: 12:00PM - 9:00PM / Fri-Sun: 11:00AM - 9:00PM Coordinates: NYC GeoSearch (PAD): 76 North 4 Street, Brooklyn, BBL 3023507502"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "n2555997484",
+ "hours": [
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 08:00-21:00; Th-Sa 08:00-22:00; Su 08:00-21:00",
+ "src": "shop",
+ "source": "https://www.cafeloungenyc.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "07:00-23:00",
+ "note": "The shop's own Square site, visible Location & Hours block for 210 Kings Hwy: MONDAY-WEDNESDAY 8:00 AM - 9:00 PM, THURSDAY-SATURDAY 8:00 AM - 10:00 PM, SUNDAY 8:00 AM - 9:00 PM (read 2026-11-29). The site's hidden store data say 07:00-23:00; the visible text wins (docs/accuracy.md)."
+}

@@ -1,0 +1,58 @@
+{
+ "id": "x-indico-coffee-sutton-place",
+ "name": "IndiCo Coffee Co.",
+ "lat": 40.759317,
+ "lon": -73.961656,
+ "addr": "1078 1st Ave",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://indicocoffeeco.com/",
+ "checked": "2026-11-29",
+ "web": "https://indicocoffeeco.com/",
+ "note": "Not in OpenStreetMap on 2026-11-29 (the Chelsea shop, n13746339801, is). Read on the shop's own site, visible text (tools/harvest_browser.mjs): MANHATTAN, NYC / Sutton Place (1st Ave) / 1078 1st Ave / New York, NY 10022 / Between 58th & 59th St / Monday - Sunday / 7:00 AM - 9:00 PM. Coordinates: NYC GeoSearch (PAD): 1078 1 Avenue, BBL 1013700046"
+}

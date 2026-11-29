@@ -1,0 +1,53 @@
+{
+ "id": "n13746339801",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-21:00",
+ "src": "shop",
+ "source": "https://indicocoffeeco.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "06:00-21:00",
+ "note": "The shop's own site, visible text (read with tools/harvest_browser.mjs): ALL LOCATIONS / MANHATTAN, NYC / Chelsea (6th Ave) / 769 6th Ave / New York, NY 10001 / Between 26th & 27th St / Monday - Sunday / 6:00 AM - 9:00 PM. Equal to OSM."
+}

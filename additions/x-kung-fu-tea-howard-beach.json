@@ -1,0 +1,58 @@
+{
+ "id": "x-kung-fu-tea-howard-beach",
+ "name": "Kung Fu Tea",
+ "lat": 40.655503,
+ "lon": -73.839342,
+ "addr": "161-08 Cross Bay Blvd",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    705,
+    1275
+   ]
+  ],
+  [
+   [
+    705,
+    1275
+   ]
+  ],
+  [
+   [
+    705,
+    1275
+   ]
+  ],
+  [
+   [
+    705,
+    1275
+   ]
+  ],
+  [
+   [
+    705,
+    1275
+   ]
+  ],
+  [
+   [
+    690,
+    1275
+   ]
+  ],
+  [
+   [
+    690,
+    1275
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 11:45-21:15; Sa-Su 11:30-21:15",
+ "src": "brand",
+ "source": "https://www.kungfutea.com/location/?l=howard-beach-48408968",
+ "checked": "2026-11-29",
+ "web": "https://www.kungfutea.com/location/?l=howard-beach-48408968",
+ "note": "Not in OpenStreetMap on 2026-11-29 (no Kung Fu Tea near it). Read: Kung Fu Tea's own store page (read in a headless browser, visible text): Howard Beach / 16108 Cross Bay Blvd / Howard Beach, NY 11414 / Hours / Monday-Friday 11:45 am - 9:15 pm / Saturday-Sunday 11:30 am - 9:15 pm Coordinates: NYC GeoSearch (PAD): 161-08 Cross Bay Boulevard, Howard Beach, BBL 4140480068"
+}

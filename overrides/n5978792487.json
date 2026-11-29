@@ -1,0 +1,53 @@
+{
+ "id": "n5978792487",
+ "hours": [
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 08:00-17:00; We-Sa 08:00-22:00; Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://www.primabrooklyn.com/hours",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 08:00-17:00, We-Sa 17:00-22:00",
+ "note": "The shop's own hours page, visible text (read in a headless browser with tools/harvest_browser.mjs): 147 Greene Avenue / daytime (coffee and pastries) monday-sunday 8:00 AM-5:00 PM / evening (wine and bar snacks) wednesday-saturday 5:00 PM-10:00 PM, sunday 3:30 PM-8:00 PM. The two services run into each other, so the café is open 08:00-22:00 Wed-Sat and 08:00-20:00 Sun. The site's ordering data (09:00-14:30) is not visible text."
+}

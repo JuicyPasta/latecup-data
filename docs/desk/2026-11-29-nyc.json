@@ -1,0 +1,944 @@
+[
+ {
+  "id": "n2555997484",
+  "name": "Cafe Lounge",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.cafeloungenyc.com/",
+  "evidence": "Location & Hours / Cafe lounge / 210 Kings Hwy / Brooklyn, New York 11223-1240 / MONDAY 8:00 AM - 9:00 PM / TUESDAY 8:00 AM - 9:00 PM / WEDNESDAY 8:00 AM - 9:00 PM / THURSDAY 8:00 AM - 10:00 PM / FRIDAY 8:00 AM - 10:00 PM / SATURDAY 8:00 AM - 10:00 PM / SUNDAY 8:00 AM - 9:00 PM",
+  "hours": "Mo-We 08:00-21:00; Th-Sa 08:00-22:00; Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read in a headless browser, visible text. Batch 5 left it because the site's hidden store data say 07:00-23:00; docs/accuracy.md has visible text win over page data, so the visible block is taken. OSM said 07:00-23:00."
+ },
+ {
+  "id": "n5978792487",
+  "name": "Prima Brooklyn",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.primabrooklyn.com/hours",
+  "evidence": "prima hours and location / 147 Greene Avenue, Brooklyn, NY, 11238 / daytime (coffee and pastries) / monday-sunday / 8:00 AM-5:00 PM / evening (wine and bar snacks) / wednesday-saturday / 5:00 PM-10:00 PM / sunday / 3:30 PM-8:00 PM",
+  "hours": "Mo-Tu 08:00-17:00; We-Sa 08:00-22:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs, visible text. The day and evening services run into each other. OSM had Mo-Su 08:00-17:00, We-Sa 17:00-22:00 (no Sunday evening). The site's ordering data (09:00-14:30) is not visible text and was not used."
+ },
+ {
+  "id": "n13746339801",
+  "name": "IndiCo Coffee Co.",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://indicocoffeeco.com/",
+  "evidence": "ALL LOCATIONS / MANHATTAN, NYC / Chelsea (6th Ave) / 769 6th Ave / New York, NY 10001 / Between 26th & 27th St / Monday - Sunday / 6:00 AM - 9:00 PM",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs, visible text. Equal to OSM."
+ },
+ {
+  "id": "x-indico-coffee-sutton-place",
+  "name": "IndiCo Coffee Co.",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://indicocoffeeco.com/",
+  "evidence": "MANHATTAN, NYC / Sutton Place (1st Ave) / 1078 1st Ave / New York, NY 10022 / Between 58th & 59th St / Monday - Sunday / 7:00 AM - 9:00 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Added to additions/ (not in OpenStreetMap: nothing named IndiCo within 80 m). Coordinates: NYC GeoSearch (PAD), 1078 1 Avenue, BBL 1013700046."
+ },
+ {
+  "id": "n7412863961",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=queens-crossing-mall--20425778",
+  "evidence": "Queens Crossing Mall / 136-20 Kung Fu Tea #7 38th Ave Flushing NY 11354 / Hours / Monday-Sunday 10:30 am - 7:30 pm / 718-395-8297",
+  "hours": "Mo-Su 10:30-19:30",
+  "src": "brand",
+  "late": false,
+  "note": "Batch 5 left it for the address: OSM says 136-17 39th Ave, the locator 136-20 38th Ave. NYC's address directory (GeoSearch/PAD) puts both on one tax lot, BBL 4049787501 (the Queens Crossing building), and the locator's pin is 27 m from the node. Closes at 19:30, so it leaves the late map (OSM said 11:00-20:00)."
+ },
+ {
+  "id": "x-kung-fu-tea-kings-plaza",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=brooklyn-kings-plaza-20425933",
+  "evidence": "Brooklyn Kings Plaza / 5100 Kings Plaza Brooklyn NY 11234 / Hours / Monday-Saturday 10:00 am - 9:00 pm / Sunday 11:00 am - 7:00 pm / 718 313 4580",
+  "hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+  "src": "brand",
+  "late": true,
+  "note": "Kung Fu Tea's own store page, read in a headless browser (visible text). Added to additions/ (no Kung Fu Tea in OpenStreetMap at or near it). Coordinates: NYC GeoSearch (PAD): 5100 Kings Plaza, BBL 3084700055 (the mall). Nominatim's hit for the address was an office on Kings Highway, 3 km off, and was not used."
+ },
+ {
+  "id": "x-kung-fu-tea-howard-beach",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=howard-beach-48408968",
+  "evidence": "Howard Beach / 16108 Cross Bay Blvd / Howard Beach, NY 11414 / Hours / Monday-Friday 11:45 am - 9:15 pm / Saturday-Sunday 11:30 am - 9:15 pm",
+  "hours": "Mo-Fr 11:45-21:15; Sa-Su 11:30-21:15",
+  "src": "brand",
+  "late": true,
+  "note": "Kung Fu Tea's own store page, read in a headless browser (visible text). Added to additions/ (no Kung Fu Tea in OpenStreetMap at or near it). Coordinates: NYC GeoSearch (PAD): 161-08 Cross Bay Boulevard, BBL 4140480068 (Nominatim had only the street)."
+ },
+ {
+  "id": "x-kung-fu-tea-jamaica",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=jamaica-39694017",
+  "evidence": "Jamaica / 87-52A Parsons Blvd Jamaica NY 11432 / Hours / Monday-Friday 11:30 am - 9:10 pm / Saturday-Sunday 11:30 am - 9:00 pm",
+  "hours": "Mo-Fr 11:30-21:10; Sa-Su 11:30-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Kung Fu Tea's own store page, read in a headless browser (visible text). Added to additions/ (no Kung Fu Tea in OpenStreetMap at or near it). Coordinates: NYC GeoSearch (PAD): 87-52A Parsons Boulevard, BBL 4097060052; Nominatim agrees within 15 m."
+ },
+ {
+  "id": "x-kung-fu-tea-new-world-mall",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.kungfutea.com/location/?l=new-world-mall-20425767",
+  "evidence": "New World Mall / 136-20 Roosevelt Ave #7 / Flushing, NY 11354 / Hours / Monday-Sunday 10:30AM - 8:30PM / 718-321-2886",
+  "hours": "Mo-Su 10:30-20:30",
+  "src": "brand",
+  "late": true,
+  "note": "Kung Fu Tea's own store page, read in a headless browser (visible text). Added to additions/ (no Kung Fu Tea in OpenStreetMap at or near it). Coordinates: NYC GeoSearch (PAD): 136-20 Roosevelt Avenue, BBL 4050190005. The Kung Fu Tea that OSM has 181 m away (n7412863961) is the Queens Crossing store, so this one is not a second pin of it."
+ },
+ {
+  "id": "x-moge-tee-williamsburg",
+  "name": "Möge Tee",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "evidence": "Moge Tee Williamsburg / 76 N 4th St, Brooklyn, NY 11249, USA / (631) 561-2988 / Open Hours> Mon-Thur: 12:00PM - 9:00PM / Fri-Sun: 11:00AM - 9:00PM",
+  "hours": "Mo-Th 12:00-21:00; Fr-Su 11:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Added to additions/ (no Möge Tee in OpenStreetMap near it). Coordinates: NYC GeoSearch (PAD), 76 North 4 Street, BBL 3023507502 (Nominatim gave three points up to 200 m apart; one of them is this one)."
+ },
+ {
+  "id": "x-moge-tee-bayside",
+  "name": "Möge Tee",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "evidence": "Moge Tee Bayside / 43-19 Bell Blvd, Bayside, NY 11361, USA / (347) 836-8831 / Open Hours> Sun-Thur: 11:00AM - 10:00PM / Fri-Sat: 11:00AM - 11:00PM",
+  "hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Added to additions/ (no Möge Tee in OpenStreetMap near it). Coordinates: NYC GeoSearch (PAD), 43-19 Bell Boulevard, BBL 4063000010 (Nominatim had only the street)."
+ },
+ {
+  "id": "n4668049689",
+  "name": "Boba Guys",
+  "area": "nyc",
+  "status": "excluded",
+  "source": "https://www.bobaguys.com/new-york-express",
+  "evidence": "NEW YORK / Boba Guys - Soho / 145 Greene St (entrance on Houston) / New York, NY 10012 / CLOSED / Boba Guys - Nolita / 35 Spring St / New York, NY 10012 / CLOSED",
+  "note": "Boba Guys' own New York locations page, visible text; CLOSED is written in the page's static HTML where the other areas' pages have hours, so it is not a live open/closed status. No 23 Clinton St on it. OSM had Mo-Th, Su 12:00-21:00; Fr, Sa 12:00-22:00; it leaves the map."
+ },
+ {
+  "id": "n12365547753",
+  "name": "Boba Guys",
+  "area": "nyc",
+  "status": "excluded",
+  "source": "https://www.bobaguys.com/new-york-express",
+  "evidence": "NEW YORK / Boba Guys - Soho / 145 Greene St (entrance on Houston) / New York, NY 10012 / CLOSED / Boba Guys - Nolita / 35 Spring St / New York, NY 10012 / CLOSED",
+  "note": "Boba Guys' own New York locations page, visible text; CLOSED is written in the page's static HTML where the other areas' pages have hours, so it is not a live open/closed status. This is the Nolita shop; it had no hours in OSM and was not on the map. The record keeps it off."
+ },
+ {
+  "id": "n6696993241",
+  "name": "Kopitiam Malaysian Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kopitiamnyc.com/contact",
+  "reason": "own pages disagree",
+  "note": "The home page says HOURS 7 DAYS A WEEK 10:00 AM – 10:00 PM; the contact page says MON-SUN 10:00 am - 9:00 pm (and the schema.org data 11:00-19:00, closed Wednesday). Left as it is (OSM 09:00-22:00, late either way); its official Instagram could settle it."
+ },
+ {
+  "id": "n10234443658",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n10651869821",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n11036322282",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2553613124",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2717323719",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2761671634",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6259767847",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6259787768",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6264476981",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n7795039231",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.gongchausa.com/",
+  "reason": "site unreachable",
+  "note": "Still on 2026-11-29: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails; the store pages over plain http are 404. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n11836256036",
+  "name": "ViVi's Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n3676784853",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n5754840626",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n6259694363",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n8923548077",
+  "name": "Vivi BubbleTea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n9241590661",
+  "name": "Vivi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "no hours on the brand's list",
+  "note": "Reread 2026-11-29 in a headless browser: the list still gives address and phone for each New York store and no hours."
+ },
+ {
+  "id": "n6259730842",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "not on the brand's list",
+  "note": "170 W 23rd St and 2 East Broadway are still not on ViVi's own list (reread 2026-11-29). Left as they are; not taken off on absence alone."
+ },
+ {
+  "id": "n6260059211",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://vivibubbletea.com/locations/",
+  "reason": "not on the brand's list",
+  "note": "170 W 23rd St and 2 East Broadway are still not on ViVi's own list (reread 2026-11-29). Left as they are; not taken off on absence alone."
+ },
+ {
+  "id": "n11721695351",
+  "name": "Variety Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n14268802101",
+  "name": "Variety Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n2568681567",
+  "name": "Variety Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n2568752298",
+  "name": "Variety Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n6250062022",
+  "name": "Variety Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n6250176401",
+  "name": "Variety Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://varietycoffeeroasters.com/pages/locations",
+  "reason": "no hours",
+  "note": "Reread 2026-11-29: the locations page lists the ten cafés with addresses and phones, no hours."
+ },
+ {
+  "id": "n6412172122",
+  "name": "787 Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.787coffee.com/nyc-coffee-shops",
+  "reason": "no own page",
+  "note": "The Manhattan page names only 131 E 7th St (whose own page says Mon-Sat 7 am-6 pm, Sun 8 am-6 pm) and has 17 LEARN MORE buttons with no links; no page for 159 2nd Ave, 228 E 80th St or 340 E 70th St was found. The old /new-york-locations page is 404."
+ },
+ {
+  "id": "n12230629417",
+  "name": "787 Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.787coffee.com/nyc-coffee-shops",
+  "reason": "no own page",
+  "note": "The Manhattan page names only 131 E 7th St (whose own page says Mon-Sat 7 am-6 pm, Sun 8 am-6 pm) and has 17 LEARN MORE buttons with no links; no page for 159 2nd Ave, 228 E 80th St or 340 E 70th St was found. The old /new-york-locations page is 404."
+ },
+ {
+  "id": "n11665558672",
+  "name": "787 Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.787coffee.com/nyc-coffee-shops",
+  "reason": "no own page",
+  "note": "The Manhattan page names only 131 E 7th St (whose own page says Mon-Sat 7 am-6 pm, Sun 8 am-6 pm) and has 17 LEARN MORE buttons with no links; no page for 159 2nd Ave, 228 E 80th St or 340 E 70th St was found. The old /new-york-locations page is 404."
+ },
+ {
+  "id": "n8149503340",
+  "name": "Debutea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.debutea.com/",
+  "reason": "no visible hours",
+  "note": "Home page lists Debutea Brooklyn, 71 Smith St, with address, phone and email, no hours; the order page shows no hours either. Store data alone (11:00-21:00) is not OpenStreetMap's 09:30-21:00, so not taken."
+ },
+ {
+  "id": "n5587111257",
+  "name": "Debutea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.debutea.com/",
+  "reason": "no visible hours",
+  "note": "The home page lists Debutea Greenwich Village, 217 Thompson St, again (batch 5 found only Brooklyn), with no hours. No OSM hours either, so it stays off the map."
+ },
+ {
+  "id": "n12248243320",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kungfutea.com/locations/new-york/",
+  "reason": "not on the brand's locator",
+  "note": "6104 7th Ave is still not on Kung Fu Tea's own New York list (reread 2026-11-29). That list also leaves out Eltingville, whose store page answers, so absence alone is not taken as closed. Left as they are."
+ },
+ {
+  "id": "n2572411294",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kungfutea.com/locations/new-york/",
+  "reason": "not on the brand's locator",
+  "note": "73 Chrystie St is still not on Kung Fu Tea's own New York list (reread 2026-11-29). That list also leaves out Eltingville, whose store page answers, so absence alone is not taken as closed. Left as they are."
+ },
+ {
+  "id": "n6680404242",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kungfutea.com/locations/new-york/",
+  "reason": "not on the brand's locator",
+  "note": "76 5th Ave is still not on Kung Fu Tea's own New York list (reread 2026-11-29). That list also leaves out Eltingville, whose store page answers, so absence alone is not taken as closed. Left as they are."
+ },
+ {
+  "id": "n2555989806",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kungfutea.com/location/?l=brooklyn-86th-st--20425715",
+  "reason": "another address on the locator",
+  "note": "The brand's 86th St store is 2174 86th St (Mon-Sun 11:00 am - 9:00 pm), 298 m from OSM's 2300 86th St. Two addresses; left as it is."
+ },
+ {
+  "id": "n6453371196",
+  "name": "Kung Fu Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.kungfutea.com/location/?l=livingston-st-64675712",
+  "reason": "another address on the locator",
+  "note": "The brand's nearby store is 80 Livingston St (Mon-Fri 11:00 am - 9:00 pm, Sat 1-8 pm, Sun 1-7 pm), 465 m from OSM's 40 Hoyt St. Two addresses; left as it is."
+ },
+ {
+  "id": "n9845209353",
+  "name": "Moge Tee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "reason": "not on the brand's list",
+  "note": "Möge Tee's own NY list still has no Bensonhurst store (reread 2026-11-29)."
+ },
+ {
+  "id": "n8953971452",
+  "name": "Möge tee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "reason": "no hours on the brand's list",
+  "note": "Listed (Moge Tee Long Island City, 42-32 Crescent Street) with the hours left blank (reread 2026-11-29)."
+ },
+ {
+  "id": "n3822484908",
+  "name": "The Bean",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thebean.nyc/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a Cloudflare security check, to the headless browser on 2026-11-29. Not gone through."
+ },
+ {
+  "id": "n2547054885",
+  "name": "The Bean",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thebean.nyc/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a Cloudflare security check, to the headless browser on 2026-11-29. Not gone through."
+ },
+ {
+  "id": "n2494245665",
+  "name": "The Bean",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thebean.nyc/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a Cloudflare security check, to the headless browser on 2026-11-29. Not gone through."
+ },
+ {
+  "id": "n6110870385",
+  "name": "Mango Mango",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.mangomangodessert.com/locations",
+  "reason": "no hours on the brand's list",
+  "note": "The locations page lists 63 Bayard St and 23 Saint Marks Pl with addresses only, no hours (2026-11-29)."
+ },
+ {
+  "id": "n6110907588",
+  "name": "Mango Mango Dessert",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.mangomangodessert.com/locations",
+  "reason": "no hours on the brand's list",
+  "note": "The locations page lists 63 Bayard St and 23 Saint Marks Pl with addresses only, no hours (2026-11-29)."
+ },
+ {
+  "id": "n10236311997",
+  "name": "Pavlova Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://pavlovabakerycafe.com/",
+  "reason": "nothing on the page",
+  "note": "The site says Coming soon. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n11195043763",
+  "name": "Dreamery",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://dreamerybk.com/",
+  "reason": "site unreachable",
+  "note": "Connection refused. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n12022987170",
+  "name": "Caffé Bene",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "http://www.caffebenequeens.com/",
+  "reason": "site unreachable",
+  "note": "The domain is a parked page (/lander). (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n12253456376",
+  "name": "Win Son Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.winsonbrooklyn.com/",
+  "reason": "no hours",
+  "note": "The tagged site is Win Son's restaurant (its data has the restaurant's dinner hours); winsonbakery.com does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n12726135394",
+  "name": "Quickly",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "http://www.quicklyusa.com/quicklystores.html",
+  "reason": "no hours",
+  "note": "The store list has no hours for 83-06 Broadway. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n13375145401",
+  "name": "Bomberino",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://bomberinonyc.com/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2377128136",
+  "name": "Brooklyn Bagel & Coffee Company",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://bkbagel.com/bagels-near-me/",
+  "reason": "no hours",
+  "note": "The locations page lists Chelsea, 286 8th Ave (Licensed Operator), with a phone and no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2568519070",
+  "name": "Cafe Gitane",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://cafegitanenyc.com/vinegar-hill/location-v.php",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2842175072",
+  "name": "Pecoraro Latteria",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://pecoraronyc.com/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5243548102",
+  "name": "Black Cat LES",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://blackcatles.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5406249571",
+  "name": "KULU Desserts Elmhurst",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://kuludeserts.com/",
+  "reason": "site unreachable",
+  "note": "The tagged domain (one s) does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5672860212",
+  "name": "Da Capo Aperitivo e Caffe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.dacaponyc.com/",
+  "reason": "site unreachable",
+  "note": "Certificate for another name. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5818421646",
+  "name": "Aleef Coffee House Inc",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "http://aleefcoffeehouse.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6246906585",
+  "name": "Molly's Cupcakes",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://mollyscupcakes.com/locations/",
+  "reason": "no hours",
+  "note": "The locations page shows no hours for 228 Bleecker St. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6314774119",
+  "name": "Planted Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.plantedcommunitycafe.com/",
+  "reason": "site unreachable",
+  "note": "TLS error (version or cipher mismatch). (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6910698803",
+  "name": "Bonsai Kakigori",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.bonsaikakigori.com/100-stanton-st",
+  "reason": "site unreachable",
+  "note": "Certificate for another name. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n7178256995",
+  "name": "Pub Date",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://centerforfiction.org/the-center/cafe-bar/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n9140312166",
+  "name": "Bunny",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.bunnybedstuy.com/",
+  "reason": "nothing on the page",
+  "note": "One line: a neighborhood bistro; no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "w319773435",
+  "name": "Wafels & Dinges",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://wafels.com/pages/newyork-locations",
+  "reason": "today's status only",
+  "note": "Herald Square, 102 W 35th St: Opens at 08:00 AM - Close at 10:00 PM (opening times vary by day of the week). No week. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n12626619102",
+  "name": "Molly Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://usa.mollytea.com/",
+  "reason": "no hours",
+  "note": "No hours for 5909 8th Ave on the home or contact page. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5401978031",
+  "name": "Al Horno",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.alhornoleanmexicankitchen.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "w1563979239",
+  "name": "Shangrila",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.cafeshangrilanyc.com/",
+  "reason": "site unreachable",
+  "note": "HTTP 429. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n11800248039",
+  "name": "3 Dessert Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.3dessertny.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2545431426",
+  "name": "Buddy's Cafe Play Place",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.buddyscafeandplayplace1.com/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2550901690",
+  "name": "Bubble Tea Garden",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://bubbleteagarden.info/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n2844971064",
+  "name": "Mr. Buncha",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.mrbunchanyc.com/",
+  "reason": "no own page",
+  "note": "The site redirects to a listing site; not read. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n4151643713",
+  "name": "The Butcher's Daughter",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thebutchersdaughter.com/location/the-butchers-daughter-nolita/",
+  "reason": "no hours",
+  "note": "The tagged location page is 404; the home page shows no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5395639744",
+  "name": "Honeybrains",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.honeybrains.com/location/honeybrains/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5397270880",
+  "name": "Cha-An Teahouse",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.chaanteahouse.com/",
+  "reason": "no hours",
+  "note": "The home page has the address and reservations, no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5852378587",
+  "name": "Monteleone's Bakery & Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://pasticceriamonteleonebk.com/",
+  "reason": "site unreachable",
+  "note": "HTTP/2 protocol error. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5887438223",
+  "name": "Hi Luck",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "http://hiluckrestaurantny.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6916949630",
+  "name": "Hanamizuki",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.hanamizukiny.com/",
+  "reason": "site unreachable",
+  "note": "Certificate for another name. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n9715980449",
+  "name": "Flower's Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.flowerscafenyc.com/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n10937301892",
+  "name": "The Well Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thewellcoffeeny.com/",
+  "reason": "page data only, and it disagrees",
+  "note": "A Square ordering site: no visible hours; its pickup data (10:00-14:30 most days) is not OpenStreetMap's hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n14078536356",
+  "name": "French Pastry & Café",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://frenchpastryandcafe.com/",
+  "reason": "nothing on the page",
+  "note": "A COMING SOON page. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n3057117017",
+  "name": "Juan Valdez Café",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.juanvaldezcafe.com/",
+  "reason": "site unreachable",
+  "note": "TLS protocol error. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n4551161735",
+  "name": "Abraço",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "http://www.abraconyc.com/",
+  "reason": "site unreachable",
+  "note": "HTTP 404. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n4687813992",
+  "name": "Astoria Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.astoriacoffeeny.com/",
+  "reason": "site unreachable",
+  "note": "HTTP 404. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n4870096822",
+  "name": "Wildberry",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.wildberrycake.com/location",
+  "reason": "no hours",
+  "note": "Address and email, no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5399823086",
+  "name": "Ground Support Café",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.groundsupportcafe.com/",
+  "reason": "no hours",
+  "note": "No hours on the home page. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5721471863",
+  "name": "Chakra Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.chakrany.com/",
+  "reason": "a bot check",
+  "note": "HTTP 403, a bot check. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5763904853",
+  "name": "Chateau le Woof",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.chateaulewoof.com/pages/contact",
+  "reason": "no hours",
+  "note": "No hours on the home or contact page. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n5794694809",
+  "name": "Mazzola Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://mazzolabakerycafe.com/index.php/visit/",
+  "reason": "no hours",
+  "note": "The visit page has the address and phone, no hours. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6128749086",
+  "name": "IC Brooklyn Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://icbrooklyncafe.com/",
+  "reason": "nothing on the page",
+  "note": "A Coming Soon page. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n6568734640",
+  "name": "The Grand Daddy",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://www.thegranddaddy.nyc/",
+  "reason": "site unreachable",
+  "note": "HTTP 404. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ },
+ {
+  "id": "n7221421720",
+  "name": "Bee Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "page": "https://bee-cafe.wa-cafe.com/",
+  "reason": "site unreachable",
+  "note": "The domain does not resolve. (read 2026-11-29 with tools/harvest_browser.mjs)"
+ }
+]

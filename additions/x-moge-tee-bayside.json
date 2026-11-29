@@ -1,0 +1,59 @@
+{
+ "id": "x-moge-tee-bayside",
+ "name": "Möge Tee",
+ "lat": 40.760889,
+ "lon": -73.769329,
+ "addr": "43-19 Bell Blvd",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+ "src": "brand",
+ "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+ "checked": "2026-11-29",
+ "web": "https://www.mogeteeusa.com/store-locations-1/ny",
+ "phone": "+13478368831",
+ "note": "Not in OpenStreetMap on 2026-11-29 (no Möge Tee near it). Read: Moge Tee Bayside / 43-19 Bell Blvd, Bayside, NY 11361, USA / (347) 836-8831 / Open Hours> Sun-Thur: 11:00AM - 10:00PM / Fri-Sat: 11:00AM - 11:00PM Coordinates: NYC GeoSearch (PAD): 43-19 Bell Boulevard, Bayside, BBL 4063000010"
+}

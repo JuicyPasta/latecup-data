@@ -1,0 +1,59 @@
+{
+ "id": "x-kung-fu-tea-new-world-mall",
+ "name": "Kung Fu Tea",
+ "lat": 40.759358,
+ "lon": -73.829205,
+ "addr": "136-20 Roosevelt Ave",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:30-20:30",
+ "src": "brand",
+ "source": "https://www.kungfutea.com/location/?l=new-world-mall-20425767",
+ "checked": "2026-11-29",
+ "web": "https://www.kungfutea.com/location/?l=new-world-mall-20425767",
+ "phone": "+17183212886",
+ "note": "Not in OpenStreetMap on 2026-11-29. The nearest Kung Fu Tea in OpenStreetMap (n7412863961, 136-17 39th Ave, 181 m) is the Queens Crossing store: 136-17 39th Ave and 136-20 38th Ave are one tax lot (BBL 4049787501). Read: Kung Fu Tea's own store page (read in a headless browser, visible text): New World Mall / 136-20 Roosevelt Ave #7 / Flushing, NY 11354 / Hours / Monday-Sunday 10:30AM - 8:30PM / 718-321-2886 Coordinates: NYC GeoSearch (PAD): 136-20 Roosevelt Avenue, BBL 4050190005"
+}

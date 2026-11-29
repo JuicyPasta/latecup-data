@@ -1,0 +1,59 @@
+{
+ "id": "x-kung-fu-tea-kings-plaza",
+ "name": "Kung Fu Tea",
+ "lat": 40.609473,
+ "lon": -73.919539,
+ "addr": "5100 Kings Plaza",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+ "src": "brand",
+ "source": "https://www.kungfutea.com/location/?l=brooklyn-kings-plaza-20425933",
+ "checked": "2026-11-29",
+ "web": "https://www.kungfutea.com/location/?l=brooklyn-kings-plaza-20425933",
+ "phone": "+17183134580",
+ "note": "Not in OpenStreetMap on 2026-11-29 (no Kung Fu Tea near it). Read: Kung Fu Tea's own store page (read in a headless browser, visible text): Brooklyn Kings Plaza / 5100 Kings Plaza Brooklyn NY 11234 / Hours / Monday-Saturday 10:00 am - 9:00 pm / Sunday 11:00 am - 7:00 pm / 718 313 4580 Coordinates: NYC GeoSearch (PAD): 5100 Kings Plaza, Brooklyn, BBL 3084700055 (the mall)"
+}
