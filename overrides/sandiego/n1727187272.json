@@ -1,0 +1,54 @@
+{
+ "id": "n1727187272",
+ "name": "3CAT Handcrafted Beverage",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.3catea.com/location",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: LOCATIONS & HOURS ... SAN DIEGO 4917 CONVOY ST SAN DIEGO CA 92111 Order Now (SD) MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM Read with tools/harvest.py on 2026-11-29. Two-shop page (Tustin, San Diego); the San Diego block by address. A day column and a time column; the Tustin lines before it have the same times."
+}

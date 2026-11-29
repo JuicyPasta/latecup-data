@@ -1,0 +1,469 @@
+[
+ {
+  "id": "n11563024274",
+  "name": "Caffe Di Talya",
+  "status": "confirmed_second_look",
+  "source": "https://caffeditalya.com/pacific-beach-san-diego/",
+  "evidence": "Visit Caffe di Talya in Pacific Beach Caffe di Talya 837 Turquoise St, San Diego, CA 92109 (858) 247-7773 Coffee & Pastries: 7:00 AM – 2:00 PM Pizza & Dessert: 5:00 PM – 9:00 PM Open daily. Hours may vary on holidays.",
+  "hours": "Mo-Su 07:00-14:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The home page gives the times with no days; the shop's Pacific Beach page (read with curl, twice) says 'Open daily'. The café's hours are the coffee-and-pastries ones. The evening is a dinner service, not taken: 'The kitchen opens again in the evening from 5:00 PM to 9:00 PM for fresh pinsa and Italian desserts, making us a good spot for both a morning coffee and a relaxed dinner in the courtyard' (with it the week would be Mo-Su 07:00-14:00,17:00-21:00). Closes before 20:00 every day: leaves the late map. The page's schema.org entries disagree with each other and were not used.",
+  "guard": "open days differ from OpenStreetMap's: Sa",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n11699157970",
+  "name": "Gather",
+  "status": "confirmed",
+  "source": "https://www.gathercoffeebar.com/",
+  "evidence": "HOURS Sunday, Monday, Tuesday 2pm-11pm Wednesday, Thursday 2pm-12am Friday, Saturday 2pm-1am ADDRESS 3811 Ray Street San Diego, CA 92104 © 2020 by GATHER COFFEE & KAVA BAR.",
+  "hours": "Mo-Tu 14:00-23:00; We-Th 14:00-24:00; Fr-Sa 14:00-01:00; Su 14:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A coffee and kava bar (kava is not alcohol): possibly a bar to the coordinator. The footer says © 2020."
+ },
+ {
+  "id": "n11699170469",
+  "name": "Caffè Calabria",
+  "status": "confirmed",
+  "source": "https://caffecalabria.com/",
+  "evidence": "Hours: Monday-Tuesday 7AM-2:30PM, Wednesday-Sunday 7AM-10PM © Caffè Calabria 2026 • 3933 30th St, San Diego, CA 92104 • 888-460-2006",
+  "hours": "Mo-Tu 07:00-14:30; We-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A roaster's café that is also, in the evening, a Neapolitan pizzeria and bar ('pizza, cocktails, espresso, and antipasti'), under one set of hours."
+ },
+ {
+  "id": "n11957601206",
+  "name": "BenGong's Tea",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://www.bengongstea.us/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The brand's US site (menu, franchising, 'About'; '©2021 by Guangzhou Palace Food Service Co., Ltd.') lists no shops and no hours. A franchise chain."
+ },
+ {
+  "id": "n12050133668",
+  "name": "Camellia Rd Tea Bar",
+  "status": "confirmed",
+  "source": "https://www.camelliard.com/",
+  "evidence": "Hours Everyday 11AM - 10PM Instagram YouTube Yelp 8199 Clairemont Mesa Blvd, Ste H, San Diego, California 858-384-6486",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29."
+ },
+ {
+  "id": "n12067024066",
+  "name": "Finjan Coffee Co.",
+  "status": "confirmed",
+  "source": "https://finjanco.com/",
+  "evidence": "KEARNY MESA 9119 Clairemont Mesa Blvd, Ste G, San Diego CA 92123 (858) 355-9619 Mon-Thu: 6:30 AM-5 PM Fri: 6:30 AM-10 PM Sat: 8 AM-10 PM Sun: 8 AM-8 PM",
+  "hours": "Mo-Th 06:30-17:00; Fr 06:30-22:00; Sa 08:00-22:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two-shop page; the Kearny Mesa block by address. The other set (Mon-Fri 6:30 AM-5 PM, Sat-Sun 8 AM-5 PM) is Mission Valley's."
+ },
+ {
+  "id": "n12076721571",
+  "name": "Sidecar Doughnuts & Coffee",
+  "status": "confirmed",
+  "source": "https://sidecardoughnuts.com/locations/",
+  "evidence": "Del Mar ... Del Mar Highlands Town Center 3435 Del Mar Heights Rd. Suite D7 San Diego, CA 92130 858.847.2019 Order for pick-up Order for Delivery Store hours Open Daily at: 6:30am Sunday - Thursday: till 7:00pm Friday & Saturday: till 9:00pm",
+  "hours": "Mo-Th 06:30-19:00; Fr-Sa 06:30-21:00; Su 06:30-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Multi-shop page (seven shops); the Del Mar block by address and phone. The home page's 'HOLIDAY HOURS' (11/25 to 11/27) were ignored. A doughnut shop with coffee; OSM tags it fast_food."
+ },
+ {
+  "id": "n12105310935",
+  "name": "MYM Tea & Coffee",
+  "status": "confirmed",
+  "source": "https://www.mymteacoffee.com/",
+  "evidence": "Location 4688 Convoy St, Suite 105, San Diego, CA 92111. [ Get direction ] Business Hours Sunday-Thursday: 11AM-10:30PM Friday & Saturday: 11AM-11PM",
+  "hours": "Mo-Th 11:00-22:30; Fr-Sa 11:00-23:00; Su 11:00-22:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29."
+ },
+ {
+  "id": "n12105361184",
+  "name": "MNGO Dessert & Coffee Bar",
+  "status": "confirmed",
+  "source": "https://www.mngocafe.com/",
+  "evidence": "Address 4176 Convoy St. San Diego, CA 92111 858.956.5995 Opening hours Mon - Wed 12:00pm - 10:00pm Thu 12:00pm - 11:00pm Fri - Sat 12:00pm - 12:00am Sun 12:00pm - 11:00pm Dessert last-call is 30 minutes before close.",
+  "hours": "Mo-We 12:00-22:00; Th 12:00-23:00; Fr-Sa 12:00-24:00; Su 12:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page's schema.org says the same."
+ },
+ {
+  "id": "n12105390483",
+  "name": "Sul & Beans",
+  "status": "confirmed",
+  "source": "https://www.sulandbeans.com/",
+  "evidence": "San Diego, California 4620 Convoy St, San Diego, CA 92111 Hours Sunday - Thursday | 12pm - 10pm Friday - Saturday | 12pm - 10:30pm Phone (858) 278-2204",
+  "hours": "Mo-Th 12:00-22:00; Fr-Sa 12:00-22:30; Su 12:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Multi-shop page (shops in several states); the San Diego card by address and phone."
+ },
+ {
+  "id": "n12105424160",
+  "name": "Bopomofo Cafe",
+  "status": "confirmed",
+  "source": "https://www.bopomofocafe.com/kearnymesa-sandiego",
+  "evidence": "7951 Othello Ave, Suite 106 San Diego, CA 92111 PICK UP DELIVERY Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The shop's own page on the brand's site; a day column and a time column."
+ },
+ {
+  "id": "n12123450069",
+  "name": "Tastea",
+  "status": "confirmed",
+  "source": "https://gotastea.com/locations",
+  "evidence": "10756 WESTVIEW PKWY, SAN DIEGO, CA 92126 Sunday - Thursday: 11 AM - 10 PM Friday - Saturday: 11 AM - 11 PM Call Us at (858) 635 - 5888",
+  "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The chain's own store list; matched by address and phone. The page also has a 'Special Holiday Hours Announcement' heading; this store's lines equal OpenStreetMap's (checked 2026-04-11), so they are its regular week."
+ },
+ {
+  "id": "n12125574714",
+  "name": "It's Boba Time",
+  "status": "confirmed",
+  "source": "https://www.itsbobatime.com/locations",
+  "evidence": "San Diego (107.92 mi) GET DIRECTIONS 4344 Convoy Street, Suite A, San Diego, CA 92111 Open hours : Mon : 12:00 PM ~ 9:00 PM Tue : 11:00 AM ~ 10:00 PM ... Sun : 11:00 AM ~ 10:00 PM Call : (619) 890-0409",
+  "hours": "Mo 12:00-21:00; Tu-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The chain's own store list (100 or more shops); matched by address and phone."
+ },
+ {
+  "id": "n12125617271",
+  "name": "Yun Tea House",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.yunteasd.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. A Wix site: the home page drew no text and /contact-10 only 'Send'. The site's own builder data names another business ('Flama Llama', 4433 Convoy Street, 858-492-0402), so the host may no longer be the shop's."
+ },
+ {
+  "id": "n12161250230",
+  "name": "Ko-Li Bar",
+  "status": "confirmed",
+  "source": "https://www.sandiegoyakyudori.com/page/ko-li-bar",
+  "evidence": "Location 4898 Convoy St, #102, San Diego, CA 92111 Hours Daily 12:00pm - 10:00pm Tel 619-541-3605",
+  "hours": "Mo-Su 12:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Its page on the site of USA Yakyudori Inc., a group of Japanese restaurants (Yakyudori, Hinotez, Taisho, Hino). The page does not say what it serves; OSM tags it a dessert café (japanese;dessert)."
+ },
+ {
+  "id": "n12193642316",
+  "name": "Wushiland Boba",
+  "status": "confirmed",
+  "source": "https://www.wushiland-usa.com/location-list.asp",
+  "evidence": "SD Clairemont Mesa Blvd +1 858-5059535 7330 Clairemont Mesa Blvd., San Diego, CA 92111 Opening hours: SUN-THUR 11:00-19:00 / FRI-SAT 11:00 - 20:00",
+  "hours": "Mo-Th 11:00-19:00; Fr-Sa 11:00-20:00; Su 11:00-19:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The chain's own US store list; matched by address and phone."
+ },
+ {
+  "id": "n12210050954",
+  "name": "The Alley",
+  "status": "confirmed",
+  "source": "https://the-alley.us/",
+  "evidence": "The Alley Mira Mesa Address: 9225 Mira Mesa Blvd Unit 115, San Diego, CA 92126 OPEN: Everyday 11am-10pm",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list; matched by address."
+ },
+ {
+  "id": "n12356919240",
+  "name": "Em Coffee House",
+  "status": "confirmed",
+  "source": "https://www.emcoffeehouse.com/locations-em-coffee-house",
+  "evidence": "Mira Mesa, San Diego, CA 8945 Mira Mesa Blvd, San Diego, CA 92126 Hours: 8:00 AM - 7:00 PM Phone: (858) 265-6147",
+  "hours": "Mo-Su 08:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. No days are given, so read as every day. The page's San Jose and Elk Grove shops carry the same hours and the same (858) phone, which looks copied. The harvest's placeholder flag comes from the Mission Valley shop's 'Coming Soon'. OSM had 08:00-21:00, Fr-Sa 22:00 (checked 2026-04-19). Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n12787310206",
+  "name": "Royal Pearl Tea",
+  "status": "needs_browser",
+  "reason": "site unreachable",
+  "page": "https://www.royalpearltea.com/",
+  "note": "SSL error in the harvest and net::ERR_HTTP2_PROTOCOL_ERROR in tools/harvest_browser.mjs on 2026-11-29: nothing read. Not proof it closed."
+ },
+ {
+  "id": "n12905249601",
+  "name": "Extraordinary Desserts",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.extraordinarydesserts.com",
+  "note": "Read with tools/harvest.py on 2026-11-29. No visible text. The page's scripts hold five weeks with no address ('Monday - Thursday 10 am - 9 pm Friday 10 am - 10 pm Saturday 9 am - 10 pm Sunday 9 am - 9 pm' and others); none equals OpenStreetMap's and the shop has more than one place, so none taken. It was not in today's browser batch."
+ },
+ {
+  "id": "n12920839713",
+  "name": "Melo Melo",
+  "status": "confirmed",
+  "source": "https://www.melomelo.us/locations",
+  "evidence": "Del Mar 12925 El Camino Real AA3, San Diego, CA 92130 (858) 910-9888 Sun - Thurs: 11:00 AM - 9:00 PM Fri - Sat: 11:00 AM - 10:00 PM",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The brand's locations page; matched by street address (its phone, (858) 910-9888, is not OSM's 858-975-7202). The location data says the same."
+ },
+ {
+  "id": "n12974748767",
+  "name": "Wushiland Boba",
+  "status": "confirmed",
+  "source": "https://www.wushiland-usa.com/location-list.asp",
+  "evidence": "Kearny Square/ SD 619-983-9888 7608 Linda Vista Rd. suite #120 San Diego, Ca 92111 Opening hours: 7 days 11:00 am-8:00pm",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The chain's own US store list; matched by address and phone."
+ },
+ {
+  "id": "n13164069866",
+  "name": "Mosa Tea",
+  "status": "confirmed",
+  "source": "https://mosa-tea.com/",
+  "evidence": "schema.org on the shop's page for Mosa Tea, 7878 Clairemont Mesa Boulevard Suite C, 8585985198: Mo-Th 12:00-21:00, Fr 12:00-22:00, Sa 11:00-22:00, Su 11:00-21:00. Visible: '7878 Clairemont Mesa Blvd Ste C, San Diego CA 92111 (858) 598-5198'",
+  "hours": "Mo-Th 12:00-21:00; Fr 12:00-22:00; Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. No hours in the visible text (address and phone only). The page's schema.org data alone is taken because it equals OpenStreetMap's hours (docs/accuracy.md)."
+ },
+ {
+  "id": "n13359115101",
+  "name": "Denki's Boba",
+  "status": "confirmed",
+  "source": "https://www.denkisbobasd.com/location/denkis-boba/",
+  "evidence": "Hours & Location 2240 Otay Lakes Rd #303, Chula Vista, CA 91915 (619) 500-5294 denkisboba@gmail.com Hours: Monday - Saturday 11:00 AM - 10:00 PM",
+  "hours": "Mo-Sa 11:00-22:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Sunday is not listed and the other six days are, so Sunday is closed (OSM says the same)."
+ },
+ {
+  "id": "n1337466853",
+  "name": "Lestat's Coffee House",
+  "status": "confirmed",
+  "source": "https://www.lestats.com/",
+  "evidence": "Lestat's on adams Indoor and outdoor Seating. Giant New Patio! 630 am to 11 PM daily 3343 Adams Ave San Diego, CA 92116 619-282-0437",
+  "hours": "Mo-Su 06:30-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Three-shop page; the Adams block by address and phone. OSM had 24/7 (checked 2026-10-02); on this page the Park Blvd shop is the one 'OPEN 24 HOURS A DAY, 7 DAYS A WEEK'. The page says © 2018 and 'We will continue to update as information changes', and its Hillcrest shop has two sets that disagree, so it may be out of date."
+ },
+ {
+  "id": "n13388272001",
+  "name": "Labora",
+  "status": "confirmed",
+  "source": "https://laboracafe.com/",
+  "evidence": "LOCATIONS KEARNY MESA 8055 Clairemont Mesa Blvd Suite 101, San Diego CA 92111 NORTH PARK 2899 University Ave ... CONTACT help@laboracafe.com Tel: 1.888.569.0660 HOURS OPEN DAILY SUN-SAT: 8AM-9PM",
+  "hours": "Mo-Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The footer's hours go with the flagship's phone (1.888.569.0660: OSM's, and the schema.org entry's for 8055 Clairemont Mesa Blvd Suite 101, which says the same)."
+ },
+ {
+  "id": "n13608309193",
+  "name": "Jungle Tea",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.jungleteaboba.com/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-29. Not proof it closed."
+ },
+ {
+  "id": "n13713514709",
+  "name": "Labora Cafe",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://laboracafe.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-29. The site's only hours, the footer's 'HOURS OPEN DAILY SUN-SAT: 8AM-9PM', sit with the Kearny Mesa flagship's phone (1.888.569.0660). The North Park block ('NORTH PARK We're here. Your usual awaits. 2899 University Ave') has none of its own, and OSM's phone (619 349 7400) is not on the page. OSM: Mo-Su 08:00-21:00, the same."
+ },
+ {
+  "id": "n13864927801",
+  "name": "Chaiwale & Co. Tea Room & Cafe",
+  "status": "confirmed",
+  "source": "https://chaiwaleandco.com/contact",
+  "evidence": "9430 Scranton Road Suite 101, San Diego Hours Monday - Sunday 8am - 10pm Contacts 858-230-6302 Sorrentovalley@chaiwaleandco.com Sorrento Valley, San Diego, CA",
+  "hours": "Mo-Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Multi-shop contact page; the Sorrento Valley card by address, phone and email. OSM had 16:00-22:00."
+ },
+ {
+  "id": "n13911349715",
+  "name": "Cafe 86",
+  "status": "confirmed",
+  "source": "https://www.cafe-86.com/",
+  "evidence": "Cafe 86 Mira Mesa 6755 Mira Mesa Boulevard Suite 104 San Diego CA 92121 ... San Diego Store Hours MONDAY - 12:00 PM - 7:00 PM ... THURSDAY - 12:00 PM - 7:00 PM FRIDAY - 12:00 PM - 8:00 PM SATURDAY - 12:00 PM - 8:00 PM SUNDAY - 12:00 PM - 7:00 PM",
+  "hours": "Mo-Th 12:00-19:00; Fr-Sa 12:00-20:00; Su 12:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Multi-store page; the Mira Mesa store-hours box matched by street address."
+ },
+ {
+  "id": "n14016809208",
+  "name": "Melo Melo",
+  "status": "confirmed",
+  "source": "https://www.melomelo.us/locations",
+  "evidence": "UTC 4545 La Jolla Village Dr Ste H17, San Diego, CA 92122 858-352-6616 Mon - Sat: 10:00 AM - 9:00 PM Sun: 11:00 AM - 9:00 PM",
+  "hours": "Mo-Sa 10:00-21:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The brand's locations page; matched by phone (OSM's +18583526616). The page's house number is 4545 (Westfield UTC), OSM's 4445. The location data says the same.",
+  "addr": "4545 La Jolla Village Dr"
+ },
+ {
+  "id": "n1698687109",
+  "name": "Corner Bakery",
+  "status": "skipped",
+  "reason": "no hours on the store page",
+  "page": "https://cornerbakerycafe.com/location/corner-bakery-cafe-utc/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The locator needs an address typed in; its list (/locations/all, read with curl) leads to the store page, which gives 'Corner Bakery Cafe UTC 4575 La Jolla Village Drive San Diego, CA 92122 (858) 453-1333' and no hours. A chain (82 shops)."
+ },
+ {
+  "id": "n1727187272",
+  "name": "3CAT Handcrafted Beverage",
+  "status": "confirmed",
+  "source": "https://www.3catea.com/location",
+  "evidence": "LOCATIONS & HOURS ... SAN DIEGO 4917 CONVOY ST SAN DIEGO CA 92111 Order Now (SD) MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM 11AM - 10PM",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two-shop page (Tustin, San Diego); the San Diego block by address. A day column and a time column; the Tustin lines before it have the same times."
+ },
+ {
+  "id": "n2205114860",
+  "name": "Karak House Coffee Co.",
+  "status": "confirmed",
+  "source": "https://karakhousecoffee.com/locations/karak-house-coffee-co-best-coffee-shops-in-san-diego/",
+  "evidence": "Address 9254 Scranton Rd, Ste 104 San Diego, CA 92121 Call / Order (858) 208-3538 Order online → Hours Mon-Wed 7am-10pm · Thu 7am-11pm Fri 7am-12am · Sat 9am-12am · Sun 9am-11pm",
+  "hours": "Mo-We 07:00-22:00; Th 07:00-23:00; Fr 07:00-24:00; Sa 09:00-24:00; Su 09:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The brand's page for its San Diego shop (the other is in Laguna Hills); three spots and the schema.org entry for this address agree. The review cards on the page are unfilled placeholders ('PASTE GOOGLE REVIEW #1 HERE')."
+ },
+ {
+  "id": "n5830011177",
+  "name": "Influx Cafe",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.influxcafe.com/golden-hill/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-29. Not proof it closed."
+ },
+ {
+  "id": "n6023791170",
+  "name": "SD Boba Tea",
+  "status": "confirmed",
+  "source": "https://www.sdbobatea.com/",
+  "evidence": "ADDRESS 1105 E Plaza Blvd, Ste A National City, California 91950 CONTACT info@sdbobatea.com Tel: 619.477.8327 HOURS SUNDAY - THURSDAY 10:30AM - 9:00PM FRIDAY - SATURDAY 10:30AM - 9:30PM",
+  "hours": "Mo-Th 10:30-21:00; Fr-Sa 10:30-21:30; Su 10:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A one-shop site. The page's schema.org data (Monday closed, the other days 10:00-22:00) is not visible text and disagrees; the visible hours win."
+ },
+ {
+  "id": "n6117157306",
+  "name": "Matcha Cafe Maiko",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.matchasd.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. A Square Online site: no visible text. Its page data has a week near 8270 Mira Mesa Boulevard ('Monday 11:00am - 9:00pm ... Thursday 11:00am -10:00pm ... Sunday 11:00am - 9:00pm') that differs from OpenStreetMap's (Thursday to 21:00, Sunday to 22:00), so not taken; the rest is Square's template placeholder. It was not in today's browser batch."
+ },
+ {
+  "id": "n6193798833",
+  "name": "Lestat's",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://www.lestats.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The Hillcrest block says '8 am to Midnight DAILY 1041 University Ave ... 619-564-6616'; the About box on the same page says '1041 University Ave ... (619) 564-6616 ... Hours Mon 7 am- 10pm ... Sun 7 am - 10pm' (schema.org too). OSM has the first (08:00-24:00, checked 2023-02-10)."
+ },
+ {
+  "id": "n6467117823",
+  "name": "Creme De La Crepe",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.cremedelacrepe.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. 'Our Locations' lists Long Beach, Redondo Beach and Huntington Beach; San Diego is only in the contact form's list of restaurant locations, and the site's own /san-diego link is a 404 (curl, 2026-11-29). No hours for 142 University Ave. Not proof it closed."
+ },
+ {
+  "id": "n765486082",
+  "name": "The Alley",
+  "status": "confirmed",
+  "source": "https://www.the-alley.us/",
+  "evidence": "The Alley Kearny Mesa Address: 5665 Balboa Ave, #104, San Diego, CA, 92111 TEL: 619-538-6490 OPEN: Sun - Thurs 11am - 9pm Fri - Sat 11am - 10pm",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list; matched by address and phone."
+ },
+ {
+  "id": "n7732654449",
+  "name": "Gotcha",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://gotchateausa.com/",
+  "note": "The site's certificate is for another name: SSL error in the harvest, net::ERR_CERT_COMMON_NAME_INVALID in tools/harvest_browser.mjs on 2026-11-29. Not proof it closed."
+ },
+ {
+  "id": "n9284557473",
+  "name": "The Boba Co.",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://www.thebobaco.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. A Square Online site: no visible text, and the only hours in its data are Square's template placeholder (1455 Market St, San Francisco, Monday to Friday 9 to 5), not this shop's. It was not in today's browser batch."
+ },
+ {
+  "id": "n9968736670",
+  "name": "Daboba",
+  "status": "confirmed",
+  "source": "https://dabobasantee.com/about",
+  "evidence": "ADDRESS 8917 Carlton Hills Blvd Santee, CA 92071 PHONE (619) 328-5233 ... OPEN HOURS Mon 11:00 AM - 9:00 PM Tue 11:00 AM - 9:00 PM ... Fri 11:00 AM - 9:00 PM Sat 10:00 AM - 9:00 PM Sun 10:00 AM - 9:00 PM Open",
+  "hours": "Mo-Fr 11:00-21:00; Sa-Su 10:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-29. The plain fetch got HTTP 406. A one-shop site; the footer's phone, (619) 258-7777, is OSM's. 'Open' after Sunday is today's status."
+ },
+ {
+  "id": "w31802585",
+  "name": "Bivouac Adventure Lodge Coffee Shop",
+  "status": "confirmed",
+  "source": "https://www.bivouaccider.com/cafe/",
+  "evidence": "Adventure Lodge + General Store 3980 30th Street M: Closed T: 9am-9pm W: 9am-9pm Th: 9am-9pm F: 9am-10pm S: 10am-10pm Su: 10am-8pm",
+  "hours": "Mo off; Tu-Th 09:00-21:00; Fr 09:00-22:00; Sa 10:00-22:00; Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Bivouac Ciderworks' café page; the block for 3980 30th Street. The set above it (Monday and Tuesday closed, Wednesday-Thursday 4:30pm-9pm, Friday-Saturday to midnight) is another Bivouac place's. OSM had Sunday to 18:00."
+ },
+ {
+  "id": "w545204577",
+  "name": "The Living Room Cafe",
+  "status": "skipped",
+  "reason": "branch not matched by address",
+  "page": "https://livingroomcafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The page names three shops by neighborhood only ('SDSU / COLLEGE Open daily 7 am - 11 pm', La Jolla, Rancho San Diego), with no street address or phone for any of them. It agrees with OSM (07:00-23:00)."
+ },
+ {
+  "id": "w94789755",
+  "name": "EscoGelato",
+  "status": "confirmed",
+  "source": "https://escogelato.com/contact/",
+  "evidence": "Open Everyday 10am - 8pm ... Contact EscoGelato 122 South Kalmia Street Escondido, California 92025 760-745-6500",
+  "hours": "Mo-Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A one-shop gelato café ('Coffee' in its menu); the home page says the same."
+ }
+]

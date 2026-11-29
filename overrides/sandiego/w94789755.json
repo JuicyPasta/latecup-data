@@ -1,0 +1,54 @@
+{
+ "id": "w94789755",
+ "name": "EscoGelato",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://escogelato.com/contact/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 10:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Open Everyday 10am - 8pm ... Contact EscoGelato 122 South Kalmia Street Escondido, California 92025 760-745-6500 Read with tools/harvest.py on 2026-11-29. A one-shop gelato café ('Coffee' in its menu); the home page says the same."
+}

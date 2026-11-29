@@ -1,0 +1,54 @@
+{
+ "id": "n13388272001",
+ "name": "Labora",
+ "hours": [
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-21:00",
+ "src": "shop",
+ "source": "https://laboracafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 08:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: LOCATIONS KEARNY MESA 8055 Clairemont Mesa Blvd Suite 101, San Diego CA 92111 NORTH PARK 2899 University Ave ... CONTACT help@laboracafe.com Tel: 1.888.569.0660 HOURS OPEN DAILY SUN-SAT: 8AM-9PM Read with tools/harvest.py on 2026-11-29. The footer's hours go with the flagship's phone (1.888.569.0660: OSM's, and the schema.org entry's for 8055 Clairemont Mesa Blvd Suite 101, which says the same)."
+}

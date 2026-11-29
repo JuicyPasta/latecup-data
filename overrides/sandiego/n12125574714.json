@@ -1,0 +1,54 @@
+{
+ "id": "n12125574714",
+ "name": "It's Boba Time",
+ "hours": [
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 12:00-21:00; Tu-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.itsbobatime.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-22:00",
+ "note": "OpenStreetMap said \"11:00-22:00\"; the shop's own source wins. Read: San Diego (107.92 mi) GET DIRECTIONS 4344 Convoy Street, Suite A, San Diego, CA 92111 Open hours : Mon : 12:00 PM ~ 9:00 PM Tue : 11:00 AM ~ 10:00 PM ... Sun : 11:00 AM ~ 10:00 PM Call : (619) 890-0409 Read with tools/harvest_browser.mjs on 2026-11-29. The chain's own store list (100 or more shops); matched by address and phone."
+}

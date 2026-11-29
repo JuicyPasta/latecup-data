@@ -1,0 +1,54 @@
+{
+ "id": "n6023791170",
+ "name": "SD Boba Tea",
+ "hours": [
+  [
+   [
+    630,
+    1260
+   ]
+  ],
+  [
+   [
+    630,
+    1260
+   ]
+  ],
+  [
+   [
+    630,
+    1260
+   ]
+  ],
+  [
+   [
+    630,
+    1260
+   ]
+  ],
+  [
+   [
+    630,
+    1290
+   ]
+  ],
+  [
+   [
+    630,
+    1290
+   ]
+  ],
+  [
+   [
+    630,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:30-21:00; Fr-Sa 10:30-21:30; Su 10:30-21:00",
+ "src": "shop",
+ "source": "https://www.sdbobatea.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-23:00\"; the shop's own source wins. Read: ADDRESS 1105 E Plaza Blvd, Ste A National City, California 91950 CONTACT info@sdbobatea.com Tel: 619.477.8327 HOURS SUNDAY - THURSDAY 10:30AM - 9:00PM FRIDAY - SATURDAY 10:30AM - 9:30PM Read with tools/harvest.py on 2026-11-29. A one-shop site. The page's schema.org data (Monday closed, the other days 10:00-22:00) is not visible text and disagrees; the visible hours win."
+}

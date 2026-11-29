@@ -1,0 +1,54 @@
+{
+ "id": "n765486082",
+ "name": "The Alley",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "brand",
+ "source": "https://www.the-alley.us/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 11:00-21:00; Fr-Sa 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: The Alley Kearny Mesa Address: 5665 Balboa Ave, #104, San Diego, CA, 92111 TEL: 619-538-6490 OPEN: Sun - Thurs 11am - 9pm Fri - Sat 11am - 10pm Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list; matched by address and phone."
+}

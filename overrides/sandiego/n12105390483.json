@@ -1,0 +1,54 @@
+{
+ "id": "n12105390483",
+ "name": "Sul & Beans",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1350
+   ]
+  ],
+  [
+   [
+    720,
+    1350
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-22:00; Fr-Sa 12:00-22:30; Su 12:00-22:00",
+ "src": "shop",
+ "source": "https://www.sulandbeans.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th,Su 12:00-22:30; Fr-Sa 12:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Th,Su 12:00-22:30; Fr-Sa 12:00-23:00\"; the shop's own source wins. Read: San Diego, California 4620 Convoy St, San Diego, CA 92111 Hours Sunday - Thursday | 12pm - 10pm Friday - Saturday | 12pm - 10:30pm Phone (858) 278-2204 Read with tools/harvest.py on 2026-11-29. Multi-shop page (shops in several states); the San Diego card by address and phone."
+}

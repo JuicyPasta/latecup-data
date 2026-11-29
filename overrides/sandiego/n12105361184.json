@@ -1,0 +1,54 @@
+{
+ "id": "n12105361184",
+ "name": "MNGO Dessert & Coffee Bar",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 12:00-22:00; Th 12:00-23:00; Fr-Sa 12:00-24:00; Su 12:00-23:00",
+ "src": "shop",
+ "source": "https://www.mngocafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:00",
+ "note": "OpenStreetMap said \"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00\"; the shop's own source wins. Read: Address 4176 Convoy St. San Diego, CA 92111 858.956.5995 Opening hours Mon - Wed 12:00pm - 10:00pm Thu 12:00pm - 11:00pm Fri - Sat 12:00pm - 12:00am Sun 12:00pm - 11:00pm Dessert last-call is 30 minutes before close. Read with tools/harvest.py on 2026-11-29. The page's schema.org says the same."
+}

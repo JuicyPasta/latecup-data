@@ -1,0 +1,54 @@
+{
+ "id": "n12050133668",
+ "name": "Camellia Rd Tea Bar",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.camelliard.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours Everyday 11AM - 10PM Instagram YouTube Yelp 8199 Clairemont Mesa Blvd, Ste H, San Diego, California 858-384-6486 Read with tools/harvest.py on 2026-11-29."
+}

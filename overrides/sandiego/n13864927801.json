@@ -1,0 +1,54 @@
+{
+ "id": "n13864927801",
+ "name": "Chaiwale & Co. Tea Room & Cafe",
+ "hours": [
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-22:00",
+ "src": "shop",
+ "source": "https://chaiwaleandco.com/contact",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 16:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Su 16:00-22:00\"; the shop's own source wins. Read: 9430 Scranton Road Suite 101, San Diego Hours Monday - Sunday 8am - 10pm Contacts 858-230-6302 Sorrentovalley@chaiwaleandco.com Sorrento Valley, San Diego, CA Read with tools/harvest.py on 2026-11-29. Multi-shop contact page; the Sorrento Valley card by address, phone and email. OSM had 16:00-22:00."
+}

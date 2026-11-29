@@ -1,0 +1,54 @@
+{
+ "id": "n12161250230",
+ "name": "Ko-Li Bar",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 12:00-22:00",
+ "src": "shop",
+ "source": "https://www.sandiegoyakyudori.com/page/ko-li-bar",
+ "checked": "2026-11-29",
+ "osm_hours": "12:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Location 4898 Convoy St, #102, San Diego, CA 92111 Hours Daily 12:00pm - 10:00pm Tel 619-541-3605 Read with tools/harvest.py on 2026-11-29. Its page on the site of USA Yakyudori Inc., a group of Japanese restaurants (Yakyudori, Hinotez, Taisho, Hino). The page does not say what it serves; OSM tags it a dessert café (japanese;dessert)."
+}

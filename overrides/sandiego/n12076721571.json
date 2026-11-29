@@ -1,0 +1,54 @@
+{
+ "id": "n12076721571",
+ "name": "Sidecar Doughnuts & Coffee",
+ "hours": [
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1260
+   ]
+  ],
+  [
+   [
+    390,
+    1260
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 06:30-19:00; Fr-Sa 06:30-21:00; Su 06:30-19:00",
+ "src": "shop",
+ "source": "https://sidecardoughnuts.com/locations/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th,Su 06:30-19:00; Fr-Sa 06:30-22:00",
+ "note": "OpenStreetMap said \"Mo-Th,Su 06:30-19:00; Fr-Sa 06:30-22:00\"; the shop's own source wins. Read: Del Mar ... Del Mar Highlands Town Center 3435 Del Mar Heights Rd. Suite D7 San Diego, CA 92130 858.847.2019 Order for pick-up Order for Delivery Store hours Open Daily at: 6:30am Sunday - Thursday: till 7:00pm Friday & Saturday: till 9:00pm Read with tools/harvest.py on 2026-11-29. Multi-shop page (seven shops); the Del Mar block by address and phone. The home page's 'HOLIDAY HOURS' (11/25 to 11/27) were ignored. A doughnut shop with coffee; OSM tags it fast_food."
+}

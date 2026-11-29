@@ -1,0 +1,54 @@
+{
+ "id": "n12123450069",
+ "name": "Tastea",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://gotastea.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: 10756 WESTVIEW PKWY, SAN DIEGO, CA 92126 Sunday - Thursday: 11 AM - 10 PM Friday - Saturday: 11 AM - 11 PM Call Us at (858) 635 - 5888 Read with tools/harvest.py on 2026-11-29. The chain's own store list; matched by address and phone. The page also has a 'Special Holiday Hours Announcement' heading; this store's lines equal OpenStreetMap's (checked 2026-04-11), so they are its regular week."
+}

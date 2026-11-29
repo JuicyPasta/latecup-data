@@ -1,0 +1,54 @@
+{
+ "id": "n11699170469",
+ "name": "Caffè Calabria",
+ "hours": [
+  [
+   [
+    420,
+    870
+   ]
+  ],
+  [
+   [
+    420,
+    870
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 07:00-14:30; We-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://caffecalabria.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Tu 07:00-14:30; We-Su 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours: Monday-Tuesday 7AM-2:30PM, Wednesday-Sunday 7AM-10PM © Caffè Calabria 2026 • 3933 30th St, San Diego, CA 92104 • 888-460-2006 Read with tools/harvest.py on 2026-11-29. A roaster's café that is also, in the evening, a Neapolitan pizzeria and bar ('pizza, cocktails, espresso, and antipasti'), under one set of hours."
+}

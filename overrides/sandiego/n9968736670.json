@@ -1,0 +1,54 @@
+{
+ "id": "n9968736670",
+ "name": "Daboba",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 11:00-21:00; Sa-Su 10:00-21:00",
+ "src": "shop",
+ "source": "https://dabobasantee.com/about",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 11:00-21:00\"; the shop's own source wins. Read: ADDRESS 8917 Carlton Hills Blvd Santee, CA 92071 PHONE (619) 328-5233 ... OPEN HOURS Mon 11:00 AM - 9:00 PM Tue 11:00 AM - 9:00 PM ... Fri 11:00 AM - 9:00 PM Sat 10:00 AM - 9:00 PM Sun 10:00 AM - 9:00 PM Open Read with tools/harvest_browser.mjs on 2026-11-29. The plain fetch got HTTP 406. A one-shop site; the footer's phone, (619) 258-7777, is OSM's. 'Open' after Sunday is today's status."
+}

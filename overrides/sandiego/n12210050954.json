@@ -1,0 +1,54 @@
+{
+ "id": "n12210050954",
+ "name": "The Alley",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://the-alley.us/",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: The Alley Mira Mesa Address: 9225 Mira Mesa Blvd Unit 115, San Diego, CA 92126 OPEN: Everyday 11am-10pm Read with tools/harvest_browser.mjs on 2026-11-29. The chain's US store list; matched by address."
+}

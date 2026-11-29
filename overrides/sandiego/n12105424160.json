@@ -1,0 +1,54 @@
+{
+ "id": "n12105424160",
+ "name": "Bopomofo Cafe",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.bopomofocafe.com/kearnymesa-sandiego",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: 7951 Othello Ave, Suite 106 San Diego, CA 92111 PICK UP DELIVERY Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm 11am - 9pm Read with tools/harvest.py on 2026-11-29. The shop's own page on the brand's site; a day column and a time column."
+}

@@ -1,0 +1,55 @@
+{
+ "id": "n11563024274",
+ "name": "Caffe Di Talya",
+ "hours": [
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ],
+  [
+   [
+    420,
+    840
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-14:00",
+ "src": "shop",
+ "source": "https://caffeditalya.com/pacific-beach-san-diego/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 08:00-21:00; Fr 15:00-21:00; Sa off",
+ "note": "OpenStreetMap said \"Su-Th 08:00-21:00; Fr 15:00-21:00; Sa off\"; the shop's own source wins. Read: Visit Caffe di Talya in Pacific Beach Caffe di Talya 837 Turquoise St, San Diego, CA 92109 (858) 247-7773 Coffee & Pastries: 7:00 AM – 2:00 PM Pizza & Dessert: 5:00 PM – 9:00 PM Open daily. Hours may vary on holidays. Read with tools/harvest.py on 2026-11-29. The home page gives the times with no days; the shop's Pacific Beach page (read with curl, twice) says 'Open daily'. The café's hours are the coffee-and-pastries ones. The evening is a dinner service, not taken: 'The kitchen opens again in the evening from 5:00 PM to 9:00 PM for fresh pinsa and Italian desserts, making us a good spot for both a morning coffee and a relaxed dinner in the courtyard' (with it the week would be Mo-Su 07:00-14:00,17:00-21:00). Closes before 20:00 every day: leaves the late map. The page's schema.org entries disagree with each other and were not used. Held by the publish guard (open days differ from OpenStreetMap's: Sa); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

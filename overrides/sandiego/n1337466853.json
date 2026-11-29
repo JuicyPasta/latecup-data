@@ -1,0 +1,54 @@
+{
+ "id": "n1337466853",
+ "name": "Lestat's Coffee House",
+ "hours": [
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:30-23:00",
+ "src": "shop",
+ "source": "https://www.lestats.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "24/7",
+ "note": "OpenStreetMap said \"24/7\"; the shop's own source wins. Read: Lestat's on adams Indoor and outdoor Seating. Giant New Patio! 630 am to 11 PM daily 3343 Adams Ave San Diego, CA 92116 619-282-0437 Read with tools/harvest.py on 2026-11-29. Three-shop page; the Adams block by address and phone. OSM had 24/7 (checked 2026-10-02); on this page the Park Blvd shop is the one 'OPEN 24 HOURS A DAY, 7 DAYS A WEEK'. The page says © 2018 and 'We will continue to update as information changes', and its Hillcrest shop has two sets that disagree, so it may be out of date."
+}

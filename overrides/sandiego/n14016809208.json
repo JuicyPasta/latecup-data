@@ -1,0 +1,55 @@
+{
+ "id": "n14016809208",
+ "name": "Melo Melo",
+ "addr": "4545 La Jolla Village Dr",
+ "hours": [
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 10:00-21:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.melomelo.us/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 10:00-21:00, Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Address from the shop's page: 4545 La Jolla Village Dr (OpenStreetMap has 4445 La Jolla Village Dr). Read: UTC 4545 La Jolla Village Dr Ste H17, San Diego, CA 92122 858-352-6616 Mon - Sat: 10:00 AM - 9:00 PM Sun: 11:00 AM - 9:00 PM Read with tools/harvest_browser.mjs on 2026-11-29. The brand's locations page; matched by phone (OSM's +18583526616). The page's house number is 4545 (Westfield UTC), OSM's 4445. The location data says the same."
+}
