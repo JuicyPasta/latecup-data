@@ -1,0 +1,54 @@
+{
+ "id": "n2609979157",
+ "name": "Qahwah Drip",
+ "hours": [
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 09:00-23:00",
+ "src": "shop",
+ "source": "https://qahwahdrip.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 09:00-23:00, Fr-Sa 09:00-24:00, Su 09:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Find Us 6315 Leesburg Pike, Ste A Falls Church, VA 22044 Hours Mon-Thu 9am - 11pm Fri-Sat 9am - 12am Sun 9am - 11pm ... (703) 763-2111 Read with tools/harvest.py on 2026-11-29. Yemeni coffee, teas and desserts. schema.org says the same. Equal to OSM."
+}

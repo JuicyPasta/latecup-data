@@ -1,0 +1,54 @@
+{
+ "id": "n809402117",
+ "name": "Yerevan",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://yerevandc.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Fr-Sa 10:00-21:00; Su-Th 10:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Welcome to Yerevan Cafe ... HOURS Sunday - Thursday: 10:00 AM - 08:00 PM Friday - Saturday: 10:00 AM - 09:00 PM HAPPY HOUR 3:00 PM - 6:00 PM , Monday - Friday ... TEL: (202) 516-5924 ... 2204 18TH ST. NW WASHINGTON DC 20009 Read with tools/harvest.py on 2026-11-29. An Armenian café with food to share and a happy hour. Equal to OSM."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n10606726974",
+ "name": "Bees & Tea",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.beesandtea.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Fr-Sa 11:00-23:00; Su-Th 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: ADDRESS 1201 South Joyce Street Unit F001 Arlington, VA 22202 TEL : 703.413.2002 OPENING HOURS Sun - Thu: 11am - 10pm Fri - Sat: 11am - 11pm Read with tools/harvest.py on 2026-11-29. Boba tea, dumplings and taiyaki."
+}

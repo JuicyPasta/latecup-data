@@ -1,0 +1,40 @@
+{
+ "id": "n14324628523",
+ "name": "Hong Kong Tea House",
+ "hours": [
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [],
+  [],
+  [],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo 11:00-19:30; Tu-Th off; Fr-Sa 11:00-20:00; Su 11:00-19:30",
+ "src": "shop",
+ "source": "https://www.hongkongteahouse.com/locationsandorder",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-20:30",
+ "note": "OpenStreetMap said \"Mo-Su 11:00-20:30\"; the shop's own source wins. Read: ROCKVILLE, MD LOCATION 605 Hungerford Drive, Rockville MD 20850 227-264-0518 ... HOURS ... ROCKVILLE Mon: 11AM-7:30PM Tue: Closed. Wed: Closed. Thu: Closed. Fri: 11AM-8:00PM Sat: 11AM-8:00PM Sun: 11AM-7:30PM Read with tools/harvest.py on 2026-11-29. Two shops on the page (Centreville, Rockville); the Rockville hours matched by the Rockville address and OSM's phone. OSM had every day 11:00-20:30. Publish guard: read again on 2026-11-29 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Tu,We,Th); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

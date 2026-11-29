@@ -1,0 +1,74 @@
+{
+ "id": "w204629771",
+ "name": "Fontaine Caffe & Creperie",
+ "hours": [
+  [
+   [
+    600,
+    900
+   ],
+   [
+    1050,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    900
+   ],
+   [
+    1050,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    900
+   ],
+   [
+    1050,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    900
+   ],
+   [
+    1050,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    900
+   ],
+   [
+    1050,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 10:00-15:00,17:30-22:00; Sa-Su 09:00-22:00",
+ "src": "shop",
+ "source": "https://www.fontainecaffe.com/contact",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Fr 10:00-15:00,17:30-22:00; Sa-Su 09:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: FONTAINE CAFFE 119 S. Royal Street. Alexandria, VA 22314 (703) 535-8151 Hours of Operation Monday - Friday | 10am-3pm, 5:30pm-10pm Saturday- Sunday | 9am-10pm Read with tools/harvest.py on 2026-11-29. A crêperie. The hours below it ('The Parlour') belong to another shop. Equal to OSM."
+}

@@ -1,0 +1,9 @@
+{
+ "id": "n6232229113",
+ "name": "Mikko",
+ "exclude": true,
+ "source": "https://www.chefmikko.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Fr 08:00-23:00; Sa 09:00-23:00; Su 09:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-29. Mikko Nordic Fine Foods: a Nordic restaurant (lunch, dinner, brunch, happy hour, table reservations, holiday buffets). Its schema.org hours: Tu-Fr 08:00-23:00, Sa 09:00-23:00, Su 09:00-22:00, Monday closed. Read: Restaurant opening hours ... Kitchen closes at 10pm every night. Lunch: Monday-Friday 10am-4pm Dinner: Every Day 5pm-10pm Happy Hour: Every Day 4pm-7pm Brunch: Saturday & Sunday 9am-4pm Restaurant Menu ... Table Reservations:"
+}

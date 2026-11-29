@@ -1,0 +1,54 @@
+{
+ "id": "n14225218701",
+ "name": "Soricha Tea & Theater",
+ "hours": [
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    690,
+    1320
+   ]
+  ],
+  [
+   [
+    690,
+    1320
+   ]
+  ],
+  [
+   [
+    690,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-21:30; Fr-Su 11:30-22:00",
+ "src": "shop",
+ "source": "https://www.soricha.com/soricha-annandale.html",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 12:00-21:30; Fr-Su 11:30-22:00",
+ "note": "Agrees with OpenStreetMap. Read: SORICHA. ANNANDALE 7112 Columbia pike Annandale VA 22003 703.642.0020 ... 2025 BUSINESS HOUR | OPEN MON - THU : 12pm- 9:30pm FRI - SUN : 11:30am- 10pm (last order time 9:30pm) Read with tools/harvest.py on 2026-11-29. A Korean tea house. The hours are headed '2025 BUSINESS HOUR'; they equal OSM's (checked there 2026-09-27)."
+}

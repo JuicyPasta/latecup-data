@@ -1,0 +1,54 @@
+{
+ "id": "n9635642240",
+ "name": "Rue Cafe",
+ "hours": [
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-18:00",
+ "src": "shop",
+ "source": "https://www.ruecafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-21:00\"; the shop's own source wins. Read: Contact 3906 14th Street NW Washington DC 20011 rue.cafe.dc@gmail.com Hours Mon-Sun 8-6 Rue Café Read with tools/harvest.py on 2026-11-29. 'Mon-Sun 8-6' has no AM/PM; read as 8 AM to 6 PM. Closes before 20:00 every day: leaves the late map. OSM had 07:00-21:00."
+}

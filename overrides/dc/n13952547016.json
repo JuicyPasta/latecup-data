@@ -1,0 +1,54 @@
+{
+ "id": "n13952547016",
+ "name": "Life Alive",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.lifealive.com/location/old-town",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: address 400 King St., Alexandria, VA 22314 hours 7AM-9PM daily phone (703) 540-3144 Read with tools/harvest.py on 2026-11-29. Life Alive Organic Cafe's own page for its Old Town shop (it has cafés around Boston and DC). schema.org says the same. Equal to OSM."
+}

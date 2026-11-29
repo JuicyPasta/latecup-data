@@ -1,0 +1,54 @@
+{
+ "id": "w212008842",
+ "name": "Three Whistles - Clarendon",
+ "hours": [
+  [
+   [
+    420,
+    1290
+   ]
+  ],
+  [
+   [
+    420,
+    1290
+   ]
+  ],
+  [
+   [
+    420,
+    1290
+   ]
+  ],
+  [
+   [
+    420,
+    1290
+   ]
+  ],
+  [
+   [
+    420,
+    1350
+   ]
+  ],
+  [
+   [
+    420,
+    1350
+   ]
+  ],
+  [
+   [
+    420,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-21:30; Fr-Sa 07:00-22:30; Su 07:00-21:30",
+ "src": "shop",
+ "source": "https://www.three-whistles.com/ar",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-We, Sa 07:30-22:30; Su 08:30-22:00; Th, Fr 07:30-23:00",
+ "note": "OpenStreetMap said \"Mo-We, Sa 07:30-22:30; Su 08:30-22:00; Th, Fr 07:30-23:00\"; the shop's own source wins. Read: Address and Open Hours 2719 Wilson Blvd Arlington VA 22201 Sun-Thu 7:00am-09:30pm Fri-Sat 7:00am-10:30pm Read with tools/harvest.py on 2026-11-29. The Clarendon shop's own page; the front page gives the same hours by 'Visit Clarendon VA' (and other hours for Brightwood DC). OSM had 07:30-22:30 (23:00 Thursday and Friday; Sunday 08:30-22:00)."
+}

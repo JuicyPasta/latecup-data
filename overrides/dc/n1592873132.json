@@ -1,0 +1,54 @@
+{
+ "id": "n1592873132",
+ "name": "The Den Coffeehouse",
+ "hours": [
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 08:00-20:00; Su 08:00-19:00",
+ "src": "shop",
+ "source": "https://www.dencoffeehouse.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Sa 08:00-22:00; Su 08:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Sa 08:00-22:00; Su 08:00-21:00\"; the shop's own source wins. Read: Location 5015 Connecticut Ave. NW Washington D.C. 20008 Daily Hours Cafe: 8 AM to 8 PM Monday-Saturday 8 AM to 7 PM Sunday Kitchen: 8 AM to 7 PM Monday-Saturday 8 AM to 6 PM Sunday Espresso Bar: 8 AM to 6 PM daily ... Phone: (202) 362-2408 Read with tools/harvest.py on 2026-11-29. OSM's wixsite link leads to dencoffeehouse.com (same phone). The café's hours; the kitchen (to 19:00, 18:00 Sunday) and the espresso bar (to 18:00) close earlier. Under the Politics and Prose bookshop."
+}

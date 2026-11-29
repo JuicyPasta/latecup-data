@@ -1,0 +1,54 @@
+{
+ "id": "n7737764061",
+ "name": "DRiP Cà Phê - Espresso Bar",
+ "hours": [
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-18:00; Tu-Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://www.dripcaphe-espressobar.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo 08:00-18:00; Tu-Su 08:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: LOCATION 4230 Annandale Rd Ste 160 Annandale, VA 22003 HOURS Mon Tues-Sun 8am-6pm 8am-8pm Read with tools/harvest.py on 2026-11-29. A column of days, then a column of times, in order (Mon 8am-6pm, Tues-Sun 8am-8pm). Equal to OSM."
+}

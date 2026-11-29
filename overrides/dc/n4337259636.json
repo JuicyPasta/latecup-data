@@ -1,0 +1,54 @@
+{
+ "id": "n4337259636",
+ "name": "Caffe Amouri",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-20:00; Sa 06:00-22:00; Su 06:00-20:00",
+ "src": "shop",
+ "source": "https://www.caffeamouri.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Fr 06:00-20:00; Sa 07:00-22:00; Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:00-20:00; Sa 07:00-22:00; Su 07:00-20:00\"; the shop's own source wins. Read: Caffè Amouri 107 Church St. NE Vienna, VA 22180 703-938-1623 Hours Pickup available daily Mon - Fri: 6am - 8pm Sat: 6am - 10pm Sun: 6am - 8pm *No wi-fi SAT-SUN Read with tools/harvest.py on 2026-11-29. 'Pickup available daily' sits under the heading; the hours are the shop's (the wi-fi line is for people sitting in). OSM had Saturday and Sunday from 07:00."
+}

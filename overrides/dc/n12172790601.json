@@ -1,0 +1,51 @@
+{
+ "id": "n12172790601",
+ "name": "Celtic Cup Coffee Roasting",
+ "addr": "8455 Colesville Rd #101B",
+ "hours": [
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    990
+   ]
+  ],
+  [
+   [
+    480,
+    990
+   ]
+  ],
+  [
+   [
+    600,
+    900
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-We 08:00-15:00; Th-Fr 08:00-16:30; Sa 10:00-15:00; Su off",
+ "src": "shop",
+ "source": "https://celticcupcoffee.com/visit-us/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 08:00-20:00\"; the shop's own source wins. Address from the shop's page: 8455 Colesville Rd #101B (OpenStreetMap has 9501 Thornhill Rd). Read: Map to Celtic Cup - 8455 Colesville Rd #101B ... Our current operating hours are: MON/TUES/WED 8am-3pm *Closed on Mon Sept 7 for Labor Day THURS/FRI 8am-4:30pm SAT 10am-3pm SUN Closed Read with tools/harvest.py on 2026-11-29. The Coffee Roastery and Tasting Room downtown (opened April 2025). OSM's 9501 Thornhill Road is the site footer's 'Office' address, so the node may not sit at the shop. The Labor Day line was ignored. Closes before 20:00 every day: leaves the late map. Publish guard: read again on 2026-11-29 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Su); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "n9656221317",
+ "name": "Turkish Coffee Lady",
+ "hours": [
+  [],
+  [
+   [
+    540,
+    1080
+   ]
+  ],
+  [
+   [
+    540,
+    1080
+   ]
+  ],
+  [
+   [
+    540,
+    1080
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo off; Tu-Th 09:00-18:00; Fr-Sa 09:00-20:00; Su 10:00-19:00",
+ "src": "shop",
+ "source": "https://turkishcoffeelady.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo off; Tu-We 09:00-18:00; Th,Su 09:00-19:00; Fr-Sa 09:00-20:00",
+ "note": "OpenStreetMap said \"Mo off; Tu-We 09:00-18:00; Th,Su 09:00-19:00; Fr-Sa 09:00-20:00\"; the shop's own source wins. Read: 1001 King Street, Alexandria, VA & 1460 Chapel Ridge RD, Apex, NC OPEN: Tuesday - Wednesday (9AM - 6PM) / Thursday (9AM - 6PM) / Friday - Saturday (9AM - 8PM) / Sunday (10AM - 7PM) / CLOSED: Mondays ... (202) 670-4360 Read with tools/harvest.py on 2026-11-29. One set of hours under a line naming both shops (Alexandria and Apex, NC); the contact phone is OSM's. OSM had Thursday to 19:00 and Sunday from 09:00."
+}

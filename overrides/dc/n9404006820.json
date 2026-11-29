@@ -1,0 +1,54 @@
+{
+ "id": "n9404006820",
+ "name": "Daily Provisions",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.dailyprovisions.co/location/dupont-circle/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours & Location 1601 Connecticut Ave NW, Washington, DC 20009 info@dailyprovisions.co Daily 7 AM - 9 PM Daily Provisions is set right on the corner of Connecticut Ave and Q ST NW ... perfect for a coffee break, power lunch, dinner to go, or a sweet tooth fix. Read with tools/harvest.py on 2026-11-29. Equal to OSM."
+}

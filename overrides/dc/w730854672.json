@@ -1,0 +1,55 @@
+{
+ "id": "w730854672",
+ "name": "Layered",
+ "addr": "3924 Blenheim Boulevard",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://layeredcafe.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Address from the shop's page: 3924 Blenheim Boulevard (OpenStreetMap has 3924 Old Lee Hwy). Read: 3924 Blenheim Boulevard Fairfax, VA 22030 Everyday: 7:00 AM - 9:00 PM * View Fairfax Menu ... * Check @by_layered for Holiday Hours Read with tools/harvest.py on 2026-11-29. Two shops (Fairfax, Tysons); this one matched by its town and house number: the page's street is Blenheim Boulevard, OSM's Old Lee Highway. Holiday hours are on its Instagram (not read). Equal to OSM."
+}

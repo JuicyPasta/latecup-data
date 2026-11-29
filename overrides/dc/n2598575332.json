@@ -1,0 +1,54 @@
+{
+ "id": "n2598575332",
+ "name": "Takoma Beverage Company",
+ "hours": [
+  [
+   [
+    450,
+    1200
+   ]
+  ],
+  [
+   [
+    450,
+    1200
+   ]
+  ],
+  [
+   [
+    450,
+    1200
+   ]
+  ],
+  [
+   [
+    450,
+    1200
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:30-20:00; Fr-Sa 07:30-21:00; Su 07:30-20:00",
+ "src": "shop",
+ "source": "https://www.takomabevco.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 07:00-22:00; Fr-Sa 07:00-24:00",
+ "note": "OpenStreetMap said \"Su-Th 07:00-22:00; Fr-Sa 07:00-24:00\"; the shop's own source wins. Read: Location & Hours 6917 Laurel Takoma Park, MD 20912 Open Sun-Thurs Open Fri & Sat 7:30am - 8:00pm 7:30am - 9:00pm Tel: 240-641-5323 Read with tools/harvest.py on 2026-11-29. Two columns, days over times. Coffee and beer. OSM had 22:00 (midnight Friday and Saturday)."
+}

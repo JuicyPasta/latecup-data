@@ -1,0 +1,9 @@
+{
+ "id": "n2295388386",
+ "name": "New Deal Cafe",
+ "exclude": true,
+ "source": "https://www.newdealcafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su 11:00-21:00, Tu-Th 11:00-22:00, Fr-Sa 11:00-24:00",
+ "note": "Read with tools/harvest.py on 2026-11-29. A music venue, restaurant and bar. Its coffee service ('Coffee, Espresso, and Pastries') runs 8-11 am Tuesday to Friday and 9 am-1 pm at weekends, closed Monday; from 5 pm it is the full menu and late-night menu (to 21:30, midnight Friday and Saturday). Read: We are a cooperatively owned nonprofit music venue devoted to ensuring live music remains accessible to everyone. ... We are also a full service restaurant and bar with a diverse menu."
+}

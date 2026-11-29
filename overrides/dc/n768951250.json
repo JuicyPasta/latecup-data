@@ -1,0 +1,55 @@
+{
+ "id": "n768951250",
+ "name": "Yellow",
+ "hours": [
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-15:00; Tu-Sa 08:00-20:00; Su 08:00-15:00",
+ "src": "shop",
+ "source": "https://www.yellowthecafe.com/our-story",
+ "checked": "2026-11-29",
+ "osm_hours": "Tu-Sa 08:00-15:00,16:00-21:00; Su 08:00-15:00",
+ "note": "OpenStreetMap said \"Tu-Sa 08:00-15:00,16:00-21:00; Su 08:00-15:00\"; the shop's own source wins. Read: Hours -- GEORGETOWN 1524 WISCONSIN AVE NW Washington, D.C. 20007 Tues - Sat -- 8am - 8pm Sun - Mon -- 8am - 3pm georgetown@yellowthecafe.com Read with tools/harvest.py on 2026-11-29. Two cafés on the page; the Georgetown block matched by street address. The site's location data (1346 4th Street SE, 08:00-16:00) is not visible and not this shop's. OSM had Monday closed and a 15:00-16:00 break. Publish guard: read again on 2026-11-29 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Mo); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

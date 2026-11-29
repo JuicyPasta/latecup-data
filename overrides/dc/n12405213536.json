@@ -1,0 +1,54 @@
+{
+ "id": "n12405213536",
+ "name": "Java Nation",
+ "hours": [
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 09:00-20:00",
+ "src": "shop",
+ "source": "https://javanation.com/pageSilverSpring",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 09:00-21:00; Fr-Sa 09:00-22:00",
+ "note": "OpenStreetMap said \"Su-Th 09:00-21:00; Fr-Sa 09:00-22:00\"; the shop's own source wins. Read: Visit Java Nation Silver Spring 1010 Wayne Ave, Silver Spring, MD 20910 ... (240) 705-7080 ... Restobar hours for the week Mon - Thu 9am - 8pm Fri - Sat 9am - 9pm Sun 9am - 8pm Read with tools/harvest.py on 2026-11-29. java-nation.com leads to javanation.com, the same business. 'Restobar & Coffee Shop': the Restobar (coffee, dining, cocktails) keeps these hours, and the front page gives them as this shop's opening hours. The Java Market counter in the same space (07:00-15:00, 08:00 at weekends, in the page's data) was not added. schema.org says the same for the Restobar."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n739150322",
+ "name": "Teaism",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-20:00",
+ "src": "shop",
+ "source": "https://www.teaism.com/restaurants/penn-quarter/",
+ "checked": "2026-11-29",
+ "osm_hours": "11:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Penn Quarter 400 8th Street NW, Washington, DC 20004 (202) 638-6010 On the corner of 8th and D Streets NW ... Restaurant Hours: 11am - 8pm, 7 days a week Read with tools/harvest.py on 2026-11-29. OSM's restaurant-details-40.html leads to this page. Teaism's site calls the shop a restaurant ('Restaurant Hours'); it is a counter-service tea house with a tea shop (OSM: cafe). Equal to OSM."
+}

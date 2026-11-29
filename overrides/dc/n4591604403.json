@@ -1,0 +1,54 @@
+{
+ "id": "n4591604403",
+ "name": "Dolcezza",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    660,
+    1440
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-22:00; Fr 12:00-24:00; Sa 11:00-24:00; Su 11:00-23:00",
+ "src": "shop",
+ "source": "https://dolcezzagelato.com/locations/mosaic/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00\"; the shop's own source wins. Read: Location & Hours 2905 District Ave. Fairfax, VA 22031 (703) 992-8701 ... Mon-Thurs: 12 PM to 10 PM Fri: 12 PM to 12 AM Sat: 11 AM to 12 AM Sun: 11 AM to 11 PM Read with tools/harvest.py on 2026-11-29. Gelato and an espresso bar (the page has both menus). OSM had 10:00 opens and 23:00 on Friday and Saturday."
+}

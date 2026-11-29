@@ -1,0 +1,45 @@
+{
+ "id": "n12012429179",
+ "name": "Mita",
+ "hours": [
+  [],
+  [],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu off; We-Th 10:00-19:00; Fr-Sa 09:00-20:00; Su 10:00-19:00",
+ "src": "shop",
+ "source": "https://www.mitacafedc.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo off; Tu-Th 10:00-19:00; Fr-Sa 09:00-20:00; Su 10:00-19:00",
+ "note": "OpenStreetMap said \"Mo off; Tu-Th 10:00-19:00; Fr-Sa 09:00-20:00; Su 10:00-19:00\"; the shop's own source wins. Read: 703 KENNEDY STREET NW WASHINGTON, DC 20011 (202) 291-2695 Business Hours Sun: 10:00 AM - 7:00 PM Mon & Tue: Closed Wed & Thu: 10:00 AM - 7:00 PM Fri & Sat: 9:00 AM - 8:00 PM Read with tools/harvest.py on 2026-11-29. The business hours, not the carryout hours below them (to 18:30 and 19:30). 'Mita Cafe': coffee with Japanese and Ethiopian food. OSM had Tuesday open. Publish guard: read again on 2026-11-29 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Tu); read a second time on 2026-11-29.",
+ "second_look": "2026-11-29"
+}

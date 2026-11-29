@@ -1,0 +1,54 @@
+{
+ "id": "n11006273253",
+ "name": "Simona Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ],
+  [
+   [
+    420,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-19:30",
+ "src": "shop",
+ "source": "https://simonacafe.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-We 07:00-19:00; Th-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00",
+ "note": "OpenStreetMap said \"Mo-We 07:00-19:00; Th-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00\"; the shop's own source wins. Read: Locations Arlington, VA 2507 Franklin Rd, Arlington, VA 22201 (571) 970-0814 Hours Monday - Sunday: 7 AM - 7:30 PM Read with tools/harvest.py on 2026-11-29. The page's other two blocks are the NoMa and Bethesda shops'. Closes before 20:00 every day: leaves the late map. OSM had Thursday to Saturday to 20:00."
+}

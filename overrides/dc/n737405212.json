@@ -1,0 +1,9 @@
+{
+ "id": "n737405212",
+ "name": "Cafe Berlin",
+ "exclude": true,
+ "source": "https://www.cafeberlin-dc.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Tu off; We-Th 14:00-22:00; Fr-Sa 14:00-23:00; Su 14:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-29. A German restaurant (OSM's cuisine german): dinner menu, drafts, table reservations. Its hours there: Wed & Thu 2:00 PM - 10:00 PM, Fri & Sat 2:00 PM - 11:00 PM, Sun 2:00 PM - 8:30 PM. Read: Happy Hour Menu Wed-Fri: 2-6PM & 9PM-Close DRAFTS Dinner Menu Wed-Thu, Sun: 2-10PM & Fri-Sat: 2-11PM STARTERS ... Reserve Table ... Oktoberfest ... Restaurant Week"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n737405207",
+ "name": "Wine and Butter",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "http://www.wineandbutterdc.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Contact Us MONDAY-SUNDAY: 7:00AM-8:00PM 1023 E CAPITOL ST SE, WASHINGTON, DC 20003 Phone :202-336-2109 Read with tools/harvest.py on 2026-11-29. The site's footer says © 2018, so the page is old; the hours equal OSM's (checked there 2025-03-08)."
+}

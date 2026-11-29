@@ -1,0 +1,54 @@
+{
+ "id": "n11639170017",
+ "name": "Café Fili",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.cafefili.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Th,Su 11:00-21:00; Fr-Sa 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: 701 Second Street NE Washington D.C. 20002 phone: (202) 629-2816 ... HOURS Sunday-Thursday 11am-9pm Friday-Saturday 11am-10pm ... DC: 7 days a week Sun-Thur 11:00 am-9:00pm Fri-Sat 11am-10pm Read with tools/harvest.py on 2026-11-29. Three shops on the site (BAL, ANTHEM, DC); the DC block matched by street address and phone. OSM's cuisine is Mediterranean and the page does not say café or restaurant: left for the coordinator."
+}

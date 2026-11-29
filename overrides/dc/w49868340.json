@@ -1,0 +1,54 @@
+{
+ "id": "w49868340",
+ "name": "Java Nation",
+ "hours": [
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 07:30-21:00; We 07:00-21:00; Th-Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://javanation.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Tu 07:00-20:00; We-Th 07:00-21:00; Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-19:00",
+ "note": "OpenStreetMap said \"Mo-Tu 07:00-20:00; We-Th 07:00-21:00; Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-19:00\"; the shop's own source wins. Read: All Day Restaurant & Bar in North Bethesda (Rockville Pike). Coffee, breakfast, lunch, dinner, happy hour, cocktails and bakery ... 11120 Rockville Pike, N. Bethesda MD 20852 (301) 836-6022 Opening hours Mon - Tue 7:30am - 9pm Wed 7am - 9pm Thu - Fri 7am - 10pm Sat 8am - 10pm Sun 8am - 8pm Read with tools/harvest.py on 2026-11-29. java-nation.com leads to javanation.com, the same business. Four shops on the page; this block matched by street address and phone. It calls itself an 'All Day Restaurant & Bar' that opens for coffee: possibly more restaurant than café, left for the coordinator. schema.org says the same."
+}

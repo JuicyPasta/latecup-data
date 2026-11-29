@@ -1,0 +1,54 @@
+{
+ "id": "n1319196834",
+ "name": "Teas'n You",
+ "hours": [
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ],
+  [
+   [
+    660,
+    1560
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-02:00",
+ "src": "shop",
+ "source": "https://teasnyou.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 11:00-02:00",
+ "note": "Agrees with OpenStreetMap. Read: ROCKVILLE 838 ROCKVILLE PIKE, UNIT C, ROCKVILLE, MD 20850 PHONE : 202-400-0655 HOURS : LATE NIGHT EVERY NIGHT! Monday - Sunday: 11am - 2am Read with tools/harvest.py on 2026-11-29. The site lists the Vienna (Tysons) and Rockville shops; this block matched by street address. The holiday lines (Thanksgiving and Christmas until 8pm) were ignored. Equal to OSM."
+}

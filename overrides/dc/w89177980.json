@@ -1,0 +1,54 @@
+{
+ "id": "w89177980",
+ "name": "Northside Social",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://www.northsidesocialva.com/location/arlington/",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-We 06:00-22:00; Th 06:00-23:00; Fr 06:00-24:00; Sa 07:00-24:00; Su 07:00-22:00",
+ "note": "OpenStreetMap said \"Mo-We 06:00-22:00; Th 06:00-23:00; Fr 06:00-24:00; Sa 07:00-24:00; Su 07:00-22:00\"; the shop's own source wins. Read: Hours & Location 3211 Wilson Blvd, Arlington, VA 22201 703-465-0145 OPEN DAILY MONDAY-SUNDAY 7AM - 10PM with happy hour every day from 3pm to 7pm ... CAFE Serving Coffee, Food, Wine & Beer. Read with tools/harvest.py on 2026-11-29. The café's hours. The Wine Bar keeps its own ('Current Hours: FRIDAY 5PM-10PM SATURDAY BRUNCH 9AM-3PM SATURDAY 5PM-10PM SUNDAY BRUNCH 9AM-3PM') and is not the café. OSM had 06:00 opens and later closes (23:00 Thursday, midnight Friday and Saturday)."
+}

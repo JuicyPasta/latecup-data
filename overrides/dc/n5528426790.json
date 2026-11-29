@@ -1,0 +1,54 @@
+{
+ "id": "n5528426790",
+ "name": "Ellē",
+ "hours": [
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-15:00; Tu-Sa 08:00-16:00; Su 08:00-15:00",
+ "src": "shop",
+ "source": "https://www.eatatelle.com/info",
+ "checked": "2026-11-29",
+ "osm_hours": "08:00-15:00; Tu-Sa 17:30-22:00",
+ "note": "OpenStreetMap said \"08:00-15:00; Tu-Sa 17:30-22:00\"; the shop's own source wins. Read: café, BREAKFAST & lunch SUNDAY & MONDAY, 8am - 3pm ... TUESDAY - SATURDAY, 8am - 4pm Breakfast, counter service only 8 - 10:30am. Lunch, table service 10:30am - 4pm. HAPPY HOURS & A HALF TUESDAY - SATURDAY, 4pm - 6:30pm ... dinner Tuesday - Saturday, 4:00pm - 9pm ... 202.652.0040 Read with tools/harvest.py on 2026-11-29. The café's hours (breakfast at the counter, lunch at tables). Happy hour and dinner (restaurant service, with reservations) run Tuesday to Saturday to 21:00 and are not the café. Closes before 20:00 every day: leaves the late map."
+}

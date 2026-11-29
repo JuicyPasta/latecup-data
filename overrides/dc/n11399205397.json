@@ -1,0 +1,54 @@
+{
+ "id": "n11399205397",
+ "name": "Bakeshop",
+ "hours": [
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://www.bakeshopva.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-Su 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 08:00-20:00\"; the shop's own source wins. Read: FALLS CHURCH Sun - Thu 8AM - 8PM Fri - Sat 8AM - 9PM 100 E. Fairfax St. Falls Church VA 22046 703-533-0002 Read with tools/harvest.py on 2026-11-29. The locations page lists three shops (Vienna, Arlington, Falls Church); this block matched by street address and phone. OSM tags it a restaurant (cuisine dessert, bakery, coffee shop)."
+}

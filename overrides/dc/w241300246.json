@@ -1,0 +1,54 @@
+{
+ "id": "w241300246",
+ "name": "Breeze Bakery",
+ "hours": [
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-23:00",
+ "src": "shop",
+ "source": "https://www.breezebakery.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 07:00-24:00; Fr,Sa 07:00-02:00",
+ "note": "OpenStreetMap said \"Su-Th 07:00-24:00; Fr,Sa 07:00-02:00\"; the shop's own source wins. Read: Opening Hours Regular Hours 7AM - 11PM Sunday to Saturday Location 4125 Hummer Road, Annandale, VA 22003 Contact breezebakery@gmail.com (703) 462-9093 Read with tools/harvest.py on 2026-11-29. A Korean bakery café. OSM had midnight (02:00 Friday and Saturday)."
+}

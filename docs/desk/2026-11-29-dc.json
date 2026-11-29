@@ -1,0 +1,640 @@
+[
+ {
+  "id": "n10570749016",
+  "name": "Pura Vida",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.coladashop.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-29. OSM's link is Colada Shop's site, another café group. Its locations page lists its own shops (The Wharf, Clarendon, DuPont Circle, National Landing, Mosaic District and more); neither OSM's address (7993 Tuckerman Ln, Potomac) nor its phone (240) 332-8870 is on it. The link looks wrong."
+ },
+ {
+  "id": "n10606726974",
+  "name": "Bees & Tea",
+  "status": "confirmed",
+  "source": "https://www.beesandtea.com/",
+  "evidence": "ADDRESS 1201 South Joyce Street Unit F001 Arlington, VA 22202 TEL : 703.413.2002 OPENING HOURS Sun - Thu: 11am - 10pm Fri - Sat: 11am - 11pm",
+  "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Boba tea, dumplings and taiyaki."
+ },
+ {
+  "id": "n10932018010",
+  "name": "Basecamp Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://basecampcoffeeroasters.com/",
+  "evidence": "Basecamp Coffee Roasters, 8461-D Leesburg Pike Tysons Corner, VA 22182 ... Monday-Friday 8am-10pm Saturday 8am-9pm Sunday 8am-8pm",
+  "hours": "Mo-Fr 08:00-22:00; Sa 08:00-21:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29."
+ },
+ {
+  "id": "n11006273253",
+  "name": "Simona Cafe",
+  "status": "confirmed",
+  "source": "https://simonacafe.com/",
+  "evidence": "Locations Arlington, VA 2507 Franklin Rd, Arlington, VA 22201 (571) 970-0814 Hours Monday - Sunday: 7 AM - 7:30 PM",
+  "hours": "Mo-Su 07:00-19:30",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page's other two blocks are the NoMa and Bethesda shops'. Closes before 20:00 every day: leaves the late map. OSM had Thursday to Saturday to 20:00."
+ },
+ {
+  "id": "n11282589675",
+  "name": "Tazza Cafe",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.tazzadc.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The domain serves an Indonesian slot-betting page (the harvest's casino flag; a /slotgacor/ page and a placeholder phone 021-123456789). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n11399205397",
+  "name": "Bakeshop",
+  "status": "confirmed",
+  "source": "https://www.bakeshopva.com/locations",
+  "evidence": "FALLS CHURCH Sun - Thu 8AM - 8PM Fri - Sat 8AM - 9PM 100 E. Fairfax St. Falls Church VA 22046 703-533-0002",
+  "hours": "Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The locations page lists three shops (Vienna, Arlington, Falls Church); this block matched by street address and phone. OSM tags it a restaurant (cuisine dessert, bakery, coffee shop)."
+ },
+ {
+  "id": "n11639170017",
+  "name": "Café Fili",
+  "status": "confirmed",
+  "source": "https://www.cafefili.com/locations",
+  "evidence": "701 Second Street NE Washington D.C. 20002 phone: (202) 629-2816 ... HOURS Sunday-Thursday 11am-9pm Friday-Saturday 11am-10pm ... DC: 7 days a week Sun-Thur 11:00 am-9:00pm Fri-Sat 11am-10pm",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Three shops on the site (BAL, ANTHEM, DC); the DC block matched by street address and phone. OSM's cuisine is Mediterranean and the page does not say café or restaurant: left for the coordinator."
+ },
+ {
+  "id": "n12012429179",
+  "name": "Mita",
+  "status": "confirmed_second_look",
+  "source": "https://www.mitacafedc.com/",
+  "evidence": "703 KENNEDY STREET NW WASHINGTON, DC 20011 (202) 291-2695 Business Hours Sun: 10:00 AM - 7:00 PM Mon & Tue: Closed Wed & Thu: 10:00 AM - 7:00 PM Fri & Sat: 9:00 AM - 8:00 PM",
+  "hours": "Mo-Tu off; We-Th 10:00-19:00; Fr-Sa 09:00-20:00; Su 10:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The business hours, not the carryout hours below them (to 18:30 and 19:30). 'Mita Cafe': coffee with Japanese and Ethiopian food. OSM had Tuesday open. Publish guard: read again on 2026-11-29 (curl), it stands.",
+  "guard": "open days differ from OpenStreetMap's: Tu",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n12172790601",
+  "name": "Celtic Cup Coffee Roasting",
+  "status": "confirmed_second_look",
+  "source": "https://celticcupcoffee.com/visit-us/",
+  "evidence": "Map to Celtic Cup - 8455 Colesville Rd #101B ... Our current operating hours are: MON/TUES/WED 8am-3pm *Closed on Mon Sept 7 for Labor Day THURS/FRI 8am-4:30pm SAT 10am-3pm SUN Closed",
+  "hours": "Mo-We 08:00-15:00; Th-Fr 08:00-16:30; Sa 10:00-15:00; Su off",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The Coffee Roastery and Tasting Room downtown (opened April 2025). OSM's 9501 Thornhill Road is the site footer's 'Office' address, so the node may not sit at the shop. The Labor Day line was ignored. Closes before 20:00 every day: leaves the late map. Publish guard: read again on 2026-11-29 (curl), it stands.",
+  "addr": "8455 Colesville Rd #101B",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n12405213536",
+  "name": "Java Nation",
+  "status": "confirmed",
+  "source": "https://javanation.com/pageSilverSpring",
+  "evidence": "Visit Java Nation Silver Spring 1010 Wayne Ave, Silver Spring, MD 20910 ... (240) 705-7080 ... Restobar hours for the week Mon - Thu 9am - 8pm Fri - Sat 9am - 9pm Sun 9am - 8pm",
+  "hours": "Mo-Th 09:00-20:00; Fr-Sa 09:00-21:00; Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. java-nation.com leads to javanation.com, the same business. 'Restobar & Coffee Shop': the Restobar (coffee, dining, cocktails) keeps these hours, and the front page gives them as this shop's opening hours. The Java Market counter in the same space (07:00-15:00, 08:00 at weekends, in the page's data) was not added. schema.org says the same for the Restobar."
+ },
+ {
+  "id": "n12972073932",
+  "name": "Zaoan Cafe",
+  "status": "confirmed",
+  "source": "https://www.zaoancafe.com/",
+  "evidence": "4340 Connecticut Ave NW, Washington, DC 20008 Monday - Friday: 8:00am - 7:00pm Saturday & Sunday: 9:00am - 7:00pm Drinks & bites for all hours! ... 202-999-0259",
+  "hours": "Mo-Fr 08:00-19:00; Sa-Su 09:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. Boba, coffee, cocktails and bites. Closes before 20:00 every day: leaves the late map. OSM had 21:00."
+ },
+ {
+  "id": "n1319196834",
+  "name": "Teas'n You",
+  "status": "confirmed",
+  "source": "https://teasnyou.com/",
+  "evidence": "ROCKVILLE 838 ROCKVILLE PIKE, UNIT C, ROCKVILLE, MD 20850 PHONE : 202-400-0655 HOURS : LATE NIGHT EVERY NIGHT! Monday - Sunday: 11am - 2am",
+  "hours": "Mo-Su 11:00-02:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The site lists the Vienna (Tysons) and Rockville shops; this block matched by street address. The holiday lines (Thanksgiving and Christmas until 8pm) were ignored. Equal to OSM."
+ },
+ {
+  "id": "n13328243668",
+  "name": "Koma Coffee",
+  "status": "skipped",
+  "reason": "two pages disagree",
+  "page": "https://www.koma-cafe.com/contact",
+  "note": "Read with tools/harvest.py on 2026-11-29. The front page says '7:30 am - 8 pm Sun-Thu, 7:30am - 9pm Fri/Sat'; the contact page (8006 flower ave, (240) 268-0630) says '7:30 am - 9 pm Every day', which is OSM's. Both late."
+ },
+ {
+  "id": "n13952547016",
+  "name": "Life Alive",
+  "status": "confirmed",
+  "source": "https://www.lifealive.com/location/old-town",
+  "evidence": "address 400 King St., Alexandria, VA 22314 hours 7AM-9PM daily phone (703) 540-3144",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Life Alive Organic Cafe's own page for its Old Town shop (it has cafés around Boston and DC). schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n13954843011",
+  "name": "Godfrey’s Bakery Café",
+  "status": "skipped",
+  "reason": "only this week's holiday hours",
+  "page": "https://godfreysbakerycafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The page shows only 'Holiday Hours' for this week (Sun-Mon 7-8, Tue-Wed 7-9, 'Thu (Thanksgiving) Closed', Fri-Sat 7-10): no regular Thursday. The other days fit OSM's. A European café in the Meeting House Hotel that takes reservations."
+ },
+ {
+  "id": "n14225218701",
+  "name": "Soricha Tea & Theater",
+  "status": "confirmed",
+  "source": "https://www.soricha.com/soricha-annandale.html",
+  "evidence": "SORICHA. ANNANDALE 7112 Columbia pike Annandale VA 22003 703.642.0020 ... 2025 BUSINESS HOUR | OPEN MON - THU : 12pm- 9:30pm FRI - SUN : 11:30am- 10pm (last order time 9:30pm)",
+  "hours": "Mo-Th 12:00-21:30; Fr-Su 11:30-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A Korean tea house. The hours are headed '2025 BUSINESS HOUR'; they equal OSM's (checked there 2026-09-27)."
+ },
+ {
+  "id": "n14324628523",
+  "name": "Hong Kong Tea House",
+  "status": "confirmed_second_look",
+  "source": "https://www.hongkongteahouse.com/locationsandorder",
+  "evidence": "ROCKVILLE, MD LOCATION 605 Hungerford Drive, Rockville MD 20850 227-264-0518 ... HOURS ... ROCKVILLE Mon: 11AM-7:30PM Tue: Closed. Wed: Closed. Thu: Closed. Fri: 11AM-8:00PM Sat: 11AM-8:00PM Sun: 11AM-7:30PM",
+  "hours": "Mo 11:00-19:30; Tu-Th off; Fr-Sa 11:00-20:00; Su 11:00-19:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two shops on the page (Centreville, Rockville); the Rockville hours matched by the Rockville address and OSM's phone. OSM had every day 11:00-20:30. Publish guard: read again on 2026-11-29 (curl), it stands.",
+  "guard": "open days differ from OpenStreetMap's: Tu,We,Th",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n14339797181",
+  "name": "Twosome Place",
+  "status": "confirmed",
+  "source": "https://www.twosomeplace.com/locations/alexandria",
+  "evidence": "schema.org on the page: 'A Twosome Place Alexandria', 404 King Street Alexandria 22314, Mo-Su 07:00-20:00. Visible: 'Alexandria 404 King Street Alexandria, VA 22314 ... Hours Sunday Monday Tuesday ... Saturday' with no times",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The chain's own store page; its visible week has the day names but the times are filled in by script. Its schema.org data alone is taken because it equals OSM's hours. A Korean chain."
+ },
+ {
+  "id": "n14363871112",
+  "name": "Shotted Specialty Coffee",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.shottedcoffee.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-29, and with tools/harvest_browser.mjs for the Falls Church shop (same pages). The locations page lists 'Tysons Galleria 3rd floor, next to Andy’s Pizza 2001 International Drive, Tysons VA 22102' with a map and no hours; the front page has none either. Shotted runs about ten shops (Virginia and Maryland malls)."
+ },
+ {
+  "id": "n14363877423",
+  "name": "Shotted Specialty Coffee",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.shottedcoffee.com/locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The locations page lists 'Falls Church, VA Drive Thru 7393A US 29, Falls Church, VA 22042' with a map and no hours; the front page has none either."
+ },
+ {
+  "id": "n1592873132",
+  "name": "The Den Coffeehouse",
+  "status": "confirmed",
+  "source": "https://www.dencoffeehouse.com/",
+  "evidence": "Location 5015 Connecticut Ave. NW Washington D.C. 20008 Daily Hours Cafe: 8 AM to 8 PM Monday-Saturday 8 AM to 7 PM Sunday Kitchen: 8 AM to 7 PM Monday-Saturday 8 AM to 6 PM Sunday Espresso Bar: 8 AM to 6 PM daily ... Phone: (202) 362-2408",
+  "hours": "Mo-Sa 08:00-20:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. OSM's wixsite link leads to dencoffeehouse.com (same phone). The café's hours; the kitchen (to 19:00, 18:00 Sunday) and the espresso bar (to 18:00) close earlier. Under the Politics and Prose bookshop."
+ },
+ {
+  "id": "n2295388386",
+  "name": "New Deal Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.newdealcafe.com/",
+  "evidence": "We are a cooperatively owned nonprofit music venue devoted to ensuring live music remains accessible to everyone. ... We are also a full service restaurant and bar with a diverse menu.",
+  "note": "Read with tools/harvest.py on 2026-11-29. A music venue, restaurant and bar. Its coffee service ('Coffee, Espresso, and Pastries') runs 8-11 am Tuesday to Friday and 9 am-1 pm at weekends, closed Monday; from 5 pm it is the full menu and late-night menu (to 21:30, midnight Friday and Saturday)."
+ },
+ {
+  "id": "n2387758798",
+  "name": "Corner Bakery",
+  "status": "needs_browser",
+  "reason": "needs a browser",
+  "page": "https://cornerbakerycafe.com/location/capitol-hill/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The chain's store page shows the address ('500 N Capital St NW') and no hours in the HTML (drawn by script); the browser batch did not include it. Corner Bakery is a national chain (OSM's brand tag): would be src brand."
+ },
+ {
+  "id": "n2598575332",
+  "name": "Takoma Beverage Company",
+  "status": "confirmed",
+  "source": "https://www.takomabevco.com/",
+  "evidence": "Location & Hours 6917 Laurel Takoma Park, MD 20912 Open Sun-Thurs Open Fri & Sat 7:30am - 8:00pm 7:30am - 9:00pm Tel: 240-641-5323",
+  "hours": "Mo-Th 07:30-20:00; Fr-Sa 07:30-21:00; Su 07:30-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two columns, days over times. Coffee and beer. OSM had 22:00 (midnight Friday and Saturday)."
+ },
+ {
+  "id": "n2609979157",
+  "name": "Qahwah Drip",
+  "status": "confirmed",
+  "source": "https://qahwahdrip.com/",
+  "evidence": "Find Us 6315 Leesburg Pike, Ste A Falls Church, VA 22044 Hours Mon-Thu 9am - 11pm Fri-Sat 9am - 12am Sun 9am - 11pm ... (703) 763-2111",
+  "hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 09:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Yemeni coffee, teas and desserts. schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n2803896774",
+  "name": "Blümen Cafe",
+  "status": "skipped",
+  "reason": "parked domain",
+  "page": "http://www.blumencafe.us/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. A Hostinger parked-domain page ('If this is your domain, you can manage it in your Hostinger account'). Not proof it closed."
+ },
+ {
+  "id": "n2922206005",
+  "name": "Good Trouble Roasters",
+  "status": "confirmed",
+  "source": "https://www.goodtroublecoffee.com/",
+  "evidence": "Address 3800 Langston Blvd. Suite B Arlington, VA 22207 Phone number 571-307-7861 We Work 7:00am - 8:00pm EST",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The page gives one time and no days ('We Work 7:00am - 8:00pm EST'); read as every day, which is what OSM has."
+ },
+ {
+  "id": "n3000193586",
+  "name": "E-Tea",
+  "status": "confirmed_second_look",
+  "source": "https://www.eteadc.com/",
+  "evidence": "OPENING HOURS Mon: 9:00 AM - 6:00 PM Tue-Thu: 9:00 AM - 8:00 PM Fri: 9:00 AM - 6:00 PM Sat: 11:30 AM - 6:00 PM Sun: Closed ... Call Us: (202) 531 - 0631 ... 1712 I St NW, Washington, DC 20006",
+  "hours": "Mo 09:00-18:00; Tu-Th 09:00-20:00; Fr 09:00-18:00; Sa 11:30-18:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The ordering site's data says the same. OSM had Sunday open and later closes (20:30, 21:30 Friday to Sunday). Publish guard: read again on 2026-11-29 (curl), it stands.",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n4064188255",
+  "name": "Potter's House",
+  "status": "skipped",
+  "reason": "only holiday-season hours",
+  "page": "https://pottershousedc.org/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The only visible hours: 'Nov 12 to Dec 23, 2026; 8am to 6pm, Mon-Thurs; 8 to 8pm, Fri, Sat, & Sun / Food, Vintage clothing, Gifts, Books!', a holiday-season week, next to a call for donations for 'this threshold time'. The site's location data (not visible) has 08:30-14:30 daily. No regular hours stated."
+ },
+ {
+  "id": "n4337259636",
+  "name": "Caffe Amouri",
+  "status": "confirmed",
+  "source": "https://www.caffeamouri.com/",
+  "evidence": "Caffè Amouri 107 Church St. NE Vienna, VA 22180 703-938-1623 Hours Pickup available daily Mon - Fri: 6am - 8pm Sat: 6am - 10pm Sun: 6am - 8pm *No wi-fi SAT-SUN",
+  "hours": "Mo-Fr 06:00-20:00; Sa 06:00-22:00; Su 06:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. 'Pickup available daily' sits under the heading; the hours are the shop's (the wi-fi line is for people sitting in). OSM had Saturday and Sunday from 07:00."
+ },
+ {
+  "id": "n4408193376",
+  "name": "TeaDM Mini",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.teadmcoffee.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The domain does not resolve (ConnectionError; net::ERR_NAME_NOT_RESOLVED). Not proof it closed."
+ },
+ {
+  "id": "n4591604403",
+  "name": "Dolcezza",
+  "status": "confirmed",
+  "source": "https://dolcezzagelato.com/locations/mosaic/",
+  "evidence": "Location & Hours 2905 District Ave. Fairfax, VA 22031 (703) 992-8701 ... Mon-Thurs: 12 PM to 10 PM Fri: 12 PM to 12 AM Sat: 11 AM to 12 AM Sun: 11 AM to 11 PM",
+  "hours": "Mo-Th 12:00-22:00; Fr 12:00-24:00; Sa 11:00-24:00; Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Gelato and an espresso bar (the page has both menus). OSM had 10:00 opens and 23:00 on Friday and Saturday."
+ },
+ {
+  "id": "n5210340423",
+  "name": "Beanetics Coffee Roasters",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://beanetics.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The domain does not resolve (ConnectionError; net::ERR_NAME_NOT_RESOLVED). Not proof it closed."
+ },
+ {
+  "id": "n5212763636",
+  "name": "Le Café Market",
+  "status": "skipped",
+  "reason": "site is an archive copy",
+  "page": "https://www.lecafemarket.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The page carries 'This is the free demo result. You can also download a complete website from archive.org.': an old site restored from the Wayback Machine, probably not kept by the shop. No hours in its visible text ('View our Hours'); the site builder's location data (07:00-21:00 daily) differs from OSM's, so it does not count. Not proof it closed."
+ },
+ {
+  "id": "n5528426790",
+  "name": "Ellē",
+  "status": "confirmed",
+  "source": "https://www.eatatelle.com/info",
+  "evidence": "café, BREAKFAST & lunch SUNDAY & MONDAY, 8am - 3pm ... TUESDAY - SATURDAY, 8am - 4pm Breakfast, counter service only 8 - 10:30am. Lunch, table service 10:30am - 4pm. HAPPY HOURS & A HALF TUESDAY - SATURDAY, 4pm - 6:30pm ... dinner Tuesday - Saturday, 4:00pm - 9pm ... 202.652.0040",
+  "hours": "Mo 08:00-15:00; Tu-Sa 08:00-16:00; Su 08:00-15:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. The café's hours (breakfast at the counter, lunch at tables). Happy hour and dinner (restaurant service, with reservations) run Tuesday to Saturday to 21:00 and are not the café. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n571865062",
+  "name": "Eclairons",
+  "status": "confirmed",
+  "source": "https://www.eclairons.com/",
+  "evidence": "Eclairons Arlington 1737 Wilson Boulevard Rosslyn, Arlington, VA 22209 ... 1737 Wilson Boulevard Opening Hours Monday - Thursday 7:30am - 7pm Friday 7:30am - 8pm Saturday 8am - 8pm Sunday 8am - 7pm",
+  "hours": "Mo-Th 07:30-19:00; Fr 07:30-20:00; Sa 08:00-20:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two shops on the page; the Arlington block matched by street address (the next one, 7am-6pm, is Eclairons Old Town). The page's schema.org (09:00-17:00 daily) is not visible text and was not used. Equal to OSM."
+ },
+ {
+  "id": "n6127374175",
+  "name": "Fumée Cafe",
+  "status": "not_a_cafe",
+  "source": "https://fumeecafe.co/",
+  "evidence": "From shawarma and fattoush to Turkish coffee, knafeh and a late-night hookah ... Hookah N°1 in Annandale 31+ flavors, day and night ... Day · from $17 Evening · from $22",
+  "note": "Read with tools/harvest.py on 2026-11-29. A hookah lounge with a Middle Eastern kitchen and a rooftop. Its hours there (Sunday - Thursday 11:00 AM - 1:00 AM, Friday - Saturday 11:00 AM - 2:00 AM) equal OSM's."
+ },
+ {
+  "id": "n6232229113",
+  "name": "Mikko",
+  "status": "not_a_cafe",
+  "source": "https://www.chefmikko.com/",
+  "evidence": "Restaurant opening hours ... Kitchen closes at 10pm every night. Lunch: Monday-Friday 10am-4pm Dinner: Every Day 5pm-10pm Happy Hour: Every Day 4pm-7pm Brunch: Saturday & Sunday 9am-4pm Restaurant Menu ... Table Reservations:",
+  "note": "Read with tools/harvest.py on 2026-11-29. Mikko Nordic Fine Foods: a Nordic restaurant (lunch, dinner, brunch, happy hour, table reservations, holiday buffets). Its schema.org hours: Tu-Fr 08:00-23:00, Sa 09:00-23:00, Su 09:00-22:00, Monday closed."
+ },
+ {
+  "id": "n6983909604",
+  "name": "Moge Tee",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.mogeteeusa.com/store-locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. Möge Tee USA's franchise site: the store-locations page shows only state tabs (AL ... DC ... WA), no shops or hours in its text. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n737405207",
+  "name": "Wine and Butter",
+  "status": "confirmed",
+  "source": "http://www.wineandbutterdc.com/",
+  "evidence": "Contact Us MONDAY-SUNDAY: 7:00AM-8:00PM 1023 E CAPITOL ST SE, WASHINGTON, DC 20003 Phone :202-336-2109",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The site's footer says © 2018, so the page is old; the hours equal OSM's (checked there 2025-03-08)."
+ },
+ {
+  "id": "n737405212",
+  "name": "Cafe Berlin",
+  "status": "not_a_cafe",
+  "source": "https://www.cafeberlin-dc.com/",
+  "evidence": "Happy Hour Menu Wed-Fri: 2-6PM & 9PM-Close DRAFTS Dinner Menu Wed-Thu, Sun: 2-10PM & Fri-Sat: 2-11PM STARTERS ... Reserve Table ... Oktoberfest ... Restaurant Week",
+  "note": "Read with tools/harvest.py on 2026-11-29. A German restaurant (OSM's cuisine german): dinner menu, drafts, table reservations. Its hours there: Wed & Thu 2:00 PM - 10:00 PM, Fri & Sat 2:00 PM - 11:00 PM, Sun 2:00 PM - 8:30 PM."
+ },
+ {
+  "id": "n739150322",
+  "name": "Teaism",
+  "status": "confirmed",
+  "source": "https://www.teaism.com/restaurants/penn-quarter/",
+  "evidence": "Penn Quarter 400 8th Street NW, Washington, DC 20004 (202) 638-6010 On the corner of 8th and D Streets NW ... Restaurant Hours: 11am - 8pm, 7 days a week",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. OSM's restaurant-details-40.html leads to this page. Teaism's site calls the shop a restaurant ('Restaurant Hours'); it is a counter-service tea house with a tea shop (OSM: cafe). Equal to OSM."
+ },
+ {
+  "id": "n739339877",
+  "name": "Kramerbooks & Afterwords Café",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://bookshop.org/shop/kramers",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. bookshop.org answers HTTP 403 with a bot check. OSM's link is the bookshop's storefront on bookshop.org, not its own site."
+ },
+ {
+  "id": "n768951250",
+  "name": "Yellow",
+  "status": "confirmed_second_look",
+  "source": "https://www.yellowthecafe.com/our-story",
+  "evidence": "Hours -- GEORGETOWN 1524 WISCONSIN AVE NW Washington, D.C. 20007 Tues - Sat -- 8am - 8pm Sun - Mon -- 8am - 3pm georgetown@yellowthecafe.com",
+  "hours": "Mo 08:00-15:00; Tu-Sa 08:00-20:00; Su 08:00-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two cafés on the page; the Georgetown block matched by street address. The site's location data (1346 4th Street SE, 08:00-16:00) is not visible and not this shop's. OSM had Monday closed and a 15:00-16:00 break. Publish guard: read again on 2026-11-29 (curl), it stands.",
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-11-29"
+ },
+ {
+  "id": "n769079444",
+  "name": "Big Bear Cafe",
+  "status": "skipped",
+  "reason": "no hours in the visible text",
+  "page": "http://www.bigbearcafe-dc.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The page's visible text has no hours. The site builder's location data ('Big Bear DC', 105 R Street Northwest: Mo-Tu 8am to 3pm, We-Su 8am to 9pm) differs from OSM's, so it does not count on its own."
+ },
+ {
+  "id": "n7737764061",
+  "name": "DRiP Cà Phê - Espresso Bar",
+  "status": "confirmed",
+  "source": "https://www.dripcaphe-espressobar.com/",
+  "evidence": "LOCATION 4230 Annandale Rd Ste 160 Annandale, VA 22003 HOURS Mon Tues-Sun 8am-6pm 8am-8pm",
+  "hours": "Mo 08:00-18:00; Tu-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A column of days, then a column of times, in order (Mon 8am-6pm, Tues-Sun 8am-8pm). Equal to OSM."
+ },
+ {
+  "id": "n809402117",
+  "name": "Yerevan",
+  "status": "confirmed",
+  "source": "https://yerevandc.com/",
+  "evidence": "Welcome to Yerevan Cafe ... HOURS Sunday - Thursday: 10:00 AM - 08:00 PM Friday - Saturday: 10:00 AM - 09:00 PM HAPPY HOUR 3:00 PM - 6:00 PM , Monday - Friday ... TEL: (202) 516-5924 ... 2204 18TH ST. NW WASHINGTON DC 20009",
+  "hours": "Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. An Armenian café with food to share and a happy hour. Equal to OSM."
+ },
+ {
+  "id": "n8529603472",
+  "name": "La Gelatteria",
+  "status": "skipped",
+  "reason": "only spring/summer hours",
+  "page": "https://lagelatteria.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The page gives 'Spring/Summer Hours of Operation: Sunday - Thursday: 8am-7pm Friday - Saturday: 8am-8pm' (equal to OSM) and no hours for the fall and winter now in force."
+ },
+ {
+  "id": "n8691887364",
+  "name": "Colada Shop",
+  "status": "confirmed",
+  "source": "https://www.coladashop.com/locations",
+  "evidence": "The Wharf 10 Pearl St SW Washington, DC 20024 (202) 932-2980 Hours: Sun - Wed: 7:30 AM-9PM Thurs - Sat: 7:30 AM-10PM",
+  "hours": "Mo-We 07:30-21:00; Th-Sa 07:30-22:00; Su 07:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Colada Shop's locations page lists its shops; this block matched by street address and phone. A Cuban café with a bar. Equal to OSM."
+ },
+ {
+  "id": "n9293958834",
+  "name": "Bobapop Merrifield",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.bobapopdmv.com/locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The locations page has tabs (Alexandria, Baltimore, Gaithersburg, Germantown, Merrifield, Rockville); its text shows only the Alexandria shop's address and blurb, no hours."
+ },
+ {
+  "id": "n9404006820",
+  "name": "Daily Provisions",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/location/dupont-circle/",
+  "evidence": "Hours & Location 1601 Connecticut Ave NW, Washington, DC 20009 info@dailyprovisions.co Daily 7 AM - 9 PM Daily Provisions is set right on the corner of Connecticut Ave and Q ST NW ... perfect for a coffee break, power lunch, dinner to go, or a sweet tooth fix.",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Equal to OSM."
+ },
+ {
+  "id": "n9424296400",
+  "name": "Mumu Cafe",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://themumucafe.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. themumucafe.com leads to jknailandheadspa.com, which shows an Indonesian lottery-betting shop page (BIRUTOTO). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n9635642240",
+  "name": "Rue Cafe",
+  "status": "confirmed",
+  "source": "https://www.ruecafe.com/",
+  "evidence": "Contact 3906 14th Street NW Washington DC 20011 rue.cafe.dc@gmail.com Hours Mon-Sun 8-6 Rue Café",
+  "hours": "Mo-Su 08:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-29. 'Mon-Sun 8-6' has no AM/PM; read as 8 AM to 6 PM. Closes before 20:00 every day: leaves the late map. OSM had 07:00-21:00."
+ },
+ {
+  "id": "n9656221317",
+  "name": "Turkish Coffee Lady",
+  "status": "confirmed",
+  "source": "https://turkishcoffeelady.com/",
+  "evidence": "1001 King Street, Alexandria, VA & 1460 Chapel Ridge RD, Apex, NC OPEN: Tuesday - Wednesday (9AM - 6PM) / Thursday (9AM - 6PM) / Friday - Saturday (9AM - 8PM) / Sunday (10AM - 7PM) / CLOSED: Mondays ... (202) 670-4360",
+  "hours": "Mo off; Tu-Th 09:00-18:00; Fr-Sa 09:00-20:00; Su 10:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. One set of hours under a line naming both shops (Alexandria and Apex, NC); the contact phone is OSM's. OSM had Thursday to 19:00 and Sunday from 09:00."
+ },
+ {
+  "id": "w152774457",
+  "name": "Cafe Hive",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://flavorhive.toast.site/order/flavor-hive-annandale-4260-john-marr-drive",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The Toast ordering page answers HTTP 403 with a bot check. The Toast page is named Flavor Hive; OSM's brand tag (Wells Fargo) looks like a leftover."
+ },
+ {
+  "id": "w204626105",
+  "name": "Grape + Bean",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.grapeandbean.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. The site's TLS certificate is out of date (SSLError; net::ERR_CERT_DATE_INVALID). Not proof it closed."
+ },
+ {
+  "id": "w204629771",
+  "name": "Fontaine Caffe & Creperie",
+  "status": "confirmed",
+  "source": "https://www.fontainecaffe.com/contact",
+  "evidence": "FONTAINE CAFFE 119 S. Royal Street. Alexandria, VA 22314 (703) 535-8151 Hours of Operation Monday - Friday | 10am-3pm, 5:30pm-10pm Saturday- Sunday | 9am-10pm",
+  "hours": "Mo-Fr 10:00-15:00,17:30-22:00; Sa-Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A crêperie. The hours below it ('The Parlour') belong to another shop. Equal to OSM."
+ },
+ {
+  "id": "w212008842",
+  "name": "Three Whistles - Clarendon",
+  "status": "confirmed",
+  "source": "https://www.three-whistles.com/ar",
+  "evidence": "Address and Open Hours 2719 Wilson Blvd Arlington VA 22201 Sun-Thu 7:00am-09:30pm Fri-Sat 7:00am-10:30pm",
+  "hours": "Mo-Th 07:00-21:30; Fr-Sa 07:00-22:30; Su 07:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The Clarendon shop's own page; the front page gives the same hours by 'Visit Clarendon VA' (and other hours for Brightwood DC). OSM had 07:30-22:30 (23:00 Thursday and Friday; Sunday 08:30-22:00)."
+ },
+ {
+  "id": "w221384672",
+  "name": "Saint Elmo's Coffee Pub",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://www.stelmoscoffeepub.com/",
+  "note": "Read with tools/harvest.py on 2026-11-29. The front page lists the Del Ray (2300 Mount Vernon Ave.) and Old Town North shops with an email address and no hours."
+ },
+ {
+  "id": "w241300246",
+  "name": "Breeze Bakery",
+  "status": "confirmed",
+  "source": "https://www.breezebakery.com/",
+  "evidence": "Opening Hours Regular Hours 7AM - 11PM Sunday to Saturday Location 4125 Hummer Road, Annandale, VA 22003 Contact breezebakery@gmail.com (703) 462-9093",
+  "hours": "Mo-Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. A Korean bakery café. OSM had midnight (02:00 Friday and Saturday)."
+ },
+ {
+  "id": "w362131646",
+  "name": "Rosemont Cellar",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.grapeandbean.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-29. OSM's link is Grape + Bean's site, whose TLS certificate is out of date (SSLError; net::ERR_CERT_DATE_INVALID). Not proof it closed."
+ },
+ {
+  "id": "w49868340",
+  "name": "Java Nation",
+  "status": "confirmed",
+  "source": "https://javanation.com/",
+  "evidence": "All Day Restaurant & Bar in North Bethesda (Rockville Pike). Coffee, breakfast, lunch, dinner, happy hour, cocktails and bakery ... 11120 Rockville Pike, N. Bethesda MD 20852 (301) 836-6022 Opening hours Mon - Tue 7:30am - 9pm Wed 7am - 9pm Thu - Fri 7am - 10pm Sat 8am - 10pm Sun 8am - 8pm",
+  "hours": "Mo-Tu 07:30-21:00; We 07:00-21:00; Th-Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. java-nation.com leads to javanation.com, the same business. Four shops on the page; this block matched by street address and phone. It calls itself an 'All Day Restaurant & Bar' that opens for coffee: possibly more restaurant than café, left for the coordinator. schema.org says the same."
+ },
+ {
+  "id": "w730854672",
+  "name": "Layered",
+  "status": "confirmed",
+  "source": "https://layeredcafe.com/locations",
+  "evidence": "3924 Blenheim Boulevard Fairfax, VA 22030 Everyday: 7:00 AM - 9:00 PM * View Fairfax Menu ... * Check @by_layered for Holiday Hours",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. Two shops (Fairfax, Tysons); this one matched by its town and house number: the page's street is Blenheim Boulevard, OSM's Old Lee Highway. Holiday hours are on its Instagram (not read). Equal to OSM.",
+  "addr": "3924 Blenheim Boulevard"
+ },
+ {
+  "id": "w89177980",
+  "name": "Northside Social",
+  "status": "confirmed",
+  "source": "https://www.northsidesocialva.com/location/arlington/",
+  "evidence": "Hours & Location 3211 Wilson Blvd, Arlington, VA 22201 703-465-0145 OPEN DAILY MONDAY-SUNDAY 7AM - 10PM with happy hour every day from 3pm to 7pm ... CAFE Serving Coffee, Food, Wine & Beer.",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-29. The café's hours. The Wine Bar keeps its own ('Current Hours: FRIDAY 5PM-10PM SATURDAY BRUNCH 9AM-3PM SATURDAY 5PM-10PM SUNDAY BRUNCH 9AM-3PM') and is not the café. OSM had 06:00 opens and later closes (23:00 Thursday, midnight Friday and Saturday)."
+ }
+]

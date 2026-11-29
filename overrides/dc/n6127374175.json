@@ -1,0 +1,9 @@
+{
+ "id": "n6127374175",
+ "name": "Fumée Cafe",
+ "exclude": true,
+ "source": "https://fumeecafe.co/",
+ "checked": "2026-11-29",
+ "osm_hours": "Su-Th 11:00-01:00, Fr-Sa 11:00-02:00",
+ "note": "Read with tools/harvest.py on 2026-11-29. A hookah lounge with a Middle Eastern kitchen and a rooftop. Its hours there (Sunday - Thursday 11:00 AM - 1:00 AM, Friday - Saturday 11:00 AM - 2:00 AM) equal OSM's. Read: From shawarma and fattoush to Turkish coffee, knafeh and a late-night hookah ... Hookah N°1 in Annandale 31+ flavors, day and night ... Day · from $17 Evening · from $22"
+}

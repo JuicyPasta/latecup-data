@@ -1,0 +1,54 @@
+{
+ "id": "n8691887364",
+ "name": "Colada Shop",
+ "hours": [
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 07:30-21:00; Th-Sa 07:30-22:00; Su 07:30-21:00",
+ "src": "shop",
+ "source": "https://www.coladashop.com/locations",
+ "checked": "2026-11-29",
+ "osm_hours": "Mo-We,Su 07:30-21:00; Th-Sa 07:30-22:00",
+ "note": "Agrees with OpenStreetMap. Read: The Wharf 10 Pearl St SW Washington, DC 20024 (202) 932-2980 Hours: Sun - Wed: 7:30 AM-9PM Thurs - Sat: 7:30 AM-10PM Read with tools/harvest.py on 2026-11-29. Colada Shop's locations page lists its shops; this block matched by street address and phone. A Cuban café with a bar. Equal to OSM."
+}

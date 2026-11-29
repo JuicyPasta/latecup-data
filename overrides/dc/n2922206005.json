@@ -1,0 +1,54 @@
+{
+ "id": "n2922206005",
+ "name": "Good Trouble Roasters",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://www.goodtroublecoffee.com/",
+ "checked": "2026-11-29",
+ "osm_hours": "07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Address 3800 Langston Blvd. Suite B Arlington, VA 22207 Phone number 571-307-7861 We Work 7:00am - 8:00pm EST Read with tools/harvest.py on 2026-11-29. The page gives one time and no days ('We Work 7:00am - 8:00pm EST'); read as every day, which is what OSM has."
+}
