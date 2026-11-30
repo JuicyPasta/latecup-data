@@ -1,0 +1,54 @@
+{
+ "id": "n13807142201",
+ "name": "Luce Avenue Coffee Roasters",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://lucecoffeeroasters.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: CYPRESS 20725 Tuckerton Rd. Ste 700 Cypress, TX 77433 United States Cypress TX 77433 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM Read with tools/harvest_browser.mjs on 2026-11-30. The site's store locator, which the plain fetch saw empty; ten shops in the list, this one matched by street address (OSM has no phone). The Pearland shop (n12583312501) is on the same page. Equal to OSM. Luce Avenue runs ten cafes around Houston and sells franchises (a chain by the 5-location rule)."
+}

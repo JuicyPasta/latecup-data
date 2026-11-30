@@ -1,0 +1,54 @@
+{
+ "id": "n12055283637",
+ "name": "Seven Brew Coffee",
+ "hours": [
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+ "src": "brand",
+ "source": "https://locations.7brew.com/tx/houston/7071-hwy-6-n",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 05:30-22:00; Fr-Sa 05:00-23:00",
+ "note": "OpenStreetMap said \"Su-Th 05:30-22:00; Fr-Sa 05:00-23:00\"; the shop's own source wins. Read: 7071 Hwy 6 N Houston, TX 77095 ... HOURS Monday 5:30 AM - 10:00 PM Tuesday 5:30 AM - 10:00 PM Wednesday 5:30 AM - 10:00 PM Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty HOURS block, so the reader of this pass ran the browser. OSM's link leads to the chain's own store page; matched by street address (OSM has no phone). schema.org says the same. OSM had 05:00 opens on Friday and Saturday. A drive-through stand ('an exciting drive-through experience'; the chain calls its shops stands): no seats, possibly not a cafe for the map, left for the coordinator. A customer review on the page says it closed early one night; not used."
+}

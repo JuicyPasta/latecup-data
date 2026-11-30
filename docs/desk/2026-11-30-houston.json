@@ -1,0 +1,419 @@
+[
+ {
+  "id": "n10312225975",
+  "name": "CANA Tea & Coffee",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://order.toasttab.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link is Toast's bare ordering domain (order.toasttab.com, no restaurant page); it answered HTTP 403 with a bot check to both readers, not gone through."
+ },
+ {
+  "id": "n10582824875",
+  "name": "Long Coffee",
+  "status": "confirmed",
+  "source": "https://www.longcoffeeus.com/",
+  "evidence": "Bellaire 281.983.5700 10611 Bellaire Blvd. Houston, Texas 77072 Sun - Thurs: 8am - 10pm Fri- Sat: 8am - 11pm",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page; the Bellaire block matched by street address and phone. The other set (Mon - Sat 7am - 9pm, Sun 7:45am - 9pm) is Katy's. Equal to OSM."
+ },
+ {
+  "id": "n10582824878",
+  "name": "Kravin Fruit Bar",
+  "status": "confirmed",
+  "source": "https://www.kravinhouston.com/location",
+  "evidence": "Kravin' Fruit Bar 10623 Bellaire Blvd Unit 134 Houston, TX 77072 (281) 530 5728 Sunday - Thursday 10 am - 10 pm Friday & Saturday 10 am - 10:30 pm",
+  "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-22:30; Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Location page lists two shops; this block matched by street address and phone. The other, Kravin' Boba Bar ((832) 363 1367, Monday - Sunday 11:00 am - 9:00 pm), is not this one. OSM had 22:00 every day."
+ },
+ {
+  "id": "n10582824882",
+  "name": "Hangout Fruit Juices & Bites",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://hangoutfruitjuicebites.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The site (built on Rushable, its ordering service) shows the address, phone and 'Open Today' with no times. Its ordering data, not visible text, has Sunday 11:30-22:30 and Monday to Saturday 11:00-22:30; OSM has 11:00-22:30 every day, so it is not taken."
+ },
+ {
+  "id": "n10582824887",
+  "name": "Bambu",
+  "status": "confirmed",
+  "source": "https://www.drinkbambu.com/location-pages/bambu-houston-bellaire",
+  "evidence": "Bambu Houston Bellaire 10613 Bellaire Blvd Ste #150, Houston, TX 77072 (832) 328-3900 ... Store hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday 9 AM - 10:30 PM 9 AM - 10:30 PM 9 AM - 10:30 PM 9 AM - 10:30 PM 9 AM - 11 PM 9 AM - 11 PM 9 AM - 10:30 PM",
+  "hours": "Mo-Th 09:00-22:30; Fr-Sa 09:00-23:00; Su 09:00-22:30",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page, reached from its locations list; matched by street address and phone. A day column and a time column, in order. OSM had 23:00 every day. Bambu is a chain of Vietnamese drink and che shops."
+ },
+ {
+  "id": "n11664554782",
+  "name": "Tapioca House",
+  "status": "confirmed",
+  "source": "https://www.tapioca-house.com/",
+  "evidence": "WE'RE OPEN: Sunday - Thursday: 11am - 9pm Friday & Saturday: 11am - 10pm 9104 Bellaire Blvd, Suite B Houston, TX 77036 Tel: 713-272-6468",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Equal to OSM. The page's schema.org and script data (Monday closed, closes at 22:00 and 22:30) disagree with the visible text and were not used. Boba and Taiwanese snacks."
+ },
+ {
+  "id": "n12055283637",
+  "name": "Seven Brew Coffee",
+  "status": "confirmed",
+  "source": "https://locations.7brew.com/tx/houston/7071-hwy-6-n",
+  "evidence": "7071 Hwy 6 N Houston, TX 77095 ... HOURS Monday 5:30 AM - 10:00 PM Tuesday 5:30 AM - 10:00 PM Wednesday 5:30 AM - 10:00 PM Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM",
+  "hours": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty HOURS block, so the reader of this pass ran the browser. OSM's link leads to the chain's own store page; matched by street address (OSM has no phone). schema.org says the same. OSM had 05:00 opens on Friday and Saturday. A drive-through stand ('an exciting drive-through experience'; the chain calls its shops stands): no seats, possibly not a cafe for the map, left for the coordinator. A customer review on the page says it closed early one night; not used."
+ },
+ {
+  "id": "n12136203603",
+  "name": "Grinder's Coffee Bar",
+  "status": "confirmed",
+  "source": "https://www.cbdapothecaryhtx.com/home",
+  "evidence": "5410 Kirby Dr. Houston, Texas 77005 346.406.5960 MON - SUN 8AM TO 9PM ... Copyright © 2026 Grinder's Coffee - All Rights Reserved.",
+  "hours": "Mo-Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is cbdapothecaryhtx.com; its pages are Grinder's Coffee's own (the footer), with OSM's address and phone. Equal to OSM."
+ },
+ {
+  "id": "n12459533677",
+  "name": "Day 6 Coffee Company",
+  "status": "confirmed",
+  "source": "https://daysixcoffee.com/",
+  "evidence": "3227 Hwy 6 Sugar Land, TX 77478 Mon-Fri 6am - 9pm Sat-Sun 7am - 9pm ORDER NOW",
+  "hours": "Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Three shops on the page (Houston, Sugar Land, Richmond); the Sugar Land block matched by street address. OSM's phone, (832) 696-7822, sits with the Houston shop on this page. The page's location data for 3227 Hwy 6 says the same. Equal to OSM."
+ },
+ {
+  "id": "n12490664501",
+  "name": "Bitty & Beau's",
+  "status": "confirmed",
+  "source": "https://www.bittyandbeauscoffee.com/location/houston/",
+  "evidence": "Locations > Houston Houston (713)205-6137 houston@bandbco.com 2367 Rice Blvd Houston, Texas Store Hours: Open Daily 6:30AM-8:30PM",
+  "hours": "Mo-Su 06:30-20:30",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own Houston page; matched by street address and phone. Equal to OSM."
+ },
+ {
+  "id": "n12583312501",
+  "name": "Luce Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://lucecoffeeroasters.com/",
+  "evidence": "PEARLAND 11625 Broadway ST. #125, Pearland, Texas 77584 Pearland TX 77584 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM",
+  "hours": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The same page as Luce Avenue Coffee Roasters (n13807142201): the site's store locator, which the plain fetch saw empty, read once in the browser for both. Ten shops in the list; this one matched by street address (OSM: 11625 West Broadway Street; OSM's phone is the company's, in the footer). Equal to OSM. Luce Avenue runs ten cafes around Houston and sells franchises (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n13807142201",
+  "name": "Luce Avenue Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://lucecoffeeroasters.com/",
+  "evidence": "CYPRESS 20725 Tuckerton Rd. Ste 700 Cypress, TX 77433 United States Cypress TX 77433 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM",
+  "hours": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The site's store locator, which the plain fetch saw empty; ten shops in the list, this one matched by street address (OSM has no phone). The Pearland shop (n12583312501) is on the same page. Equal to OSM. Luce Avenue runs ten cafes around Houston and sells franchises (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n12677402272",
+  "name": "Feng Cha",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://fengchausa.com/store/sugar-land/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (home and contact pages, no stores), then with curl: the chain's 'Locations & Order' page (fengchausa.com/order/) and, from its Store Details link, the Sugar Land store page. Both give 13540 University Blvd #400, Sugar Land, TX 77479, (281) 207-6014 (OSM's address and phone) and no hours; the store page shows Google reviews only. A chain (80 or more shops); would be src brand."
+ },
+ {
+  "id": "n12752987473",
+  "name": "Haraz Coffee",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://www.toasttab.com/local/order/haraz-coffee-sugarland-tx-13582-university-blvd-suite-100/r-03c5ff9f-ab9f-47aa-b48e-9a8bf9d7e7d9",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link is the shop's Toast ordering page (13582 University Blvd Suite 100); it answered HTTP 403 with a bot check to both readers, not gone through."
+ },
+ {
+  "id": "n12908200097",
+  "name": "MTea & Coffee",
+  "status": "confirmed",
+  "source": "https://mteacoffee.com/locations/sugar-land",
+  "evidence": "MTea Sugar Land 3701 Hwy 6 Ste B Sugar Land, TX 77478 (281) 810-1424 ... MTea Sugar Land hours America/Chicago Monday 11 AM – 10 PM Tuesday 11 AM – 10 PM Wednesday 11 AM – 10 PM Thursday 11 AM – 10:30 PM Friday 11 AM – 10:30 PM Saturday 9 AM – 10:30 PM Sunday 9 AM – 10 PM",
+  "hours": "Mo-We 11:00-22:00; Th-Fr 11:00-22:30; Sa 09:00-22:30; Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the shop's own page, linked from the home page's 'Full hours for MTea Sugar Land' (tools/harvest.py followed the Cypress page instead). Matched by street address and phone. schema.org says the same. OSM had 11:00 opens on Saturday and Sunday. MTea has four shops."
+ },
+ {
+  "id": "n13015577159",
+  "name": "Coffee Fellows",
+  "status": "confirmed",
+  "source": "https://www.coffeefellows.com/",
+  "evidence": "schema.org on the chain's US page for 'Coffee Fellows - Bellaire', 4900 Bissonnet Street, Suite 100, Bellaire 77401, 7136770418: Mo-Tu 06:00-19:00, We-Fr 06:00-20:00, Sa-Su 07:00-19:00. No hours in the visible text.",
+  "hours": "Mo-Tu 06:00-19:00; We-Fr 06:00-20:00; Sa-Su 07:00-19:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's US site lists two shops (Bellaire and Katy Mills); this one matched by street address and phone. Its schema.org data alone is taken because it equals OSM's hours (docs/accuracy.md). Coffee Fellows is a German chain."
+ },
+ {
+  "id": "n13037688499",
+  "name": "Royal Roastery",
+  "status": "confirmed",
+  "source": "https://royalroastery.com/pages/houston",
+  "evidence": "About this Branch ... our Westheimer cafe and roastery has brought fresh roasted nuts, specialty coffee, handcrafted gelato, and Dubai chocolate to Houston, open till midnight every night. Visit us 6467 Westheimer Rd, Suite A Houston, TX 77057 (346) 800-8555 ... Open Until Midnight Every Night",
+  "hours": "Mo-Su 07:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own branch page; matched by street address and phone. The visible text gives the close (midnight every night) and no opening time; the 07:00 open is from the page's schema.org (Mo-Su 07:00-24:00), taken because it equals OSM's hours. Royal Roastery has four shops (New Orleans, Houston, Dallas)."
+ },
+ {
+  "id": "n13070350135",
+  "name": "Press Waffle Co.",
+  "status": "confirmed",
+  "source": "https://www.presswaffleco.com/locations/lyric-market",
+  "evidence": "Lyric Market 411 Smith St, Houston, TX 77002, USA 7134051407 Hours Monday ... Sunday Open 8:00 AM 8:00 AM 8:00 AM 9:00 AM 8:00 AM 9:00 AM 9:00 AM Close 9:00 PM 9:00 PM 9:00 PM 8:00 PM 9:00 PM 9:00 PM 8:00PM Closed Monday - Thursday from 2:00 - 4:00 PM",
+  "hours": "Mo-We 08:00-14:00,16:00-21:00; Th 09:00-14:00,16:00-20:00; Fr 08:00-21:00; Sa 09:00-21:00; Su 09:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. A day column and open and close columns, in order. The midday closing ('Closed Monday - Thursday from 2:00 - 4:00 PM') is taken; OSM has the same days and times without it. Belgian waffles and locally roasted coffee, inside Lyric Market (a food hall)."
+ },
+ {
+  "id": "n13075108388",
+  "name": "Gee's Mini Pancakes",
+  "status": "confirmed",
+  "source": "https://www.geesminipancakes.com/",
+  "evidence": "Location & Hours Gee's Mini Pancake y refresqueria 3847 Fleetwood Falls Ln Spring, Texas 77386-4445 (832) 206-8884 ... Monday 9:00 am - 9:00 pm Tuesday 9:00 am - 9:00 pm Wednesday 9:00 am - 9:00 pm Thursday 9:00 am - 10:00 pm Friday ... Sunday 9:00 am - 10:00 pm",
+  "hours": "Mo-We 09:00-21:00; Th-Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw only Square's template, so the reader of this pass ran the browser. Matched by phone: the page's address is 3847 Fleetwood Falls Ln, Spring 77386, not OSM's 4751 Louetta Rd (left as OSM has it; it may be a mailing address). The second 'Location & Hours' block is Square's sample office (San Francisco, 9 to 5) and was not used; the store's ordering data (Thursday to 21:00) is not visible text and was not used. OSM had Thursday to 21:00 and 10:00 opens at the weekend. Mini pancakes and a refresqueria."
+ },
+ {
+  "id": "n13075141823",
+  "name": "The BobaShop",
+  "status": "confirmed",
+  "source": "https://www.thebobashops.com/our-shops",
+  "evidence": "Opening Hours Daily 10:00am - 9:00pm Spring 3730 FM 2920 Spring, Tx 77388 bobashop.us@gmail.com 832-823-5171",
+  "hours": "Mo-Su 10:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The site's 'Our Shops' page, one extra read from the home page's link (the home page has no hours). One 'Opening Hours' line stands above the page's three shops (3730 FM 2920, 21117 North Freeway, a new one on W Rayford Rd); this one matched by street address and phone. Equal to OSM. The page's script data is garbled and was not used."
+ },
+ {
+  "id": "n13198176663",
+  "name": "Las Perras Cafe",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://lasperrascafe.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. lasperrascafe.com leads to machiquescityrestaurant.com, an Indonesian slot-betting page (the harvest's casino flag). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n13314905951",
+  "name": "Veteran Brew Coffee Company",
+  "status": "confirmed",
+  "source": "https://www.veteranbrewcoffee.com/locations",
+  "evidence": "Located at Porky's Food Truck Park in Atascocita, TX, ... Veteran Brew Coffee Co. 5131 Atascocita Road Humble, TX 77346 ... Monday 0600 - 1400 Tuesday 0600 - 1400 Wednesday 0600 - 1900 Thursday 0600 - 1900 Friday 0600 - 1900 Saturday 0800 - 1800 Sunday 0800 - 1800",
+  "hours": "Mo-Tu 06:00-14:00; We-Fr 06:00-19:00; Sa-Su 08:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM's link is a product page; the reader took the site's Location page. Matched by street address. The page's two sets of Square location data (to 19:30 most days; 05:00-20:00 daily) are not visible text and were not used. Closes before 20:00 every day: leaves the late map. OSM had 05:30 opens and 20:00-21:00 closes."
+ },
+ {
+  "id": "n13321930922",
+  "name": "RoadRunners Coffee Drive Thru",
+  "status": "confirmed_second_look",
+  "source": "https://www.roadrunners.com/",
+  "evidence": "Open Late! Hours: Mon-Sat: 6am-10pm ... RoadRunners - Houston 9526 Huffmeister Rd, Houston, TX, 77095, US 346-852-1021 Business Hours Sunday: Closed Monday: 6:00 AM - 10:00 PM ... Saturday: 6:00 AM - 10:00 PM",
+  "hours": "Mo-Sa 06:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl on 2026-11-30 for the publish guard: the same. roadrunnersfast.com leads to roadrunners.com, the shop's own site (OSM's address and phone; built by Chowly). schema.org says the same. OSM had Monday to Saturday to midnight and Sunday 08:00-20:00. A drive-thru ('RoadRunners Coffee Drive-Thru'): possibly not a cafe for the map, left for the coordinator.",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n13374558101",
+  "name": "First Cup Coffee",
+  "status": "confirmed",
+  "source": "https://firstcup.com/pages/pearland-location",
+  "evidence": "ADDRESS 2645 E Broadway Street Pearland, Texas 77581 PHONE (832) 736-4028 HOURS S Closed M 6 AM-10 PM T 6 AM-10 PM W 6 AM-10 PM T 6 AM-10 PM F 6 AM-11 PM S 6 AM-11 PM",
+  "hours": "Mo-Th 06:00-22:00; Fr-Sa 06:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The store's own page, linked from the home page's Texas locations; matched by street address (OSM has no phone). The days are single letters, Sunday first (S M T W T F S). Equal to OSM. First Cup has several shops and also rents offices and meeting rooms."
+ },
+ {
+  "id": "n13988474701",
+  "name": "Trilogy Brew",
+  "status": "confirmed",
+  "source": "https://www.trilogybrew.com/visit",
+  "evidence": "OLD TOWN SPRING 417 Gentry St Bldg C Spring, TX 77373 sun - wed 9am - 9pm thu - sat 9am - 12am step-free entrance",
+  "hours": "Mo-We 09:00-21:00; Th-Sa 09:00-24:00; Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Visit page has three entries (Old Town Spring and two H-E-B stores); this one matched by street address. Equal to OSM.",
+  "addr": "417 Gentry St Bldg C"
+ },
+ {
+  "id": "n13913573999",
+  "name": "Golden Roastery",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://goldenroastery.store/pages/contact-us",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Shopify store (roasted nuts, Turkish coffee, sweets); the home and contact pages show no hours or street address. The contact page says 'Visit Us at Our Great Location on Westheimer!', not OSM's 5199 FM 1960."
+ },
+ {
+  "id": "n13997020255",
+  "name": "Pour Decisions Craft",
+  "status": "confirmed",
+  "source": "https://www.pourdecisionscraft.com/",
+  "evidence": "Houston 555 W 19th St, Ste 100A Houston, TX 77008 Mon - Wed 7am - 6pm Thu 7am - 7pm Fri - Sat 7am - 9pm Sun 7:30am - 7pm",
+  "hours": "Mo-We 07:00-18:00; Th 07:00-19:00; Fr-Sa 07:00-21:00; Su 07:30-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Five shops on the page (four in the Bay Area); the Houston block matched by street address (all share one phone). schema.org says the same. 'Coffee + Beer + Community': coffee, matcha and craft beer from 7am under one set of hours, taken whole. OSM had other hours (17:00 Monday and Tuesday, 20:00 Thursday and Sunday)."
+ },
+ {
+  "id": "n14131254749",
+  "name": "La Mer Cafe",
+  "status": "confirmed",
+  "source": "https://lamercafe.com/",
+  "evidence": "Get In Touch Address 228 Marina Bay Drive, Suite D, Kemah, Tx 77565 Assistance Hours Mon - CLOSED Tue - Fri - 6:00am - 8:00pm Sat - Sun - 7:00am - 8:00pm Phone Number: 409-270-1137",
+  "hours": "Tu-Fr 06:00-20:00; Sa-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The page heads the week 'Assistance Hours' (in its Get In Touch block, a web designer's template); taken as the shop's hours. Equal to OSM."
+ },
+ {
+  "id": "n4040988397",
+  "name": "Chatter's Cafe & Bistro",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.chatterscafe.com/",
+  "note": "www.chatterscafe.com does not resolve (ConnectionError in tools/harvest.py, ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs) on 2026-11-30. Not proof it closed. OSM's check date is 2022-05-20."
+ },
+ {
+  "id": "n4074332967",
+  "name": "SouthSide Espresso",
+  "status": "skipped",
+  "reason": "domain for sale",
+  "page": "https://www.southsideespresso.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. southsideespresso.com is a NamePros for-sale page ('southsideespresso.com is for sale'); the plain fetch saw no text. Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n5703182723",
+  "name": "Fix Coffeebar",
+  "status": "confirmed",
+  "source": "https://fixhtx.com/contact-us",
+  "evidence": "FIX Coffeebar 415 Westheimer Rd, Houston, Texas 77006, United States Hours Monday - Friday: 7am - 4pm Saturday - Sunday: 8am - 4pm Copyright © 2026 FIXHTX - All Rights Reserved.",
+  "hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-16:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's contact page; matched by street address. Closes before 20:00 every day: leaves the late map. OSM had 20:00 every day (and tags beer and wine)."
+ },
+ {
+  "id": "n9138639398",
+  "name": "Brass Tacks",
+  "status": "confirmed",
+  "source": "https://brasstackshouston.com/",
+  "evidence": "Hours of Operation Sunday - Thursday 6 AM - 10 PM Friday & Saturday 6 AM - 12 AM 612 Live Oak Houston, TX 77003 713-352-7626",
+  "hours": "Mo-Th 06:00-22:00; Fr-Sa 06:00-24:00; Su 06:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The footer says the same ('Sunday - Thursday 6:00am - 10pm Friday - Saturday 6:00am - 12am'). OSM had 07:00 opens. A coffee bar and work-and-play space ('Coffee Bar ... All Day' on its menu)."
+ },
+ {
+  "id": "w1016423936",
+  "name": "Caffvino",
+  "status": "confirmed",
+  "source": "https://caffvino.com/",
+  "evidence": "Coffee & Wine Bar ... 1030 Heights Boulevard, Houston, TX, USA (713) 485-6641 We're open at the following hours: Mon 07:00 am - 05:00 pm Tue 07:00 am - 10:00 pm ... Sat 07:00 am - 10:00 pm Sun 08:00 am - 05:00 pm 18+ after 6:00PM",
+  "hours": "Mo 07:00-17:00; Tu-Sa 07:00-22:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. schema.org says the same. A coffee and wine bar under one set of hours, taken whole; the page adds '18+ after 6:00PM'. OSM had Sunday from 07:00."
+ },
+ {
+  "id": "w1098732050",
+  "name": "Antidote Coffee",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://antidotecoffee.shop/",
+  "note": "Read with tools/harvest.py on 2026-11-30. antidotecoffee.shop leads to foodspotsusa.com/restaurant/antidote-coffee/, a listing site's page with the address and no hours. Not a source and not proof it closed."
+ },
+ {
+  "id": "w1330306434",
+  "name": "Qamaria Yemeni Coffee Co.",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://qamariacoffee.com/",
+  "note": "qamariacoffee.com's certificate is for another name (SSLError in tools/harvest.py, ERR_CERT_COMMON_NAME_INVALID in tools/harvest_browser.mjs) on 2026-11-30; not read. Not proof it closed."
+ },
+ {
+  "id": "w1380050084",
+  "name": "Mazajj Organic Coffee",
+  "status": "skipped",
+  "reason": "site refused the reader",
+  "page": "https://texas.mazajjorganiccoffee.com/",
+  "note": "texas.mazajjorganiccoffee.com answered HTTP 429 (too many requests) to tools/harvest.py and to tools/harvest_browser.mjs on 2026-11-30; not read."
+ },
+ {
+  "id": "w401094928",
+  "name": "Common Bond",
+  "status": "skipped",
+  "reason": "no hours for this branch on the shop's own pages",
+  "page": "https://www.commonbondcafe.com/bistro-and-bakery-locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30. commonbondbistro.com leads to commonbondcafe.com, the same business. Its locations page lists 'BISTRO & BAKERY | MONTROSE 1706 Westheimer Road, Houston, TX 77006 (713) 529-3535' with ordering links and no hours; the page's schema.org has six other shops (Spring, Tanglewood, The Lawn, Heights Blvd, Garden Oaks, Marqe), not this one."
+ },
+ {
+  "id": "w438170589",
+  "name": "Toros Htx Coffee",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://www.toroshtx.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The home and contact pages show only '2202 Summer Street 77007 | 713.858.6673 | #TOROSHTX', 'Toros 2010-2023' and an 'XV anniversary Jersey by Screwston FC'; no hours, no menu. 'Toros 2010-2023' may mean it closed; the site does not say so."
+ },
+ {
+  "id": "w661996147",
+  "name": "Agora",
+  "status": "confirmed",
+  "source": "https://www.agorahouston.com/",
+  "evidence": "1712 Westheimer Rd, Houston, TX 77098 info@agorahouston.com(713) 526-7212 Hours of operation Monday 09:00am - 02:00am Tuesday 09:00am - 02:00am ... Sunday 09:00am - 02:00am",
+  "hours": "Mo-Su 09:00-02:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Equal to OSM. One set of hours; orders are taken at the bar ('In order to occupy a table we ask everyone to place an order at the bar')."
+ },
+ {
+  "id": "w781375274",
+  "name": "Rivas Coffee",
+  "status": "confirmed_second_look",
+  "source": "https://rivascoffee.com/",
+  "evidence": "903 Studewood St. Houston, TX 77008 Phone Number: (713) 485-5715 Hours Monday: 8am - 8pm Tuesday: 8am - 10pm Wednesday: 8am - 10pm Thursday: 8am - 10pm Friday: 8am - 11pm Saturday: 8am - 11pm Sunday: 8am - 10pm",
+  "hours": "Mo 08:00-20:00; Tu-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl on 2026-11-30 for the publish guard: the same, and the line 'Open until – 8pm Monday • 10pm Tuesday–Thursday • 11pm Friday & Saturday • 10pm Sunday' agrees. The page's schema.org (Monday closed, 07:00 opens, Friday and Saturday to midnight) equals OSM but is not visible text and was not used. The site calls it Rivas Coffee, Cocktails & Kitchen, 'a day-to-night restaurant ... serving Latin-inspired food, house-roasted coffee, and handcrafted cocktails' and a 'Restaurant with Full Coffee Shop': possibly more restaurant than cafe, left for the coordinator.",
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "w984715469",
+  "name": "Brasil",
+  "status": "confirmed",
+  "source": "https://www.brasilcafehouston.com/",
+  "evidence": "schema.org on the shop's page for Brasil, 2604 Dunlavy Street, Houston, TX 77098: Mo 08:00-22:00, Tu-Th 08:00-23:00, Fr-Sa 08:00-24:00, Su 08:00-22:00. Visible: '2604 Dunlavy Street Houston, TX, 77098 United States 713.528.1993 hello@brasilcafehouston.com'",
+  "hours": "Mo 08:00-22:00; Tu-Th 08:00-23:00; Fr-Sa 08:00-24:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. No hours in the visible text (address and phone only). The page's schema.org and its Squarespace location data (near 2604 Dunlavy Street) say the same and are taken because they equal OSM's hours (docs/accuracy.md)."
+ }
+]

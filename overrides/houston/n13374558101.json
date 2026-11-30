@@ -1,0 +1,49 @@
+{
+ "id": "n13374558101",
+ "name": "First Cup Coffee",
+ "hours": [
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1380
+   ]
+  ],
+  [
+   [
+    360,
+    1380
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Th 06:00-22:00; Fr-Sa 06:00-23:00",
+ "src": "shop",
+ "source": "https://firstcup.com/pages/pearland-location",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 06:00-22:00; Fr-Sa 06:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: ADDRESS 2645 E Broadway Street Pearland, Texas 77581 PHONE (832) 736-4028 HOURS S Closed M 6 AM-10 PM T 6 AM-10 PM W 6 AM-10 PM T 6 AM-10 PM F 6 AM-11 PM S 6 AM-11 PM Read with tools/harvest.py on 2026-11-30. The store's own page, linked from the home page's Texas locations; matched by street address (OSM has no phone). The days are single letters, Sunday first (S M T W T F S). Equal to OSM. First Cup has several shops and also rents offices and meeting rooms."
+}

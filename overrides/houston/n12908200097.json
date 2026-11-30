@@ -1,0 +1,54 @@
+{
+ "id": "n12908200097",
+ "name": "MTea & Coffee",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1350
+   ]
+  ],
+  [
+   [
+    660,
+    1350
+   ]
+  ],
+  [
+   [
+    540,
+    1350
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 11:00-22:00; Th-Fr 11:00-22:30; Sa 09:00-22:30; Su 09:00-22:00",
+ "src": "shop",
+ "source": "https://mteacoffee.com/locations/sugar-land",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-We 11:00-22:00, Th-Sa 11:00-22:30",
+ "note": "OpenStreetMap said \"Su-We 11:00-22:00, Th-Sa 11:00-22:30\"; the shop's own source wins. Read: MTea Sugar Land 3701 Hwy 6 Ste B Sugar Land, TX 77478 (281) 810-1424 ... MTea Sugar Land hours America/Chicago Monday 11 AM – 10 PM Tuesday 11 AM – 10 PM Wednesday 11 AM – 10 PM Thursday 11 AM – 10:30 PM Friday 11 AM – 10:30 PM Saturday 9 AM – 10:30 PM Sunday 9 AM – 10 PM Read with curl on 2026-11-30: the shop's own page, linked from the home page's 'Full hours for MTea Sugar Land' (tools/harvest.py followed the Cypress page instead). Matched by street address and phone. schema.org says the same. OSM had 11:00 opens on Saturday and Sunday. MTea has four shops."
+}

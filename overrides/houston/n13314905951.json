@@ -1,0 +1,54 @@
+{
+ "id": "n13314905951",
+ "name": "Veteran Brew Coffee Company",
+ "hours": [
+  [
+   [
+    360,
+    840
+   ]
+  ],
+  [
+   [
+    360,
+    840
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 06:00-14:00; We-Fr 06:00-19:00; Sa-Su 08:00-18:00",
+ "src": "shop",
+ "source": "https://www.veteranbrewcoffee.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa-Su 08:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa-Su 08:00-21:00\"; the shop's own source wins. Read: Located at Porky's Food Truck Park in Atascocita, TX, ... Veteran Brew Coffee Co. 5131 Atascocita Road Humble, TX 77346 ... Monday 0600 - 1400 Tuesday 0600 - 1400 Wednesday 0600 - 1900 Thursday 0600 - 1900 Friday 0600 - 1900 Saturday 0800 - 1800 Sunday 0800 - 1800 Read with tools/harvest_browser.mjs on 2026-11-30. OSM's link is a product page; the reader took the site's Location page. Matched by street address. The page's two sets of Square location data (to 19:30 most days; 05:00-20:00 daily) are not visible text and were not used. Closes before 20:00 every day: leaves the late map. OSM had 05:30 opens and 20:00-21:00 closes."
+}

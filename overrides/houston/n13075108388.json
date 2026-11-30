@@ -1,0 +1,54 @@
+{
+ "id": "n13075108388",
+ "name": "Gee's Mini Pancakes",
+ "hours": [
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 09:00-21:00; Th-Su 09:00-22:00",
+ "src": "shop",
+ "source": "https://www.geesminipancakes.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa-Su 10:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa-Su 10:00-22:00\"; the shop's own source wins. Read: Location & Hours Gee's Mini Pancake y refresqueria 3847 Fleetwood Falls Ln Spring, Texas 77386-4445 (832) 206-8884 ... Monday 9:00 am - 9:00 pm Tuesday 9:00 am - 9:00 pm Wednesday 9:00 am - 9:00 pm Thursday 9:00 am - 10:00 pm Friday ... Sunday 9:00 am - 10:00 pm Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw only Square's template, so the reader of this pass ran the browser. Matched by phone: the page's address is 3847 Fleetwood Falls Ln, Spring 77386, not OSM's 4751 Louetta Rd (left as OSM has it; it may be a mailing address). The second 'Location & Hours' block is Square's sample office (San Francisco, 9 to 5) and was not used; the store's ordering data (Thursday to 21:00) is not visible text and was not used. OSM had Thursday to 21:00 and 10:00 opens at the weekend. Mini pancakes and a refresqueria."
+}

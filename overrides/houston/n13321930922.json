@@ -1,0 +1,50 @@
+{
+ "id": "n13321930922",
+ "name": "RoadRunners Coffee Drive Thru",
+ "hours": [
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Sa 06:00-22:00",
+ "src": "shop",
+ "source": "https://www.roadrunners.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 06:00-24:00; Su 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 06:00-24:00; Su 08:00-20:00\"; the shop's own source wins. Read: Open Late! Hours: Mon-Sat: 6am-10pm ... RoadRunners - Houston 9526 Huffmeister Rd, Houston, TX, 77095, US 346-852-1021 Business Hours Sunday: Closed Monday: 6:00 AM - 10:00 PM ... Saturday: 6:00 AM - 10:00 PM Read with tools/harvest.py on 2026-11-30. Read again with curl on 2026-11-30 for the publish guard: the same. roadrunnersfast.com leads to roadrunners.com, the shop's own site (OSM's address and phone; built by Chowly). schema.org says the same. OSM had Monday to Saturday to midnight and Sunday 08:00-20:00. A drive-thru ('RoadRunners Coffee Drive-Thru'): possibly not a cafe for the map, left for the coordinator. Held by the publish guard (open days differ from OpenStreetMap's: Su); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

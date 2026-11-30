@@ -1,0 +1,54 @@
+{
+ "id": "w661996147",
+ "name": "Agora",
+ "hours": [
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ],
+  [
+   [
+    540,
+    1560
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 09:00-02:00",
+ "src": "shop",
+ "source": "https://www.agorahouston.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 09:00-02:00",
+ "note": "Agrees with OpenStreetMap. Read: 1712 Westheimer Rd, Houston, TX 77098 info@agorahouston.com(713) 526-7212 Hours of operation Monday 09:00am - 02:00am Tuesday 09:00am - 02:00am ... Sunday 09:00am - 02:00am Read with tools/harvest.py on 2026-11-30. Equal to OSM. One set of hours; orders are taken at the bar ('In order to occupy a table we ask everyone to place an order at the bar')."
+}

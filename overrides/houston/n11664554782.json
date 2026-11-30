@@ -1,0 +1,54 @@
+{
+ "id": "n11664554782",
+ "name": "Tapioca House",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.tapioca-house.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 11:00-21:00; Fr-Sa 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: WE'RE OPEN: Sunday - Thursday: 11am - 9pm Friday & Saturday: 11am - 10pm 9104 Bellaire Blvd, Suite B Houston, TX 77036 Tel: 713-272-6468 Read with tools/harvest.py on 2026-11-30. Equal to OSM. The page's schema.org and script data (Monday closed, closes at 22:00 and 22:30) disagree with the visible text and were not used. Boba and Taiwanese snacks."
+}

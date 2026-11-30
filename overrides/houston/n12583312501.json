@@ -1,0 +1,54 @@
+{
+ "id": "n12583312501",
+ "name": "Luce Coffee Roasters",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://lucecoffeeroasters.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: PEARLAND 11625 Broadway ST. #125, Pearland, Texas 77584 Pearland TX 77584 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM Read with tools/harvest_browser.mjs on 2026-11-30. The same page as Luce Avenue Coffee Roasters (n13807142201): the site's store locator, which the plain fetch saw empty, read once in the browser for both. Ten shops in the list; this one matched by street address (OSM: 11625 West Broadway Street; OSM's phone is the company's, in the footer). Equal to OSM. Luce Avenue runs ten cafes around Houston and sells franchises (a chain by the 5-location rule)."
+}

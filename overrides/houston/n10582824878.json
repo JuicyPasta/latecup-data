@@ -1,0 +1,54 @@
+{
+ "id": "n10582824878",
+ "name": "Kravin Fruit Bar",
+ "hours": [
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1350
+   ]
+  ],
+  [
+   [
+    600,
+    1350
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-22:00; Fr-Sa 10:00-22:30; Su 10:00-22:00",
+ "src": "shop",
+ "source": "https://www.kravinhouston.com/location",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 10:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Su 10:00-22:00\"; the shop's own source wins. Read: Kravin' Fruit Bar 10623 Bellaire Blvd Unit 134 Houston, TX 77072 (281) 530 5728 Sunday - Thursday 10 am - 10 pm Friday & Saturday 10 am - 10:30 pm Read with tools/harvest.py on 2026-11-30. The Location page lists two shops; this block matched by street address and phone. The other, Kravin' Boba Bar ((832) 363 1367, Monday - Sunday 11:00 am - 9:00 pm), is not this one. OSM had 22:00 every day."
+}

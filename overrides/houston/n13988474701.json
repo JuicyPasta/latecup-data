@@ -1,0 +1,55 @@
+{
+ "id": "n13988474701",
+ "name": "Trilogy Brew",
+ "addr": "417 Gentry St Bldg C",
+ "hours": [
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 09:00-21:00; Th-Sa 09:00-24:00; Su 09:00-21:00",
+ "src": "shop",
+ "source": "https://www.trilogybrew.com/visit",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-We 09:00-21:00; Th-Sa 09:00-00:00",
+ "note": "Agrees with OpenStreetMap. Address from the shop's page: 417 Gentry St Bldg C (OpenStreetMap has 417, Bldg c Gentry St). Read: OLD TOWN SPRING 417 Gentry St Bldg C Spring, TX 77373 sun - wed 9am - 9pm thu - sat 9am - 12am step-free entrance Read with tools/harvest.py on 2026-11-30. The Visit page has three entries (Old Town Spring and two H-E-B stores); this one matched by street address. Equal to OSM."
+}

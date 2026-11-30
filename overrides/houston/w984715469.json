@@ -1,0 +1,54 @@
+{
+ "id": "w984715469",
+ "name": "Brasil",
+ "hours": [
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-22:00; Tu-Th 08:00-23:00; Fr-Sa 08:00-24:00; Su 08:00-22:00",
+ "src": "shop",
+ "source": "https://www.brasilcafehouston.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Fr-Sa 08:00-24:00; Su-Mo 08:00-22:00; Tu-Th 08:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: schema.org on the shop's page for Brasil, 2604 Dunlavy Street, Houston, TX 77098: Mo 08:00-22:00, Tu-Th 08:00-23:00, Fr-Sa 08:00-24:00, Su 08:00-22:00. Visible: '2604 Dunlavy Street Houston, TX, 77098 United States 713.528.1993 hello@brasilcafehouston.com' Read with tools/harvest.py on 2026-11-30. No hours in the visible text (address and phone only). The page's schema.org and its Squarespace location data (near 2604 Dunlavy Street) say the same and are taken because they equal OSM's hours (docs/accuracy.md)."
+}

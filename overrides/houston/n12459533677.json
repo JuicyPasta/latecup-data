@@ -1,0 +1,54 @@
+{
+ "id": "n12459533677",
+ "name": "Day 6 Coffee Company",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://daysixcoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: 3227 Hwy 6 Sugar Land, TX 77478 Mon-Fri 6am - 9pm Sat-Sun 7am - 9pm ORDER NOW Read with tools/harvest.py on 2026-11-30. Three shops on the page (Houston, Sugar Land, Richmond); the Sugar Land block matched by street address. OSM's phone, (832) 696-7822, sits with the Houston shop on this page. The page's location data for 3227 Hwy 6 says the same. Equal to OSM."
+}
