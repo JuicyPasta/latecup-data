@@ -1,0 +1,9 @@
+{
+ "id": "n3682587069",
+ "name": "Caffe Biaggio",
+ "exclude": true,
+ "source": "https://www.caffebiaggio.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Th 11:00-14:00,16:00-20:00; Fr 11:00-14:00,16:00-21:00; Sa 16:00-21:00; Su off",
+ "note": "Read with tools/harvest.py on 2026-11-30. An Italian restaurant by its own words. Its hours there equal OSM's. Read: We are your homestyle neighborhood Italian restaurant. Our menu is our interpretation of simple, homestyle Italian food … NOW TAKING RESERVATIONS, BUT NOT REQUIRED … Hours 11-2 & 4-8 Tues--Thur 11-2 & 4-9 Fri Sat 4-9"
+}

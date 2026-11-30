@@ -1,0 +1,54 @@
+{
+ "id": "n6332252021",
+ "name": "Mu Mu Tea",
+ "hours": [
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-21:30; Fr-Sa 12:00-22:00; Su 12:00-21:30",
+ "src": "shop",
+ "source": "https://www.mumuteausa.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 12:00-21:30; Fr-Sa 12:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: 313 Huron Blvd SE, Minneapolis, MN 55414 313 Huron Blvd SE, US Sun - Thu 12:00pm - 9:30pm Fri - Sat 12:00pm - 10:00pm Mu Mu Tea Read with tools/harvest.py on 2026-11-30. The contact page's footer says the same; its 'Location & Hours' block reads '12:00am' for the opening (with a wrong ZIP, 55077), taken as a slip for 12:00pm."
+}

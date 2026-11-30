@@ -1,0 +1,54 @@
+{
+ "id": "n12917628401",
+ "name": "Qawah House",
+ "hours": [
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-23:00",
+ "src": "brand",
+ "source": "https://qahwahhouse.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "08:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: 1851 Central Ave NE, Minneapolis, MN 55418 … 8am - 11pm +1 (952) 800-4707 Google Page Order on DoorDash Read with tools/harvest.py on 2026-11-30. Qahwah House's own locations page (a chain, about 27 shops in nine states); the Minneapolis card by address and OSM's phone: address, then hours, then phone, as on the other cards. The times have no days; OSM's are the same every day (08:00-23:00), so they count as every day. The page's schema.org (00:00-23:59 every day for every shop) is not visible and was not used."
+}

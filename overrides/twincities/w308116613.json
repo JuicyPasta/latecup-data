@@ -1,0 +1,9 @@
+{
+ "id": "w308116613",
+ "name": "The High Hat",
+ "exclude": true,
+ "source": "https://thehighhatmn.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Tu 08:00-14:00; We-Sa 08:00-14:00,17:00-23:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A brunch and dinner restaurant with a jazz club (Live Jazz, Drinks, ordering for pickup and delivery), in the space of the former Bon Vie Bistro. OSM has the evenings to 23:00. Read: Welcome to The High Hat, St. Paul's newest culinary gem … Hours Daily Brunch 8 AM- 2 PM Wed, Thur, Fri, Sat: open 5 PM - 10 PM Happy Hour 5 PM - 6 PM … Thurs-Saturday open for dinner + Jazz club"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n7813340572",
+ "name": "Cuppa Java",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:30-18:00",
+ "src": "shop",
+ "source": "https://cuppajava.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:30-18:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours 400 Penn Ave S, Minneapolis, MN 55405-2059 Phone: 612.374.4806 Mon - Fri: 6:00 am - 9:00 pm Sat: 7:00 am - 9:00 pm Sun: 7:30 am - 6:00 pm Read with tools/harvest.py on 2026-11-30. Coffee, sandwiches, malts, wine and beer."
+}

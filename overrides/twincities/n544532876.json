@@ -1,0 +1,54 @@
+{
+ "id": "n544532876",
+ "name": "Ginkgo Coffeehouse",
+ "hours": [
+  [
+   [
+    375,
+    1200
+   ]
+  ],
+  [
+   [
+    375,
+    1200
+   ]
+  ],
+  [
+   [
+    375,
+    1200
+   ]
+  ],
+  [
+   [
+    375,
+    1200
+   ]
+  ],
+  [
+   [
+    375,
+    1200
+   ]
+  ],
+  [
+   [
+    405,
+    1200
+   ]
+  ],
+  [
+   [
+    405,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:15-20:00; Sa-Su 06:45-20:00",
+ "src": "shop",
+ "source": "https://ginkgocoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:15-20:00; Sa-Su 06:45-20:00",
+ "note": "Agrees with OpenStreetMap. Read: GINKGO coffeehouse - SNELLING 721 N. Snelling Avenue, St. Paul … Monday - Friday: 6:15 am - 8:00 pm Saturday: 6:45 am - 8:00 pm Sunday: 6:45 am - 8:00 pm Read with tools/harvest.py on 2026-11-30. Two shops on the page; the Snelling block by street address (the Gardenview shop: Monday - Friday 6:30 am - 4:30 pm)."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n3092875788",
+ "name": "Patrick's Bakery & Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://patricksbakerycafe.com/locations/southdale/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-We 07:00-21:00; Th-Sa 07:00-22:00",
+ "note": "OpenStreetMap said \"Su-We 07:00-21:00; Th-Sa 07:00-22:00\"; the shop's own source wins. Read: Visit the Bakery and Café at Southdale Square … 2928 West 66th Street Edina Hours Sunday-Thursday 7am-9pm Friday-Saturday 7am-10pm … P: (612) 861-7570 Read with tools/harvest.py on 2026-11-30. The Southdale Square shop's own page. A French bakery and café that also serves dinner (reservations, entrées, a wine night) under one set of hours. OSM had Thursday to 22:00."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n3807855788",
+ "name": "Moona Moono",
+ "hours": [
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-18:00; Tu 08:00-20:00; We 08:00-18:00; Th 08:00-20:00; Fr-Su 08:00-18:00",
+ "src": "shop",
+ "source": "https://www.moonamoono.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Th 08:00-20:00; Mo-We, Fr-Su 08:00-18:00",
+ "note": "OpenStreetMap said \"Th 08:00-20:00; Mo-We, Fr-Su 08:00-18:00\"; the shop's own source wins. Read: Moona Moono is a modern coffee shop and retail experience in Uptown Minneapolis. … Open 8am-8pm on Tuesdays and Thursdays. 8am-6pm all other days. 3048 Hennepin Ave S Uptown Minneapolis, MN 55408 Read with tools/harvest_browser.mjs on 2026-11-30. OSM had only Thursday to 20:00."
+}

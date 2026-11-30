@@ -1,0 +1,49 @@
+{
+ "id": "n12042685879",
+ "name": "Tii cup",
+ "hours": [
+  [],
+  [
+   [
+    900,
+    1320
+   ]
+  ],
+  [
+   [
+    900,
+    1320
+   ]
+  ],
+  [
+   [
+    900,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo off; Tu-Th 15:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.tiicup.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 11:00-21:00",
+ "note": "OpenStreetMap said \"Tu-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 11:00-21:00\"; the shop's own source wins. Read: Minnesota Uptown 2645 Hennepin Ave Minneapolis, MN 55408 Mon: Closed | Tue-Thu: 3pm-10pm | Fri-Sat: 11am-11pm | Sun: 11am-9pm Order Online Read with tools/harvest_browser.mjs on 2026-11-30. The brand's locations page lists 11 shops (10 in Minnesota, one in Chandler, AZ); the Uptown block by street address. OSM had Tuesday to Thursday from 11:00."
+}

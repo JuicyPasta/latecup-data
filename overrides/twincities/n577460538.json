@@ -1,0 +1,54 @@
+{
+ "id": "n577460538",
+ "name": "Take Care",
+ "hours": [
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-17:00",
+ "src": "shop",
+ "source": "https://www.takecare.coffee/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00\"; the shop's own source wins. Read: Hours NOW OPEN! every day 7am-5pm Location 2038 Marshall Ave, St. Paul Contact lee@takecare.coffee 651.350.4970 Read with tools/harvest.py on 2026-11-30. Closes before 20:00 every day: leaves the late map. OSM had 06:00 (weekends 07:00) to 20:00."
+}

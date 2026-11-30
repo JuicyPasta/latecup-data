@@ -1,0 +1,9 @@
+{
+ "id": "n13626360277",
+ "name": "Cafe YoTo",
+ "exclude": true,
+ "source": "https://www.cafeyoto.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th,Su 11:00-20:00; Fr-Sa 11:00-21:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A Japanese noodle and rice-bowl restaurant. Its hours there: '11:00 AM - 9:00 PM' with no days (schema.org 11:00-19:30 daily; OSM to 20:00, Friday and Saturday to 21:00). Read: Cafe Yoto from Chef Yo Hasegawa is a Japanese fast-casual spot in the North Loop neighborhood of Minneapolis, serving up udon, donburi, and temaki for lunch and dinner, both dine-in and takeout. … SISTER RESTAURANTS"
+}

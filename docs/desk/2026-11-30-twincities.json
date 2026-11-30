@@ -1,0 +1,439 @@
+[
+ {
+  "id": "n1000471061",
+  "name": "Treats Cereal Bar & Boba",
+  "status": "skipped",
+  "reason": "only today's status",
+  "page": "https://www.treatsmn.com/s/store-locator",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The front page lists four shops whose 'More Info' links lead to the store locator, which shows 'Treats Grand 770 Grand Ave Saint Paul, MN 55105-3306 +1 651-478-4385 Open until 9:00 pm' (today only) and no week. Its Square data (not visible) has two different weeks for 770 Grand Ave (11:15-21:30 most days; 10:15-20:30 with Tuesday to 21:30 and Friday-Saturday to 22:30), neither OSM's (Mo-Fr 11:00-22:00, Sa-Su 10:00-22:00)."
+ },
+ {
+  "id": "n1074598060",
+  "name": "Lowboy Coffee Bar",
+  "status": "confirmed",
+  "source": "https://lowboy.coffee/",
+  "evidence": "1562 Selby Avenue Saint Paul, MN Open daily 630am - 8pm Online Pickup",
+  "hours": "Mo-Su 06:30-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The page's schema.org says the same."
+ },
+ {
+  "id": "n1077152668",
+  "name": "Aster Cafe",
+  "status": "not_a_cafe",
+  "source": "https://astercafe.com/",
+  "evidence": "our European courtyard and bespoke dining room welcome you to savor fresh, inventive d… Aster Cafe takes reservations for indoor dining & live music only. … Hours: Monday: Closed Tuesday - Friday: 4pm - Close … Kitchen Hours … Happy Hour … $5 Taps $7/$30 Sangria $9 Rotating Wine",
+  "note": "Read with tools/harvest.py on 2026-11-30. A restaurant and wine bar with live music (dining room, reservations, kitchen hours, taps and wine, a music calendar, private events). Its hours there have no closing time: 'Tuesday - Friday: 4pm - Close, Saturday - Sunday: 10am - Close', Monday closed. The page also carries injected Spanish-language pharmacy spam."
+ },
+ {
+  "id": "n11209194954",
+  "name": "Silver Fern",
+  "status": "confirmed",
+  "source": "https://www.silverfernmpls.com/",
+  "evidence": "114 E Hennepin Ave. Minneapolis, MN 55414 … Hours 8AM-6PM DAILY Breakfast Served 8AM-11AM Weekdays 8AM-12PM Weekends Lunch Served 11AM-5:45 Weekdays 12PM-5:45 Weekends Happy Hour DAILY 4PM-6PM",
+  "hours": "Mo-Su 08:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. A café and wine bar ('#Cafe | #WineBar'); one set of hours. Closes before 20:00 every day: leaves the late map. OSM had Wednesday to Saturday to 20:00."
+ },
+ {
+  "id": "n11392682899",
+  "name": "The Fox and Pantry",
+  "status": "confirmed",
+  "source": "https://www.thefoxandpantry.com/",
+  "evidence": "763.553.7938 … 15725 37th Ave N Suite 7 Plymouth MN 55446 Our Hours: Monday 7:00am - 5:00pm Tuesday 7:00am - 8:00pm Wednesday 7:00am - 8:00pm Thursday 7:00am - 9:00pm Friday 7:00am - 9:00pm Saturday 7:00am - 9:00pm Sunday 8:00am - 5:00pm",
+  "hours": "Mo 07:00-17:00; Tu-We 07:00-20:00; Th-Sa 07:00-21:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A café that also runs classes, private events and catering. The footer says © 2022."
+ },
+ {
+  "id": "n11556849296",
+  "name": "Loons Coffee",
+  "status": "confirmed",
+  "source": "https://www.loonscoffee.com/",
+  "evidence": "Hours Monday 6:30 AM, 8 PM Tuesday 6:30 AM, 8 PM … Saturday 6:30 AM, 8 PM Sunday 6:30 AM, 8 PM 4648 E Lake St, Minneapolis, MN 55406 … (612) 999-5490",
+  "hours": "Mo-Su 06:30-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The page's schema.org says the same."
+ },
+ {
+  "id": "n12042685879",
+  "name": "Tii cup",
+  "status": "confirmed",
+  "source": "https://www.tiicup.com/locations",
+  "evidence": "Minnesota Uptown 2645 Hennepin Ave Minneapolis, MN 55408 Mon: Closed | Tue-Thu: 3pm-10pm | Fri-Sat: 11am-11pm | Sun: 11am-9pm Order Online",
+  "hours": "Mo off; Tu-Th 15:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The brand's locations page lists 11 shops (10 in Minnesota, one in Chandler, AZ); the Uptown block by street address. OSM had Tuesday to Thursday from 11:00."
+ },
+ {
+  "id": "n12104466939",
+  "name": "TBaar",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Eagan, MN 1278 Town Centre Dr, suite 175 Eagan, MN 55123 Tel: (952) 600-1032 Opening Hours Mon - Thur: 11am - 11pm Fri - Sat: 11am - 11pm Sunday: 11am - 11pm",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's locations page (franchise shops in New York, Massachusetts and Minnesota); the Eagan card by street address and phone. Each card gives its city, address and phone, then its hours; Eagan's is the last card. The hours just above 'Eagan, MN' (Mon-Thur 11am-9pm, Fri-Sun 11am-10pm) end the card before it."
+ },
+ {
+  "id": "n12189417012",
+  "name": "Underground Music Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.undergroundmusicvenue.com/",
+  "evidence": "We host a wide variety of local and regional acts of all genres here at Underground Music Cafe including live music before each Twins home game. … From birthdays and graduations to anniversaries and weddings Underground Music Venue has the space and staff to cater to your specific needs.",
+  "note": "Read with tools/harvest.py on 2026-11-30. A live-music venue and event space (bookings, a ticket liability release); nothing read mentions coffee. Its hours there: 'Wednesday - Saturday: 5pm - 12am, Sunday - Tuesday: By Appointment' (OSM's We-Sa 17:00-24:00)."
+ },
+ {
+  "id": "n12917628401",
+  "name": "Qawah House",
+  "status": "confirmed",
+  "source": "https://qahwahhouse.com/locations",
+  "evidence": "1851 Central Ave NE, Minneapolis, MN 55418 … 8am - 11pm +1 (952) 800-4707 Google Page Order on DoorDash",
+  "hours": "Mo-Su 08:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Qahwah House's own locations page (a chain, about 27 shops in nine states); the Minneapolis card by address and OSM's phone: address, then hours, then phone, as on the other cards. The times have no days; OSM's are the same every day (08:00-23:00), so they count as every day. The page's schema.org (00:00-23:59 every day for every shop) is not visible and was not used."
+ },
+ {
+  "id": "n13449477701",
+  "name": "Qamaria Yemeni Coffee Co",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The reader took the front and contact pages (the contact page has only the roastery in Dearborn, MI); one extra read of the cafés page ('Find a Qamaria Café Near You!', a Storepoint locator) drew no cafés or hours: its locator script loaded, no store list. Nothing for 8685 Central Ave NE. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n13591812452",
+  "name": "Black Coffee and Waffle Bar",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.blackcoffeeandwaffle.com/contact-5",
+  "note": "Read with tools/harvest.py on 2026-11-30. The front and contact pages give two sets of daily hours ('Daily 7:00 am - 4:00 pm', 'Daily 7:00 am - 6:00 pm') for shops named only as 'Marshall' and 'Fargo, ND 58102', with a 'COMING SOON'; neither OSM's address (1595 MN-36, Roseville) nor its phone (651) 330-3064 is in the text read. The site builder's data (07:00-20:00) is not visible and differs from OSM. Both sets close by 18:00."
+ },
+ {
+  "id": "n13626360277",
+  "name": "Cafe YoTo",
+  "status": "not_a_cafe",
+  "source": "https://www.cafeyoto.com/",
+  "evidence": "Cafe Yoto from Chef Yo Hasegawa is a Japanese fast-casual spot in the North Loop neighborhood of Minneapolis, serving up udon, donburi, and temaki for lunch and dinner, both dine-in and takeout. … SISTER RESTAURANTS",
+  "note": "Read with tools/harvest.py on 2026-11-30. A Japanese noodle and rice-bowl restaurant. Its hours there: '11:00 AM - 9:00 PM' with no days (schema.org 11:00-19:30 daily; OSM to 20:00, Friday and Saturday to 21:00)."
+ },
+ {
+  "id": "n13984212301",
+  "name": "Haraz Coffee House",
+  "status": "skipped",
+  "reason": "no hours on the shop's own page",
+  "page": "https://harazcoffeehouse.com/pages/minnesota-locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The 'Locations and Hours' page lists states only; its Minnesota page (read with curl) gives 'Minneapolis 3005 Lyndale Ave S, Minneapolis, MN 55408' with a 'Details' link to Google Maps and no hours. Haraz Coffee House is a chain (shops in 15 states)."
+ },
+ {
+  "id": "n13994089437",
+  "name": "Lowertown Bike Shop Coffee Station",
+  "status": "confirmed_second_look",
+  "source": "https://lowertownbikeshop.com/coffee/",
+  "evidence": "Coffee Shop Fall/Winter Hours Monday 8 a.m. - 1 p.m. Tuesday 8 a.m. - 7 p.m. Wednesday 8 a.m. - 7 p.m. Thursday 8 a.m. - 7 p.m. Friday 8 a.m. - 7 p.m. Saturday 8 a.m. - 6 p.m. … Phone 651-222-0775",
+  "hours": "Mo 08:00-13:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su off",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The coffee station's Fall/Winter hours, in force now (no end date given). They list Monday to Saturday and no Sunday; the bike shop's hours beside them end 'Sunday Closed.' The Labor Day lines are old. Closes before 20:00 every day: leaves the late map. OSM had Tuesday to Friday to 21:00 and Sunday 10:00-14:00. Publish guard: read again on 2026-11-30 (curl), it stands.",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n14176949247",
+  "name": "Pho Mai Cafe",
+  "status": "not_a_cafe",
+  "source": "https://phomai.com/",
+  "evidence": "TREAT YOURSELF TO AN AUTHENTIC VIETNAMESE CULINARY EXPERIENCE AND ATMOSPHERE … RESERVATIONS - ASIA MALL Book a table through Open Table … Contact the restaurant for inquiry … See restaurant info",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again by the coordinator in a browser the same day: the shop's own site presents a Vietnamese restaurant (menu, reservations, catering, 'Best Vietnamese Restaurant'), so it is not a café. The reader had confirmed the Blaine block's hours (Mon-Sat 11:00am-8:30pm, Sun 11:00am-7:30pm, equal to OSM's) and left the café question to the coordinator."
+ },
+ {
+  "id": "n14176949249",
+  "name": "85°C Bakery Cafe",
+  "status": "needs_browser",
+  "reason": "store page not reached: the locator needs a search",
+  "page": "https://www.85cbakerycafe.com/location/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The chain's 'Find a Location' page needs a location typed in; by default it lists six California stores. Its own line ('Currently baking in California, Washington, Oregon, Nevada, Texas, Utah, Hawaii, Arizona, New Jersey, New York, Illinois, Louisiana, Oklahoma, Colorado and New Mexico') does not name Minnesota. Nothing for 301 Northtown Dr NE (Blaine). A chain (would be src brand)."
+ },
+ {
+  "id": "n14176949257",
+  "name": "OneZo Tapioca",
+  "status": "skipped",
+  "reason": "no hours for this shop on the brand's site",
+  "page": "https://www.onezotea.com/en/franchise/contact-us.html",
+  "note": "Read with tools/harvest.py on 2026-11-30. onezotea.com/en/ is OneZo's head-office site in Taiwan; the pages read (front page, franchise contact page) give only the office's 'Mon~Fri 10:00-12:30、13:30-18:00' and nothing for 301 Northtown Dr NE (Blaine). A chain (would be src brand)."
+ },
+ {
+  "id": "n14255591111",
+  "name": "Chimney Cake House",
+  "status": "confirmed",
+  "source": "https://www.chimneycakehousemn.com/",
+  "evidence": "Come visit us 4110 Central Ave NE, STE 205 Columbia Heights, MN 55421 Mon-Thu 11am-10pm · Fri & Sat 11am-12am · Sun 11am-10pm",
+  "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00; Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A dessert shop (chimney cakes, crepes, coffee, matcha). The text ('Stop in until 10pm (midnight on Fridays and Saturdays)') and schema.org say the same."
+ },
+ {
+  "id": "n14290252501",
+  "name": "Sip of Silk",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://www.sipofsilk.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The front and contact pages give 333 SE Huron Blvd, an email and social links, and no hours; the 'Loading...' on the front page is an image placeholder. The menu page was not read."
+ },
+ {
+  "id": "n1705783945",
+  "name": "The Boiler Room Coffee Co.",
+  "status": "confirmed",
+  "source": "https://boilerroom.coffee/",
+  "evidence": "Open 7am Daily 1830 Third Avenue South Sunday 7am - 7pm Monday 7am - 7pm Tuesday 7am - 7pm Wednesday 7am - 9pm Thursday 7am - 9pm Friday 7am - 7pm Saturday 7am - 7pm … (612) 354-4407",
+  "hours": "Mo-Tu 07:00-19:00; We-Th 07:00-21:00; Fr-Su 07:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30."
+ },
+ {
+  "id": "n2249045446",
+  "name": "Tii Cup",
+  "status": "confirmed",
+  "source": "https://www.tiicup.com/locations",
+  "evidence": "Minnesota St. Louis Park 8140 Highway 7 St. Louis Park, MN 55426 Mon-Sun: 11am-9pm Order Online",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The brand's locations page lists 11 shops; the St. Louis Park block by street address (OSM's phone is not on the page)."
+ },
+ {
+  "id": "n2366679437",
+  "name": "Bluestem Bar and Table",
+  "status": "skipped",
+  "reason": "domain leads to another business's site",
+  "page": "https://www.frenchmeadowcafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. bluestembarminneapolis.com leads to frenchmeadowcafe.com, French Meadow Cafe's site at the same address (2610 Lyndale Ave S). Its visible text gives the address and no hours; its schema.org for 2610 Lyndale (Mo-We 07:30-15:00, Th-Su 07:30-20:00) is not visible and differs from OSM. Bluestem is not named on the page read. Not proof it closed."
+ },
+ {
+  "id": "n2431632130",
+  "name": "Curioso Coffee Bar",
+  "status": "confirmed",
+  "source": "https://www.curiosomn.com/ccb-uptown",
+  "evidence": "UPTOWN 3001 Hennepin Ave S, Suite 1100 … Curioso Uptown Monday - Friday: 7:00am - 8:00pm Saturday: 8:00am - 8:00pm Sunday: 8:00am - 4:00pm … 3001 Hennepin Ave S, Suite 1175 Minneapolis, MN 55408 info@curiosomn.com 612-208-9794",
+  "hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Uptown shop's own page; matched by street address and phone. The Northeast shop's hours below it (Weekdays 7:00am-6:00pm, Weekends 8:00am-6:00pm) are another shop's. Square's data in the page (to 14:00) is not visible and was not used."
+ },
+ {
+  "id": "n3077491978",
+  "name": "Coffee & Tea Ltd",
+  "status": "confirmed",
+  "source": "https://coffeeandtealtd.com/contact",
+  "evidence": "Coffee and Tea Limited 2730 West 43rd Street Minneapolis, MN 55410 (612) 920-6344 Hours of Operation: Monday-Friday: 9:00AM-8:00PM Saturday: 9:00AM-6:00PM Sunday: 12:00PM-5:00PM",
+  "hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 12:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The contact page. OSM tags it shop=coffee (a coffee-bean and tea shop); the page read does not say whether drinks are served: left for the coordinator."
+ },
+ {
+  "id": "n3092875788",
+  "name": "Patrick's Bakery & Cafe",
+  "status": "confirmed",
+  "source": "https://patricksbakerycafe.com/locations/southdale/",
+  "evidence": "Visit the Bakery and Café at Southdale Square … 2928 West 66th Street Edina Hours Sunday-Thursday 7am-9pm Friday-Saturday 7am-10pm … P: (612) 861-7570",
+  "hours": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Southdale Square shop's own page. A French bakery and café that also serves dinner (reservations, entrées, a wine night) under one set of hours. OSM had Thursday to 22:00."
+ },
+ {
+  "id": "n3230167861",
+  "name": "Uncommon Grounds Coffeehouse",
+  "status": "confirmed",
+  "source": "https://www.uncommongroundscoffeehouse.com/",
+  "evidence": "Hours: Mon - Fri: 10am - 9pm Sat & Sun: 9am - 9pm Uncommon Grounds Coffeehouse 2809 Hennepin Avenue Uptown Mpls MN 55408 612-872-4811",
+  "hours": "Mo-Fr 10:00-21:00; Sa-Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30."
+ },
+ {
+  "id": "n3497689939",
+  "name": "Sencha Tea Bar",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://senchateabar.com/pages/locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The Locations page holds only an embedded Closeby store locator (closeby.co/embed/29e79b16fb8fabf2d2a2aac0323c836b), which the reader leaves out as an outside frame; one extra read of that locator page in the browser drew nothing (a map, no list). The front page has no hours. Nothing for 1692 Grand Ave."
+ },
+ {
+  "id": "n3682587069",
+  "name": "Caffe Biaggio",
+  "status": "not_a_cafe",
+  "source": "https://www.caffebiaggio.com/",
+  "evidence": "We are your homestyle neighborhood Italian restaurant. Our menu is our interpretation of simple, homestyle Italian food … NOW TAKING RESERVATIONS, BUT NOT REQUIRED … Hours 11-2 & 4-8 Tues--Thur 11-2 & 4-9 Fri Sat 4-9",
+  "note": "Read with tools/harvest.py on 2026-11-30. An Italian restaurant by its own words. Its hours there equal OSM's."
+ },
+ {
+  "id": "n3807855788",
+  "name": "Moona Moono",
+  "status": "confirmed",
+  "source": "https://www.moonamoono.com/",
+  "evidence": "Moona Moono is a modern coffee shop and retail experience in Uptown Minneapolis. … Open 8am-8pm on Tuesdays and Thursdays. 8am-6pm all other days. 3048 Hennepin Ave S Uptown Minneapolis, MN 55408",
+  "hours": "Mo 08:00-18:00; Tu 08:00-20:00; We 08:00-18:00; Th 08:00-20:00; Fr-Su 08:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM had only Thursday to 20:00."
+ },
+ {
+  "id": "n3992911691",
+  "name": "Lodestone Coffee and Games",
+  "status": "confirmed",
+  "source": "https://lodestonegames.com/",
+  "evidence": "Lodestone Coffee and Games 10982 Cedar Lake Road Minnetonka, MN 55305 952-657-5226 Store Hours: Mon-Fri 10a-10p Sat-Sun 8a-8p",
+  "hours": "Mo-Fr 10:00-22:00; Sa-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The contact page says the same. A game store with coffee (Magic cards, events); OSM tags it a café and a games shop."
+ },
+ {
+  "id": "n4326248390",
+  "name": "Five Watt Coffee",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "http://fivewattcoffee.com/",
+  "note": "fivewattcoffee.com leads to indyfueltank.com, a near-empty Turkish-language WordPress page ('İçeriğe geç', 'Anasayfa', 'INDYFUELTANK'), in the harvest and in tools/harvest_browser.mjs on 2026-11-30. Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n5287946342",
+  "name": "Baba's Hummus House & Mana'eesh Bakery",
+  "status": "confirmed",
+  "source": "https://lovebabas.com/pages/babas-cafe",
+  "evidence": "Address 2220 Lyndale Ave. South Minneapolis, MN 55405 Hours Sunday 10 am - 8 pm Monday - Thursday 11 am - 8 pm Friday 11 am - 9 pm Saturday 10 am - 9 pm Questions? Say Hello! hummushouse@lovebabas.com 612.254.8884",
+  "hours": "Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 10:00-21:00; Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The 'babas-cafe' page of the hummus brand's site: hummus bowls and mana'eesh (OSM: middle_eastern;coffee). Possibly a restaurant, left for the coordinator."
+ },
+ {
+  "id": "n544532876",
+  "name": "Ginkgo Coffeehouse",
+  "status": "confirmed",
+  "source": "https://ginkgocoffee.com/",
+  "evidence": "GINKGO coffeehouse - SNELLING 721 N. Snelling Avenue, St. Paul … Monday - Friday: 6:15 am - 8:00 pm Saturday: 6:45 am - 8:00 pm Sunday: 6:45 am - 8:00 pm",
+  "hours": "Mo-Fr 06:15-20:00; Sa-Su 06:45-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page; the Snelling block by street address (the Gardenview shop: Monday - Friday 6:30 am - 4:30 pm)."
+ },
+ {
+  "id": "n577460538",
+  "name": "Take Care",
+  "status": "confirmed",
+  "source": "https://www.takecare.coffee/",
+  "evidence": "Hours NOW OPEN! every day 7am-5pm Location 2038 Marshall Ave, St. Paul Contact lee@takecare.coffee 651.350.4970",
+  "hours": "Mo-Su 07:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Closes before 20:00 every day: leaves the late map. OSM had 06:00 (weekends 07:00) to 20:00."
+ },
+ {
+  "id": "n581241431",
+  "name": "Sencha Tea Bar",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://senchateabar.com/pages/locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. www.senchateabar.com leads to senchateabar.com. The Locations page holds only an embedded Closeby store locator (closeby.co/embed/29e79b16fb8fabf2d2a2aac0323c836b), which the reader leaves out as an outside frame; one extra read of that locator page in the browser drew nothing (a map, no list). Nothing for 2601 Hennepin Ave S."
+ },
+ {
+  "id": "n6332252021",
+  "name": "Mu Mu Tea",
+  "status": "confirmed",
+  "source": "https://www.mumuteausa.com/",
+  "evidence": "313 Huron Blvd SE, Minneapolis, MN 55414 313 Huron Blvd SE, US Sun - Thu 12:00pm - 9:30pm Fri - Sat 12:00pm - 10:00pm Mu Mu Tea",
+  "hours": "Mo-Th 12:00-21:30; Fr-Sa 12:00-22:00; Su 12:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The contact page's footer says the same; its 'Location & Hours' block reads '12:00am' for the opening (with a wrong ZIP, 55077), taken as a slip for 12:00pm."
+ },
+ {
+  "id": "n6773414146",
+  "name": "Pa Tea and Poke",
+  "status": "confirmed",
+  "source": "https://www.pateapoke.com/",
+  "evidence": "(612) 584 - 3167 Monday - Sunday : 11 AM - 8 PM ORDER NOW … 20 University Ave NE, Minneapolis, MN 55413, USA",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Poke bowls and bubble tea ('the finest poke bowls and the most flavorful bubble teas in Minneapolis') under one set of hours; OSM tags it a restaurant (cuisine bubble_tea). Possibly a restaurant, left for the coordinator."
+ },
+ {
+  "id": "n7813340572",
+  "name": "Cuppa Java",
+  "status": "confirmed",
+  "source": "https://cuppajava.com/",
+  "evidence": "Location & Hours 400 Penn Ave S, Minneapolis, MN 55405-2059 Phone: 612.374.4806 Mon - Fri: 6:00 am - 9:00 pm Sat: 7:00 am - 9:00 pm Sun: 7:30 am - 6:00 pm",
+  "hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:30-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Coffee, sandwiches, malts, wine and beer."
+ },
+ {
+  "id": "n811424989",
+  "name": "Turtle Bread Company",
+  "status": "confirmed",
+  "source": "https://www.turtlebread.com/",
+  "evidence": "Chicago Ave 4762 Chicago Ave, Minneapolis Open 7am-8pm · Kitchen until 2:30pm Pizza Biga attached, open 5-8pm. … (612) 823-7333",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Three shops on the page; the Chicago Ave block by street address and phone. 'Open 7am-8pm' gives no days; OSM's hours are the same every day, so it counts as every day (the Linden Hills line names its Sunday exception; this one has none). The shop's own span is taken; the kitchen closes at 2:30pm and Pizza Biga, attached, opens 5-8pm. The Thanksgiving notice (26 November) is past."
+ },
+ {
+  "id": "n9917139029",
+  "name": "Kingdom Coffee",
+  "status": "confirmed",
+  "source": "https://www.kingdomcoffeemn.com/",
+  "evidence": "schema.org on the page: Kingdom Coffee, 7899 Main Street Maple Grove 55369, 7634243866: Mo 06:00-18:00, Tu-Th 06:00-20:00, Fr-Sa 06:00-18:00, Su 07:00-15:00",
+  "hours": "Mo 06:00-18:00; Tu-Th 06:00-20:00; Fr-Sa 06:00-18:00; Su 07:00-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. No hours in the visible text read: these are the page's schema.org for this address and phone (not visible text), taken because they equal OSM's. The schema.org also holds the Brooklyn Park shop (9201 75th Ave N)."
+ },
+ {
+  "id": "w135138182",
+  "name": "Smith Coffee & Cafe",
+  "status": "skipped",
+  "reason": "page data only, disagrees with OpenStreetMap",
+  "page": "https://www.smith1877.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. No hours in the visible text read. The page's schema.org and the site builder's location data (8107 Eden Prairie Road) say 7:30am-4pm every day, Thursday to 9pm; OSM has 07:30-16:30, Thursday to 21:00 and Sunday closed. Not taken."
+ },
+ {
+  "id": "w308116613",
+  "name": "The High Hat",
+  "status": "not_a_cafe",
+  "source": "https://thehighhatmn.com/",
+  "evidence": "Welcome to The High Hat, St. Paul's newest culinary gem … Hours Daily Brunch 8 AM- 2 PM Wed, Thur, Fri, Sat: open 5 PM - 10 PM Happy Hour 5 PM - 6 PM … Thurs-Saturday open for dinner + Jazz club",
+  "note": "Read with tools/harvest.py on 2026-11-30. A brunch and dinner restaurant with a jazz club (Live Jazz, Drinks, ordering for pickup and delivery), in the space of the former Bon Vie Bistro. OSM has the evenings to 23:00."
+ },
+ {
+  "id": "w947929196",
+  "name": "The Briar",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://www.briarbar.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The page gives '7:00 AM - 9:00 PM' (also '07:00 - 21:00') with 'Closed Every Tuesday', and with the address 1231 Washington St NE 'HOURS Monday: 8am - 10pm Tuesday: Closed Wednesday: 8am - 10pm Thursday: 8am - 10pm Friday: 8am - 11pm Saturday: 9am - 11pm Sunday: 9am - 10pm'; its schema.org and builder data have Sunday 9am-8pm (OSM's). What the first set is for is not in the text read. Late either way; briarbar.com, possibly a bar."
+ },
+ {
+  "id": "w97256455",
+  "name": "Sovereign Grounds",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://sovereigngrounds.com/",
+  "note": "SSLError in the harvest and net::ERR_CERT_AUTHORITY_INVALID in tools/harvest_browser.mjs on 2026-11-30: the site's certificate is not trusted. Not proof it closed."
+ }
+]

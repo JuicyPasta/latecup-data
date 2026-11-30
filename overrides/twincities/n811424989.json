@@ -1,0 +1,54 @@
+{
+ "id": "n811424989",
+ "name": "Turtle Bread Company",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://www.turtlebread.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Chicago Ave 4762 Chicago Ave, Minneapolis Open 7am-8pm · Kitchen until 2:30pm Pizza Biga attached, open 5-8pm. … (612) 823-7333 Read with tools/harvest.py on 2026-11-30. Three shops on the page; the Chicago Ave block by street address and phone. 'Open 7am-8pm' gives no days; OSM's hours are the same every day, so it counts as every day (the Linden Hills line names its Sunday exception; this one has none). The shop's own span is taken; the kitchen closes at 2:30pm and Pizza Biga, attached, opens 5-8pm. The Thanksgiving notice (26 November) is past."
+}

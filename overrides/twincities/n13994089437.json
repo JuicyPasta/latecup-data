@@ -1,0 +1,50 @@
+{
+ "id": "n13994089437",
+ "name": "Lowertown Bike Shop Coffee Station",
+ "hours": [
+  [
+   [
+    480,
+    780
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo 08:00-13:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su off",
+ "src": "shop",
+ "source": "https://lowertownbikeshop.com/coffee/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo 08:00-13:00; Tu-Fr 08:00-21:00; Sa 10:00-18:00; Su 10:00-14:00",
+ "note": "OpenStreetMap said \"Mo 08:00-13:00; Tu-Fr 08:00-21:00; Sa 10:00-18:00; Su 10:00-14:00\"; the shop's own source wins. Read: Coffee Shop Fall/Winter Hours Monday 8 a.m. - 1 p.m. Tuesday 8 a.m. - 7 p.m. Wednesday 8 a.m. - 7 p.m. Thursday 8 a.m. - 7 p.m. Friday 8 a.m. - 7 p.m. Saturday 8 a.m. - 6 p.m. … Phone 651-222-0775 Read with tools/harvest.py on 2026-11-30. The coffee station's Fall/Winter hours, in force now (no end date given). They list Monday to Saturday and no Sunday; the bike shop's hours beside them end 'Sunday Closed.' The Labor Day lines are old. Closes before 20:00 every day: leaves the late map. OSM had Tuesday to Friday to 21:00 and Sunday 10:00-14:00. Publish guard: read again on 2026-11-30 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Su); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

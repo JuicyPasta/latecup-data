@@ -1,0 +1,54 @@
+{
+ "id": "n11209194954",
+ "name": "Silver Fern",
+ "hours": [
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-18:00",
+ "src": "shop",
+ "source": "https://www.silverfernmpls.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Tu,Su 08:00-16:00; We-Sa 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Tu,Su 08:00-16:00; We-Sa 08:00-20:00\"; the shop's own source wins. Read: 114 E Hennepin Ave. Minneapolis, MN 55414 … Hours 8AM-6PM DAILY Breakfast Served 8AM-11AM Weekdays 8AM-12PM Weekends Lunch Served 11AM-5:45 Weekdays 12PM-5:45 Weekends Happy Hour DAILY 4PM-6PM Read with tools/harvest.py on 2026-11-30. A café and wine bar ('#Cafe | #WineBar'); one set of hours. Closes before 20:00 every day: leaves the late map. OSM had Wednesday to Saturday to 20:00."
+}

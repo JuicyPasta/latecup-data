@@ -1,0 +1,9 @@
+{
+ "id": "n1077152668",
+ "name": "Aster Cafe",
+ "exclude": true,
+ "source": "https://astercafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo off; Tu-Fr 16:00-23:00; Sa-Su 10:00-23:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A restaurant and wine bar with live music (dining room, reservations, kitchen hours, taps and wine, a music calendar, private events). Its hours there have no closing time: 'Tuesday - Friday: 4pm - Close, Saturday - Sunday: 10am - Close', Monday closed. The page also carries injected Spanish-language pharmacy spam. Read: our European courtyard and bespoke dining room welcome you to savor fresh, inventive d… Aster Cafe takes reservations for indoor dining & live music only. … Hours: Monday: Closed Tuesday - Friday: 4pm - Close … Kitchen Hours … Happy Hour … $5 Taps $7/$30 Sangria $9 Rotating Wine"
+}
