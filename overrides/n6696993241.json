@@ -1,0 +1,54 @@
+{
+ "id": "n6696993241",
+ "name": "Kopitiam",
+ "hours": [
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-22:00",
+ "src": "shop",
+ "source": "https://www.instagram.com/kopitiamnyc/",
+ "official": "kopitiamnyc",
+ "checked": "2026-11-30",
+ "note": "Settled by its official Instagram bio (read 2026-11-30 in a signed-in browser): 'Hours: 10AM - 10PM - 7 days'. Agrees with the home page's visible text (HOURS 7 DAYS A WEEK 10:00 AM - 10:00 PM); the contact page (10:00-21:00) and the schema.org data (11:00-19:00, closed Wednesday) disagree, two of its own channels against them. OSM had 09:00-22:00."
+}
