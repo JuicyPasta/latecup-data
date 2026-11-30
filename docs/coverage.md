@@ -1,9 +1,9 @@
 # Latecup feed coverage
 
-Feed of 2026-11-30T10:20:04Z (`v1/nyc.json`). Written by `python -m latecup_data.report`; the weekly
+Feed of 2026-11-30T10:28:51Z (`v1/nyc.json`). Written by `python -m latecup_data.report`; the weekly
 Action run refreshes it.
 
-**934 places** close at 20:00 or later on at least one day. **600 have hours we confirmed** (64%); the rest carry the OpenStreetMap tag unconfirmed.
+**934 places** close at 20:00 or later on at least one day. **601 have hours we confirmed** (64%); the rest carry the OpenStreetMap tag unconfirmed.
 
 | Borough | Places |
 |---|---|
@@ -17,16 +17,16 @@ Action run refreshes it.
 |---|---|---|---|---|
 | 20:00–20:59 | 187 | 77 | 110 | 106 |
 | 21:00–21:59 | 311 | 75 | 236 | 214 |
-| 22:00–22:59 | 200 | 83 | 117 | 118 |
+| 22:00–22:59 | 200 | 83 | 117 | 119 |
 | 23:00–23:59 | 86 | 43 | 43 | 56 |
 | midnight or later | 91 | 49 | 42 | 57 |
 | open 24 hours | 59 | 5 | 54 | 49 |
 
 | Hours from (`src`) | Places |
 |---|---|
-| `shop`: the shop's own site, ordering page or official social account | 138 |
+| `shop`: the shop's own site, ordering page or official social account | 139 |
 | `brand`: the chain's own store locator | 462 |
-| `osm`: OpenStreetMap, unconfirmed | 334 (of these, 61 have an OSM check date of 2024 or later) |
+| `osm`: OpenStreetMap, unconfirmed | 333 (of these, 61 have an OSM check date of 2024 or later) |
 
 | Kind | Places |
 |---|---|
