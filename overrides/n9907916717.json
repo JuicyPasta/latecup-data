@@ -35,11 +35,11 @@
   [],
   []
  ],
- "hours_text": "Mo 07:30-20:00; Tu 07:30-20:00; We 07:30-20:00; Th 07:30-20:00; Fr 07:30-20:00; Sa off; Su off",
+ "hours_text": "Mo-Fr 07:30-20:00; Sa-Su off",
  "src": "brand",
  "source": "https://www.starbucks.com/store-locator/store/10917",
  "checked": "2026-11-30",
  "osm_hours": "Mo-Th 08:00-14:00",
- "note": "OpenStreetMap said \"Mo-Th 08:00-14:00\"; the brand's own store locator wins. Read from Starbucks' store locator data for store 3928-138154 (8000 Utopia Pkwy).",
- "by": "confirm_brand"
+ "note": "Read twice on 2026-11-30 (the weekly pass, then the desk) from Starbucks' store locator data for store 3928-138154, St. John's University Queens, 8000 Utopia Pkwy: Monday to Friday 7:30 AM to 8:00 PM, Saturday and Sunday Closed, no holiday in the week. A campus store, so its hours can change with the semester. OSM had Mo-Th 08:00-14:00; the publish guard held it back for Friday. Written by hand, so the weekly job leaves it alone.",
+ "second_look": "2026-11-30"
 }

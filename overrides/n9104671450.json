@@ -1,0 +1,53 @@
+{
+ "id": "n9104671450",
+ "hours": [
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-15:00",
+ "src": "shop",
+ "source": "https://www.littlecheflittlecafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su 09:00-17:00",
+ "note": "The shop's own site, visible text: HOURS Daily | 7am to 3pm (and the footer: Mon to Sun 7am to 3pm). OSM had 08:00-20:00. Leaves the late map on its own hours."
+}

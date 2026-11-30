@@ -1,8 +1,53 @@
 {
  "id": "w281841598",
  "name": "Dunkin'",
- "exclude": true,
- "source": "https://locations.dunkindonuts.com/en/ny/bronx/2973-e.-tremont-ave/344428",
- "checked": "2026-11-24",
- "note": "Dunkin's own page for this store no longer exists (HTTP 404 on 2026-11-24): the store is no longer on the brand's locator, so it is left off the map until it is seen there again."
+ "hours": [
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 05:00-22:00; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/2973-e--tremont-ave/store-344428/",
+ "checked": "2026-11-30",
+ "note": "Dunkin's own store page, read 2026-11-30 (a week with no holiday): the schema.org hours (the STORE set) give Monday to Saturday 05:00-22:00, Sunday 05:00-21:00, at 2973 E. Tremont Ave, Bronx 10461. Replaces the exclude of 2026-11-24, which took the store off because its old address (locations.dunkindonuts.com/...) no longer answered; the store is still on Dunkin's locator (chain-layer audit, 2026-11-26). OSM had no hours. Written by hand, so the weekly job leaves it alone: OSM's link for it is dead, so that job cannot read it."
 }

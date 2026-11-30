@@ -1,0 +1,53 @@
+{
+ "id": "n6894162189",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 00:00-24:00",
+ "src": "brand",
+ "source": "https://locations.timhortons.com/en/ny/jamaica/93-40-sutphin-blvd-ground-floor-jamaica-train-station/",
+ "checked": "2026-11-30",
+ "osm_hours": "24/7",
+ "note": "Tim Hortons' own store locator, read twice on 2026-11-30 (a week with no holiday), visible text (Dine-In Hours) and its schema.org hours the same: Monday to Sunday Midnight - 11:59 PM at 93-40 Sutphin Blvd, Jamaica train station (open around the clock, written out on the page, not a 00:00-00:00 value). Equal to OSM's 24/7."
+}

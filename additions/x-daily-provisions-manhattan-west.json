@@ -1,0 +1,59 @@
+{
+ "id": "x-daily-provisions-manhattan-west",
+ "name": "Daily Provisions",
+ "lat": 40.75307,
+ "lon": -73.998559,
+ "addr": "440 W 33rd St",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.dailyprovisions.co/locations/",
+ "checked": "2026-11-30",
+ "web": "https://www.dailyprovisions.co/locations/",
+ "phone": "+16467478610",
+ "note": "Not in OpenStreetMap's café set on 2026-11-30 (OSM has Daily Provisions at 29 Bedford St, 1381 Madison Ave, 375 Amsterdam Ave and 103 E 19th St only). Daily Provisions' own locations page, read 2026-11-30 in a headless browser, visible text: MANHATTAN WEST / 440 West 33rd Street, Suite 90, New York, NY 10001 / 646-747-8610 / Daily 7 AM - 9 PM. Coordinates: NYC GeoSearch (PAD): 440 WEST 33 STREET, BBL 1007297506"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "x-daily-provisions-cobble-hill",
+ "name": "Daily Provisions",
+ "lat": 40.688978,
+ "lon": -73.992451,
+ "addr": "151 Court St",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.dailyprovisions.co/locations/",
+ "checked": "2026-11-30",
+ "web": "https://www.dailyprovisions.co/locations/",
+ "phone": "+16465368080",
+ "note": "Not in OpenStreetMap's café set on 2026-11-30 (OSM has Daily Provisions at 29 Bedford St, 1381 Madison Ave, 375 Amsterdam Ave and 103 E 19th St only). Daily Provisions' own locations page, read 2026-11-30 in a headless browser, visible text: COBBLE HILL / 151 Court St, Brooklyn, NY 11201 / (646) 536-8080 / Daily 7 AM - 9 PM. Coordinates: NYC GeoSearch (PAD): 151 COURT STREET, Brooklyn, BBL 3002790022"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "n6074315900",
+ "hours": [
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    450,
+    960
+   ]
+  ],
+  [
+   [
+    450,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-16:00; Sa-Su 07:30-16:00",
+ "src": "brand",
+ "source": "https://www.birchcoffee.com/pages/visit",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-20:00",
+ "note": "Birch Coffee's own visit page, read in a headless browser, visible text: 8 Spruce Street (entrance is on Beekman Street) / MON-FRI: 7AM-4PM / SAT & SUN: 7:30AM-4PM. OSM had 07:00-20:00. Leaves the late map on its own hours."
+}

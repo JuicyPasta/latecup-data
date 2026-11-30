@@ -1,0 +1,53 @@
+{
+ "id": "n3214830154",
+ "hours": [
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:30-21:00; Sa-Su 08:00-21:00",
+ "src": "shop",
+ "source": "https://www.stationfoods.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:30-21:00; Sa 09:00-21:00; Su 08:00-21:00",
+ "note": "The shop's own site, visible text: HOURS & LOCATIONS / Open Daily / 7:30am - 9pm Monday thru Friday / 8am-9pm Sat/Sun, for both shops (409 Lincoln Place and 170 Seventh Avenue). OSM had Saturday from 09:00."
+}

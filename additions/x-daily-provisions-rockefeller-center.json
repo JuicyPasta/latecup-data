@@ -1,0 +1,59 @@
+{
+ "id": "x-daily-provisions-rockefeller-center",
+ "name": "Daily Provisions",
+ "lat": 40.759149,
+ "lon": -73.979598,
+ "addr": "30 Rockefeller Plaza (concourse level)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-20:00; Sa-Su 08:00-19:00",
+ "src": "shop",
+ "source": "https://www.dailyprovisions.co/locations/",
+ "checked": "2026-11-30",
+ "web": "https://www.dailyprovisions.co/locations/",
+ "phone": "+16467476675",
+ "note": "Not in OpenStreetMap's café set on 2026-11-30 (OSM has Daily Provisions at 29 Bedford St, 1381 Madison Ave, 375 Amsterdam Ave and 103 E 19th St only). Daily Provisions' own locations page, read 2026-11-30 in a headless browser, visible text: ROCKEFELLER CENTER CONCOURSE LEVEL / 30 Rockefeller Center, New York, NY 10112 / (646) 747-6675 / Monday - Friday: 7am-8pm / Saturday-Sunday:8am-7pm. Coordinates: NYC GeoSearch (PAD): 30 ROCKEFELLER PLAZA, BBL 1012657501"
+}

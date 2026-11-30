@@ -1,8 +1,53 @@
 {
  "id": "n8930808505",
  "name": "Dunkin'",
- "exclude": true,
- "source": "https://locations.dunkindonuts.com/en/ny/bronx/3421-e.-tremont-ave/345867",
- "checked": "2026-11-24",
- "note": "Dunkin's own page for this store no longer exists (HTTP 404 on 2026-11-24): the store is no longer on the brand's locator, so it is left off the map until it is seen there again."
+ "hours": [
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ],
+  [
+   [
+    300,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-19:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/3421-e--tremont-ave/store-345867/",
+ "checked": "2026-11-30",
+ "note": "Dunkin's own store page, read 2026-11-30 (a week with no holiday): the schema.org hours (the STORE set) give 05:00-19:00 every day, at 3421 E. Tremont Ave, Bronx 10465. Not late, so it stays off the late map on its own hours. Replaces the exclude of 2026-11-24 (its old address no longer answered; the store is still on Dunkin's locator). OSM had no hours. Written by hand, so the weekly job leaves it alone."
 }

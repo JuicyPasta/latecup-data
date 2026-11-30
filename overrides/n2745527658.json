@@ -1,0 +1,52 @@
+{
+ "id": "n2745527658",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.dailyprovisions.co/locations/",
+ "checked": "2026-11-30",
+ "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read in a headless browser, visible text: UPPER WEST SIDE / 375 Amsterdam Avenue / Daily 7 AM - 9 PM. OSM had no hours, so it is new on the late map."
+}

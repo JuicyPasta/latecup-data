@@ -1,0 +1,844 @@
+[
+ {
+  "id": "n5373644722",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1043768",
+  "evidence": "481 Kings Hwy, store 77707-305737: MONDAY to SUNDAY 5:00 AM to 8:00 PM",
+  "hours": "Mo-Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read twice on 2026-11-30: by the weekly pass and again by the desk. No holiday in the week. The publish guard held it for Sunday (OSM: Mo-Sa 08:00-19:00). Written by hand with second_look; the weekly job leaves hand records alone."
+ },
+ {
+  "id": "n9354070817",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1021819",
+  "evidence": "Shops at Grand Ave, 74-25 Grand Ave., store 54304-286369: MONDAY to SUNDAY 5:00 AM to 9:00 PM",
+  "hours": "Mo-Su 05:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read twice on 2026-11-30: by the weekly pass and again by the desk. No holiday in the week. The publish guard held it for Sunday (OSM: Mo-Sa 05:30-21:00). Written by hand with second_look."
+ },
+ {
+  "id": "n9907916717",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/10917",
+  "evidence": "St. John's University Queens, 8000 Utopia Pkwy, store 3928-138154: MONDAY to FRIDAY 7:30 AM to 8:00 PM; SATURDAY, SUNDAY Closed",
+  "hours": "Mo-Fr 07:30-20:00; Sa-Su off",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read twice on 2026-11-30: by the weekly pass and again by the desk. No holiday in the week. The publish guard held it for Friday (OSM: Mo-Th 08:00-14:00). A campus store: its hours may change with the semester. Written by hand with second_look."
+ },
+ {
+  "id": "w281841598",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/2973-e--tremont-ave/store-344428/",
+  "evidence": "2973 E. Tremont Ave Bronx 10461: Monday-Saturday 05:00-22:00, Sunday 05:00-21:00",
+  "hours": "Mo-Sa 05:00-22:00; Su 05:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Step (8) of BACKLOG #51: the store answers under www.dunkindonuts.com/locations/us/ny/bronx/<address>/store-<n>/ (the old locations.dunkindonuts.com link in OSM no longer does). Read 2026-11-30, a week with no holiday; the schema.org hours are the STORE set. Replaces the exclude of 2026-11-24 ('page 404'). Written by hand, so the weekly job (which follows OSM's dead link) leaves it alone. OSM had no hours: new on the late map."
+ },
+ {
+  "id": "n8930808505",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/3421-e--tremont-ave/store-345867/",
+  "evidence": "3421 E. Tremont Ave Bronx 10465: every day 05:00-19:00",
+  "hours": "Mo-Su 05:00-19:00",
+  "src": "brand",
+  "late": false,
+  "note": "Step (8) of BACKLOG #51: the store answers under www.dunkindonuts.com/locations/us/ny/bronx/<address>/store-<n>/ (the old locations.dunkindonuts.com link in OSM no longer does). Read 2026-11-30, a week with no holiday; the schema.org hours are the STORE set. Replaces the exclude of 2026-11-24 ('page 404'). Written by hand, so the weekly job (which follows OSM's dead link) leaves it alone. Not late, so it stays off the late map, now on its own hours rather than as a dead link."
+ },
+ {
+  "id": "n7070706561",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "exclude_removed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/1-e--233rd-st/store-347530/",
+  "note": "1 E. 233rd St (BP), store 347530: the page answers (https://www.dunkindonuts.com/locations/us/ny/bronx/1-e--233rd-st/store-347530/) and gives 00:00-00:00 every day in every set (isTwentyFourHourService false). OSM has no hours and All The Places' reading of 2026-11-14 none either, so the hours stay unknown. The exclude of 2026-11-24 ('page 404') was wrong and is removed: the place goes back to the to-confirm list (no hours), not onto the map."
+ },
+ {
+  "id": "n5889478638",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/10-w-33rd-st/store-352670/",
+  "note": "10 W 33rd St: the weekly brand run of 2026-11-30 read the page and dropped its record ('no hours'), because the page now gives Thursday as 00:00-00:00 (every set; isTwentyFourHourService false) next to Mo-We 05:30-20:00, Fr 05:30-21:00, Sa 05:00-17:00, Su 06:00-16:00. All The Places (2026-11-14) had Thursday open like the other weekdays. Not guessed: the place falls back to OSM's hours (unconfirmed) until next Monday's run reads a normal Thursday."
+ },
+ {
+  "id": "n11070228708",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/staten-island/2525-victory-blvd/",
+  "evidence": "2525 Victory Blvd: Dine-In Hours Monday to Sunday 6:00 AM - 9:00 PM",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. OSM had Mo-We 06:00-22:00; Fr-Su 06:00-22:00. OSM has no Thursday (its Tim Hortons tags came from the All The Places spider that drops Thursday, README: The chain layer); the page lists Thursday like every other day. Written with second_look for the publish guard."
+ },
+ {
+  "id": "n11293916629",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/fresh-meadows/17312-horace-harding-expressway/",
+  "evidence": "17312 Horace Harding Expy: Dine-In Hours Monday to Sunday 6:00 AM - 9:00 PM",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. OSM had Mo-We 06:00-22:00; Fr-Su 06:00-22:00. OSM has no Thursday (its Tim Hortons tags came from the All The Places spider that drops Thursday, README: The chain layer); the page lists Thursday like every other day. Written with second_look for the publish guard."
+ },
+ {
+  "id": "n9247328221",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/staten-island/1700-richmond-ave/",
+  "evidence": "1700 Richmond Ave: Dine-In Hours Monday to Sunday 5:00 AM - Midnight (dine-in and drive-thru)",
+  "hours": "Mo-Su 05:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. OSM had Mo-We 05:00-22:00; Fr-Su 05:00-22:00. OSM has no Thursday (its Tim Hortons tags came from the All The Places spider that drops Thursday, README: The chain layer); the page lists Thursday like every other day. Written with second_look for the publish guard."
+ },
+ {
+  "id": "n9709878987",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/staten-island/1562-hylan-blvd/",
+  "evidence": "1562 Hylan Blvd: Dine-In Hours Monday to Sunday 5:00 AM - Midnight (dine-in and drive-thru)",
+  "hours": "Mo-Su 05:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. OSM had Mo-We 05:00-24:00; Fr-Su 05:00-24:00. OSM has no Thursday (its Tim Hortons tags came from the All The Places spider that drops Thursday, README: The chain layer); the page lists Thursday like every other day. Written with second_look for the publish guard."
+ },
+ {
+  "id": "n9939526744",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/staten-island/700-south-ave/",
+  "evidence": "700 South Ave: Dine-In Hours Monday to Sunday 6:00 AM - 9:00 PM",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. OSM had Mo-We 06:00-22:00; Fr-Su 06:00-22:00. OSM has no Thursday (its Tim Hortons tags came from the All The Places spider that drops Thursday, README: The chain layer); the page lists Thursday like every other day. Written with second_look for the publish guard."
+ },
+ {
+  "id": "n6894162189",
+  "name": "Tim Hortons",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://locations.timhortons.com/en/ny/jamaica/93-40-sutphin-blvd-ground-floor-jamaica-train-station/",
+  "evidence": "93-40 Sutphin Blvd, Jamaica train station: Dine-In Hours Monday to Sunday Midnight - 11:59 PM",
+  "hours": "Mo-Su 00:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Tim Hortons' own store locator, read twice on 2026-11-30, a week with no holiday: visible text (Dine-In Hours) and the page's schema.org hours agree. Open around the clock, written out on the page (not a 00:00-00:00 value). Equal to OSM's 24/7."
+ },
+ {
+  "id": "n12368030383",
+  "name": "Mouette",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://mouettenyc.com/",
+  "evidence": "OPEN: / all week 8:00 am - 5:00 pm / * / times might differ, for reservation please call us",
+  "hours": "Mo-Su 08:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py and again by the desk, visible text. OSM had Mo-Th 09:30-19:00, Fr-Su 09:00-20:00. Leaves the late map."
+ },
+ {
+  "id": "n9104671450",
+  "name": "Little Chef Little Café",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.littlecheflittlecafe.com/",
+  "evidence": "HOURS / Daily | 7am to 3pm / Subject to change / may be closed for holidays and special events; footer: Mon 7am to 3pm ... Sun 7am to 3pm",
+  "hours": "Mo-Su 07:00-15:00",
+  "src": "shop",
+  "late": false,
+  "note": "Visible text (schema.org says the same). OSM had 08:00-20:00. Leaves the late map."
+ },
+ {
+  "id": "n5093561421",
+  "name": "Lincoln Station",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.stationfoods.com/",
+  "evidence": "HOURS & LOCATIONS / Open Daily / 7:30am - 9pm Monday thru Friday / 8am-9pm Sat/Sun / 409 Lincoln Place / Brooklyn NY / 718.399.2211 / 170 Seventh Avenue / Brooklyn NY / 718.673.5005",
+  "hours": "Mo-Fr 07:30-21:00; Sa-Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Visible text; one block of hours for both shops (the Park Slope one opened January 2026). OSM had Mo-Fr 07:00-20:00, Sa-Su 08:00-20:00."
+ },
+ {
+  "id": "n3214830154",
+  "name": "Lincoln Station",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.stationfoods.com/",
+  "evidence": "HOURS & LOCATIONS / Open Daily / 7:30am - 9pm Monday thru Friday / 8am-9pm Sat/Sun / 409 Lincoln Place / Brooklyn NY / 718.399.2211 / 170 Seventh Avenue / Brooklyn NY / 718.673.5005",
+  "hours": "Mo-Fr 07:30-21:00; Sa-Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Visible text; one block of hours for both shops. OSM had Saturday from 09:00."
+ },
+ {
+  "id": "n5229541507",
+  "name": "1982 Coffee Roasters",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://1982coffeeroasters.com/",
+  "evidence": "Hours / Summer Hours / Sunday: 8am till 7pm ... Saturday: Closed / Sunday: 8am till 8pm / Monday: 8am till 5pm / Tuesday: 8am till 8pm / Wednesday: 8am till 8pm / Thursday: 8am till 5pm / Friday: 8am till 1pm / Saturday: Closed",
+  "hours": "Mo 08:00-17:00; Tu-We 08:00-20:00; Th 08:00-17:00; Fr 08:00-13:00; Sa off; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Visible text. The first set is headed Summer Hours; the second, which holds in November, is OSM's to the minute. The site adds: on days with an in-store event it closes at 5pm."
+ },
+ {
+  "id": "n2562449499",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "WEST VILLAGE / 29 Bedford Street, New York, NY 10014 / (646) 747-8614 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Equal to OSM."
+ },
+ {
+  "id": "n2724283926",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "UPPER EAST SIDE / 1381 Madison Avenue, New York, NY 10029 / 646-747-5353 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Equal to OSM."
+ },
+ {
+  "id": "n2745527658",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "UPPER WEST SIDE / 375 Amsterdam Avenue, New York, NY 10024 / 646-747-8612 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. OSM had no hours: new on the late map."
+ },
+ {
+  "id": "n5757237337",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "UNION SQUARE / 103 E 19th St, New York, NY 10003 / 646-503-4440 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. OSM had no hours: new on the late map."
+ },
+ {
+  "id": "x-daily-provisions-manhattan-west",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "MANHATTAN WEST / 440 West 33rd Street, Suite 90, New York, NY 10001 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Added to additions/ (not in OpenStreetMap's café set). Coordinates: NYC GeoSearch (PAD)."
+ },
+ {
+  "id": "x-daily-provisions-cobble-hill",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "COBBLE HILL / 151 Court St, Brooklyn, NY 11201 / Daily 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Added to additions/ (not in OpenStreetMap's café set). Coordinates: NYC GeoSearch (PAD)."
+ },
+ {
+  "id": "x-daily-provisions-rockefeller-center",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "ROCKEFELLER CENTER CONCOURSE LEVEL / 30 Rockefeller Center, New York, NY 10112 / Monday - Friday: 7am-8pm / Saturday-Sunday:8am-7pm",
+  "hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Added to additions/ (not in OpenStreetMap's café set). Coordinates: NYC GeoSearch (PAD)."
+ },
+ {
+  "id": "x-daily-provisions-brookfield-place",
+  "name": "Daily Provisions",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dailyprovisions.co/locations/",
+  "evidence": "BROOKFIELD PLACE - HUDSON EATS / 225 Liberty Street, #253 / Monday - Friday 7 AM - 8 PM / Saturday 8 AM - 8 PM / Sunday 8 AM - 7 PM",
+  "hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Daily Provisions' own locations page (dailyprovisionsnyc.com now leads to dailyprovisions.co), read with tools/harvest_browser.mjs, visible text. Added to additions/ (not in OpenStreetMap's café set). Coordinates: NYC GeoSearch (PAD)."
+ },
+ {
+  "id": "n2714921295",
+  "name": "Luckin Coffee",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://in.luckincoffee.us/delivery/storedetail?backName=PickupList&deptId=20015&distance=0.03&pageName=mainMenu",
+  "evidence": "770 3rd Ave, New York, NY 10017 (48th & 3rd): Mon-Fri: 07:00-20:00 / Sat: 07:00-18:00 / Sun: 07:00-18:00 (and holiday hours for 24-25 and 31 December, 1 January)",
+  "hours": "Mo-Fr 07:00-20:00; Sa-Su 07:00-18:00",
+  "src": "brand",
+  "late": true,
+  "note": "Luckin's own ordering page, read with tools/harvest_browser.mjs, visible text. Equal to OSM."
+ },
+ {
+  "id": "n6074315900",
+  "name": "Birch Coffee",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.birchcoffee.com/pages/visit",
+  "evidence": "8 Spruce Street / New York, NY 10038 / (entrance is on Beekman Street) / MON-FRI: 7AM-4PM / SAT & SUN: 7:30AM-4PM",
+  "hours": "Mo-Fr 07:00-16:00; Sa-Su 07:30-16:00",
+  "src": "brand",
+  "late": false,
+  "note": "Birch's own visit page, read with tools/harvest_browser.mjs, visible text. OSM had 07:00-20:00. Leaves the late map."
+ },
+ {
+  "id": "n3953943884",
+  "name": "Baba's Pierogies",
+  "area": "nyc",
+  "status": "not_a_cafe",
+  "source": "https://www.babasbk.com/",
+  "note": "Not a café: the shop's own site calls it Brooklyn's First Handmade Pierogi Restaurant since 2013 (pierogies, take-out, catering). Excluded."
+ },
+ {
+  "id": "n10234443658",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n10651869821",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n11036322282",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2553613124",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2717323719",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n2761671634",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6259767847",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6259787768",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n6264476981",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n7795039231",
+  "name": "Gong Cha",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Still on 2026-11-30: gongchausa.com serves a certificate for nxcli.net (its host), so the TLS check fails. Not read, and the check was not bypassed."
+ },
+ {
+  "id": "n3676784853",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n5754840626",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n6259694363",
+  "name": "ViVi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n8923548077",
+  "name": "Vivi BubbleTea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n9241590661",
+  "name": "Vivi Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n11836256036",
+  "name": "ViVi's Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The batch-7 plan was ViVi's official Instagram (@vivibubbletea); Instagram's profile page, fetched without a browser on 2026-11-30, carries no bio and no posts (only the follower count), and the desk's browser reader never opens Instagram. Waits for a session with a signed-in browser."
+ },
+ {
+  "id": "n2834844701",
+  "name": "Le Pain Quotidien",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.lepainquotidien.com/us/en/stores/134%3A%20Mineral_Springs",
+  "note": "Mineral Springs (Central Park West Side, 2 W 69th St), the brand's store page: two spots disagree. The Opening hours table says 06:30 AM until 06:00 PM Monday to Saturday (Sunday's close missing); the text under it says Hours: Mon-Sun 6:30am-8pm. OSM: Mo-Fr 07:00-19:00, Sa-Su 07:00-21:00. Left as it is."
+ },
+ {
+  "id": "n5876444850",
+  "name": "Le Pain Quotidien",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.lepainquotidien.com/us/en/stores",
+  "note": "3 Park Ave is not on Le Pain Quotidien's own store list (2026-11-30; its OSM link is 404). Not taken off on absence alone."
+ },
+ {
+  "id": "n4564273493",
+  "name": "Birch Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.birchcoffee.com/pages/visit",
+  "note": "21 E 27th St (Flatiron) is not on Birch's own visit page, which lists its other shops with hours (OSM's link is 404). Not taken off on absence alone."
+ },
+ {
+  "id": "n13329039603",
+  "name": "Moka & Co.",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://mokanco.com/locations/",
+  "note": "No Brighton Beach shop on Moka & Co.'s own locations page (2026-11-30); OSM's link for it is 404. Not taken off on absence alone."
+ },
+ {
+  "id": "n10043269780",
+  "name": "Qahwah House",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://qahwahhouse.com/locations",
+  "note": "The brand's locations page gives 162 Bedford Ave with only '12' where other shops have hours. No week."
+ },
+ {
+  "id": "n13723798801",
+  "name": "Qahwah House",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://qahwahhouse.com/locations",
+  "note": "The brand's locations page gives 13 Carmine Street with only '12' where other shops have hours. No week."
+ },
+ {
+  "id": "n12798517016",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "heytea.com and heytea.com/stores show no store hours, in a headless browser either (2026-11-30). Same for the other New York Heyteas (2120 86th St, 42-20 27th St, 10 Waverly Pl, 106 Lafayette St, 38-02 Prince St)."
+ },
+ {
+  "id": "n2704040268",
+  "name": "Luckin Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.luckincoffee.us/stores",
+  "note": "Luckin's stores page lists 261 3rd Avenue (21st & 3rd) with no hours; its own ordering page for the store was not found (the one read, 770 3rd Ave, came from OSM's link)."
+ },
+ {
+  "id": "n2717223265",
+  "name": "CoCo Fresh Tea & Juice",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "cocobubbletea.com/locations answers HTTP 410 (gone); OSM's other link for 12 John St (en.coco-tea.com) does not resolve."
+ },
+ {
+  "id": "n11076895105",
+  "name": "Gregory's Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://gregoryscoffee.com/pages/store-locations",
+  "note": "gregoryscoffee.com and its store-locations page are a Coming Soon placeholder (2026-11-30)."
+ },
+ {
+  "id": "n13322266754",
+  "name": "Duane Park Patisserie",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.ringdingbar.com/",
+  "note": "The tagged site is now Ring Ding Bar at 179 Duane St; it shows no hours in a browser, and its schema.org data (08:00-20:00, Fr-Sa to 22:00) is not OSM's (08:00-18:00, Fr-Sa to 20:00), so page data alone is not taken."
+ },
+ {
+  "id": "n2797174560",
+  "name": "Salento Colombian Coffee & Kitchen",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.salento-ny.com/",
+  "note": "No visible hours in a browser; schema.org data 09:00-21:00 daily is not OSM's 08:00-20:00."
+ },
+ {
+  "id": "n2844564754",
+  "name": "69 Coffee Shop",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.69coffeeshop.com/",
+  "note": "A Grubhub-built ordering site: no visible hours; its data (Mo-Sa 07:00-21:00, Su 08:00-21:00) is not OSM's (07:00-20:30, Su 08:00-18:00)."
+ },
+ {
+  "id": "n5397494204",
+  "name": "KULU Desserts Flushing",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kuludesserts.com/",
+  "note": "Only script data (12:00-22:00, incomplete), not OSM's 12:00-00:01; nothing visible in a browser."
+ },
+ {
+  "id": "n14125445101",
+  "name": "Spitfire Cheese & Sundry",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.spitfirecheese.com/",
+  "note": "Two spots disagree: a block '8am - 7pm / Monday ... Sunday' and an HOURS block with 7am-8pm weekdays, 8am-8pm weekends (the latter is OSM's). Left as it is."
+ },
+ {
+  "id": "n13973411229",
+  "name": "Matari Coffee Co.",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.mataricoffee.com/locations",
+  "note": "The locations page has several OPENING TIME blocks; none is tied to 179-30 Hillside Ave (branch not matched)."
+ },
+ {
+  "id": "n2555123886",
+  "name": "Yaya Tea Garden",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://yayatea.com/locations/",
+  "note": "51 Chrystie St is not on Yaya Tea's own locations page (Little Italy is 206 Grand St). Not taken off on absence alone."
+ },
+ {
+  "id": "n4959225990",
+  "name": "Tous les Jours",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://tljus.com/locations/new-york",
+  "note": "Union St is listed with its address only; the page's schema.org data (Mo-Fr 07:00-20:00, Sa-Su 09:00-18:00, the same as Elmhurst's) is not OSM's 07:00-22:00, so page data alone is not taken."
+ },
+ {
+  "id": "n14323247501",
+  "name": "Books N' Cup",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.booksncup.co.uk/location3.html",
+  "note": "The site (booksncup.co.uk, an Edinburgh café) has a Manhattan page: 160 7th Avenue, Mon to Sun 7:00am to 10:00pm, equal to OSM. Not confirmed: OSM has two nodes for it (n14325435301 too), and batch 1 marked it as possible spam; whether the shop exists needs a look first."
+ },
+ {
+  "id": "n14325435301",
+  "name": "Books N' Cup Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://booksncup.co.uk/location3.html",
+  "note": "Duplicate of n14323247501 (same address and site); see there."
+ },
+ {
+  "id": "n2870860294",
+  "name": "Yaaas Tea Forest Hills",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://yaaastea.com/locations",
+  "note": "The site shows only the Farmingdale shop (118 Secatogue Ave). Branch not matched."
+ },
+ {
+  "id": "n2870890239",
+  "name": "Mr. Wish",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.mrwishusa.com/stores",
+  "note": "The site gives only office hours (Mon-Fri 10am - 5pm)."
+ },
+ {
+  "id": "n3856527489",
+  "name": "Frank Ottomanelli's",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "HTTP 403."
+ },
+ {
+  "id": "n5222613656",
+  "name": "The Lost Draft",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.thelostdraft.com/",
+  "note": "The site names the store (398 Broome St) and a heading 'Introduction + Hours (Copy)', no hours."
+ },
+ {
+  "id": "n5328220836",
+  "name": "Art Collective Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://artcollectivecafe.com/",
+  "note": "No visible hours; schema.org data says 08:30 to 04:30 on Mondays and Thursdays, not believable and not OSM's."
+ },
+ {
+  "id": "n6293667225",
+  "name": "Kokoro Cat Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kokorocatcafe.com/",
+  "note": "The site shows only the Flushing café (133-36 37th Ave); nothing for 26 Clinton St."
+ },
+ {
+  "id": "n6925129153",
+  "name": "La Flor de Izucar",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://flordeizucar.com",
+  "note": "No visible hours; the ordering data (Shift4) has 00:00 openings, not believable."
+ },
+ {
+  "id": "n10208288369",
+  "name": "Pep Bakehouse & Coffee Shop",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://pepbakery.com/",
+  "note": "No hours on the site's home or contact page (both shops)."
+ },
+ {
+  "id": "n9051228617",
+  "name": "Pep Bakehouse and Coffee Shop",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://pepbakery.com/",
+  "note": "No hours on the site's home or contact page (both shops)."
+ },
+ {
+  "id": "n10828734042",
+  "name": "Early Edition Espresso Bar",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The domain does not resolve."
+ },
+ {
+  "id": "n5351619383",
+  "name": "Cute Cat Café",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "TLS error."
+ },
+ {
+  "id": "n5585374466",
+  "name": "Ludlow Coffee Supply",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "HTTP 403."
+ },
+ {
+  "id": "n5709144091",
+  "name": "Cafe Tabaco and Ron",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Connection failed."
+ },
+ {
+  "id": "n5709672352",
+  "name": "Sahara Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "TLS error."
+ },
+ {
+  "id": "n5840570545",
+  "name": "Rocco's",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "Connection failed."
+ },
+ {
+  "id": "n5874439929",
+  "name": "Cafe M Seneca",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "TLS error."
+ },
+ {
+  "id": "n835414667",
+  "name": "Niko Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "HTTP 403."
+ },
+ {
+  "id": "n8881081277",
+  "name": "one cup tea",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "TLS error."
+ },
+ {
+  "id": "n6236928056",
+  "name": "Joey Bats Café",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://joeybatscafe.com/",
+  "note": "Nothing on the page, in a browser either."
+ },
+ {
+  "id": "n9501235662",
+  "name": "For the Record",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://fortherecordnyc.com/",
+  "note": "A record shop's Shopify site: no hours, in a browser either."
+ },
+ {
+  "id": "n9559658875",
+  "name": "Beard Papa's",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.beardpapas.com/locations",
+  "note": "The tagged page is 404; the locations and contact pages show no hours in a browser."
+ },
+ {
+  "id": "n9644541103",
+  "name": "Machi machi",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "machimachi.us now leads to a missing Adobe Portfolio page."
+ },
+ {
+  "id": "n9325661457",
+  "name": "Cafe Aroma",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The tagged link is a listing site (foodeist.com); not used."
+ },
+ {
+  "id": "w884524432",
+  "name": "Five Stuy Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "note": "The tagged link is a menu listing (singleplatform.com); not used."
+ },
+ {
+  "id": "n8953971452",
+  "name": "Möge tee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "note": "Long Island City (42-32 Crescent Street) is still listed with the hours left blank (2026-11-30)."
+ },
+ {
+  "id": "n9845209353",
+  "name": "Moge Tee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.mogeteeusa.com/store-locations-1/ny",
+  "note": "Still no Bensonhurst store on Möge Tee's own NY list (2026-11-30)."
+ },
+ {
+  "id": "n12586031248",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "No store hours on heytea.com or heytea.com/stores, in a headless browser either (2026-11-30)."
+ },
+ {
+  "id": "n12798525382",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "No store hours on heytea.com or heytea.com/stores, in a headless browser either (2026-11-30)."
+ },
+ {
+  "id": "n13868328704",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "No store hours on heytea.com or heytea.com/stores, in a headless browser either (2026-11-30)."
+ },
+ {
+  "id": "n8750573619",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "No store hours on heytea.com or heytea.com/stores, in a headless browser either (2026-11-30)."
+ },
+ {
+  "id": "n9658579984",
+  "name": "Heytea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.heytea.com/stores",
+  "note": "No store hours on heytea.com or heytea.com/stores, in a headless browser either (2026-11-30)."
+ }
+]

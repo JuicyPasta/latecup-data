@@ -1,0 +1,53 @@
+{
+ "id": "n12368030383",
+ "hours": [
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://mouettenyc.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 09:30-19:00; Fr-Su 09:00-20:00",
+ "note": "The shop's own site, visible text: OPEN: all week 8:00 am - 5:00 pm (with: times might differ, for reservation please call us). OSM had 19:00-20:00 closings. Leaves the late map on its own hours."
+}
