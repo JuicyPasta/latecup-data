@@ -1,0 +1,55 @@
+{
+ "id": "n5906974191",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 04:30-22:00; Tu 04:30-22:00; We 04:30-22:00; Th 04:30-22:00; Fr 04:30-22:00; Sa 04:30-22:00; Su 04:30-22:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/8577100",
+ "checked": "2026-11-30",
+ "osm_hours": null,
+ "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 85771-313344 (John F. Kennedy International Airport).",
+ "by": "confirm_brand"
+}

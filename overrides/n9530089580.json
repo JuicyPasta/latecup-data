@@ -22,8 +22,8 @@
   ],
   [
    [
-    240,
-    1320
+    300,
+    960
    ]
   ],
   [
@@ -34,7 +34,7 @@
   ],
   [
    [
-    360,
+    240,
     1320
    ]
   ],
@@ -45,10 +45,10 @@
    ]
   ]
  ],
- "hours_text": "Mo 05:00-22:00; Tu 05:00-22:00; We 05:00-22:00; Th 04:00-22:00; Fr 05:00-22:00; Sa 06:00-22:00; Su 06:00-22:00",
+ "hours_text": "Mo 05:00-22:00; Tu 05:00-22:00; We 05:00-22:00; Th 05:00-16:00; Fr 05:00-22:00; Sa 04:00-22:00; Su 06:00-22:00",
  "src": "brand",
  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/1369-broadway/store-350464/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "osm_hours": "Mo-Fr 05:00-21:00; Sa-Su 06:00-21:00",
  "note": "OpenStreetMap said \"Mo-Fr 05:00-21:00; Sa-Su 06:00-21:00\"; the brand's own store locator wins. Read from the store page's schema.org opening hours.",
  "by": "confirm_brand"

@@ -1,0 +1,55 @@
+{
+ "id": "n7093921924",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    780
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-13:00; Th 05:00-21:00; Fr 05:00-21:30; Sa 05:00-21:30; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1018081",
+ "checked": "2026-11-30",
+ "osm_hours": null,
+ "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 49234-267387 (28 W 48Th St).",
+ "by": "confirm_brand"
+}

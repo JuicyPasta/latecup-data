@@ -1,0 +1,55 @@
+{
+ "id": "n2562438646",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/12294",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 06:00-22:00; Fr-Sa 06:00-23:00",
+ "note": "OpenStreetMap said \"Su-Th 06:00-22:00; Fr-Sa 06:00-23:00\"; the brand's own store locator wins. Read from Starbucks' store locator data for store 7456-3949 (83 W 125Th St).",
+ "by": "confirm_brand"
+}

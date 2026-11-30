@@ -1,0 +1,55 @@
+{
+ "id": "n10698237278",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 07:00-21:00; Tu 07:00-21:00; We 07:00-21:00; Th 07:00-21:00; Fr 07:00-21:00; Sa 07:00-21:00; Su 07:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/17311",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read from Starbucks' store locator data for store 73708-104729 (8989 Union Turnpike).",
+ "by": "confirm_brand"
+}

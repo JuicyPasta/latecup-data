@@ -23,33 +23,33 @@
   [
    [
     330,
-    1380
+    1200
    ]
   ],
   [
    [
     330,
-    1380
+    1260
    ]
   ],
   [
    [
-    330,
-    1380
+    360,
+    1260
    ]
   ],
   [
    [
-    330,
-    1320
+    360,
+    1260
    ]
   ]
  ],
- "hours_text": "Mo 05:30-23:00; Tu 05:30-23:00; We 05:30-23:00; Th 05:30-23:00; Fr 05:30-23:00; Sa 05:30-23:00; Su 05:30-22:00",
+ "hours_text": "Mo 05:30-23:00; Tu 05:30-23:00; We 05:30-23:00; Th 05:30-20:00; Fr 05:30-21:00; Sa 06:00-21:00; Su 06:00-21:00",
  "src": "brand",
  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/201-madison-st/store-351339/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "osm_hours": "Mo-Sa 05:30-23:00; Su 05:30-22:00",
- "note": "Agrees with OpenStreetMap. Read from the store page's schema.org opening hours.",
+ "note": "OpenStreetMap said \"Mo-Sa 05:30-23:00; Su 05:30-22:00\"; the brand's own store locator wins. Read from the store page's schema.org opening hours.",
  "by": "confirm_brand"
 }

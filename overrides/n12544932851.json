@@ -1,0 +1,55 @@
+{
+ "id": "n12544932851",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1014942",
+ "checked": "2026-11-30",
+ "osm_hours": null,
+ "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 29941-255665 (1077 3Rd Ave).",
+ "by": "confirm_brand"
+}

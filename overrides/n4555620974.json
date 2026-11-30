@@ -1,0 +1,55 @@
+{
+ "id": "n4555620974",
+ "name": "Starbucks Reserve",
+ "hours": [
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 07:30-22:00; Tu 07:30-22:00; We 07:30-22:00; Th 07:30-22:00; Fr 07:30-23:00; Sa 07:30-23:00; Su 07:30-22:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1023893",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00\"; the brand's own store locator wins. Read from Starbucks' store locator data for store 47906-260268 (61 9Th Ave).",
+ "by": "confirm_brand"
+}

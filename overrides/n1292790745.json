@@ -1,0 +1,55 @@
+{
+ "id": "n1292790745",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/14439",
+ "checked": "2026-11-30",
+ "osm_hours": "05:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read from Starbucks' store locator data for store 8812-95025 (90 Park Ave).",
+ "by": "confirm_brand"
+}

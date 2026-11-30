@@ -1,0 +1,55 @@
+{
+ "id": "n2552912772",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ],
+  [
+   [
+    270,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo 04:30-23:00; Tu 04:30-23:00; We 04:30-23:00; Th 04:30-23:00; Fr 04:30-23:00; Sa 04:30-23:00; Su 04:30-23:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/13484",
+ "checked": "2026-11-30",
+ "osm_hours": null,
+ "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 7296-1042 (61-51 188Th Street).",
+ "by": "confirm_brand"
+}

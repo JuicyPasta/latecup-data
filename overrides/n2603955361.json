@@ -1,0 +1,55 @@
+{
+ "id": "n2603955361",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1290
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-21:30; Tu 05:00-21:30; We 05:00-21:30; Th 05:00-21:30; Fr 05:00-21:30; Sa 05:00-21:30; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/18042",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 05:00-21:30; Sa 06:00-21:30; Su 06:00-20:30",
+ "note": "OpenStreetMap said \"Mo-Fr 05:00-21:30; Sa 06:00-21:30; Su 06:00-20:30\"; the brand's own store locator wins. Read from Starbucks' store locator data for store 14300-116726 (4001 Broadway).",
+ "by": "confirm_brand"
+}

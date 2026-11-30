@@ -1,0 +1,55 @@
+{
+ "id": "n3843979174",
+ "name": "Starbucks",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/6966",
+ "checked": "2026-11-30",
+ "osm_hours": null,
+ "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 11931-106884 (3503 Johnson Ave).",
+ "by": "confirm_brand"
+}
