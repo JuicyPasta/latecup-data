@@ -3,9 +3,9 @@
 On 2026-11-30 at 23:22Z the `refresh` run got HTTP 504 from maps.mail.ru and
 502 from overpass-api.de, the next server timed out, and the last one, a
 mirror fed from a daily extract, answered with data of 2026-11-29 21:21Z. The
-run before had published data of 2026-11-30 22:38Z, so every area went a day
-back (Chicago 611 -> 618 places). Three runs earlier that weekend did the
-same, going back 13 to 37 hours. Now each area's run statistics say which
+run before had published data of 2026-11-30 22:38Z, so every area was built
+from data a day older than what was live. Three runs earlier that weekend did
+the same, going back 13 to 37 hours. Now each area's run statistics say which
 data its file was built from (`osm_base`); the pull asks the other servers
 when an answer is older, and an area that can only get older data keeps its
 published files.
