@@ -276,6 +276,7 @@ python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m latecup_data.report work/site-us --us docs/coverage-us.md    # coverage of every area in a site
 .venv/bin/python -m latecup_data.switches                                        # what switches.json turns on
 .venv/bin/python tools/compare_builds.py main --osm work/osm.json                # New York from this checkout and from main, file by file
+.venv/bin/python tools/compare_builds.py main --area chicago --osm work/pulls/chicago.json --site work/gh-pages   # another area, beside New York on a copy of gh-pages
 tools/released_app_check/run.sh work/site-us                                     # the first release's own feed code on a built site (needs Flutter and the app's repository)
 .venv/bin/python tools/audit_chain_layer.py                                      # the chain layer against our own readings
 REPORTS_CSV_URL=… .venv/bin/python -m latecup_data.votes --site work/site        # the votes file (empty without the URL)
