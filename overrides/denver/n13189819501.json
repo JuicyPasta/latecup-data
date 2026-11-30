@@ -1,0 +1,54 @@
+{
+ "id": "n13189819501",
+ "name": "NovaCane",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-20:00",
+ "src": "shop",
+ "source": "https://drinknovacane.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Visit us Open seven days a week Hours Monday - Sunday 11:00 AM - 8:00 PM Address 1000 S Federal Blvd Denver, CO 80219 Phone (303) 500-3300 Read with tools/harvest.py on 2026-11-30. 'NovaCane Sugarcane Juice + Açaí': sugarcane juice and açaí bowls (OSM: bubble_tea). schema.org says the same. Equal to OSM."
+}

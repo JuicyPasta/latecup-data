@@ -1,0 +1,9 @@
+{
+ "id": "n2793929037",
+ "name": "LambShoppe",
+ "exclude": true,
+ "source": "https://www.thelambshoppe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Tu, Th 10:00-18:00; Fr-Su 10:00-17:00; We 10:00-20:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. The home page read once more with curl to look for a café: a yarn shop, with no coffee or café on the page. Its 'Shoppe Hours' (Monday - Thursday 10am - 6pm, Wednesday to 8pm, the weekly Open Craft Night; Friday-Sunday 10am - 5pm) equal OSM's. Read: LambShoppe is Denver's coziest shop for yarn, needles, hooks, and supplies for knitting, crochet, and embroidery. ... Stop in, sit and chat with fellow knitters and crocheters while you work on your project"
+}

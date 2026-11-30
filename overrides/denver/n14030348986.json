@@ -1,0 +1,54 @@
+{
+ "id": "n14030348986",
+ "name": "All Is Well",
+ "hours": [
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:30-23:00",
+ "src": "shop",
+ "source": "https://theallinnhotel.com/eat-drink/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:30-00:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:30-00:00\"; the shop's own source wins. Read: ALL IS WELL Open 7:30am to 11pm. All Is Well is both the lobby of The All Inn Hotel, and a lively space to enjoy coffee, breakfast, lunch, cocktails, and dinner. The all day café is a social hub for hotel guests and Denver locals ... 3015 E. Colfax Ave. Read with tools/harvest.py on 2026-11-30. The hotel's own page. The times carry no days; OSM's table is the same every day (07:30-24:00), so they are read as every day. An all-day café with cocktails and dinner under one span: the whole span was taken. OSM had 24:00."
+}

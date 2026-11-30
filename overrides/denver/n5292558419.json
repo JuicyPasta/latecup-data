@@ -1,0 +1,54 @@
+{
+ "id": "n5292558419",
+ "name": "Tea+",
+ "hours": [
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ],
+  [
+   [
+    630,
+    1230
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:30-20:30",
+ "src": "shop",
+ "source": "https://teaplus.getrestaurantops.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 10:30-20:30",
+ "note": "Agrees with OpenStreetMap. Read: HOURS Sunday - Saturday 10:30 AM - 8:30 PM LOCATION 4690 S YOSEMITE ST UNIT Unit A GREENWOOD VILLAGE, CO 80111 US Read with tools/harvest.py on 2026-11-30. The shop's own ordering site (RestaurantOps). The harvest flagged a theme's sample text: the About text is 'Lorem ipsum sit amet' and the email example2@restaurantops.co, but the hours sit with this shop's own address, and they equal OSM's (two sources agree)."
+}

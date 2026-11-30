@@ -1,0 +1,54 @@
+{
+ "id": "n12455921726",
+ "name": "RareTea",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://rareteaaurora.square.site/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Location data of the shop's own Square site for 'RareTea Aurora', 14535 E Alameda Ave: square_business_hours SUN-SAT 11:00-21:00, pickup the same; the page shows 'Pickup from 14535 E Alameda Ave Unit B' Read with tools/harvest_browser.mjs on 2026-11-30. No hours in the visible text (the ordering page and its menu). The page's data alone is taken because it equals OpenStreetMap's hours, the rule docs/accuracy.md has for schema.org. The dine-in kiosk settings in the same data (00:00-23:59) are not the shop's hours."
+}

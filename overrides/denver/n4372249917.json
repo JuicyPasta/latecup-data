@@ -1,0 +1,54 @@
+{
+ "id": "n4372249917",
+ "name": "Denver Cat Company",
+ "hours": [
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-19:00; Fr-Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://www.denvercatco.com/book-a-visit",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 10:00-18:00; Fr-Sa 10:00-20:00; Su 10:00-17:00",
+ "note": "OpenStreetMap said \"Mo-Th 10:00-18:00; Fr-Sa 10:00-20:00; Su 10:00-17:00\"; the shop's own source wins. Read: We are located at 3929 Tennyson St, Denver, CO 80212. We are open 10-7 M-Th and 10-8 Fri-Sun. ... Mon-Thur 10-7 Fri-Sun 10-8 3929 Tennyson St, Denver, CO 80212 Read with tools/harvest.py on 2026-11-30. The book-a-visit page and every page's footer agree. A cat café: visits are $15, and 'A beverage selection and basic packaged snacks are available for purchase.' OSM had Monday to Thursday to 18:00 and Sunday to 17:00."
+}

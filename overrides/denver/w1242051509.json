@@ -1,0 +1,54 @@
+{
+ "id": "w1242051509",
+ "name": "Logan House Coffee Co.",
+ "hours": [
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-17:00",
+ "src": "shop",
+ "source": "https://loganhousecoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-18:00, Sa-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-18:00, Sa-Su 07:00-20:00\"; the shop's own source wins. Read: Locations ... Stanley Marketplace 2501 Dallas St. Aurora, CO 80010 ... Hours Downtown Denver Monday - Friday 7am - 3pm Stanley Marketplace Everyday 7am - 5pm Catalyst RiNo Monday - Friday 7am - 2pm Lowry Everyday 7am - 4pm ... Call us at (720)-515-7752 Read with tools/harvest.py on 2026-11-30. Read again with curl to see the hours list in order (the reader's excerpt left out its first label). Four shops; the footer gives each shop's address, then each shop's hours under its name: Stanley Marketplace's are 'Everyday 7am - 5pm'. OSM's phone is the site's. Closes before 20:00 every day: leaves the late map."
+}

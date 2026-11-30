@@ -1,0 +1,54 @@
+{
+ "id": "n12720521095",
+ "name": "Wake & Take Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://bestcoffeeinaurora.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 07:00-19:00; Fr-Sa 07:00-22:00",
+ "note": "OpenStreetMap said \"Su-Th 07:00-19:00; Fr-Sa 07:00-22:00\"; the shop's own source wins. Read: WAKE & TAKE CAFE AND EVENT CENTER, LTD 2337 S Blackhawk St Unit 115c Aurora, CO 80014 Get Directions Hours Open: Sun-Thu 7 am-9 pm Fri-Sat 7 am-10 pm ... Call us at (720)-999-5448 Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. OSM had Sunday to Thursday to 19:00."
+}

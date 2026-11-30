@@ -1,0 +1,54 @@
+{
+ "id": "n9800657517",
+ "name": "Coffee Story",
+ "hours": [
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-23:00; Fr-Sa 08:00-24:00; Su 08:00-23:00",
+ "src": "shop",
+ "source": "https://coffeestoryco.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 08:00-23:00; Fr-Sa 08:00-00:00",
+ "note": "Agrees with OpenStreetMap. Read: OPENING HOURS We are open: 8am-11pm Sun-Thurs 8am-12am Fri-Sat ... WHERE WE ARE 2222 S Havana St Unit A1, Aurora CO 80014; FAQ: 'Sunday through Thursday from 8am to 11pm, and Friday and Saturday from 8am to midnight.' Read with tools/harvest.py on 2026-11-30. The footer and the FAQ agree; schema.org says the same. Equal to OSM."
+}

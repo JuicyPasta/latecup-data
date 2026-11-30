@@ -1,0 +1,55 @@
+{
+ "id": "n2016835448",
+ "name": "Tea Street",
+ "hours": [
+  [
+   [
+    630,
+    1320
+   ]
+  ],
+  [
+   [
+    630,
+    1320
+   ]
+  ],
+  [
+   [
+    630,
+    1320
+   ]
+  ],
+  [
+   [
+    630,
+    1320
+   ]
+  ],
+  [
+   [
+    630,
+    1380
+   ]
+  ],
+  [
+   [
+    630,
+    1380
+   ]
+  ],
+  [
+   [
+    630,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:30-22:00; Fr-Sa 10:30-23:00; Su 10:30-22:00",
+ "src": "shop",
+ "source": "https://www.teastreetdenver.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo,We-Th,Su 12:00-20:00; Tu off; Fr-Sa 12:00-21:00",
+ "note": "OpenStreetMap said \"Mo,We-Th,Su 12:00-20:00; Tu off; Fr-Sa 12:00-21:00\"; the shop's own source wins. Read: 4090 East Mississippi Avenue Denver, CO, 80246 United States 7208638636 teastreetdenver@gmail.com Hours Sunday - Thursday: 10:30am - 10:00pm Friday, Saturday: 10:30am - 11:00pm ORDER ONLINE Parker Sun, Mon, Wed, Thur - 12pm - 8pm Fri, Sat - 12pm - 9pm Tue - closed Read with tools/harvest.py on 2026-11-30. Two shops on the page; this block matched by address and phone. OSM's hours (Tuesday closed, 12:00 to 20:00/21:00) are the Parker shop's (16524 Keystone Blvd), listed next on the page. The page's schema.org and site data (Monday closed, 11:00 to 20:00/21:00) disagree; the visible text wins. Publish guard: read again on 2026-11-30 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Tu); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

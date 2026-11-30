@@ -1,0 +1,54 @@
+{
+ "id": "n6597188619",
+ "name": "Hunter Bay Coffee Roasters",
+ "hours": [
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1110
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 06:30-18:30; Fr 06:30-20:30; Sa 07:00-20:30; Su 07:00-18:30",
+ "src": "shop",
+ "source": "https://www.hunterbay.com/pages/coffee-bar-arvada-colorado",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 06:30-18:30; Fr 06:30-20:30; Sa 07:00-20:30; Su 07:00-18:30",
+ "note": "Agrees with OpenStreetMap. Read: Hours: Monday - Thursday: 6:30 a.m. - 6:30 p.m. Friday: 6:30 a.m. - 8:30 p.m. Saturday: 7:00 a.m. - 8:30 p.m. Sunday: 7:00 a.m. - 6:30 p.m. Phone: 303-990-9650 Address: 5600 Olde Wadsworth Blvd. Arvada, Colorado 80002 Read with tools/harvest.py on 2026-11-30. The roaster's page for its Arvada coffee bar; address and phone matched. Equal to OSM."
+}

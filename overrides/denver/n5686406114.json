@@ -1,0 +1,54 @@
+{
+ "id": "n5686406114",
+ "name": "Hello Darling",
+ "hours": [
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-17:00",
+ "src": "shop",
+ "source": "https://hellodarling.cafe/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-21:00\"; the shop's own source wins. Read: We're a café & cocktail lounge in Denver, CO. ... Hours Mon - Thur 7am - 10pm Fri & Sat 7am - 11pm Sunday 7am - 9pm Coffee Service 7am - 5pm Daily Locations Commons Park 1610 Little Raven St. STE 110 ... (720) 541-8023 Read with tools/harvest.py on 2026-11-30, and again with curl. 'A café & cocktail lounge': the café's hours are the 'Coffee Service 7am - 5pm Daily'; the lounge's run to 22:00 (23:00 Friday and Saturday, 21:00 Sunday), which is OSM's. One set of hours for both shops (Commons Park and West Highlands, 3484 W 32nd Ave); OSM's phone is the page's. Closes before 20:00 every day: leaves the late map. The Thanksgiving line was ignored."
+}

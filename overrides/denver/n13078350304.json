@@ -1,0 +1,54 @@
+{
+ "id": "n13078350304",
+ "name": "Mo Mo Tea",
+ "hours": [
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ],
+  [
+   [
+    660,
+    1245
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-20:45",
+ "src": "shop",
+ "source": "https://momomilkteahouse.com/contact-us",
+ "checked": "2026-11-30",
+ "osm_hours": "11:00-20:45",
+ "note": "Agrees with OpenStreetMap. Read: Opening Hours Sunday 11:00 AM - 8:45 PM Monday 11:00 AM - 8:45 PM Tuesday 11:00 AM - 8:45 PM ... Saturday 11:00 AM - 8:45 PM ... Get in Touch 3602 River Point Pkwy Unit C, Englewood, Colorado, 80110 (303) 761-4017 Read with tools/harvest.py on 2026-11-30. The shop's own site (UENI), all seven days listed. Equal to OSM."
+}
