@@ -1,46 +1,46 @@
 # Latecup feed coverage, every area
 
-Feed of 2026-11-27T19:43:41Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`. Built into `work/site-us/` on 2026-11-27 and not published: the saved OpenStreetMap pulls (New York by its own area query, data of 2026-11-25; the 31 rectangles, data of 2026-11-27 UTC), every override and addition in the repository, and both switches on: the chain layer, with a reading written by hand over it and the weekly pass's records under it, and the manifest's `indie`, `indie_confirmed` and `help`. No visitors' records exist yet, and no area publishes visitors' hours.
+Feed of 2026-11-30T22:46:00Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
 
 Every place closes at 20:00 or later on at least one day. Independent and chain are the feed's `chain` field: a brand with 5 or more locations in the area is a chain there. The closing columns are the latest closing of the week; "24 h" is open all week.
 
 | Area | Places | Independent | Chain | `shop` | `brand` | `visitors` | `osm` | 20 | 21 | 22 | 23 | midnight or later | 24 h | Bytes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Los Angeles + Orange County | 1,247 | 236 | 1,011 | 0 | 936 | 0 | 311 | 374 | 357 | 277 | 178 | 58 | 3 | 497,647 |
-| New York City | 1,150 | 334 | 816 | 128 | 678 | 0 | 344 | 301 | 429 | 194 | 84 | 83 | 59 | 466,886 |
-| Dallas-Fort Worth | 666 | 91 | 575 | 0 | 540 | 0 | 126 | 208 | 223 | 132 | 83 | 20 | 0 | 260,007 |
-| SF Bay Area | 660 | 187 | 473 | 0 | 369 | 0 | 291 | 219 | 255 | 106 | 51 | 26 | 3 | 258,045 |
-| Chicago | 618 | 75 | 543 | 0 | 429 | 0 | 189 | 199 | 229 | 64 | 14 | 21 | 91 | 249,981 |
-| Phoenix | 461 | 49 | 412 | 0 | 394 | 0 | 67 | 125 | 211 | 35 | 73 | 14 | 3 | 186,823 |
-| Houston | 444 | 59 | 385 | 0 | 366 | 0 | 78 | 126 | 148 | 105 | 50 | 14 | 1 | 177,880 |
-| Detroit + Dearborn + Ann Arbor | 357 | 48 | 309 | 0 | 237 | 0 | 120 | 147 | 127 | 45 | 18 | 12 | 8 | 136,811 |
-| Atlanta | 354 | 64 | 290 | 0 | 263 | 0 | 91 | 157 | 95 | 50 | 29 | 14 | 9 | 143,326 |
-| Boston | 338 | 60 | 278 | 0 | 224 | 0 | 114 | 127 | 130 | 35 | 21 | 12 | 13 | 133,152 |
-| Washington DC | 333 | 77 | 256 | 0 | 218 | 0 | 115 | 143 | 112 | 39 | 16 | 20 | 3 | 136,905 |
-| Miami-Fort Lauderdale | 321 | 41 | 280 | 0 | 268 | 0 | 53 | 71 | 156 | 59 | 19 | 14 | 2 | 130,442 |
-| Seattle + Eastside | 313 | 159 | 154 | 0 | 119 | 0 | 194 | 149 | 89 | 43 | 13 | 14 | 5 | 123,510 |
-| San Diego | 301 | 76 | 225 | 0 | 213 | 0 | 88 | 119 | 89 | 55 | 25 | 11 | 2 | 121,700 |
-| Las Vegas | 261 | 25 | 236 | 0 | 231 | 0 | 30 | 57 | 105 | 45 | 39 | 13 | 2 | 103,066 |
-| Denver | 252 | 78 | 174 | 0 | 166 | 0 | 86 | 110 | 77 | 24 | 29 | 11 | 1 | 101,733 |
-| Philadelphia | 243 | 38 | 205 | 0 | 176 | 0 | 67 | 123 | 74 | 18 | 12 | 8 | 8 | 96,891 |
-| Orlando | 238 | 33 | 205 | 0 | 180 | 0 | 58 | 64 | 110 | 32 | 26 | 2 | 4 | 95,478 |
-| Portland | 221 | 76 | 145 | 0 | 118 | 0 | 103 | 76 | 74 | 21 | 35 | 7 | 8 | 89,821 |
-| Tampa-St. Pete | 202 | 25 | 177 | 0 | 167 | 0 | 35 | 89 | 74 | 14 | 11 | 10 | 4 | 81,743 |
-| Minneapolis-St. Paul | 192 | 57 | 135 | 0 | 127 | 0 | 65 | 112 | 52 | 11 | 10 | 7 | 0 | 76,331 |
-| Austin | 182 | 51 | 131 | 0 | 122 | 0 | 60 | 47 | 67 | 31 | 25 | 9 | 3 | 72,449 |
-| San Antonio | 175 | 12 | 163 | 0 | 154 | 0 | 21 | 43 | 61 | 25 | 43 | 1 | 2 | 71,111 |
-| Sacramento | 167 | 22 | 145 | 0 | 140 | 0 | 27 | 65 | 43 | 15 | 30 | 12 | 2 | 67,592 |
-| Raleigh-Durham | 141 | 34 | 107 | 0 | 103 | 0 | 38 | 54 | 65 | 10 | 8 | 4 | 0 | 57,345 |
-| Columbus | 137 | 24 | 113 | 0 | 103 | 0 | 34 | 64 | 46 | 14 | 8 | 3 | 2 | 56,741 |
-| Charlotte | 117 | 21 | 96 | 0 | 91 | 0 | 26 | 49 | 38 | 14 | 9 | 6 | 1 | 47,101 |
-| Salt Lake City | 117 | 44 | 73 | 0 | 61 | 0 | 56 | 48 | 32 | 13 | 16 | 8 | 0 | 46,110 |
+| Los Angeles + Orange County | 1,233 | 189 | 1,044 | 77 | 946 | 0 | 210 | 370 | 353 | 271 | 177 | 59 | 3 | 493,182 |
+| New York City | 1,173 | 320 | 853 | 135 | 734 | 0 | 304 | 297 | 453 | 194 | 85 | 85 | 59 | 476,694 |
+| Dallas-Fort Worth | 658 | 74 | 584 | 34 | 542 | 0 | 82 | 209 | 217 | 134 | 83 | 15 | 0 | 257,418 |
+| SF Bay Area | 650 | 166 | 484 | 43 | 371 | 0 | 236 | 215 | 252 | 107 | 50 | 23 | 3 | 254,653 |
+| Chicago | 611 | 66 | 545 | 29 | 430 | 0 | 152 | 196 | 228 | 61 | 15 | 20 | 91 | 247,549 |
+| Phoenix | 461 | 47 | 414 | 0 | 394 | 0 | 67 | 125 | 211 | 35 | 73 | 14 | 3 | 186,838 |
+| Houston | 444 | 57 | 387 | 0 | 366 | 0 | 78 | 126 | 148 | 105 | 50 | 14 | 1 | 177,894 |
+| Atlanta | 360 | 64 | 296 | 0 | 264 | 0 | 96 | 159 | 96 | 52 | 30 | 14 | 9 | 145,333 |
+| Detroit + Dearborn + Ann Arbor | 357 | 48 | 309 | 0 | 237 | 0 | 120 | 147 | 127 | 45 | 18 | 12 | 8 | 136,797 |
+| Boston | 339 | 56 | 283 | 0 | 224 | 0 | 115 | 127 | 130 | 36 | 22 | 11 | 13 | 133,398 |
+| Washington DC | 325 | 66 | 259 | 33 | 218 | 0 | 74 | 143 | 112 | 38 | 13 | 16 | 3 | 134,076 |
+| Miami-Fort Lauderdale | 321 | 40 | 281 | 0 | 268 | 0 | 53 | 71 | 156 | 59 | 19 | 14 | 2 | 130,458 |
+| San Diego | 299 | 66 | 233 | 33 | 213 | 0 | 53 | 119 | 90 | 54 | 23 | 12 | 1 | 121,236 |
+| Seattle + Eastside | 295 | 130 | 165 | 54 | 123 | 0 | 118 | 142 | 81 | 41 | 15 | 11 | 5 | 117,425 |
+| Las Vegas | 262 | 21 | 241 | 0 | 231 | 0 | 31 | 58 | 105 | 45 | 39 | 13 | 2 | 103,499 |
+| Denver | 252 | 71 | 181 | 0 | 166 | 0 | 86 | 110 | 77 | 24 | 29 | 11 | 1 | 101,787 |
+| Philadelphia | 243 | 37 | 206 | 0 | 176 | 0 | 67 | 123 | 74 | 18 | 12 | 8 | 8 | 96,911 |
+| Orlando | 239 | 30 | 209 | 0 | 180 | 0 | 59 | 64 | 110 | 33 | 26 | 2 | 4 | 95,818 |
+| Portland | 215 | 65 | 150 | 27 | 118 | 0 | 70 | 74 | 75 | 18 | 33 | 9 | 6 | 87,909 |
+| Tampa-St. Pete | 202 | 22 | 180 | 0 | 167 | 0 | 35 | 89 | 74 | 14 | 11 | 10 | 4 | 81,769 |
+| Minneapolis-St. Paul | 192 | 54 | 138 | 0 | 127 | 0 | 65 | 112 | 52 | 11 | 10 | 7 | 0 | 76,352 |
+| Austin | 187 | 52 | 135 | 0 | 123 | 0 | 64 | 50 | 68 | 32 | 25 | 9 | 3 | 73,933 |
+| San Antonio | 175 | 10 | 165 | 0 | 154 | 0 | 21 | 43 | 61 | 25 | 43 | 1 | 2 | 71,126 |
+| Sacramento | 167 | 18 | 149 | 0 | 140 | 0 | 27 | 65 | 43 | 15 | 30 | 12 | 2 | 67,615 |
+| Raleigh-Durham | 141 | 32 | 109 | 0 | 103 | 0 | 38 | 54 | 65 | 10 | 8 | 4 | 0 | 57,360 |
+| Columbus | 137 | 22 | 115 | 0 | 103 | 0 | 34 | 64 | 46 | 14 | 8 | 3 | 2 | 56,759 |
+| Charlotte | 117 | 21 | 96 | 0 | 91 | 0 | 26 | 49 | 38 | 14 | 9 | 6 | 1 | 47,171 |
+| Salt Lake City | 117 | 39 | 78 | 0 | 61 | 0 | 56 | 48 | 32 | 13 | 16 | 8 | 0 | 46,148 |
 | Nashville | 94 | 4 | 90 | 0 | 87 | 0 | 7 | 29 | 40 | 8 | 17 | 0 | 0 | 37,588 |
-| Honolulu | 88 | 35 | 53 | 0 | 49 | 0 | 39 | 39 | 37 | 9 | 0 | 3 | 0 | 34,092 |
-| Pittsburgh | 79 | 22 | 57 | 0 | 52 | 0 | 27 | 38 | 31 | 5 | 5 | 0 | 0 | 32,050 |
+| Honolulu | 89 | 32 | 57 | 0 | 49 | 0 | 40 | 40 | 37 | 9 | 0 | 3 | 0 | 34,463 |
+| Pittsburgh | 79 | 20 | 59 | 0 | 52 | 0 | 27 | 38 | 31 | 5 | 5 | 0 | 0 | 32,057 |
 | New Orleans | 62 | 14 | 48 | 0 | 40 | 0 | 22 | 13 | 28 | 6 | 5 | 8 | 2 | 24,869 |
-| **All 32** | 10,531 | 2,171 | 8,360 | 128 | 7,421 | 0 | 2,982 | 3,585 | 3,704 | 1,554 | 1,002 | 445 | 241 | 4,215,226 |
+| **All 32** | 10,496 | 1,953 | 8,543 | 465 | 7,498 | 0 | 2,533 | 3,569 | 3,710 | 1,546 | 999 | 434 | 238 | 4,206,085 |
 
-The manifest is 20,017 bytes; the places files together are 4,215,226 bytes (as served they are gzip-compressed by GitHub Pages).
+The manifest is 20,018 bytes; the places files together are 4,206,085 bytes (as served they are gzip-compressed by GitHub Pages).
 
 ## Independents, and the cafés that need help
 
@@ -48,39 +48,39 @@ The manifest's own numbers. Late independents are the places with no chain (`ind
 
 | Area | Late independents | Confirmed | In the help file | no hours | closes before 20:00 | Help file bytes |
 |---|---|---|---|---|---|---|
-| New York City | 334 | 128 | 1,381 | 789 | 592 | 341,114 |
-| Los Angeles + Orange County | 236 | 0 | 1,295 | 904 | 391 | 252,631 |
-| SF Bay Area | 187 | 0 | 1,402 | 909 | 493 | 285,275 |
-| Seattle + Eastside | 159 | 0 | 766 | 352 | 414 | 189,726 |
-| Dallas-Fort Worth | 91 | 0 | 362 | 249 | 113 | 70,606 |
-| Denver | 78 | 0 | 293 | 155 | 138 | 70,361 |
-| Washington DC | 77 | 0 | 399 | 252 | 147 | 92,116 |
-| Portland | 76 | 0 | 544 | 328 | 216 | 126,285 |
-| San Diego | 76 | 0 | 383 | 280 | 103 | 74,240 |
-| Chicago | 75 | 0 | 702 | 509 | 193 | 154,707 |
-| Atlanta | 64 | 0 | 226 | 138 | 88 | 48,664 |
-| Boston | 60 | 0 | 348 | 188 | 160 | 79,688 |
-| Houston | 59 | 0 | 280 | 228 | 52 | 48,640 |
-| Minneapolis-St. Paul | 57 | 0 | 248 | 108 | 140 | 62,878 |
-| Austin | 51 | 0 | 219 | 132 | 87 | 47,388 |
-| Phoenix | 49 | 0 | 321 | 188 | 133 | 73,399 |
-| Detroit + Dearborn + Ann Arbor | 48 | 0 | 242 | 158 | 84 | 49,631 |
-| Salt Lake City | 44 | 0 | 162 | 65 | 97 | 41,489 |
-| Miami-Fort Lauderdale | 41 | 0 | 216 | 156 | 60 | 41,932 |
-| Philadelphia | 38 | 0 | 272 | 136 | 136 | 66,173 |
-| Honolulu | 35 | 0 | 111 | 70 | 41 | 24,066 |
-| Raleigh-Durham | 34 | 0 | 129 | 72 | 57 | 30,361 |
-| Orlando | 33 | 0 | 136 | 110 | 26 | 23,871 |
-| Tampa-St. Pete | 25 | 0 | 154 | 108 | 46 | 31,109 |
-| Las Vegas | 25 | 0 | 142 | 112 | 30 | 28,250 |
-| Columbus | 24 | 0 | 122 | 72 | 50 | 25,362 |
-| Pittsburgh | 22 | 0 | 114 | 58 | 56 | 27,820 |
-| Sacramento | 22 | 0 | 139 | 100 | 39 | 26,279 |
-| Charlotte | 21 | 0 | 101 | 76 | 25 | 20,017 |
-| New Orleans | 14 | 0 | 121 | 93 | 28 | 21,007 |
-| San Antonio | 12 | 0 | 101 | 73 | 28 | 19,861 |
+| New York City | 320 | 135 | 1,375 | 782 | 593 | 340,121 |
+| Los Angeles + Orange County | 189 | 77 | 1,270 | 881 | 389 | 248,793 |
+| SF Bay Area | 166 | 43 | 1,386 | 895 | 491 | 282,760 |
+| Seattle + Eastside | 130 | 54 | 753 | 341 | 412 | 187,320 |
+| Dallas-Fort Worth | 74 | 34 | 350 | 239 | 111 | 68,674 |
+| Denver | 71 | 0 | 285 | 149 | 136 | 68,674 |
+| Chicago | 66 | 29 | 689 | 497 | 192 | 152,296 |
+| Washington DC | 66 | 33 | 397 | 251 | 146 | 91,619 |
+| San Diego | 66 | 33 | 374 | 271 | 103 | 72,807 |
+| Portland | 65 | 27 | 532 | 317 | 215 | 124,076 |
+| Atlanta | 64 | 0 | 219 | 130 | 89 | 47,997 |
+| Houston | 57 | 0 | 268 | 216 | 52 | 47,176 |
+| Boston | 56 | 0 | 342 | 184 | 158 | 78,456 |
+| Minneapolis-St. Paul | 54 | 0 | 245 | 105 | 140 | 62,531 |
+| Austin | 52 | 0 | 217 | 130 | 87 | 46,966 |
+| Detroit + Dearborn + Ann Arbor | 48 | 0 | 242 | 158 | 84 | 49,471 |
+| Phoenix | 47 | 0 | 313 | 181 | 132 | 71,955 |
+| Miami-Fort Lauderdale | 40 | 0 | 211 | 150 | 61 | 41,393 |
+| Salt Lake City | 39 | 0 | 157 | 60 | 97 | 40,668 |
+| Philadelphia | 37 | 0 | 269 | 134 | 135 | 65,567 |
+| Honolulu | 32 | 0 | 104 | 62 | 42 | 23,053 |
+| Raleigh-Durham | 32 | 0 | 126 | 69 | 57 | 29,905 |
+| Orlando | 30 | 0 | 135 | 109 | 26 | 23,721 |
+| Columbus | 22 | 0 | 122 | 72 | 50 | 25,362 |
+| Tampa-St. Pete | 22 | 0 | 155 | 109 | 46 | 31,211 |
+| Charlotte | 21 | 0 | 97 | 72 | 25 | 19,540 |
+| Las Vegas | 21 | 0 | 128 | 98 | 30 | 25,920 |
+| Pittsburgh | 20 | 0 | 112 | 57 | 55 | 27,388 |
+| Sacramento | 18 | 0 | 132 | 93 | 39 | 25,470 |
+| New Orleans | 14 | 0 | 119 | 91 | 28 | 20,722 |
+| San Antonio | 10 | 0 | 97 | 69 | 28 | 19,324 |
 | Nashville | 4 | 0 | 102 | 80 | 22 | 19,672 |
-| **All 32** | 2,171 | 128 | 11,533 | 7,248 | 4,285 | 2,514,618 |
+| **All 32** | 1,953 | 465 | 11,323 | 7,052 | 4,271 | 2,480,608 |
 
 ## What the chain layer did
 
@@ -88,20 +88,20 @@ Stores are the chains' own locator records inside the area (All The Places). A s
 
 | Area | Stores | Matched to a place | Hours used | A reading by hand wins | Added as new places | Held back | Near a place, not matched |
 |---|---|---|---|---|---|---|---|
-| Los Angeles + Orange County | 1,282 | 677 | 650 | 0 | 404 | 35 | 48 |
-| New York City | 1,090 | 571 | 484 | 19 | 235 | 17 | 110 |
-| Chicago | 844 | 584 | 463 | 0 | 136 | 12 | 41 |
+| Los Angeles + Orange County | 1,282 | 678 | 651 | 0 | 403 | 35 | 48 |
+| New York City | 1,090 | 572 | 485 | 24 | 239 | 13 | 111 |
+| Chicago | 844 | 585 | 464 | 0 | 135 | 12 | 41 |
 | Dallas-Fort Worth | 692 | 318 | 313 | 0 | 265 | 4 | 20 |
 | SF Bay Area | 672 | 419 | 405 | 0 | 125 | 8 | 39 |
 | Phoenix | 597 | 336 | 330 | 0 | 147 | 4 | 44 |
 | Boston | 518 | 312 | 291 | 0 | 83 | 9 | 43 |
-| Houston | 466 | 232 | 231 | 0 | 153 | 1 | 19 |
-| Miami-Fort Lauderdale | 456 | 229 | 225 | 0 | 126 | 0 | 31 |
-| Washington DC | 408 | 252 | 240 | 0 | 86 | 10 | 27 |
+| Houston | 466 | 234 | 233 | 0 | 152 | 1 | 18 |
+| Miami-Fort Lauderdale | 456 | 230 | 226 | 0 | 125 | 0 | 31 |
+| Washington DC | 408 | 252 | 240 | 0 | 86 | 9 | 28 |
 | Philadelphia | 370 | 194 | 182 | 0 | 84 | 4 | 23 |
-| Atlanta | 362 | 203 | 183 | 0 | 106 | 6 | 10 |
+| Atlanta | 362 | 204 | 184 | 0 | 106 | 6 | 10 |
 | Las Vegas | 348 | 139 | 134 | 0 | 126 | 7 | 29 |
-| Detroit + Dearborn + Ann Arbor | 343 | 158 | 151 | 0 | 127 | 2 | 7 |
+| Detroit + Dearborn + Ann Arbor | 343 | 160 | 153 | 0 | 125 | 2 | 7 |
 | Minneapolis-St. Paul | 317 | 178 | 177 | 0 | 52 | 1 | 32 |
 | San Diego | 312 | 174 | 170 | 0 | 81 | 3 | 9 |
 | Tampa-St. Pete | 280 | 160 | 154 | 0 | 83 | 3 | 4 |
@@ -114,13 +114,13 @@ Stores are the chains' own locator records inside the area (All The Places). A s
 | Raleigh-Durham | 184 | 91 | 91 | 0 | 53 | 1 | 9 |
 | Charlotte | 160 | 78 | 74 | 0 | 47 | 2 | 5 |
 | Columbus | 157 | 78 | 78 | 0 | 44 | 0 | 4 |
-| Austin | 139 | 80 | 79 | 0 | 51 | 1 | 3 |
+| Austin | 139 | 80 | 79 | 0 | 52 | 1 | 3 |
 | Nashville | 123 | 40 | 40 | 0 | 53 | 0 | 4 |
 | Salt Lake City | 89 | 51 | 49 | 0 | 24 | 2 | 2 |
 | Honolulu | 85 | 46 | 45 | 0 | 16 | 1 | 13 |
 | New Orleans | 83 | 28 | 26 | 0 | 21 | 1 | 1 |
-| Pittsburgh | 78 | 46 | 45 | 0 | 20 | 2 | 6 |
-| **All 32** | 11,867 | 6,498 | 6,113 | 19 | 3,070 | 146 | 678 |
+| Pittsburgh | 78 | 47 | 46 | 0 | 19 | 2 | 6 |
+| **All 32** | 11,867 | 6,508 | 6,123 | 24 | 3,068 | 141 | 679 |
 
 | Spider | Run | Collected | Used |
 |---|---|---|---|
@@ -129,7 +129,7 @@ Stores are the chains' own locator records inside the area (All The Places). A s
 | `dutch_bros` | 2026-11-14-13-32-33 | 2026-11-15 | yes |
 | `panera_bread_us` | 2026-11-14-13-32-33 | 2026-11-16 | yes |
 | `scooters_coffee_us` | 2026-11-14-13-32-33 | 2026-11-16 | yes |
-| `tim_hortons` | 2026-11-14-13-32-33 | 2026-11-17 | no: Thursday is closed in 682 of 682 stores: the spider drops the day |
+| `tim_hortons` | 2026-11-21-13-32-33 | 2026-11-27 | no: the day after Thanksgiving (2026-11-27) is in the week the spider read (not known whether this chain's hours move in such a week) |
 | `biggby_coffee_us` | 2026-11-14-13-32-33 | 2026-11-14 | yes |
 | `caribou_coffee_us` | 2026-11-14-13-32-33 | 2026-11-14 | yes |
 | `paris_baguette_us` | 2026-11-14-13-32-33 | 2026-11-16 | yes |
