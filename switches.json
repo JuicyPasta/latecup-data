@@ -1,4 +1,4 @@
 {
- "chain_layer": false,
- "area_fields": false
+ "chain_layer": true,
+ "area_fields": true
 }
