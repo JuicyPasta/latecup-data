@@ -1,0 +1,54 @@
+{
+ "id": "n3891121674",
+ "name": "Teamoji",
+ "hours": [
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-20:00",
+ "src": "shop",
+ "source": "https://www.teamojiwoburn.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 11:00-21:00; Su 11:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 11:00-21:00; Su 11:00-20:00\"; the shop's own source wins. Read: NEW WINTER HOURS ARE 11AM TO 8PM MONDAY TO SUNDAY. Read with tools/harvest.py on 2026-11-30. The winter hours, in force now; the page gives no end date. The site has one shop (contact page: 342 West Cummings Park, Woburn MA 01801). OSM had Mo-Sa to 21:00."
+}

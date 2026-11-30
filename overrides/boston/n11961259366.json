@@ -1,0 +1,9 @@
+{
+ "id": "n11961259366",
+ "name": "BingeBowl",
+ "exclude": true,
+ "source": "https://bingebowl.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 16:00-21:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. An Eastern European (Moldovan) food counter; OSM's own description says it runs in the late afternoon and evening in the same space as Bikeeny caffe. The page never calls it a café. Its hours (Tu-Su 16:00-21:00) were not taken. Read: BingeBowl – Eastern European Food ... From Moldova with Love ... Our goal is to bring you flavors from our childhood ... Stuffed Cabbage, Mediterranean Chicken Bowl, Morkovcha Korean Carrots, Mushroom Lobia Bowl ... Open Tuesday - Sunday: 4 PM - 9 PM Closed on Monday"
+}

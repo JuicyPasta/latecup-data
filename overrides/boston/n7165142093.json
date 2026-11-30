@@ -1,0 +1,54 @@
+{
+ "id": "n7165142093",
+ "name": "Jaho Coffee Roaster & Wine Bar",
+ "hours": [
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    390,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:30-23:00; Sa-Su 07:00-23:00",
+ "src": "shop",
+ "source": "https://www.jaho.com/pages/boston-locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:30-23:00; Sa-Su 07:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: BACK BAY 116 Huntington Ave Boston, MA 02116 Monday to Friday 6:30AM - 11PM Saturday & Sunday 7AM - 11PM 857-233-2704 Order Ahead Read with tools/harvest_browser.mjs on 2026-11-30. Three shops on the Boston locations page; this block matched by street address and phone. Coffee and wine under one span, taken whole."
+}

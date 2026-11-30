@@ -1,0 +1,54 @@
+{
+ "id": "n6110093492",
+ "name": "Ten One Tea House",
+ "hours": [
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00",
+ "src": "shop",
+ "source": "https://www.tenoneteahouse.com/location",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 12:00-21:00; Fr-Sa 12:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: - Ten One Davis Square - 237 Elm St, Somerville, MA 02144 Sunday - Thursday 12 - 9pm Friday - Saturday 12- 10pm Direction Read with tools/harvest.py on 2026-11-30. Nine shops on the page; the Davis Square block matched by street address (OSM has no phone). Ten One is a small chain."
+}

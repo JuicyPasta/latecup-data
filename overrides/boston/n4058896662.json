@@ -1,0 +1,49 @@
+{
+ "id": "n4058896662",
+ "name": "Jadu",
+ "hours": [
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 08:00-15:00; We off; Th-Su 08:00-15:00",
+ "src": "shop",
+ "source": "https://www.jaduboston.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Th-Tu 08:00-15:00, 17:00-22:00",
+ "note": "OpenStreetMap said \"Th-Tu 08:00-15:00, 17:00-22:00\"; the shop's own source wins. Read: COFFEESHOP 8 AM - 3 PM Closed Wednesdays WINE BAR 5 PM - 10 PM THURSDAY - SUNDAY ... JADU BOSTON 767 CENTRE STREET BOSTON MA, 02130 Read with tools/harvest.py on 2026-11-30. Separate café and wine-bar hours: the coffeeshop's are taken; the wine bar (Th-Su 17:00-22:00) is not. Closes before 20:00 every day: leaves the late map."
+}

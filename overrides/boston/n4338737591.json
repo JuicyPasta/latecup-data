@@ -1,0 +1,54 @@
+{
+ "id": "n4338737591",
+ "name": "Thinking Cup",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-19:00; Fr-Su 07:00-21:00",
+ "src": "shop",
+ "source": "http://thinkingcup.info",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-19:00; Sa-Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-19:00; Sa-Su 07:00-21:00\"; the shop's own source wins. Read: Locations & Hours ... BACK BAY 85 Newbury St Boston, MA 02116 617.247.3333 info@thinkingcup.com Hours: Mon-Thur: 7am - 7pm Fri-Sun: 7am - 9pm Read with tools/harvest.py on 2026-11-30. thinkingcup.com, OSM's link, redirects (301) to thinkingcup.info, the shop's own site ('Thinking Cup Coffee Shop Official Website', © Thinking Cup, mail at thinkingcup.com); read again with curl the same day. Three shops on the page; the Back Bay block matched by street address."
+}

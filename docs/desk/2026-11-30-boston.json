@@ -1,0 +1,433 @@
+[
+ {
+  "id": "n11117788901",
+  "name": "Third Time Together",
+  "status": "confirmed",
+  "source": "https://www.thirdtimetogether.co/findus",
+  "evidence": "Open Daily · 399 Binney St, Kendall Square · Mon-Fri 7am-9pm · Sat 9am-9pm · Sun 10am-9pm Third Time Together",
+  "hours": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 10:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch of the Find Us page read no visible text with hours, so the reader ran the browser on it (one extra read). Matched by street address (OSM has no phone)."
+ },
+ {
+  "id": "n11613555829",
+  "name": "Oasis Café and Bakery",
+  "status": "confirmed",
+  "source": "https://www.oasisbraziliancafe.com/hours.html",
+  "evidence": "377 Main Street, Medford, MA 02155 781.306.9610 hours Open 7 days a week! Monday: 6am - 10pm Tuesday: 6am - 10pm Wednesday: 6am - 10pm Thursday: 6am - 10pm Friday: 6am - 10pm Saturday: 6am - 10pm Sunday: 6am - 10pm",
+  "hours": "Mo-Su 06:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A Brazilian café and bakery ('great coffee and espresso drinks are always available'); the site's menu also links a sister steakhouse."
+ },
+ {
+  "id": "n11961259366",
+  "name": "BingeBowl",
+  "status": "not_a_cafe",
+  "source": "https://bingebowl.com/",
+  "evidence": "BingeBowl – Eastern European Food ... From Moldova with Love ... Our goal is to bring you flavors from our childhood ... Stuffed Cabbage, Mediterranean Chicken Bowl, Morkovcha Korean Carrots, Mushroom Lobia Bowl ... Open Tuesday - Sunday: 4 PM - 9 PM Closed on Monday",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. An Eastern European (Moldovan) food counter; OSM's own description says it runs in the late afternoon and evening in the same space as Bikeeny caffe. The page never calls it a café. Its hours (Tu-Su 16:00-21:00) were not taken."
+ },
+ {
+  "id": "n12124745656",
+  "name": "PS Gourmet",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://www.psgourmetcoffee.com/locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The locations page (read once more with curl, looking for a store page) gives each of the four shops as '7 days a week' with no times; there is no store page. South Boston's 'Order' link goes to its Toast page, another host, not read."
+ },
+ {
+  "id": "n12136739125",
+  "name": "Life Alive Organic Cafe",
+  "status": "confirmed",
+  "source": "https://www.lifealive.com/location/harvard-square",
+  "evidence": "22 JFK Street, Cambridge, MA 02138 hours 7AM-10PM daily phone",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own page for this café (Life Alive has about 17 cafés in Massachusetts and Virginia); matched by street address (OSM has no phone). The page's schema.org says the same."
+ },
+ {
+  "id": "n12209833537",
+  "name": "Luxor Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://luxorcafee.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. HTTP 403 in the plain fetch; the browser reader got a bot check too. It was not gone through."
+ },
+ {
+  "id": "n13102711101",
+  "name": "Teaholic",
+  "status": "confirmed",
+  "source": "https://www.teaholicboba.com/",
+  "evidence": "Monday - Sunday 11:00 AM - 9:00 PM 857-639-5043 205 Broadway Cambridge, MA 02139 Powered by Menusifu. Teaholic All rights reserved.",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30."
+ },
+ {
+  "id": "n13283455101",
+  "name": "Winthrop Center Café",
+  "status": "confirmed",
+  "source": "https://www.centercafewinthrop.com/hours.html",
+  "evidence": "36 Woodside Avenue, Winthrop, MA 02152 617-846-6411 ... hours We are open: Monday: Closed Tuesday: 7am - 8pm Wednesday: 7am - 8pm Thursday: 7am - 8pm Friday: 7am - 8pm Saturday: 7am - 6pm Sunday: 7am - 6pm",
+  "hours": "Mo off; Tu-Fr 07:00-20:00; Sa-Su 07:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A breakfast-and-lunch café by its own words ('We take pride in serving delicious breakfasts and lunches'); possibly a diner to the coordinator."
+ },
+ {
+  "id": "n13360538738",
+  "name": "Camilla's Cafe & Breakfast",
+  "status": "confirmed",
+  "source": "https://camillascafebreakfast.com/",
+  "evidence": "LYNN 66 Market Square, Lynn, MA 01905 Phone: (781) 598-7132 ... Contact: (978) 306-7281 140 Canal Street , Salem MA 66 Market Square, Lynn MA camillascafebreakfast@gmail.com Instagram Facebook Hours: Mon–Sat 5:00 AM – 2:00 PM Sunday 6:00 AM – 1:00 PM",
+  "hours": "Mo-Sa 05:00-14:00; Su 06:00-13:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops (Salem, Lynn). The footer lists both addresses and then one set of hours, read as both shops' hours; the 'Our Locations' page (read once with curl) has no hours per shop. Closes before 20:00 every day: leaves the late map. OSM had 04:00-20:00 daily."
+ },
+ {
+  "id": "n1356814953",
+  "name": "Trident Booksellers & Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.tridentbookscafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. HTTP 403 in the plain fetch; the browser reader got a bot check too. It was not gone through."
+ },
+ {
+  "id": "n13758721724",
+  "name": "Café La Paz",
+  "status": "skipped",
+  "reason": "OSM's link is a listing site",
+  "page": "https://cafe-la-paz.res-menu.net/",
+  "note": "Read with tools/harvest.py on 2026-11-30. res-menu.net is a listing site built from other sources ('Cafe La Paz at a glance', other people's reviews and ratings, 'Recommended Brands'), not the shop's own page. Its hours (07:00-17:00 every day, Sa-Su from 09:00) were not used; OSM says 07:00-22:00."
+ },
+ {
+  "id": "n14062815158",
+  "name": "Tilde",
+  "status": "confirmed",
+  "source": "https://www.tildecambridge.com/hours",
+  "evidence": "Monday 8 AM-8 PM Tuesday 8 AM-3 PM Wednesday 8 AM-10 PM Thursday 8 AM-10 PM Friday 8 AM-11 PM Saturday 8 AM-11 PM Sunday 8 AM-8 PM Breakfast served till 3pm Wine Served from 12pm Bar Snacks start at 5pm coffee ~ wine 2376 Massachusetts Avenue, Cambridge, MA 02140 ... (508) 306-1481",
+  "hours": "Mo 08:00-20:00; Tu 08:00-15:00; We-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A coffee and wine bar with one set of hours: the whole span is taken (coffee served through the evening, wine from noon, bar snacks from 5 PM). Matched by street address and phone."
+ },
+ {
+  "id": "n14072937602",
+  "name": "MOTW Coffee & Pastries",
+  "status": "confirmed",
+  "source": "https://motw.coffee/location/",
+  "evidence": "279 Willard St, Quincy, MA 02169 Sunday: 8 AM-8 PM Monday: 6:30 AM-9 PM Tuesday: 6:30 AM-9 PM Wednesday: 6:30 AM-9 PM Thursday: 6:30 AM-9 PM Friday: 6:30 AM-12 AM Saturday: 8 AM-12 AM Phone: 617-845-5314",
+  "hours": "Mo-Th 06:30-21:00; Fr 06:30-24:00; Sa 08:00-24:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own list of its shops (Indiana, Illinois, Connecticut, Massachusetts); the Quincy block matched by street address and phone. MOTW is a chain."
+ },
+ {
+  "id": "n14197466801",
+  "name": "Little Wolf Coffee",
+  "status": "confirmed",
+  "source": "https://littlewolf.coffee/pages/cafe",
+  "evidence": "Cafés Boston, MA - NOW OPEN Our first cafe in Boston ... 51 Sleeper St. Boston, MA 02110 M-F 7a - 4p Sat-Sun 8a - 4p Ipswich, MA",
+  "hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-16:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The cafés page lists Boston and Ipswich; the Boston block matched by street address. The home page's 'Mon - Fri, 7am - 3pm / Sat - Sun 8am - 3pm' sits by the Ipswich phone (978-517-2975) and was not used. Closes before 20:00 every day: leaves the late map. OSM had Sa-Su 00:00-24:00."
+ },
+ {
+  "id": "n1707399374",
+  "name": "South End Buttery",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.southendbuttery.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. HTTP 403 in the plain fetch; the browser reader got a bot check too. It was not gone through."
+ },
+ {
+  "id": "n2346695313",
+  "name": "The Buzzin' Bean",
+  "status": "confirmed",
+  "source": "https://www.thebuzzinbean.com/",
+  "evidence": "Location 237 Holland St. Somerville, MA 02144 Operating Hours Tuesday-Saturday: 8AM-8PM Sunday: 8AM-6PM Monday: Closed ... Open 8AM-8PM *CLOSED MONDAYS OPEN UNTIL 6PM ON SUNDAYS",
+  "hours": "Mo off; Tu-Sa 08:00-20:00; Su 08:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A café, coffee shop and bakery that also serves Indian-inspired lunch and dinner, by its own words."
+ },
+ {
+  "id": "n2458211527",
+  "name": "Paris Creperie",
+  "status": "confirmed",
+  "source": "https://www.pariscreperie.com/",
+  "evidence": "hours Sunday-Wednesday 8 am-10pm Thursday-Saturday 8 am-11pm location 278 Harvard Street Brookline, MA 02246 contact us info@pariscreperie.com 617-232-1770",
+  "hours": "Mo-We 08:00-22:00; Th-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30."
+ },
+ {
+  "id": "n2819172974",
+  "name": "Zinneken's",
+  "status": "skipped",
+  "reason": "hours only on Google",
+  "page": "http://zinnekenswaffles.com/harvard-square/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's page (1154 Massachusetts avenue, (617) 876-0836) says 'Visit our Google page for current store hours' and links Google; it gives no hours itself. The locations page has none either."
+ },
+ {
+  "id": "n3891121674",
+  "name": "Teamoji",
+  "status": "confirmed",
+  "source": "https://www.teamojiwoburn.com/",
+  "evidence": "NEW WINTER HOURS ARE 11AM TO 8PM MONDAY TO SUNDAY.",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The winter hours, in force now; the page gives no end date. The site has one shop (contact page: 342 West Cummings Park, Woburn MA 01801). OSM had Mo-Sa to 21:00."
+ },
+ {
+  "id": "n4045929118",
+  "name": "Brassica Kitchen + Cafe",
+  "status": "skipped",
+  "reason": "no café hours on the page",
+  "page": "https://www.brassicakitchen.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. The page says 'By day we are Brassica Cafe, serving good coffee & homemade donuts. Evenings Wednesday through Saturday, we are Brassica Kitchen', but gives only the kitchen's hours: dinner We-Sa 5-11PM (last seating 8:45/9:00pm), brunch Sa 10am-3PM and Su 10am-3:30PM, closed Mondays and Tuesdays. The builder's data (not visible) has 7:30am-3pm plus 5-10pm; not used. The page's address is 3712 Washington St (OSM 3710)."
+ },
+ {
+  "id": "n4058896662",
+  "name": "Jadu",
+  "status": "confirmed",
+  "source": "https://www.jaduboston.com/",
+  "evidence": "COFFEESHOP 8 AM - 3 PM Closed Wednesdays WINE BAR 5 PM - 10 PM THURSDAY - SUNDAY ... JADU BOSTON 767 CENTRE STREET BOSTON MA, 02130",
+  "hours": "Mo-Tu 08:00-15:00; We off; Th-Su 08:00-15:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Separate café and wine-bar hours: the coffeeshop's are taken; the wine bar (Th-Su 17:00-22:00) is not. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n417080191",
+  "name": "Andala Coffee House",
+  "status": "confirmed",
+  "source": "https://www.andalacoffee.com/",
+  "evidence": "286 Franklin St, Cambridge MA andalacoffee@gmail.com 617-945-2212 Hours Monday - Friday 9am - 11pm Saturday - Sunday 8am- 11pm Kitchen closes at 9pm.",
+  "hours": "Mo-Fr 09:00-23:00; Sa-Su 08:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's hours (the kitchen closes at 9 PM). The page's schema.org and script data (Monday closed, 10:00-23:00) differ from the visible text and were not used."
+ },
+ {
+  "id": "n4338737591",
+  "name": "Thinking Cup",
+  "status": "confirmed",
+  "source": "http://thinkingcup.info",
+  "evidence": "Locations & Hours ... BACK BAY 85 Newbury St Boston, MA 02116 617.247.3333 info@thinkingcup.com Hours: Mon-Thur: 7am - 7pm Fri-Sun: 7am - 9pm",
+  "hours": "Mo-Th 07:00-19:00; Fr-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. thinkingcup.com, OSM's link, redirects (301) to thinkingcup.info, the shop's own site ('Thinking Cup Coffee Shop Official Website', © Thinking Cup, mail at thinkingcup.com); read again with curl the same day. Three shops on the page; the Back Bay block matched by street address."
+ },
+ {
+  "id": "n4888182876",
+  "name": "Jaho Coffee Roaster & Wine Bar",
+  "status": "confirmed_second_look",
+  "source": "https://www.jaho.com/pages/cambridge-locations",
+  "evidence": "CAMBRIDGE CENTRAL SQUARE CAMBRIDGE - NOW OPEN 425 Massachusetts Ave Cambridge, MA 02139 Monday to Sunday 6:30AM-11PM ORDER AHEAD",
+  "hours": "Mo-Su 06:30-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. Matched by street address (OSM's phone is the company's 800 number). Coffee and wine under one span, taken whole. Publish guard: read again with the browser on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Sa,Su",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n5217282180",
+  "name": "Honey Honey Dessert Cafe",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "http://honeyhoneydessertcafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The domain does not resolve (plain fetch and browser). Not proof it closed."
+ },
+ {
+  "id": "n5231581702",
+  "name": "Jaho Coffee Roaster & Wine Bar",
+  "status": "confirmed",
+  "source": "https://www.jaho.com/pages/boston-locations",
+  "evidence": "CHINATOWN/DTX 665 Washington Street Boston, MA 02111 Monday to Friday 6:30AM - 11PM Saturday & Sunday 7AM - 11PM 857-233-4094 Order Ahead",
+  "hours": "Mo-Fr 06:30-23:00; Sa-Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. Three shops on the Boston locations page; this block matched by street address and phone. Coffee and wine under one span, taken whole. (The South End shop's own page gives another close than this page does for it.)"
+ },
+ {
+  "id": "n5294780618",
+  "name": "Life Alive Organic Café",
+  "status": "confirmed",
+  "source": "https://www.lifealive.com/location/davis-square",
+  "evidence": "20-40 Holland Street hours 7AM-9PM daily phone (617) 996-6698",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the café's own page on the chain's site. OSM links the front page; the reader took the front and locations pages, which have no visible hours for it. Matched by street address and phone. The page's schema.org says the same. Life Alive is a chain (about 17 cafés)."
+ },
+ {
+  "id": "n5398657321",
+  "name": "Cafe 26",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "http://cafe26boston.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The domain does not resolve (plain fetch and browser). Not proof it closed."
+ },
+ {
+  "id": "n5695456133",
+  "name": "Mr. Crêpe",
+  "status": "confirmed",
+  "source": "https://www.mrcrepe.com/",
+  "evidence": "Hours: Mon-Fri: 7AM-10PM, Sat: 8AM-10PM, Sun: 8AM-9PM 51 Davis Square • (617) 623-0661",
+  "hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. 'A crêperie and café' with an espresso bar, by its own words."
+ },
+ {
+  "id": "n5908965186",
+  "name": "TSAō·CHA",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://www.tsaocaatea.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link (location.html) is a 404. The locations page lists 'TSAOCAA MA Malden 423 Main St, Malden, MA 02148 ORDER NOW' and no hours; the reader ran the browser on it (one extra read): state tabs, still no hours. A chain (TSAOCAA)."
+ },
+ {
+  "id": "n5913703287",
+  "name": "Café Susu by Suitsupply",
+  "status": "skipped",
+  "reason": "no café hours on the brand's pages",
+  "page": "https://suitsupply.com/en-us/stores/boston-newbury",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM links the suit maker's site. The store list shows only today's status for 240A Newbury Street ('Open until 7:00 pm'); its page data is this week's dated hours. The store's own page (read once with curl; phone +16172497821, OSM's) gives the clothing store's rolling week from 'Today' and never mentions the café."
+ },
+ {
+  "id": "n6110093492",
+  "name": "Ten One Tea House",
+  "status": "confirmed",
+  "source": "https://www.tenoneteahouse.com/location",
+  "evidence": "- Ten One Davis Square - 237 Elm St, Somerville, MA 02144 Sunday - Thursday 12 - 9pm Friday - Saturday 12- 10pm Direction",
+  "hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Nine shops on the page; the Davis Square block matched by street address (OSM has no phone). Ten One is a small chain."
+ },
+ {
+  "id": "n7165142093",
+  "name": "Jaho Coffee Roaster & Wine Bar",
+  "status": "confirmed",
+  "source": "https://www.jaho.com/pages/boston-locations",
+  "evidence": "BACK BAY 116 Huntington Ave Boston, MA 02116 Monday to Friday 6:30AM - 11PM Saturday & Sunday 7AM - 11PM 857-233-2704 Order Ahead",
+  "hours": "Mo-Fr 06:30-23:00; Sa-Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. Three shops on the Boston locations page; this block matched by street address and phone. Coffee and wine under one span, taken whole."
+ },
+ {
+  "id": "n7395929154",
+  "name": "AKOKO - Coco Leaf Dorchester",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://www.akokocafe.com/location/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The store finder said 'Loading...', so the reader ran the browser on it (one extra read): it lists AKOKO - Dorchester (1480 Dorchester Avenue, 617-506-0010), AKOKO - Newbury and Greensboro with addresses and phones, no hours. The site's schema.org (Mo-Su 09:00-17:00, no address) is not visible and differs from OSM; not used."
+ },
+ {
+  "id": "n7644472514",
+  "name": "Sip Café",
+  "status": "confirmed_second_look",
+  "source": "http://www.sipboston.com/about/hours-and-directions",
+  "evidence": "Hours & Directions MON-FRI 7AM-8PM SATURDAY 10AM-6PM 617.338.3080 Zero Post Office Square Boston, MA 02110",
+  "hours": "Mo-Fr 07:00-20:00; Sa 10:00-18:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Sunday is not listed: read as closed, as OSM has it. Matched by address and phone. OSM had Saturday closed. Publish guard: read again with curl on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Sa",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n7744048494",
+  "name": "Coco Leaf",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.cocoleafboston.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's certificate is for another name (plain fetch and browser); not gone through. AKOKO's own site lists 'AKOKO - Newbury, 305 Newbury Street - Boston, MA-02115, Hotline: 857-991-1719' (this address) with no hours: the shop may trade as AKOKO now. Not proof it closed."
+ },
+ {
+  "id": "n9060736541",
+  "name": "Royaltea",
+  "status": "skipped",
+  "reason": "ordering page, one line with no days",
+  "page": "https://www.clover.com/online-ordering/royaltea-brookline-brookline",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The Clover ordering page (ROYALTEA BROOKLINE, 1378B BEACON ST, (617) 505-6524) says 'isn't accepting online orders right now' and 'Open 12:00 PM - 8:00 PM EST', with no days and no week; Clover pages have shown the day's hours ('Open today'). Not plainly the regular week. It agrees with OSM's every-day 12:00-20:00."
+ },
+ {
+  "id": "n9294521418",
+  "name": "Jaho Coffee Roaster & Wine Bar",
+  "status": "skipped",
+  "reason": "two pages of the site disagree",
+  "page": "https://www.jaho.com/pages/southend",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The shop's own page (OSM's link) says 'Business Hours: Monday-Sunday 6:30am-9pm 1651 Washington Street ... 617.236.1680'; the site's Boston locations page says 'SOUTH END 1651 Washington Street ... Monday to Sunday 6:30AM - 11PM 617-236-1680'. Both match by address and phone; they disagree on the close (21:00 or 23:00). Late either way."
+ },
+ {
+  "id": "n9374596752",
+  "name": "Cafe Darq",
+  "status": "confirmed",
+  "source": "https://cafedarq.com/contact-and-hours/",
+  "evidence": "Location Cafe Darq 40 Beach St. Boston, MA 02111 Contact 617-595-5963 Restaurant Hours Monday - Thursday 8:30am-9pm Friday 8:30am-10pm Saturday - Sunday 9am-10pm",
+  "hours": "Mo-Th 08:30-21:00; Fr 08:30-22:00; Sa-Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. 'Restaurant Hours' is the site builder's (MunchMama) label for the shop's hours; the pickup hours below it were not used. Smoothies, espresso, bubble tea and gelato."
+ },
+ {
+  "id": "n9379551014",
+  "name": "Tbaar",
+  "status": "skipped",
+  "reason": "domain for sale",
+  "page": "https://www.tbaarchinatown.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The plain fetch read nothing; in the browser the domain leads to GoDaddy's for-sale page. Not proof it closed."
+ },
+ {
+  "id": "n952384664",
+  "name": "Fiorella's Express",
+  "status": "not_a_cafe",
+  "source": "https://www.fiorellas.com/",
+  "evidence": "NEIGHBORHOOD ITALIAN RESTAURANT ... TRATTORIA FINE-FAST EXPERIENCE: BELMONT, LEXINGTON, WELLESLEY ... MORE THAN A GROUP OF RESTAURANTS ... TRATTORIA LOCATIONS BELMONT 263 Belmont Street 617.489.1361 Open daily 11am — 9pm",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. An Italian restaurant group; the Belmont shop is one of its 'Trattoria' restaurants (matched by street address and phone)."
+ },
+ {
+  "id": "n9625552635",
+  "name": "Machi machi",
+  "status": "skipped",
+  "reason": "link is not the shop's",
+  "page": "https://pos.chowbus.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is the ordering system's own sales site (Chowbus), not a page of this shop; the browser shows the same. A chain (Machi Machi)."
+ },
+ {
+  "id": "n9634597037",
+  "name": "Cafe Beatrice",
+  "status": "confirmed",
+  "source": "https://www.thelexingtoncx.com/cafebeatrice",
+  "evidence": "Visit Us 100 N First Street (north side of McGrath Highway MA-28) Cambridge MA, 02141 cafe Beatrice Hours Monday - Friday 7am - 5pm Saturday - Sunday 8am - 5pm",
+  "hours": "Mo-Fr 07:00-17:00; Sa-Su 08:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's own page on its group's site (The Lexington, Cafe Beatrice and Geppetto). The schema.org and script data (7am-10pm or 11pm) are the group's and were not used. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "r9714435",
+  "name": "Knight Moves Cafe",
+  "status": "confirmed",
+  "source": "https://www.knightmovescafe.com/",
+  "evidence": "Hours Monday: 5 PM - 11 PM Tuesday: 5 PM - 11 PM Wednesday: 5 PM - 11 PM Thursday: 5 PM - 11 PM Friday: 5 PM - 2 AM Saturday: 12 PM - 2 AM Sunday: 12 PM - 11 PM (Kitchen closes at 10p Su-Th, and 12a Fr-Sa) 1402 Beacon St",
+  "hours": "Mo-Th 17:00-23:00; Fr 17:00-02:00; Sa 12:00-02:00; Su 12:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A board game café with a game fee. The page's schema.org says the same."
+ }
+]

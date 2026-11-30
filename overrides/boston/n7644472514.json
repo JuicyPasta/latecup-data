@@ -1,0 +1,50 @@
+{
+ "id": "n7644472514",
+ "name": "Sip Café",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1080
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Fr 07:00-20:00; Sa 10:00-18:00; Su off",
+ "src": "shop",
+ "source": "http://www.sipboston.com/about/hours-and-directions",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-We 06:30-20:00; Th-Fr 06:30-21:00",
+ "note": "OpenStreetMap said \"Mo-We 06:30-20:00; Th-Fr 06:30-21:00\"; the shop's own source wins. Read: Hours & Directions MON-FRI 7AM-8PM SATURDAY 10AM-6PM 617.338.3080 Zero Post Office Square Boston, MA 02110 Read with tools/harvest.py on 2026-11-30. Sunday is not listed: read as closed, as OSM has it. Matched by address and phone. OSM had Saturday closed. Publish guard: read again with curl on 2026-11-30, it stands. Held by the publish guard (open days differ from OpenStreetMap's: Sa); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

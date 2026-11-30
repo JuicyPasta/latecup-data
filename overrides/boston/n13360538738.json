@@ -1,0 +1,54 @@
+{
+ "id": "n13360538738",
+ "name": "Camilla's Cafe & Breakfast",
+ "hours": [
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    300,
+    840
+   ]
+  ],
+  [
+   [
+    360,
+    780
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 05:00-14:00; Su 06:00-13:00",
+ "src": "shop",
+ "source": "https://camillascafebreakfast.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 04:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 04:00-20:00\"; the shop's own source wins. Read: LYNN 66 Market Square, Lynn, MA 01905 Phone: (781) 598-7132 ... Contact: (978) 306-7281 140 Canal Street , Salem MA 66 Market Square, Lynn MA camillascafebreakfast@gmail.com Instagram Facebook Hours: Mon–Sat 5:00 AM – 2:00 PM Sunday 6:00 AM – 1:00 PM Read with tools/harvest.py on 2026-11-30. Two shops (Salem, Lynn). The footer lists both addresses and then one set of hours, read as both shops' hours; the 'Our Locations' page (read once with curl) has no hours per shop. Closes before 20:00 every day: leaves the late map. OSM had 04:00-20:00 daily."
+}

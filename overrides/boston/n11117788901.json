@@ -1,0 +1,54 @@
+{
+ "id": "n11117788901",
+ "name": "Third Time Together",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 10:00-21:00",
+ "src": "shop",
+ "source": "https://www.thirdtimetogether.co/findus",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 10:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Open Daily · 399 Binney St, Kendall Square · Mon-Fri 7am-9pm · Sat 9am-9pm · Sun 10am-9pm Third Time Together Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch of the Find Us page read no visible text with hours, so the reader ran the browser on it (one extra read). Matched by street address (OSM has no phone)."
+}

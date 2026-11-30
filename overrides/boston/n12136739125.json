@@ -1,0 +1,54 @@
+{
+ "id": "n12136739125",
+ "name": "Life Alive Organic Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://www.lifealive.com/location/harvard-square",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: 22 JFK Street, Cambridge, MA 02138 hours 7AM-10PM daily phone Read with tools/harvest.py on 2026-11-30. The chain's own page for this café (Life Alive has about 17 cafés in Massachusetts and Virginia); matched by street address (OSM has no phone). The page's schema.org says the same."
+}

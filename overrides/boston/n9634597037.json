@@ -1,0 +1,54 @@
+{
+ "id": "n9634597037",
+ "name": "Cafe Beatrice",
+ "hours": [
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-17:00; Sa-Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://www.thelexingtoncx.com/cafebeatrice",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo 07:00-17:00; Tu-Fr 07:00-21:00; Sa 08:00-21:00; Su 08:00-17:00",
+ "note": "OpenStreetMap said \"Mo 07:00-17:00; Tu-Fr 07:00-21:00; Sa 08:00-21:00; Su 08:00-17:00\"; the shop's own source wins. Read: Visit Us 100 N First Street (north side of McGrath Highway MA-28) Cambridge MA, 02141 cafe Beatrice Hours Monday - Friday 7am - 5pm Saturday - Sunday 8am - 5pm Read with tools/harvest.py on 2026-11-30. The café's own page on its group's site (The Lexington, Cafe Beatrice and Geppetto). The schema.org and script data (7am-10pm or 11pm) are the group's and were not used. Closes before 20:00 every day: leaves the late map."
+}
