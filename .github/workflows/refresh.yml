@@ -3,9 +3,11 @@ name: refresh
 # Daily: OSM pull -> pipeline -> overrides -> validate -> publish, for every
 # live area (areas/*.json).
 #
-# Each area stands alone. One whose pull failed, whose new feed fails
-# validation or lost more than 20 % of its places keeps its last good file;
-# the others are published, and the job summary says which were kept and why.
+# Each area stands alone. One whose pull failed, whose only pull is of older
+# OpenStreetMap data than its file was built from (README: "Never back in
+# time"), whose new feed fails validation or lost more than 20 % of its
+# places keeps its last good file; the others are published, and the job
+# summary says which were kept and why.
 # When it is New York that was kept, the others are still published and then
 # the job fails (GitHub emails the owner). When no area could be built, or
 # the manifest as a whole does not validate, nothing is published: the job

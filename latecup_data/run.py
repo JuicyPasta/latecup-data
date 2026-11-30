@@ -18,6 +18,12 @@ run says which were kept and why. An area that fails and was never published
 is not in the manifest. The manifest is still checked as a whole, with every
 file it names, before a byte is written.
 
+The feed never goes back in time. Each area's run statistics say which
+OpenStreetMap data its places file was built from (`osm_base`: Overpass's
+`timestamp_osm_base`), and an area whose pull is of older data, or does not
+say, keeps its files as they are, like an area whose pull failed. The live
+pull asks the other servers first (osm.py).
+
 Exit status: 0 published; 1 nothing written (no area could be built, or the
 manifest as a whole failed); 2 published, but New York was kept from the last
 good feed: the job must still fail.
@@ -82,6 +88,17 @@ def _kept_doc(path, places):
     return old if isinstance(old, dict) and old.get("places") == places else None
 
 
+def built_from(site, area_id):
+    """The OpenStreetMap data the area's published places file was built from
+    (`osm_base` in its run statistics), or None: never built, built before
+    the statistics said, or from a pull that did not say."""
+    try:
+        base = json.loads((A.ops_dir(site, area_id) / "stats.json").read_text()).get("osm_base")
+    except (OSError, ValueError, AttributeError):
+        return None
+    return base if osm.when(base) else None
+
+
 def _waiting(path):
     """{place id: its rank} for the places a visitor sent hours for that are
     not published yet: the desk's list ops/proposals.json, which the hourly
@@ -144,12 +161,17 @@ def _area(area, elements, v1, old_entry, *, now, allow_shrink, chains, addr_cach
 
 
 def make(pulls, site, *, areas=None, keep_others=False, now=None, allow_shrink=False, log=print, chains=None,
-         failed=None, problems=None, fields=None):
+         failed=None, problems=None, fields=None, bases=None):
     """Build and validate; write into `site` only when the manifest and every
     file it names pass. Returns the manifest. Raises validate.Invalid,
     RuntimeError, ValueError or IOError when nothing can be published.
 
     pulls: {area id: OSM elements}, or just the elements when one area is built.
+    bases: {area id: the OpenStreetMap data its pull is of (Overpass's
+        `timestamp_osm_base`)}. A built area's run statistics keep it as
+        `osm_base`. An area whose published file was built from newer data
+        is not built from older data, nor from a pull that does not say: it
+        is kept as it is, like an area whose pull failed.
     areas: the areas to build (default: the live ones).
     keep_others: areas in the site's manifest that this run does not build
         stay in it as they are (a run that names its areas). Otherwise the
@@ -192,6 +214,7 @@ def make(pulls, site, *, areas=None, keep_others=False, now=None, allow_shrink=F
     except (OSError, ValueError, KeyError, TypeError):
         pass
 
+    bases = bases or {}
     done, errors = [], {}
     for area in built:
         try:
@@ -199,8 +222,15 @@ def make(pulls, site, *, areas=None, keep_others=False, now=None, allow_shrink=F
                 raise IOError(failed[area.id])
             if area.id not in pulls:
                 raise ValueError(f"no OSM pull for {area.id}")
+            base, floor = bases.get(area.id), built_from(site, area.id)
+            if osm.older(base, floor):
+                raise IOError(f"the pull is of OpenStreetMap data of {base}, older than its published file's ({floor})"
+                              if osm.when(base) else
+                              f"the pull does not say which OpenStreetMap data it is of, and its published file was "
+                              f"built from data of {floor}")
             done.append(_area(area, pulls[area.id], v1, old_entries.get(area.id), now=now, allow_shrink=allow_shrink,
                               chains=chains, addr_cache=addr_cache, fields=fields))
+            done[-1]["osm_base"] = base if osm.when(base) else None
         except Exception as e:
             if len(built) == 1:
                 raise
@@ -304,9 +334,14 @@ def make(pulls, site, *, areas=None, keep_others=False, now=None, allow_shrink=F
             result["to_confirm"].sort(key=lambda r: waiting.get(r["id"], len(waiting)))
         (ops / "to-confirm.json").write_bytes(_dump({"generated": now, "recheck": recheck,
                                                       "places": result["to_confirm"]}))
-        stats = {"generated": now, "stats": result["stats"], "excluded": result["excluded"],
-                 "latest_close": closing_counts(places), "warnings": result["warnings"],
-                 "held_back": [{"id": r["id"], "name": r["name"], "reason": r["reason"]} for r in result["recheck"]]}
+        stats = {"generated": now}
+        if d["osm_base"]:
+            # the data this places file was built from: no later run builds the area from older data (osm.py)
+            stats["osm_base"] = d["osm_base"]
+        stats.update({"stats": result["stats"], "excluded": result["excluded"],
+                      "latest_close": closing_counts(places), "warnings": result["warnings"],
+                      "held_back": [{"id": r["id"], "name": r["name"], "reason": r["reason"]}
+                                    for r in result["recheck"]]})
         if result.get("chains") is not None:
             stats["chains"] = result["chains"]
             stats["chain_spiders"] = [{k: n.get(k) for k in ("spider", "run", "collected", "used", "why")}
@@ -322,23 +357,34 @@ def make(pulls, site, *, areas=None, keep_others=False, now=None, allow_shrink=F
     return manifest
 
 
-def read_pulls(areas, osm_file=None, osm_dir=None, save=None, save_dir=None, log=print, budget=osm.BUDGET):
+def read_pulls(areas, osm_file=None, osm_dir=None, save=None, save_dir=None, log=print, budget=osm.BUDGET, *,
+               floors=None, bases=None):
     """({area id: elements}, {area id: why there is no pull}): from a saved
     pull (one area), a folder of saved pulls (<area id>.json each), or
-    Overpass. `budget`: the seconds a live pull may take."""
+    Overpass. `budget`: the seconds a live pull may take. `floors`: {area id:
+    the data its published file was built from}, for the live pull (osm.pull).
+    `bases`: a dict the caller hands in; it comes back as {area id: the data
+    its pull is of}, for the pulls that say (a saved pull keeps what
+    Overpass said)."""
+    bases = {} if bases is None else bases
     if osm_file:
         if len(areas) != 1:
             raise ValueError("--osm is one area's pull: name the area with --area, or use --osm-dir")
-        return {areas[0].id: json.loads(Path(osm_file).read_text())["elements"]}, {}
+        doc = json.loads(Path(osm_file).read_text())
+        bases[areas[0].id] = osm.data_of(doc)
+        return {areas[0].id: doc["elements"]}, {}
     if osm_dir:
         pulls, failed = {}, {}
         for a in areas:
             try:
-                pulls[a.id] = json.loads((Path(osm_dir) / f"{a.id}.json").read_text())["elements"]
+                doc = json.loads((Path(osm_dir) / f"{a.id}.json").read_text())
+                pulls[a.id] = doc["elements"]
+                bases[a.id] = osm.data_of(doc)
             except (OSError, ValueError, KeyError, TypeError) as e:
                 failed[a.id] = f"no saved pull in {osm_dir}: {type(e).__name__}: {e}"
         return pulls, failed
-    docs, failed = osm.pull(areas, budget=budget, log=log)
+    docs, failed = osm.pull(areas, budget=budget, log=log, floors=floors)
+    bases.update({area_id: osm.data_of(doc) for area_id, doc in docs.items()})
     if save:
         if len(areas) != 1:
             raise ValueError("--save-osm is one area's pull: use --save-osm-dir")
@@ -385,22 +431,27 @@ def main(argv=None):
                          "Default: what switches.json says")
     ap.add_argument("--allow-shrink", action="store_true")
     args = ap.parse_args(argv)
-    problems = {}
+    problems, bases, floors = {}, {}, {}
     try:
         on = switches.load()
         areas = A.select(args.area)
+        # the data each area's published file was built from: no pull of older data is built from (osm.py)
+        floors = {a.id: built_from(args.site, a.id) for a in areas}
         pulls, failed = read_pulls(areas, args.osm, args.osm_dir, args.save_osm, args.save_osm_dir,
-                                   budget=args.pull_budget * 60)
+                                   budget=args.pull_budget * 60, floors=floors, bases=bases)
         layer = None
         if pulls and (args.chains == "atp" or (args.chains is None and on["chain_layer"])):
             from . import atp
             layer = atp.Layer.open(args.chains_cache, offline=args.chains_offline, skip=args.chains_skip)
         fields = on["area_fields"] if args.area_fields is None else args.area_fields == "on"
         manifest = make(pulls, args.site, areas=areas, keep_others=bool(args.area) and "all" not in args.area,
-                        allow_shrink=args.allow_shrink, chains=layer, failed=failed, problems=problems, fields=fields)
+                        allow_shrink=args.allow_shrink, chains=layer, failed=failed, problems=problems, fields=fields,
+                        bases=bases)
     except (validate.Invalid, RuntimeError, ValueError, IOError) as e:
         print(f"::error::not published: {e}", file=sys.stderr)
-        _summary([f"**Not published.** {e}"])
+        # the areas that could not be built, one a row: on a night when every server that answers is behind, all of them
+        _summary([f"**Not published.** {e}"] + (["", "| Area | OpenStreetMap data of | Why |", "|---|---|---|"] + [
+            f"| {i} | {floors.get(i) or ''} | {why} |" for i, why in problems.items()] if problems else []))
         return 1
     listed = {c["id"]: c for c in manifest["cities"]}
     rows = []
@@ -409,15 +460,16 @@ def main(argv=None):
             continue
         which = "" if len(areas) == 1 else f" {city['id']}"
         print(f"feed{which}: {city['count']} places, {city['confirmed']} confirmed, {city['bytes']} bytes")
-        rows.append(f"| {city['id']} | built | {city['count']} | |")
+        rows.append(f"| {city['id']} | built | {city['count']} | {bases.get(city['id']) or ''} | |")
     for area_id, why in problems.items():
         what = "kept as it was" if area_id in listed else "not in the feed"
         # New York kept is an error: the job fails. Another area kept is a warning, and the staleness check
         # names it once it has been kept for a day and a half
         print(f"::{'error' if area_id == A.FIRST else 'warning'}::{area_id}: {what}: {why}", file=sys.stderr)
-        rows.append(f"| {area_id} | **{what}** | {listed[area_id]['count'] if area_id in listed else ''} | {why} |")
+        rows.append(f"| {area_id} | **{what}** | {listed[area_id]['count'] if area_id in listed else ''} | "
+                    f"{floors.get(area_id) or ''} | {why} |")
     _summary([f"Feed of {manifest['generated']}: {len(areas) - len(problems)} of {len(areas)} areas built.", "",
-              "| Area | | Places | Why |", "|---|---|---|---|", *rows])
+              "| Area | | Places | OpenStreetMap data of | Why |", "|---|---|---|---|---|", *rows])
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as f:

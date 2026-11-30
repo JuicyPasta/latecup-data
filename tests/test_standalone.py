@@ -253,7 +253,8 @@ def test_the_run_says_which_areas_were_kept_and_why(cli, capsys, tmp_path):
     assert "::warning::seattle: kept as it was: no saved pull" in io.err and "::error::" not in io.err
     assert "feed nyc: 11 places" in io.out and "feed chicago" not in io.out
     assert "1 of 3 areas built" in summary
-    assert "| nyc | built | 11 | |" in summary and "| chicago | **kept as it was** | 10 | the feed shrank" in summary
+    # these pulls do not say which OpenStreetMap data they are of, so the data column is empty
+    assert "| nyc | built | 11 |  | |" in summary and "| chicago | **kept as it was** | 10 |  | the feed shrank" in summary
     assert json.loads((tmp_path / "site" / "v1" / "manifest.json").read_text())["generated"] == DAY2
 
 
