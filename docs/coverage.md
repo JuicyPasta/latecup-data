@@ -1,52 +1,52 @@
 # Latecup feed coverage
 
-Feed of 2026-11-25T02:18:45Z (`v1/nyc.json`). Written by `python -m latecup_data.report`; the weekly
+Feed of 2026-11-30T09:29:59Z (`v1/nyc.json`). Written by `python -m latecup_data.report`; the weekly
 Action run refreshes it.
 
-**851 places** close at 20:00 or later on at least one day. **289 have hours we confirmed** (34%); the rest carry the OpenStreetMap tag unconfirmed.
+**929 places** close at 20:00 or later on at least one day. **578 have hours we confirmed** (62%); the rest carry the OpenStreetMap tag unconfirmed.
 
 | Borough | Places |
 |---|---|
-| Manhattan | 375 |
-| Brooklyn | 203 |
-| Queens | 216 |
-| Bronx | 26 |
-| Staten Island | 31 |
+| Manhattan | 394 |
+| Brooklyn | 217 |
+| Queens | 246 |
+| Bronx | 31 |
+| Staten Island | 41 |
 
 | Latest closing of the week | Places | Independent | Chain | Confirmed |
 |---|---|---|---|---|
-| 20:00–20:59 | 193 | 81 | 112 | 59 |
-| 21:00–21:59 | 212 | 79 | 133 | 61 |
-| 22:00–22:59 | 203 | 87 | 116 | 78 |
-| 23:00–23:59 | 85 | 44 | 41 | 39 |
-| midnight or later | 97 | 54 | 43 | 50 |
-| open 24 hours | 61 | 5 | 56 | 2 |
+| 20:00–20:59 | 187 | 80 | 107 | 100 |
+| 21:00–21:59 | 303 | 76 | 227 | 202 |
+| 22:00–22:59 | 204 | 84 | 120 | 117 |
+| 23:00–23:59 | 86 | 43 | 43 | 56 |
+| midnight or later | 90 | 49 | 41 | 55 |
+| open 24 hours | 59 | 5 | 54 | 48 |
 
 | Hours from (`src`) | Places |
 |---|---|
-| `shop`: the shop's own site, ordering page or official social account | 103 |
-| `brand`: the chain's own store locator | 186 |
-| `osm`: OpenStreetMap, unconfirmed | 562 (of these, 112 have an OSM check date of 2024 or later) |
+| `shop`: the shop's own site, ordering page or official social account | 135 |
+| `brand`: the chain's own store locator | 443 |
+| `osm`: OpenStreetMap, unconfirmed | 351 (of these, 68 have an OSM check date of 2024 or later) |
 
 | Kind | Places |
 |---|---|
-| Independent | 350 |
-| Chain (a brand with 5+ New York locations) | 501 |
-| Category `coffee` | 688 |
-| Category `tea` | 92 |
-| Category `dessert` | 71 |
+| Independent | 337 |
+| Chain (a brand with 5+ New York locations) | 592 |
+| Category `coffee` | 754 |
+| Category `tea` | 107 |
+| Category `dessert` | 68 |
 
-Largest chains in the feed: dunkin 282, starbucks 102, paris-baguette 14, kung-fu-tea 11, gong-cha 10, moka-and-co 10, joe-coffee 8, vivi 7, joe-and-the-juice 6, tim-hortons 6, heytea 6, prince-tea-house 6.
+Largest chains in the feed: dunkin 283, starbucks 185, kung-fu-tea 20, paris-baguette 14, gong-cha 10, moge-tee 10, moka-and-co 10, vivi 7, joe-and-the-juice 6, tim-hortons 6, heytea 6, prince-tea-house 6.
 
 ## From OpenStreetMap to the feed
 
 | Step | Count |
 |---|---|
-| Elements pulled | 3285 |
+| Elements pulled | 3284 |
 | Classified as a café, tea or dessert place | 2839 |
-| Hours known, closes before 20:00 (not in the feed) | 851 |
-| Hours unknown or not certain (to-confirm list) | 1123 |
-| Added by hand | 14 |
-| In the feed | 851 |
+| Hours known, closes before 20:00 (not in the feed) | 856 |
+| Hours unknown or not certain (to-confirm list) | 1041 |
+| Added by hand | 26 |
+| In the feed | 929 |
 
-To-confirm list by reason: no opening_hours in OSM 1086; opening_hours not certain 17; late, but no street address 15; opening_hours not believable 4; hours table is empty 1.
+To-confirm list by reason: no opening_hours in OSM 999; late, but no street address 20; opening_hours not certain 16; opening_hours not believable 5; hours table is empty 1.
