@@ -1,0 +1,55 @@
+{
+ "id": "n14213071115",
+ "name": "Wai's Gong Fu Tea House",
+ "hours": [
+  [
+   [
+    780,
+    1200
+   ]
+  ],
+  [
+   [
+    780,
+    1200
+   ]
+  ],
+  [
+   [
+    780,
+    1200
+   ]
+  ],
+  [
+   [
+    780,
+    1200
+   ]
+  ],
+  [
+   [
+    780,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 13:00-20:00; Sa-Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://www.waisgongfutea.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Tu,Th-Fr 13:00-20:00; We off; Sa-Su 10:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Tu,Th-Fr 13:00-20:00; We off; Sa-Su 10:00-20:00\"; the shop's own source wins. Read: Location & Hours 1385 English Street Northwest Atlanta, GA 30318 (404) 698-3172 ... Monday 1:00 pm-8:00 pm Tuesday 1:00 pm-8:00 pm Wednesday 1:00 pm-8:00 pm Thursday 1:00 pm - 8:00 pm Friday 1:00 pm - 8:00 pm Saturday 10:00 am - 8:00 pm Sunday 10:00 am - 8:00 pm Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch had the same week only in the site builder's data. Matched by street address; the page's phone is (404) 698-3172, OSM's (470) 698-3172. OSM had Wednesday closed. Publish guard: read again on 2026-11-30 (tools/harvest_browser.mjs), it stands. A gong fu tea house (tea service, classes, loose tea). Held by the publish guard (open days differ from OpenStreetMap's: We); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n6186979685",
+ "name": "Sweet Hut Bakery",
+ "hours": [
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 09:00-22:00; Fr-Su 09:00-23:00",
+ "src": "shop",
+ "source": "https://www.sweethutbakery.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 11:00-22:00; Fr-Su 11:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Th 11:00-22:00; Fr-Su 11:00-23:00\"; the shop's own source wins. Read: 07 · VISIT Eight houses, one recipe. ATLANTA · DALLAS 01 OPEN NOW Midtown Atlanta, GA 935 Peachtree St NE, Suite 935 Mon-Thu 9a-10p · Fri-Sun 9a-11p Order → Directions → Call Store info → Read with tools/harvest_browser.mjs on 2026-11-30. tools/harvest.py read the page but could not tie this card. Seven open shops on the home page; this card matched by phone (its Call link is tel:+14046004800, OSM's) and street. The card's house number (935) is the suite's; the site's own ordering page gives 933 Peachtree Street Northeast #935, as OSM. 'OPEN NOW' is the day's status; the week is the line under the address. OSM had 11:00 openings."
+}

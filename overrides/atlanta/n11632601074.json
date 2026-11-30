@@ -1,0 +1,54 @@
+{
+ "id": "n11632601074",
+ "name": "Tea Leaf & Creamery",
+ "hours": [
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1410
+   ]
+  ],
+  [
+   [
+    660,
+    1410
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-23:00; Fr-Sa 11:00-23:30; Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.tealeafandcreamery.com/location",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00\"; the shop's own source wins. Read: Kennesaw, GA 2769 Chastain Meadows Pkwy, Suite 30, Marietta, GA 30066 Phone: (470) 787-2683 SUN 11:00 AM-10:00 PM MON- THURS 11:00 AM-11:00 PM FRI-SAT 11:00 AM- 11:30 PM Join Kennesaw TEAM Read with tools/harvest_browser.mjs on 2026-11-30. Also read with tools/harvest.py. A grid of nine shop cards (a Wix page), matched by street address and phone. In the page's text order these hours follow the Marietta card (80 Power Ferry Rd, no phone and no hours of its own), but the page's layout (its grid CSS) puts them in the Kennesaw column, between this card's phone and its 'Join Kennesaw TEAM' button. OSM had 12:00-21:00 (22:00 Fri-Sat). A chain (shops in Georgia, Florida, New York and Arizona)."
+}

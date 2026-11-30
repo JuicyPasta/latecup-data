@@ -1,0 +1,44 @@
+{
+ "id": "n3385302578",
+ "name": "Hoboken Cafe",
+ "hours": [
+  [],
+  [
+   [
+    660,
+    960
+   ]
+  ],
+  [
+   [
+    660,
+    960
+   ]
+  ],
+  [
+   [
+    660,
+    960
+   ]
+  ],
+  [
+   [
+    660,
+    960
+   ]
+  ],
+  [
+   [
+    660,
+    960
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo off; Tu-Sa 11:00-16:00; Su off",
+ "src": "shop",
+ "source": "https://www.hobokencafega.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Sa 11:00-04:00",
+ "note": "OpenStreetMap said \"Tu-Sa 11:00-04:00\"; the shop's own source wins. Read: HOURS Tuesday through Saturday, from 11 AM to 4 PM. CLOSED NOVEMBER 3rd Read with tools/harvest.py on 2026-11-30. OSM had 11:00-04:00 (past midnight) Tuesday to Saturday, likely 4 PM read as 4 AM; the open days are the same. The one-day closure (November 3) is past. Closes before 20:00 every day: leaves the late map."
+}

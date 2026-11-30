@@ -1,0 +1,485 @@
+[
+ {
+  "id": "n11632601074",
+  "name": "Tea Leaf & Creamery",
+  "status": "confirmed",
+  "source": "https://www.tealeafandcreamery.com/location",
+  "evidence": "Kennesaw, GA 2769 Chastain Meadows Pkwy, Suite 30, Marietta, GA 30066 Phone: (470) 787-2683 SUN 11:00 AM-10:00 PM MON- THURS 11:00 AM-11:00 PM FRI-SAT 11:00 AM- 11:30 PM Join Kennesaw TEAM",
+  "hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-23:30; Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. Also read with tools/harvest.py. A grid of nine shop cards (a Wix page), matched by street address and phone. In the page's text order these hours follow the Marietta card (80 Power Ferry Rd, no phone and no hours of its own), but the page's layout (its grid CSS) puts them in the Kennesaw column, between this card's phone and its 'Join Kennesaw TEAM' button. OSM had 12:00-21:00 (22:00 Fri-Sat). A chain (shops in Georgia, Florida, New York and Arizona)."
+ },
+ {
+  "id": "n11739566408",
+  "name": "Queen Tea",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.queenteaboba.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. Five shops on the page (this one: 'Town Center Plaza, 425 Ernest W Barrett Pkwy NW, Suite 1080, Kennesaw, Tel: 678-388-0700', OSM's). The footer lists the addresses in one column and three HOURS tables plus two 'Coming Soon' in another, with no address or phone in any table; the home page's 'Our place' section gives another week (11:00AM-11:30PM, to 12:00AM Fri-Sat). Paired by position, the first table (every day 11:00AM-12:00AM) would be this shop's. OSM: 11:00-24:00, to 00:30 Fri-Sat."
+ },
+ {
+  "id": "n11869914408",
+  "name": "Three Peaches Gelato and Coffee",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://3peachesgelato.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The home page gives the address ('Visit Us On The Beltline 985 Monroe Dr NE ... Indoor & outdoor seating • Free WiFi') and no hours; the contact page has none either. OSM lists an Instagram account (threepeachesgelato), not read in this pass."
+ },
+ {
+  "id": "n11902001225",
+  "name": "Sips of Tea",
+  "status": "skipped",
+  "reason": "only a DoorDash page",
+  "page": "https://order.online/store/sips-of-tea-kennesaw-2290745",
+  "note": "OSM's only link is order.online, DoorDash's storefront host (a delivery app); it answered HTTP 403 with a bot check to tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. No shop site."
+ },
+ {
+  "id": "n11985939675",
+  "name": "Vanilla Café Gelato",
+  "status": "confirmed",
+  "source": "https://www.vanillacafegelato.com/",
+  "evidence": "Flagship Marietta 4475 Roswell Rd, Suite 1010 Marietta, GA 30062 (770) 485-5474 Mon-Thu 10-8 · Fri-Sat 10-9 · Sun 12-6",
+  "hours": "Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 12:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The times have no am/pm; the page's schema.org gives the same week in 24-hour times."
+ },
+ {
+  "id": "n12118494844",
+  "name": "Larakin Wine And Coffee",
+  "status": "confirmed",
+  "source": "https://www.larakinwineandcoffee.com/",
+  "evidence": "208 12th Street - Atlanta FOOD MENU WINE MENU EVERY DAY 8a-2p RAMEN SERVICE WED-SAT 5p-10p mikasa omakase sat/sun/mon Book Mikasa Reservations here. coffee wine tinned fish kusogaki ramen bar dec/jan/feb HOUSE RULES ORDER AT THE BAR",
+  "hours": "Mo-Su 08:00-14:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's hours are the every-day ones. The evening is a ramen dinner service, not taken (with it the week would be Mo-Tu 08:00-14:00; We-Sa 08:00-14:00,17:00-22:00; Su 08:00-14:00); the omakase is by reservation. Closes before 20:00 every day: leaves the late map. OSM had to 22:00 Wed-Sat and 18:00 Sunday."
+ },
+ {
+  "id": "n12193411464",
+  "name": "Paris Bahn Mi",
+  "status": "confirmed",
+  "source": "https://www.parisbanhmi.com/locations/paris-banh-mi-doraville-ga",
+  "evidence": "PARIS BANH MI DORAVILLE, GA 770-696-1936 5150 Buford Hwy, Ste. 199A Doraville, GA 30340 MON - SUN 9 am - 10 pm ... Paris Banh Mi Cafe & Bakery is a unique Vietnamese sandwich and coffee shop in Doraville, GA",
+  "hours": "Mo-Su 09:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own page for this store; matched by address and phone. The 'Company business hour MON - SUN: 10:00 AM - 7:00 PM' lower on the page is the head office's (Pennsauken, NJ). A franchise chain (bánh mì, bakery and coffee)."
+ },
+ {
+  "id": "n12924935631",
+  "name": "The Upper Room",
+  "status": "skipped",
+  "reason": "the site is a directory",
+  "page": "https://colonysquare.com/directory/businesses/dining/the-upper-room-colony-square/",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is Colony Square's tenant directory, not the shop's own page. It gives 'Monday through Thursday: 11 AM - 9 PM Friday and Saturday: 11 AM - 10 PM Sunday: 11 AM - 6 PM' and calls the place 'a café-bar hybrid' (Suite #170); OSM opens at 09:00 Mon-Sat. Not used."
+ },
+ {
+  "id": "n12982949758",
+  "name": "Lobby Market",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://www.hyatt.com/hyatt-regency/en-US/atlra-hyatt-regency-atlanta/dining",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. hyatt.com answers HTTP 403 to both. It is the hotel's own dining page (Lobby Market is inside the Hyatt Regency Atlanta)."
+ },
+ {
+  "id": "n13070138148",
+  "name": "Savi Provisions",
+  "status": "not_a_cafe",
+  "source": "https://www.saviprovisions.com/",
+  "evidence": "Your Neighborhood Market, Upgraded. ... WHAT IS SAVI? A MODERN NEIGHBORHOOD MARKET, THOUGHTFULLY CURATED. Built for busy days and better choices, Savi makes it easy to grab something ready to eat now, stock up for later, or find a bottle worth bringing to the table.",
+  "note": "Read with tools/harvest.py on 2026-11-30. Also read with tools/harvest_browser.mjs (OSM's store link is a 404; the front page and the locations page). A chain of neighborhood markets: prepared foods, smoothies, wine and spirits, craft beer, grocery; no coffee or café on the front page. OSM also tags it shop=greengrocer. The locations page gives the Midtown store (988 Peachtree St NE, (678) 974-2120) 'Monday - Thursday: 7am-10pm Friday - Saturday: 8am-11pm Sunday: 8am-10pm', as OSM."
+ },
+ {
+  "id": "n13070138154",
+  "name": "Café Intermezzo",
+  "status": "confirmed",
+  "source": "https://www.cafeintermezzo.com/midtown-atl-ga",
+  "evidence": "Midtown - Atl, GA ... 404.355.0411 Closed Christmas Day Monday - Thursday, 9 am - Midnight Friday, 9 am - 1 am Saturday, 9 am - 1 am Sunday, 9 am - Midnight ... 1065 Peachtree Street, Suite 2,",
+  "hours": "Mo-Th 09:00-24:00; Fr-Sa 09:00-01:00; Su 09:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's own page on the group's site (two of its cafés are in this area); matched by phone and address. A European-style café with a full menu and bar ('Our kitchen service ends 30 minutes before closing'). 'Closed Christmas Day' ignored."
+ },
+ {
+  "id": "n13125723218",
+  "name": "Woodstock Coffee Co.",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.thewoodstockcoffeecompany.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Wix site: in a browser the front page shows only its menu (Home, About, Coffee, Subscribe, Wholesale, Cafe Orders, Menu, Mobile Coffee Bar); no address or hours."
+ },
+ {
+  "id": "n13189267449",
+  "name": "Land Of A Thousand Hills Coffee",
+  "status": "confirmed",
+  "source": "https://landofathousandhills.com/pages/location-spring-street",
+  "evidence": "Spring StreeT 1140 Spring Street Suite 140 Atlanta, GA 30309 ... The newest LTH Coffee & Social to serve the bustling Midtown neighborhood. Hours Monday - Sunday 7am-8pm Coffee Baked Goods Food Coffee Wine & Beer",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's own page on the roaster's site (Land of a Thousand Hills runs several cafés in the area); matched by address."
+ },
+ {
+  "id": "n13671952836",
+  "name": "Schāf Shop",
+  "status": "confirmed",
+  "source": "https://schafshopatl.com/pages/schaf-hours",
+  "evidence": "Store Hours & Location 905 JUNIPER ST NE Suite 109 Atlanta, GA 30309 Mon-Fri: 7A - 8P Sat: 9A - 8P Sun: 9A - 5P",
+  "hours": "Mo-Fr 07:00-20:00; Sa 09:00-20:00; Su 09:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. 'Coffee | Bites | Skate | Streetwear': a coffee and matcha bar with a skate shop."
+ },
+ {
+  "id": "n13687162504",
+  "name": "Stout Brothers Coffee Co.",
+  "status": "confirmed",
+  "source": "https://thestoutbrothers.com/woodstock/",
+  "evidence": "We now have a full service coffee bar open at 8am for your caffeine fix. ... COFFEE & TAPROOM HOURS Monday - Thursday: 8AM - 9PM Friday: 8AM - 10:30PM Saturday: 8AM - 10:30PM Sunday: 8AM - 6PM ... Phone - 678-909-5678",
+  "hours": "Mo-Th 08:00-21:00; Fr-Sa 08:00-22:30; Su 08:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Stout Brothers' Woodstock beer market and taproom (240 Chambers Street), with a full-service coffee bar; one 'Coffee & Taproom' span, taken whole. The kitchen's hours (Brothers Wilmont Kitchen, closed Mon-Tue) were not used. Possibly a bar to the coordinator."
+ },
+ {
+  "id": "n13687162505",
+  "name": "Tiny Bubbles Tea Bar",
+  "status": "skipped",
+  "reason": "only ordering-page data",
+  "page": "https://www.tinybubblesteabar.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. tools/harvest_browser.mjs got a bot check (HTTP 403). The site is the shop's Toast ordering site for three shops, with no hours in its visible text; its ordering data (11:00-22:00 every day, with no address) is a pickup window and differs from OSM's 11:00-21:00. Nothing for 230 Chambers St."
+ },
+ {
+  "id": "n13709907886",
+  "name": "Baladi Coffee",
+  "status": "confirmed",
+  "source": "https://www.baladi.coffee/",
+  "evidence": "Baladi Coffee 3061 George Busbee Pkwy NW, Suite 2000 Kennesaw, GA 30144 Phone: 678-384-2152 [the site's location data for 3061 George Busbee Parkway Northwest Suite 2000: monday: 7am - 10pm ... sunday: 7am - 10pm]",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. No hours in the visible text. The site builder's location data for this address (7am - 10pm every day) and the page's schema.org say the same and equal OSM's hours, so the data is taken on its own (the rule for page data). Matched by address and phone. 'Marietta - Grab N Go !' is a second shop."
+ },
+ {
+  "id": "n13713785027",
+  "name": "Qamaria Yemeni Coffee",
+  "status": "skipped",
+  "reason": "only ordering hours",
+  "page": "https://order.qamariacoffee.com/order/qamaria-yemeni-coffee-duluth-ga",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is the chain's ordering page ('Qamaria Coffee - Duluth, GA 2645 N Berkeley Lake Rd NW, Unit 221', 'Pickup Only'), with no hours in its visible text, only a 'Qamaria Coffee Locations and Ordering Hours' link. Its ordering data (08:00-23:59 every day) is a pickup window and differs from OSM's. A chain (would be src brand)."
+ },
+ {
+  "id": "n13829165570",
+  "name": "Foxtail Coffee",
+  "status": "confirmed",
+  "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-ashford-lane%2C-ga",
+  "evidence": "ASHFORD LANE DUNWOODY, GA ... STORE ADDRESS 4531 Olde Perimeter Way Ste 100, Atlanta, GA 30346 TELEPHONE 213-321-6506 HOURS OF OPERATION 6:30AM - 8:00PM MON-THU 6:30AM - 8:30PM FRI & SAT 6:30AM - 8:00PM SUN",
+  "hours": "Mo-Th 06:30-20:00; Fr-Sa 06:30-20:30; Su 06:30-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the chain's own page for this store, linked from the locations page's store data (that page, read with tools/harvest.py and tools/harvest_browser.mjs, drew no list in its visible text; the harvest had followed the Midtown store). Matched by address and phone. OSM had 06:30-21:00 every day. A chain (Florida, Georgia, Arizona and more)."
+ },
+ {
+  "id": "n13889154611",
+  "name": "Tea Leaf and Creamery",
+  "status": "confirmed",
+  "source": "https://www.tealeafandcreamery.com/location",
+  "evidence": "GA Tech, GA 75 5th St NW, Atlanta, GA 30308 Phone: (404) 549-7048 SUN-SAT 12PM-10PM Join GA Tech Team",
+  "hours": "Mo-Su 12:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The browser read the same. Nine shop cards on the page; this one matched by street address and phone. Tea Leaf & Creamery is a chain (shops in Georgia, Florida, New York and Arizona)."
+ },
+ {
+  "id": "n13915207452",
+  "name": "Rose Valley Sweets",
+  "status": "confirmed",
+  "source": "https://www.rosevalleysweets.com/",
+  "evidence": "Rose Valley Sweets is a Persian bakery and coffee shop in Johns Creek, GA ... Visit Us 6000 Medlock Bridge Pkwy B100 Johns Creek GA 30022 Sun-Fri: 11:00 AM - 08:00 PM Sat: 11:00 AM - 09:00 PM Contact Us 770-674-1340",
+  "hours": "Mo-Fr 11:00-20:00; Sa 11:00-21:00; Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The page's schema.org says the same."
+ },
+ {
+  "id": "n14041712101",
+  "name": "Shibam Coffee",
+  "status": "confirmed",
+  "source": "https://shibamcoffee.com/locations",
+  "evidence": "Alpharetta Alpharetta, GA 4000 North Point Pkwy Suite #900, Alpharetta, GA 30022 (470) 359-6586 Sun - Thu: 8:00 AM - 10:00 PM Fri - Sat: 8:00 AM - 12:00 AM Order on the App View Location",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-24:00; Su 08:00-22:00",
+  "src": "brand",
+  "late": true,
+  "addr": "4000 North Point Pkwy Suite #900",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. tools/harvest.py read the same lines but could not tie them. The chain's own list of 24 stores; matched by street address (OSM writes the house number as '4000 Ste. 900'). The page's phone is (470) 359-6586, OSM's (470) 379-6586. OSM had Fri-Sat 09:00-18:00. A chain (Yemeni coffee)."
+ },
+ {
+  "id": "n14213071115",
+  "name": "Wai's Gong Fu Tea House",
+  "status": "confirmed_second_look",
+  "source": "https://www.waisgongfutea.com/",
+  "evidence": "Location & Hours 1385 English Street Northwest Atlanta, GA 30318 (404) 698-3172 ... Monday 1:00 pm-8:00 pm Tuesday 1:00 pm-8:00 pm Wednesday 1:00 pm-8:00 pm Thursday 1:00 pm - 8:00 pm Friday 1:00 pm - 8:00 pm Saturday 10:00 am - 8:00 pm Sunday 10:00 am - 8:00 pm",
+  "hours": "Mo-Fr 13:00-20:00; Sa-Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch had the same week only in the site builder's data. Matched by street address; the page's phone is (404) 698-3172, OSM's (470) 698-3172. OSM had Wednesday closed. Publish guard: read again on 2026-11-30 (tools/harvest_browser.mjs), it stands. A gong fu tea house (tea service, classes, loose tea).",
+  "guard": "open days differ from OpenStreetMap's: We",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n14213114489",
+  "name": "illy Caffé",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://illyatl.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The visible text gives only today's status ('Illy Caffe Location and Hours (404) 907-4087 264 19th Street Northwest, Atlanta, GA 30363 Open now • Closes at 7PM' and an 'All hours' button). The site's location data (08:00-19:00, to 21:00 Fri-Sat) differs from OSM's 06:00-23:00 every day, so it does not count on its own."
+ },
+ {
+  "id": "n14224945534",
+  "name": "Kinnamons",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.kinnamons.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. kinnamons.com is a Portland, Oregon cinnamon-roll bakery ('Downtown PDX 225 SW Ash Street', 'Moda center'); nothing for 351 Ferst Drive NW, Atlanta (Georgia Tech). The link looks wrong. OSM tags the place a dessert restaurant."
+ },
+ {
+  "id": "n14233115837",
+  "name": "LaVazza",
+  "status": "skipped",
+  "reason": "the site is a directory",
+  "page": "https://www.atlanticstation.com/dine/lavazza/",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is Atlantic Station's tenant directory, not the shop's own page: 'LaVazza Monday - Sunday | 10am - 10pm 261 19th St NW Ste 1250 ... a full-service coffee shop up the escalators of Regal Cinemas', the same as OSM. Not used."
+ },
+ {
+  "id": "n14253611584",
+  "name": "Sugar Shane's",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://sugarshanes.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The home and shop pages (a cookie shop's online store: local pickup and delivery, shipping, catering) give a phone (OSM's) and no hours or street address. OSM tags it a cookie and dessert restaurant."
+ },
+ {
+  "id": "n1973081734",
+  "name": "The Little Tart Bakeshop",
+  "status": "confirmed",
+  "source": "https://www.littletartatl.com/location/grant-park/",
+  "evidence": "Hours & Location 437 Memorial Drive SE Suite A6, Atlanta, GA 30312 404 348-4797 ext 1 sarah@littletartatl.com Monday - Weds 7AM-6PM Thursday-Friday 7AM-9PM Saturday & Sunday 8AM-3PM and 5PM-9PM Grant Park",
+  "hours": "Mo-We 07:00-18:00; Th-Fr 07:00-21:00; Sa-Su 08:00-15:00,17:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The page gives one set of hours, with a 15:00-17:00 break at the weekend; the evenings are taken as the café's (OSM tags a bar; the page names no separate evening service). 'At this café we also offer our curated brunch menu on the weekends.' OSM had Mon-Fri to 18:00 and weekends 17:00-21:00 only."
+ },
+ {
+  "id": "n2184827432",
+  "name": "Paolo's Gelato Italiano",
+  "status": "skipped",
+  "reason": "closed for the season",
+  "page": "https://paolosgelato.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. 'Paolo’s Gelato Closing For The Season Close Date: November 22, 2026. Reopening February 2027.' The seasonal week it gives ('Atlanta Hours (Seasonal) Monday thru Wednesday - CLOSED Thursday 1pm - 9pm Friday & Saturday 1pm - 10pm Sunday 1pm - 9p', 1025 Virginia Avenue) equals OSM's; none is in force until February."
+ },
+ {
+  "id": "n2429478309",
+  "name": "Honey Bubble",
+  "status": "skipped",
+  "reason": "site unreachable (HTTP 404)",
+  "page": "https://honeybubbletea.kwickmenu.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link, the shop's KwickMenu ordering page, answers HTTP 404. Not proof it closed."
+ },
+ {
+  "id": "n2687618822",
+  "name": "Cool Beans Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://coolbeanscoffeeroasters.com/",
+  "evidence": "(770) 422-9866 THE CAFE ADDRESS 31 Mill Street Suite 100 Marietta, GA 30060 ... HOURS OF OPERATION Monday-Thursday : 7:00 AM to 8:00 PM Friday-Saturday: 7:00 AM to 8:00 PM Sunday: 9:00 AM to 8:00 PM",
+  "hours": "Mo-Sa 07:00-20:00; Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. On the Marietta Square, in the old train station."
+ },
+ {
+  "id": "n3188955662",
+  "name": "Taichi Bubble Tea",
+  "status": "skipped",
+  "reason": "only a DoorDash page",
+  "page": "https://order.online/store/TaichiBubbleTea-31565371",
+  "note": "OSM's only link is order.online, DoorDash's storefront host (a delivery app); it answered HTTP 403 with a bot check to tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. No shop site."
+ },
+ {
+  "id": "n3385302578",
+  "name": "Hoboken Cafe",
+  "status": "confirmed",
+  "source": "https://www.hobokencafega.com/",
+  "evidence": "HOURS Tuesday through Saturday, from 11 AM to 4 PM. CLOSED NOVEMBER 3rd",
+  "hours": "Mo off; Tu-Sa 11:00-16:00; Su off",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM had 11:00-04:00 (past midnight) Tuesday to Saturday, likely 4 PM read as 4 AM; the open days are the same. The one-day closure (November 3) is past. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n4524913281",
+  "name": "Kale Me Crazy",
+  "status": "skipped",
+  "reason": "no hours on the store page",
+  "page": "https://kalemecrazy.net/roswell/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's Roswell page and its locations page give the address (1570 Holcomb Bridge Rd, Ste. 910), phone (678.878.3188, OSM's) and email, and no hours. A franchise chain (juice and smoothie bar)."
+ },
+ {
+  "id": "n544023149",
+  "name": "Rebel Teahouse",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.rebelteahouse.com/visit",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Wix site: in a browser the home and Visit pages show only the menu, a newsletter form and the footer; no shops or hours."
+ },
+ {
+  "id": "n6186979685",
+  "name": "Sweet Hut Bakery",
+  "status": "confirmed",
+  "source": "https://www.sweethutbakery.com/",
+  "evidence": "07 · VISIT Eight houses, one recipe. ATLANTA · DALLAS 01 OPEN NOW Midtown Atlanta, GA 935 Peachtree St NE, Suite 935 Mon-Thu 9a-10p · Fri-Sun 9a-11p Order → Directions → Call Store info →",
+  "hours": "Mo-Th 09:00-22:00; Fr-Su 09:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. tools/harvest.py read the page but could not tie this card. Seven open shops on the home page; this card matched by phone (its Call link is tel:+14046004800, OSM's) and street. The card's house number (935) is the suite's; the site's own ordering page gives 933 Peachtree Street Northeast #935, as OSM. 'OPEN NOW' is the day's status; the week is the line under the address. OSM had 11:00 openings."
+ },
+ {
+  "id": "n6250268928",
+  "name": "Blue Donkey Coffee",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.bluedonkeycoffee.com/roaster-location",
+  "note": "Read with tools/harvest.py on 2026-11-30. The site shows only the roaster in Fayetteville ('Hours: Monday - Thursday: 9AM - 4PM, Friday - Sunday: Closed', 129 Bethea Rd); nothing for 704 Cherry Street NW."
+ },
+ {
+  "id": "n6550480119",
+  "name": "Tiny Bubbles Tea Bar",
+  "status": "skipped",
+  "reason": "only ordering-page data",
+  "page": "https://tinybubblesteabar.com/order/tiny-bubble-tea-bar-marietta-food-hall-68-north-marietta-parkway-northwest",
+  "note": "Read with tools/harvest.py on 2026-11-30. tools/harvest_browser.mjs got a bot check (HTTP 403). The shop's Toast ordering page ('Tiny Bubbles Tea Bar - Market Food Hall, 68 North Marietta Parkway Northwest') shows no hours; its ordering data (11:00-22:00 every day) is a pickup window and differs from OSM's (to 23:00 Fri-Sat, 10:00 opening Saturday)."
+ },
+ {
+  "id": "n746540289",
+  "name": "Brazilian Bakery Cafe",
+  "status": "confirmed",
+  "source": "https://www.brazilianbakerycafe.com/contact",
+  "evidence": "What are your business hours? We’re open every day of the year, only closing on Christmas Day. Marietta Location (Atlanta Metro Area) Monday - Saturday: 6:30 AM - 10:00 PM Sunday: 8:00 AM - 10:00 PM ... Marietta (Main Location) 1260 Powers Ferry Rd SE, Suite A, Marietta, GA 30067",
+  "hours": "Mo-Sa 06:30-22:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops (Marietta, Sandy Springs). The FAQ's 'Marietta Location' hours: the same page gives that shop as 1260 Powers Ferry Rd SE (OSM's address) with (770) 818-0088 (OSM's phone). The holiday lines (Thanksgiving, Christmas Eve, New Year) were ignored. OSM had 07:00 openings and to 24:00 Fri-Sun."
+ },
+ {
+  "id": "n7779207985",
+  "name": "Park Grounds",
+  "status": "skipped",
+  "reason": "only summer hours",
+  "page": "https://www.parkgroundsatl.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The page says 'We're Open - Summer Hours every day | 8am to 9pm' (its schema.org says the same) and nothing for the season now in force. 'Coffee in the morning, lunch on the patio, and a full bar after dark.' OSM: 08:00-20:00, to 21:00 Fri-Sun."
+ },
+ {
+  "id": "n7844446139",
+  "name": "Ground & Pound Coffee",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://groundandpoundcoffee.business.site/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The TLS certificate does not fit the name (SSLError; net::ERR_CERT_COMMON_NAME_INVALID): a page on Google's retired business.site builder. Not proof it closed."
+ },
+ {
+  "id": "n945574843",
+  "name": "Rev Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://revcoffee.com/pages/visit",
+  "evidence": "Find Us FLAGSHIP CAFE 1680-B Spring Rd. Smyrna, GA (770) 573-4434 MONDAY - FRIDAY 6AM TO 10PM SATURDAY - SUNDAY 7AM TO 10PM GET DIRECTIONS",
+  "hours": "Mo-Fr 06:00-22:00; Sa-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by phone. The 'EVERY SATURDAY, APRIL - NOVEMBER 8:30AM TO 12PM RAIN OR SHINE' lines lower on the page are a seasonal event's, not the café's."
+ },
+ {
+  "id": "n9542931510",
+  "name": "Café Intermezzo",
+  "status": "confirmed",
+  "source": "https://www.cafeintermezzo.com/location-dunwoody-ga",
+  "evidence": "Dunwoody, GA ... 770.396.1344 Closed Christmas Day Monday - Thursday, 5 pm - 11 pm Friday, 5 pm - Midnight Saturday, 10 am - Midnight Sunday, 10 am - 10 pm ... 4505 Ashford-Dunwoody Road, Dunwoody, GA 30346 Phone. (770) 396-1344",
+  "hours": "Mo-Th 17:00-23:00; Fr 17:00-24:00; Sa 10:00-24:00; Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's own page on the group's site; matched by address and phone. 'Closed Christmas Day' ignored."
+ },
+ {
+  "id": "n9962524041",
+  "name": "Kennesaw Coffee Co.",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://justbettercustomcoffee.com/our-locations/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link is Just Better Custom Coffee, whose locations page lists one shop, Adairsville Coffee Co. (6365 Joe Frank Harris Pkwy NW, Adairsville: 'Monday - Friday : 6:30 AM-6 PM Saturday: 8 AM-6 PM'). Nothing for 3070 North Main St, Kennesaw, or OSM's phone. Not proof it closed."
+ },
+ {
+  "id": "w1150989625",
+  "name": "Mr. Tombstones Coffee Emporium",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://www.mrtombstones.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The home page and its store page give 'MARIETTA: 1087 S. Marietta Pkwy SE' and no hours. OSM lists an Instagram account (mrtombstonescoffee), not read in this pass."
+ },
+ {
+  "id": "w1279153695",
+  "name": "The Reading Room",
+  "status": "confirmed",
+  "source": "https://thereadingroomatl.com/",
+  "evidence": "Hours Monday-Wednesday: 7:30am-5pm Thursday and Friday: 7:30am-10pm Saturday: 8am-10pm Sunday: 8am-5pm Address 429 Church Street Decatur, GA 30030 p. 404.855.5653 ... The Reading Room is a dreamy spot to enjoy coffee, wine, cocktails, and community.",
+  "hours": "Mo-We 07:30-17:00; Th-Fr 07:30-22:00; Sa 08:00-22:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. 'More than a coffee shop': coffee, café food, natural wine and cocktails under one set of hours, taken whole. The page's schema.org (09:00-17:00 every day) disagrees with the visible hours and was not used. OSM had later closes (19:00 Mon and Sun, 22:00-23:00 the rest)."
+ },
+ {
+  "id": "w1426700407",
+  "name": "The Reeves House Visual Arts Center",
+  "status": "skipped",
+  "reason": "no hours on the arts center's pages",
+  "page": "https://woodstockarts.org/reeves/",
+  "note": "Read with tools/harvest.py on 2026-11-30. Woodstock Arts' Reeves House page and its contact page give no hours for a café (the contact page has the arts center's phone, (678) 494-4251, OSM's). OSM tags the visual arts center as a café."
+ },
+ {
+  "id": "w217805609",
+  "name": "Java Lords Coffeehouse & Bar",
+  "status": "confirmed",
+  "source": "https://javalords.org/",
+  "evidence": "Fortress Location 1105 Euclid Ave NE Atlanta, GA 30307 Little Five Points Battle Cry (404) 477-0921 Hours of Power Monday - Friday: 7:00 AM - 2:00 AM Saturday: 8:00 AM - 2:00 AM Sunday: 8:00 AM - 12:00 AM Epic Amenities ... Organic Coffee ... Beer & Wine ... Late-Night Food",
+  "hours": "Mo-Fr 07:00-02:00; Sa 08:00-02:00; Su 08:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A coffeehouse and bar (coffee roasted in-house, beer and wine, late-night food) under one set of hours, taken whole. Matched by address (OSM has no phone)."
+ },
+ {
+  "id": "w321916059",
+  "name": "Tiny Bubbles Tea Bar & Gift Shop",
+  "status": "skipped",
+  "reason": "only ordering-page data",
+  "page": "https://tinybubblesteabar.com/order/tiny-bubbles-tea-bar-marietta-hq-21-w-park-sq-ne",
+  "note": "Read with tools/harvest.py on 2026-11-30. tools/harvest_browser.mjs got a bot check (HTTP 403). The shop's Toast ordering page ('Tiny Bubbles Tea Bar - Marietta Square, 21 W Park Sq NE') shows no hours; its ordering data (11:00-22:00 every day) is a pickup window and differs from OSM's 11:00-21:00."
+ },
+ {
+  "id": "w423524915",
+  "name": "Marietta Coffee Company",
+  "status": "skipped",
+  "reason": "site unreachable (HTTP 500)",
+  "page": "https://www.mariettacoffeecompany.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The site answers HTTP 500 to both. Not proof it closed."
+ },
+ {
+  "id": "w864723611",
+  "name": "Sweet Hut Bakery & Cafe",
+  "status": "confirmed",
+  "source": "https://www.sweethutbakery.com/",
+  "evidence": "04 OPEN NOW Marietta Marietta, GA 2795 Chastain Meadows Pkwy, Suite 900 Everyday 9a-9p Order → Directions → Call Store info →",
+  "hours": "Mo-Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The browser read the same. Seven open shops on the home page; matched by street address (the card's Call link is tel:+17707958082, OSM's phone). 'OPEN NOW' is the day's status; the week is the line under the address."
+ }
+]

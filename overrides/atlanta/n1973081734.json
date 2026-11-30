@@ -1,0 +1,62 @@
+{
+ "id": "n1973081734",
+ "name": "The Little Tart Bakeshop",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 07:00-18:00; Th-Fr 07:00-21:00; Sa-Su 08:00-15:00,17:00-21:00",
+ "src": "shop",
+ "source": "https://www.littletartatl.com/location/grant-park/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-18:00; Sa,Su 17:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-18:00; Sa,Su 17:00-21:00\"; the shop's own source wins. Read: Hours & Location 437 Memorial Drive SE Suite A6, Atlanta, GA 30312 404 348-4797 ext 1 sarah@littletartatl.com Monday - Weds 7AM-6PM Thursday-Friday 7AM-9PM Saturday & Sunday 8AM-3PM and 5PM-9PM Grant Park Read with tools/harvest.py on 2026-11-30. The page gives one set of hours, with a 15:00-17:00 break at the weekend; the evenings are taken as the café's (OSM tags a bar; the page names no separate evening service). 'At this café we also offer our curated brunch menu on the weekends.' OSM had Mon-Fri to 18:00 and weekends 17:00-21:00 only."
+}

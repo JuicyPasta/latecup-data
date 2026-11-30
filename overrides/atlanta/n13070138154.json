@@ -1,0 +1,54 @@
+{
+ "id": "n13070138154",
+ "name": "Café Intermezzo",
+ "hours": [
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1500
+   ]
+  ],
+  [
+   [
+    540,
+    1500
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 09:00-24:00; Fr-Sa 09:00-01:00; Su 09:00-24:00",
+ "src": "shop",
+ "source": "https://www.cafeintermezzo.com/midtown-atl-ga",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th,Su 09:00-24:00; Fr-Sa 09:00-01:00",
+ "note": "Agrees with OpenStreetMap. Read: Midtown - Atl, GA ... 404.355.0411 Closed Christmas Day Monday - Thursday, 9 am - Midnight Friday, 9 am - 1 am Saturday, 9 am - 1 am Sunday, 9 am - Midnight ... 1065 Peachtree Street, Suite 2, Read with tools/harvest.py on 2026-11-30. The café's own page on the group's site (two of its cafés are in this area); matched by phone and address. A European-style café with a full menu and bar ('Our kitchen service ends 30 minutes before closing'). 'Closed Christmas Day' ignored."
+}

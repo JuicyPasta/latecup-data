@@ -1,0 +1,9 @@
+{
+ "id": "n13070138148",
+ "name": "Savi Provisions",
+ "exclude": true,
+ "source": "https://www.saviprovisions.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 07:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. Also read with tools/harvest_browser.mjs (OSM's store link is a 404; the front page and the locations page). A chain of neighborhood markets: prepared foods, smoothies, wine and spirits, craft beer, grocery; no coffee or café on the front page. OSM also tags it shop=greengrocer. The locations page gives the Midtown store (988 Peachtree St NE, (678) 974-2120) 'Monday - Thursday: 7am-10pm Friday - Saturday: 8am-11pm Sunday: 8am-10pm', as OSM. Read: Your Neighborhood Market, Upgraded. ... WHAT IS SAVI? A MODERN NEIGHBORHOOD MARKET, THOUGHTFULLY CURATED. Built for busy days and better choices, Savi makes it easy to grab something ready to eat now, stock up for later, or find a bottle worth bringing to the table."
+}

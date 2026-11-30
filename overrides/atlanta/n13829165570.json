@@ -1,0 +1,54 @@
+{
+ "id": "n13829165570",
+ "name": "Foxtail Coffee",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1230
+   ]
+  ],
+  [
+   [
+    390,
+    1230
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 06:30-20:00; Fr-Sa 06:30-20:30; Su 06:30-20:00",
+ "src": "brand",
+ "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-ashford-lane%2C-ga",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:30-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 06:30-21:00\"; the shop's own source wins. Read: ASHFORD LANE DUNWOODY, GA ... STORE ADDRESS 4531 Olde Perimeter Way Ste 100, Atlanta, GA 30346 TELEPHONE 213-321-6506 HOURS OF OPERATION 6:30AM - 8:00PM MON-THU 6:30AM - 8:30PM FRI & SAT 6:30AM - 8:00PM SUN Read with curl on 2026-11-30: the chain's own page for this store, linked from the locations page's store data (that page, read with tools/harvest.py and tools/harvest_browser.mjs, drew no list in its visible text; the harvest had followed the Midtown store). Matched by address and phone. OSM had 06:30-21:00 every day. A chain (Florida, Georgia, Arizona and more)."
+}
