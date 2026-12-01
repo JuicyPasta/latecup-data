@@ -332,7 +332,8 @@ def test_the_night_of_the_30th_from_the_command(cli, capsys, tmp_path, monkeypat
     code, out, summary, io = cli(capsys, DAY1, "--osm-dir", str(tmp_path / "first"))
     assert code == 0 and f"| chicago | built | 10 | {BUILT} | |" in summary
     before = snapshot(tmp_path / "site")
-    # the next run's only answers came from the mirror a day behind (and Chicago's had seven places more)
+    # the next run's only answers came from the mirror a day behind. Chicago's has more places here, so a build
+    # from it would change Chicago's file (that night's 611 -> 618 came from the address step, not the pull)
     seen, data = {}, {}
 
     def pull(areas, *, floors=None, **kw):
