@@ -151,6 +151,10 @@ jobs:
       # The address cache changes when new places appear. The coverage reports
       # are committed on Mondays, which also keeps the repository active
       # (GitHub turns off schedules in repositories with no activity for 60 days).
+      # On the other days the reports are written but not committed, and a pull
+      # with --rebase will not start while a tracked file has changes nobody
+      # staged: --autostash sets them aside. Without it no address found from
+      # Tuesday to Sunday was kept (tests/test_refresh_commit.py).
       - name: Commit the address cache and the weekly coverage reports
         run: |
           git config user.name "latecup-data pipeline"
@@ -160,7 +164,7 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit --quiet -m "Address cache and coverage $(date -u +%Y-%m-%d) [skip ci]"
           for i in 1 2 3; do
-            git pull --quiet --rebase origin main && git push --quiet origin HEAD:main && exit 0
+            git pull --quiet --rebase --autostash origin main && git push --quiet origin HEAD:main && exit 0
             sleep 10
           done
           echo "::warning::could not push the address cache; the next run retries"
