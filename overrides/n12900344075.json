@@ -1,6 +1,6 @@
 {
  "id": "n12900344075",
- "name": "Starbucks",
+ "addr": "JFK Airport Terminal 4, Concourse A",
  "hours": [
   [
    [
@@ -45,11 +45,11 @@
    ]
   ]
  ],
- "hours_text": "Mo 00:00-24:00; Tu 00:00-24:00; We 00:00-24:00; Th 00:00-24:00; Fr 00:00-24:00; Sa 00:00-24:00; Su 00:00-24:00",
+ "hours_text": "24/7",
  "src": "brand",
  "source": "https://www.starbucks.com/store-locator/store/8515100",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "osm_hours": null,
- "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 85151-313307 (John F Kennedy Airport Terminal 4).",
- "by": "confirm_brand"
+ "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. JFK T4 Concourse A2, store 85151-313307, 3 m from the OSM node: isOpen24Hours true, every day 'Open 24 hours'. Past security. OSM has no hours or address. Same hours as the weekly pass's record of 2026-11-30, which the chain layer's reading overruled.",
+ "second_look": "2026-12-01"
 }

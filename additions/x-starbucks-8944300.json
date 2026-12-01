@@ -1,0 +1,59 @@
+{
+ "id": "x-starbucks-8944300",
+ "name": "Starbucks",
+ "lat": 40.64618,
+ "lon": -73.77564,
+ "addr": "JFK Airport Terminal 5",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/8944300",
+ "checked": "2026-12-01",
+ "web": "https://www.starbucks.com/store-locator/store/8944300",
+ "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. JFK T5, Terminal 5 - Space 8CC, store 89443-316532: isOpen24Hours true, every day 'Open 24 hours'. Not in OpenStreetMap; the publish guard held the chain layer's 24-hour reading. Written here with the chain layer's id and position.",
+ "second_look": "2026-12-01"
+}

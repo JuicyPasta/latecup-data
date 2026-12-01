@@ -1,0 +1,53 @@
+{
+ "id": "n2535746243",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/2600-broadway/store-364122/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th 00:00-24:00; Fr 00:00-22:00; Sa 06:00-22:00; Su 06:00-24:00",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 2600 Broadway, store 364122: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Mo-Th 00:00-24:00; Fr 00:00-22:00; Sa 06:00-22:00; Su 06:00-24:00."
+}

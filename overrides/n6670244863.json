@@ -1,0 +1,52 @@
+{
+ "id": "n6670244863",
+ "hours": [
+  [
+   [
+    360,
+    1020
+   ]
+  ],
+  [
+   [
+    360,
+    1020
+   ]
+  ],
+  [
+   [
+    360,
+    1020
+   ]
+  ],
+  [
+   [
+    360,
+    1020
+   ]
+  ],
+  [
+   [
+    360,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ],
+  [
+   [
+    420,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-17:00; Sa-Su 07:00-17:00",
+ "src": "brand",
+ "source": "https://www.matto.com/locations/1st-avenue-68th-street",
+ "checked": "2026-12-01",
+ "note": "Matto's own store page, visible text: 1st Avenue & 68th Street, 359 E.68th street, New York, NY 10065 / Store hours / Monday-Friday 6:00 AM - 5:00 PM / Saturday, Sunday 7:00 AM - 5:00 PM (schema.org the same). Closes 17:00: not on the late map."
+}

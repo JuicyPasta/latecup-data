@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-elmhurst",
+ "name": "T Baar",
+ "lat": 40.734626,
+ "lon": -73.870713,
+ "addr": "90-15 Queens Blvd #K205 (Queens Center)",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 10:00-21:30; Su 10:00-20:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+18776482227",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Elmhurst, NY / 9015 Queens Blvd #K205 / Elmhurst, NY 11373 / Tel: (877) 648-2227 / Opening Hours / Mon - Fri: 10am - 9:30pm / Saturday: 10am - 9:30pm / Sunday: 10am - 8pm. Coordinates: NYC GeoSearch (PAD): 90-15 Queens Boulevard, BBL 4018600100."
+}

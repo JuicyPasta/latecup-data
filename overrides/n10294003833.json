@@ -1,6 +1,5 @@
 {
  "id": "n10294003833",
- "name": "Dunkin'",
  "hours": [
   [
    [
@@ -45,11 +44,11 @@
    ]
   ]
  ],
- "hours_text": "Mo 06:00-03:00; Tu 06:00-03:00; We 06:00-03:00; Th 06:00-24:00; Fr 00:00-24:00; Sa 00:00-24:00; Su 06:00-03:00",
+ "hours_text": "Mo-Th 06:00-03:00; Fr-Sa 00:00-24:00; Su 06:00-03:00",
  "src": "brand",
  "source": "https://www.dunkindonuts.com/locations/us/ny/brooklyn/1700-church-ave/store-342307/",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "osm_hours": "24/7",
- "note": "OpenStreetMap said \"24/7\"; the brand's own store locator wins. Read from the store page's schema.org opening hours.",
- "by": "confirm_brand"
+ "note": "Dunkin's own store page, read twice on 2026-12-01 (schema.org hours and the page's own store data, the STORE service). No holiday in the week. 1700 Church Ave, store 342307: Mon-Thu and Sun 06:00-03:00, Fri and Sat 00:00-00:00 with isTwentyFourHourService true (open 24 hours). The chain layer read Saturday as closed and was held by the publish guard (OSM: 24/7). Same hours as the weekly pass's record of 2026-11-30, which the chain layer's reading overruled.",
+ "second_look": "2026-12-01"
 }

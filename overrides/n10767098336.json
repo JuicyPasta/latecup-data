@@ -1,0 +1,53 @@
+{
+ "id": "n10767098336",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/1248-lexington-ave/store-349887/",
+ "checked": "2026-12-01",
+ "osm_hours": "Tu-Sa 00:00-24:00; Su 00:00-22:00; Mo 05:00-00:00",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 1248 Lexington Ave, store 349887: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Tu-Sa 00:00-24:00; Su 00:00-22:00; Mo 05:00-00:00."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-flushing",
+ "name": "T Baar",
+ "lat": 40.759338,
+ "lon": -73.830403,
+ "addr": "135-50 Roosevelt Ave",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 09:00-23:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+19175631007",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Flushing, NY / 135-50 Roosevelt Ave / Flushing, NY 11354 / Tel: (917) 563-1007 / Opening Hours / Mon - Thur: 9am - 11pm / Fri - Sat : 9am - 12am / Sunday: 9am - 11pm. Coordinates: NYC GeoSearch (PAD): 135-50 Roosevelt Avenue, BBL 4050360036."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "x-dunkin-359362",
+ "name": "Dunkin'",
+ "lat": 40.75859,
+ "lon": -73.98382,
+ "addr": "150 W 47th St",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    270,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo 04:30-24:00; Tu-Su 00:00-24:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/150-w-47th-st/store-359362/",
+ "checked": "2026-12-01",
+ "web": "https://www.dunkindonuts.com/locations/us/ny/new-york/150-w-47th-st/store-359362/",
+ "note": "Dunkin's own store page, read twice on 2026-12-01 (schema.org hours and the page's own store data, the STORE service). No holiday in the week. 150 W 47th St, store 359362, status OPEN: Monday 04:30-00:00, Tuesday to Sunday 00:00-00:00 with isTwentyFourHourService true (open 24 hours; closed only Monday 00:00-04:30). Not in OpenStreetMap: the chain layer had it as a new store and the publish guard held its reading (Monday only). Written here with the chain layer's id and position.",
+ "second_look": "2026-12-01"
+}

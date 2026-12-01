@@ -1,0 +1,59 @@
+{
+ "id": "x-dunkin-366113",
+ "name": "Dunkin'",
+ "lat": 40.64605,
+ "lon": -73.77488,
+ "addr": "JFK Airport Terminal 5 (central rotunda)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ],
+  [
+   [
+    240,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 04:00-23:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/queens/jfk-airport-terminal-5-(jet-blue)/store-366113/",
+ "checked": "2026-12-01",
+ "web": "https://www.dunkindonuts.com/locations/us/ny/queens/jfk-airport-terminal-5-(jet-blue)/store-366113/",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Airport Terminal 5 (Jet Blue), Central Rotunda Space 38CC, store 366113, STORE: every day 04:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address.",
+ "phone": "+13477301974"
+}

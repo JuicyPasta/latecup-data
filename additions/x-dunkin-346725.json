@@ -1,0 +1,58 @@
+{
+ "id": "x-dunkin-346725",
+ "name": "Dunkin'",
+ "lat": 40.64704,
+ "lon": -73.77863,
+ "addr": "500 Terminal Dr (JFK Airport)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-23:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-346725/",
+ "checked": "2026-12-01",
+ "web": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-346725/",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 346725, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "x-dunkin-365044",
+ "name": "Dunkin'",
+ "lat": 40.64732,
+ "lon": -73.79155,
+ "addr": "JFK Airport (space M4a, past security)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ],
+  [
+   [
+    300,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-23:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/queens/space-m4a-post-security/store-365044/",
+ "checked": "2026-12-01",
+ "web": "https://www.dunkindonuts.com/locations/us/ny/queens/space-m4a-post-security/store-365044/",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. SPACE M4a Post Security, Van Wyck Expressway, Queens, store 365044, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address.",
+ "phone": "+19177336708"
+}

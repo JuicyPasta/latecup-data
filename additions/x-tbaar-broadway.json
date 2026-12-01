@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-broadway",
+ "name": "T Baar",
+ "lat": 40.802764,
+ "lon": -73.968202,
+ "addr": "2787 Broadway",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-23:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+19172658722",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Manhattan, NY / 2787 Broadway. / New York, NY 10025 / Tel: (917) 265-8722 / Opening Hours / Mon - Fri: 11am - 11pm / Saturday: 11am - 11pm / Sunday: 11am - 11pm. Coordinates: NYC GeoSearch (PAD): 2787 Broadway, BBL 1018920046 (OSM has a Cloud Touch at 2785 Broadway, 13 m away, closing 19:00: a different shop, left as is)."
+}

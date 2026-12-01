@@ -1,0 +1,53 @@
+{
+ "id": "n4760672500",
+ "addr": "1080-1090 6th Ave",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-19:00",
+ "src": "brand",
+ "source": "https://restaurants.breadsbakery.com/en/bakery/new-york-6th-avenue/",
+ "checked": "2026-12-01",
+ "note": "Breads Bakery's own store page (OSM's link /location/bp/ leads there), visible text: Breads Bakery - Bryant Park, 1080 - 1090 6th Ave / Monday to Sunday : 7:00 AM - 7:00 PM (schema.org the same). Closes 19:00: not on the late map."
+}

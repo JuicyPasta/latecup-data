@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-corona",
+ "name": "T Baar",
+ "lat": 40.75181,
+ "lon": -73.870677,
+ "addr": "96-03 37th Ave",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1290
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-21:30; Fr-Sa 10:00-22:00; Su 10:00-22:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+17188980616",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Corona, NY / 9603 37th Ave / Corona, NY 11368 / Tel: (718) 898-0616 / Opening Hours / Mon - Thur: 10am - 9:30pm / Fri - Sat : 10am - 10pm / Sunday: 10am - 10pm. Coordinates: NYC GeoSearch (PAD): 96-03 37 Avenue, BBL 4017370034."
+}

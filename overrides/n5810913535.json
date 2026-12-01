@@ -1,0 +1,53 @@
+{
+ "id": "n5810913535",
+ "addr": "500 Terminal Dr (JFK Airport)",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-20:00",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-353847/",
+ "checked": "2026-12-01",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 353847, STORE: every day 10:00-20:00 (ordering to 19:45). OSM had no address; the page gives none closer than the airport's. OSM's website tag is this store's page. OSM had no hours."
+}

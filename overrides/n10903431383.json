@@ -1,0 +1,52 @@
+{
+ "id": "n10903431383",
+ "hours": [
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo 06:00-19:00; Tu 06:00-19:00; We 06:00-19:00; Th 06:00-19:00; Fr 06:00-19:00; Sa 08:00-20:00; Su 08:00-20:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1024940",
+ "checked": "2026-12-01",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. Empire Outlet Staten Island, 55B Richmond Terrace, store 54172-243284: TU 6:00 AM to 7:00 PM; WE 6:00 AM to 7:00 PM; TH 6:00 AM to 7:00 PM; FR 6:00 AM to 7:00 PM; SA 8:00 AM to 8:00 PM; SU 8:00 AM to 8:00 PM; MO 6:00 AM to 7:00 PM. OSM's website tag is this store's page; 35 m. OSM had no hours."
+}

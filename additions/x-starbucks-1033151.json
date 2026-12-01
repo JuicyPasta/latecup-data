@@ -1,0 +1,58 @@
+{
+ "id": "x-starbucks-1033151",
+ "name": "Starbucks",
+ "lat": 40.7703,
+ "lon": -73.86365,
+ "addr": "LaGuardia Airport Terminal C (connector, upper level)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1033151",
+ "checked": "2026-12-01",
+ "web": "https://www.starbucks.com/store-locator/store/1033151",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA C Connector Upper Level (Central Terminal Dr.), store 68078-301341: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+}

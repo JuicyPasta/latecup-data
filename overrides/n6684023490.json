@@ -1,6 +1,6 @@
 {
  "id": "n6684023490",
- "name": "Dunkin'",
+ "addr": "500 Terminal Dr (JFK Airport)",
  "hours": [
   [
    [
@@ -45,11 +45,10 @@
    ]
   ]
  ],
- "hours_text": "Mo 00:00-24:00; Tu 00:00-24:00; We 00:00-24:00; Th 00:00-24:00; Fr 00:00-24:00; Sa 00:00-24:00; Su 00:00-24:00",
+ "hours_text": "24/7",
  "src": "brand",
  "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-356917/",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "osm_hours": "24/7",
- "note": "Agrees with OpenStreetMap. Read from the store page's schema.org opening hours.",
- "by": "confirm_brand"
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 356917: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM had no address; the page gives none closer than the airport's. OSM's website tag is this store's page. OSM had: 24/7."
 }

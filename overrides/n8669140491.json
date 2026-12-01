@@ -1,0 +1,54 @@
+{
+ "id": "n8669140491",
+ "hours": [
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ],
+  [
+   [
+    300,
+    1230
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-20:30",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/16813",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 05:30-19:00",
+ "note": "Starbucks' store locator data (the data the locator page loads), read twice: by the chain layer and again by the desk on 2026-12-01. 35th & 8th, 494 Eighth Ave., store 7470-8467: MONDAY to SUNDAY 5:00 AM to 8:30 PM. No holiday in the week. The publish guard held it for Sat-Sun (OSM: Mo-Fr 05:30-19:00).",
+ "second_look": "2026-12-01"
+}

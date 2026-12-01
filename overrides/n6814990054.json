@@ -1,0 +1,52 @@
+{
+ "id": "n6814990054",
+ "hours": [
+  [
+   [
+    480,
+    1500
+   ]
+  ],
+  [
+   [
+    480,
+    1500
+   ]
+  ],
+  [
+   [
+    480,
+    1500
+   ]
+  ],
+  [
+   [
+    480,
+    1500
+   ]
+  ],
+  [
+   [
+    480,
+    1560
+   ]
+  ],
+  [
+   [
+    480,
+    1560
+   ]
+  ],
+  [
+   [
+    480,
+    1500
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-01:00; Fr-Sa 08:00-02:00; Su 08:00-01:00",
+ "src": "shop",
+ "source": "https://omoniacafe.com/locations",
+ "checked": "2026-12-01",
+ "note": "Omonia Cafe's own locations page, visible text: Omonia Cafe - Bayridge / 7612-14 3rd Ave, Brooklyn, NY 11209 / Location Hours: Mon, Tue, Wed, Thur, Sun: 8AM - 1AM | Fri, Sat: 8AM - 2AM. OSM had no hours; OSM's link (/bayridge/) answers 404."
+}

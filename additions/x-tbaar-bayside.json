@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-bayside",
+ "name": "T Baar",
+ "lat": 40.765623,
+ "lon": -73.771602,
+ "addr": "38-35 Bell Blvd",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+13478388484",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Bayside, NY / 3835 Bell Blvd / Bayside, NY 11361 / Tel: 347-838-8484 / Opening Hours / Mon - Fri: 11am - 10pm / Saturday: 11am - 10 pm / Sunday: 11am - 10 pm. Coordinates: NYC GeoSearch (PAD): 3835 Bell Boulevard, BBL 4062380001."
+}

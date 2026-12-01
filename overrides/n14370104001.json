@@ -1,0 +1,53 @@
+{
+ "id": "n14370104001",
+ "addr": "188 7th Ave",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-19:00; Sa-Su 08:00-19:00",
+ "src": "shop",
+ "source": "https://konacoffee.nyc/pages/locations",
+ "checked": "2026-12-01",
+ "note": "Kona Coffee Roasters' own locations page: Chelsea, 188 7th Ave: 'Hours: Mon to Fri 7-7, Sat, Sun 8-7' (schema.org: 07:00-19:00, Sa-Su 08:00-19:00). The OSM node sits at 188 7th Ave (OSM also has a Matto Espresso at that address, without hours). Closes 19:00: not on the late map."
+}

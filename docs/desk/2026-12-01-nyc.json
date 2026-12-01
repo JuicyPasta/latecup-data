@@ -1,0 +1,1958 @@
+[
+ {
+  "id": "n10294003833",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/brooklyn/1700-church-ave/store-342307/",
+  "evidence": "1700 Church Ave, store 342307, STORE: MONDAY-THURSDAY 06:00-03:00; FRIDAY, SATURDAY 00:00-00:00 isTwentyFourHourService true; SUNDAY 06:00-03:00",
+  "hours": "Mo-Th 06:00-03:00; Fr-Sa 00:00-24:00; Su 06:00-03:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (schema.org hours and the page's own store data, service STORE), read on 2026-12-01. No holiday in the week. Recheck: the chain layer's reading (Saturday closed) was held by the publish guard (OSM: 24/7). The page flags Friday and Saturday as 24 hours, so 00:00-00:00 there is not a closed day. Same hours as the weekly pass of 2026-11-30. Written by hand with second_look, so it now wins over the layer."
+ },
+ {
+  "id": "n2718017504",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/638-lexington-ave/store-344766/",
+  "evidence": "638 Lexington Ave, store 344766, STORE: MONDAY-FRIDAY 05:00-21:00; SATURDAY, SUNDAY 06:00-17:00",
+  "hours": "Mo-Fr 05:00-21:00; Sa-Su 06:00-17:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (schema.org hours and the page's own store data, service STORE), read on 2026-12-01. No holiday in the week. Recheck: the publish guard held the chain layer's reading for Sat-Sun (OSM: Mo-Fr 06:00-18:00). The layer had 20:45/16:45, the ordering hours; the store's own hours are 15 minutes later. Written by hand with second_look."
+ },
+ {
+  "id": "n5296489068",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/48-w-37th-st/store-352201/",
+  "evidence": "48 W 37th St #56, store 352201, status TEMP_CLOSED: MONDAY-FRIDAY 06:00-16:00; SATURDAY, SUNDAY 00:00-00:00 isTwentyFourHourService false",
+  "hours": "Mo-Fr 06:00-16:00; Sa-Su off",
+  "src": "brand",
+  "late": false,
+  "note": "Dunkin's own store page (schema.org hours and the page's own store data, service STORE), read on 2026-12-01. No holiday in the week. Recheck: OSM's Sa-Su 00:00-24:00 kept it on the late map; the page's weekend is 00:00-00:00 with the 24-hour flag false in every service (the same data sets the flag at stores that are open 24 hours), and the store is marked TEMP_CLOSED. Closes 16:00: leaves the late map. Written by hand with second_look."
+ },
+ {
+  "id": "n6058065758",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/99-east-149th-street/store-359381/",
+  "evidence": "99 East 149th Street, store 359381, STORE: MONDAY, TUESDAY 04:30-22:00; WEDNESDAY-FRIDAY 04:30-23:00; SATURDAY, SUNDAY 05:30-22:00",
+  "hours": "Mo-Tu 04:30-22:00; We-Fr 04:30-23:00; Sa-Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (schema.org hours and the page's own store data, service STORE), read on 2026-12-01. No holiday in the week. Recheck: the chain layer read Wed-Fri as closed and the publish guard held it (OSM: 24/7). Same hours as the weekly pass of 2026-11-30. Written by hand with second_look."
+ },
+ {
+  "id": "n8669140491",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/16813",
+  "evidence": "35th & 8th, 494 Eighth Ave., store 7470-8467: MONDAY to SUNDAY 5:00 AM to 8:30 PM",
+  "hours": "Mo-Su 05:00-20:30",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read twice: by the chain layer and again by the desk on 2026-12-01. No holiday in the week. The publish guard held it for Sat-Sun (OSM: Mo-Fr 05:30-19:00). Written by hand with second_look."
+ },
+ {
+  "id": "n12900344075",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/8515100",
+  "evidence": "JFK T4 Concourse A2, store 85151-313307 (3 m from the OSM node): isOpen24Hours true; every day 'Open 24 hours'",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. Held by the publish guard (24 hours, OSM without hours). Past security. OSM has no address: the record gives 'JFK Airport Terminal 4, Concourse A'. Written by hand with second_look."
+ },
+ {
+  "id": "x-dunkin-359362",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/150-w-47th-st/store-359362/",
+  "evidence": "150 W 47th St, store 359362, status OPEN, STORE: MONDAY 04:30-00:00; TUESDAY-SUNDAY 00:00-00:00 isTwentyFourHourService true",
+  "hours": "Mo 04:30-24:00; Tu-Su 00:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (schema.org hours and the page's own store data, service STORE), read on 2026-12-01. No holiday in the week. Recheck: a store OpenStreetMap lacks; the chain layer read Monday only (the 24-hour days as closed) and the guard held it. Written to additions/ with the layer's id and position, with second_look."
+ },
+ {
+  "id": "x-starbucks-1038266",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1038266",
+  "evidence": "LGA Terminal B Baggage Claim, 94-00 Ditmars Blvd, store 70806-301594: isOpen24Hours true; every day 'Open 24 hours'",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. A store OpenStreetMap lacks; the guard held the layer's 24-hour reading. Written to additions/ with the layer's id and position (address '94-00 Ditmars Blvd (LaGuardia Terminal B, baggage claim)'), with second_look."
+ },
+ {
+  "id": "x-starbucks-1040132",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1040132",
+  "evidence": "LGA Terminal B Food Court, store 68654-301593: isOpen24Hours true; every day 'Open 24 hours'",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. A store OpenStreetMap lacks; the guard held the layer's 24-hour reading. Written to additions/ with the layer's id and position (address 'LaGuardia Airport Terminal B (food court)'), with second_look."
+ },
+ {
+  "id": "x-starbucks-8944300",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/8944300",
+  "evidence": "JFK T5, Terminal 5 - Space 8CC, store 89443-316532: isOpen24Hours true; every day 'Open 24 hours'",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. A store OpenStreetMap lacks; the guard held the layer's 24-hour reading. Written to additions/ with the layer's id and position (address 'JFK Airport Terminal 5'), with second_look."
+ },
+ {
+  "id": "x-panera-609202",
+  "name": "Panera Bread",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.panerabread.com/content/panerabread_com/en-us/cafe/locations/ny/new-york/525-e-68th-st",
+  "note": "525 E 68th St (a hospital café): the chain layer reads it as open 24 hours every day and the guard holds it. Panera's own page answers a script with 'Access Denied' (a bot block), and the web reader got the sign-in page; Chrome was with another agent this morning. Needs the page read in a browser."
+ },
+ {
+  "id": "x-panera-609330",
+  "name": "Panera Bread",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.panerabread.com/content/panerabread_com/en-us/cafe/locations/ny/new-york/462-1st-ave",
+  "note": "462 1st Ave (a hospital café): the chain layer reads it as open 24 hours every day and the guard holds it. Panera's own page answers a script with 'Access Denied' (a bot block), and the web reader got the sign-in page; Chrome was with another agent this morning. Needs the page read in a browser."
+ },
+ {
+  "id": "x-panera-609367",
+  "name": "Panera Bread",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.panerabread.com/content/panerabread_com/en-us/cafe/locations/ny/queens/270-05-76th-avenue",
+  "note": "270-05 76th Ave (a hospital café): the chain layer reads it as open 24 hours every day and the guard holds it. Panera's own page answers a script with 'Access Denied' (a bot block), and the web reader got the sign-in page; Chrome was with another agent this morning. Needs the page read in a browser."
+ },
+ {
+  "id": "n5889478638",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/10-w-33rd-st/store-352670/",
+  "note": "10 W 33rd St, read again on 2026-12-01: Thursday is still 00:00-00:00 (24-hour flag false) in every service, beside Mo-We 05:30-20:00, Fr 05:30-21:00, Sa 05:00-17:00, Su 06:00-16:00. Not guessed; after the brand run of 2026-12-07."
+ },
+ {
+  "id": "n10903431383",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1024940",
+  "evidence": "Empire Outlet Staten Island (55B Richmond Terrace), store 54172-243284: TU 6:00 AM to 7:00 PM; WE 6:00 AM to 7:00 PM; TH 6:00 AM to 7:00 PM; FR 6:00 AM to 7:00 PM; SA 8:00 AM to 8:00 PM; SU 8:00 AM to 8:00 PM; MO 6:00 AM to 7:00 PM",
+  "hours": "Mo 06:00-19:00; Tu 06:00-19:00; We 06:00-19:00; Th 06:00-19:00; Fr 06:00-19:00; Sa 08:00-20:00; Su 08:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. Empire Outlet Staten Island, 55B Richmond Terrace, store 54172-243284: TU 6:00 AM to 7:00 PM; WE 6:00 AM to 7:00 PM; TH 6:00 AM to 7:00 PM; FR 6:00 AM to 7:00 PM; SA 8:00 AM to 8:00 PM; SU 8:00 AM to 8:00 PM; MO 6:00 AM to 7:00 PM. OSM's website tag is this store's page; 35 m. OSM had no hours."
+ },
+ {
+  "id": "n11157794983",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 36th & 6th, 977 Avenue of the Americas, 104 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n11399352963",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 40th & Broadway, 1411 Broadway, 123 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n11739507547",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: NewYork-Presbyterian Queens, 56-45 MAIN STREET, 1298 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n11865529110",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1023114",
+  "evidence": "Penn Station - Amtrak (Starbucks, Pennsylvania Station), store 55085-288865: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:30 PM; SU 5:00 AM to 9:30 PM; MO 5:00 AM to 9:00 PM",
+  "hours": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:30; Su 05:00-21:30",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. Penn Station - Amtrak, Starbucks, Pennsylvania Station, store 55085-288865: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:30 PM; SU 5:00 AM to 9:30 PM; MO 5:00 AM to 9:00 PM. OSM's website tag is this store's page; 36 m (the LIRR store is 76 m away). OSM had no hours or address."
+ },
+ {
+  "id": "n12024393754",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 86th & Columbus, 540 Columbus Ave, 397 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n12228222776",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: JFK Terminal 1 Gate 3, HMS Host - Terminal one JFK Airport Buil, 95 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n12246616257",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. 60 m from 'Marriott Marquis Street Level' (1535 Broadway); OSM has no address. At the edge of the 60 m rule with no address to agree: not taken."
+ },
+ {
+  "id": "n12299680838",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 37th & 79th- Jackson Heights, 78-25 37th Avenue, 370 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n12548048547",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 53rd & Madison, 515 Madison Ave, 83 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n12917522701",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1018340",
+  "evidence": "45th St. btwn Broadway & 6th (152 W 45th St), store 49550-269466: TU 5:00 AM to 10:00 PM; WE 5:00 AM to 10:00 PM; TH 5:00 AM to 10:00 PM; FR 5:00 AM to 10:00 PM; SA 5:00 AM to 10:00 PM; SU 5:00 AM to 10:00 PM; MO 5:00 AM to 10:00 PM",
+  "hours": "Mo 05:00-22:00; Tu 05:00-22:00; We 05:00-22:00; Th 05:00-22:00; Fr 05:00-22:00; Sa 05:00-22:00; Su 05:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. 45th St. btwn Broadway & 6th, 152 W 45th St, store 49550-269466: TU 5:00 AM to 10:00 PM; WE 5:00 AM to 10:00 PM; TH 5:00 AM to 10:00 PM; FR 5:00 AM to 10:00 PM; SA 5:00 AM to 10:00 PM; SU 5:00 AM to 10:00 PM; MO 5:00 AM to 10:00 PM. 40 m; the next store is 135 m away. OSM had no hours or address."
+ },
+ {
+  "id": "n13056469502",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 54th and Broadway, 1700 Broadway, 249 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n1383954690",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 58th & Sixth, 1411 6th Ave, 169 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n1427265082",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. 48 m from '46th & Park' (230 Park Ave) and 85 m from Grand Central Track 35; OSM has no address. Two stores that close: not matched with certainty."
+ },
+ {
+  "id": "n1427273332",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 43rd & Lex, 425 Lexington, 73 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n1427285902",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 43rd & Lex, 425 Lexington, 66 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n1428427554",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 50th & Madison, 444 Madison, 82 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n1802885415",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. The nearest store (60 m) is 270 Park Ave, an employee-only location; OSM's address is 280 Park Ave. Not matched."
+ },
+ {
+  "id": "n1899033653",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Port Authority South Wing, 625 Eighth Avenue, 221 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2178743034",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Port Authority South Wing, 625 Eighth Avenue, 166 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2423037502",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 55th & Lex, 655 Lexington Ave, 281 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2547110379",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Broadway and Bond, 665 Broadway, 398 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2715512001",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 42nd btwn 3rd & Lex, 150 E. 42nd Street, 160 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2797917337",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 58th & Eighth, 4 Columbus Cir, 139 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n2847083652",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. 8 m from 'Vernon Blvd & 50th Ave' (49-19 Vernon Blvd, store 63280-297903, 05:00-21:00), but OSM's address is 10-01 50th Ave: the address does not agree, so not taken (the Starbucks rule)."
+ },
+ {
+  "id": "n3338584818",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Eastchester Rd. & Morris Park, 1886 Eastchester Rd, 433 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n3452904870",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Broadway & 31st St- Astoria, 31-01 Broadway, 685 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n3869752135",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Union Square East, 10 UNION SQUARE EAST, 221 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n3938479922",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Park Row at Beekman St, 38 Park Row, 142 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n3960147947",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 40th & Third Avenue, 605 Third Ave, 221 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n4414226423",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Hylan Blvd and Tysens Ln, 2800 Hylan Blvd, 85 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n4922311233",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/16211",
+  "evidence": "Union Square East (10 UNION SQUARE EAST), store 7378-939: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM",
+  "hours": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. Union Square East, 10 UNION SQUARE EAST, store 7378-939: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM. OSM's website tag is this store's page; 14 m. OSM had no hours or address."
+ },
+ {
+  "id": "n4966951439",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Broadway & 31st St- Astoria, 31-01 Broadway, 616 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n5415649562",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: W Broadway & Leonard Street, 180 W Broadway, 270 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n5906974191",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/8577100",
+  "evidence": "JFK T8 Gate C46 (John F. Kennedy International Airport), store 85771-313344: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM",
+  "hours": "Mo 04:30-22:00; Tu 04:30-22:00; We 04:30-22:00; Th 04:30-22:00; Fr 04:30-22:00; Sa 04:30-22:00; Su 04:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T8 Gate C46, John F. Kennedy International Airport, store 85771-313344: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM. 10 m; the next store is 322 m away. Past security. OSM had no hours or address."
+ },
+ {
+  "id": "n5906982490",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: JFK T8 Gate B8, John F. Kennedy International Airport, 108 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n5978558001",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 28 Liberty Street, 28 Liberty Street, 159 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n6201867796",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1055735",
+  "evidence": "JFK T4 Concourse B26 (John F Kennedy Airport Terminal 4), store 84466-313308: TU 5:00 AM to 12:00 AM; WE 5:00 AM to 12:00 AM; TH 5:00 AM to 12:00 AM; FR 5:00 AM to 12:00 AM; SA 5:00 AM to 12:00 AM; SU 5:00 AM to 12:00 AM; MO 5:00 AM to 12:00 AM",
+  "hours": "Mo 05:00-24:00; Tu 05:00-24:00; We 05:00-24:00; Th 05:00-24:00; Fr 05:00-24:00; Sa 05:00-24:00; Su 05:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T4 Concourse B26, John F Kennedy Airport Terminal 4, store 84466-313308: TU 5:00 AM to 12:00 AM; WE 5:00 AM to 12:00 AM; TH 5:00 AM to 12:00 AM; FR 5:00 AM to 12:00 AM; SA 5:00 AM to 12:00 AM; SU 5:00 AM to 12:00 AM; MO 5:00 AM to 12:00 AM. 3 m; the next store is 217 m away. Past security. OSM had no hours or address."
+ },
+ {
+  "id": "n6270644226",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 96th & Madison, 1378 Madison Ave, 443 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n6615272822",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: 48th btwn 5th & 6th, 28 W 48th St, 153 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n6859180119",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Bond & Fulton, 498 Fulton St, 261 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n7093921956",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. Rockefeller Center Rink Level, 30 m: Wednesday reads 5:00 AM to 6:00 PM against 11 PM every other day, most likely the tree lighting (2026-12-02); not a normal week. After next week."
+ },
+ {
+  "id": "n8220642029",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Horace Harding & Springfield, 221-04 A/B Horace Harding, 760 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n8455829693",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. 25 m from '31st and Park' (475 Park Ave S), but OSM's address is 424 Park Avenue South: the address does not agree."
+ },
+ {
+  "id": "n8883769317",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Lafayette & Worth, 111 Worth St, 261 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "n8990769665",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.starbucks.com/apiproxy/v1/locations",
+  "note": "Starbucks' store locator data read on 2026-12-01. No Starbucks within 60 m in the chain's locator (nearest: Vernon Blvd & 50th Ave, 49-19 Vernon Blvd, 411 m). Probably a closed store; not taken off without the chain's or the shop's own word."
+ },
+ {
+  "id": "x-starbucks-1033151",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1033151",
+  "evidence": "LGA C Connector Upper Level (Central Terminal Dr.), store 68078-301341: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM",
+  "hours": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA C Connector Upper Level (Central Terminal Dr.), store 68078-301341: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-1033152",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1033152",
+  "evidence": "LGA C Headhouse Near Gate 90s (Central Terminal Dr.), store 68420-301343: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM",
+  "hours": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA C Headhouse Near Gate 90s (Central Terminal Dr.), store 68420-301343: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-1033153",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1033153",
+  "evidence": "LGA Terminal C Baggage Claim (Central Terminal Dr.), store 68648-301344: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM",
+  "hours": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA Terminal C Baggage Claim (Central Terminal Dr.), store 68648-301344: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-1033165",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1033165",
+  "evidence": "LGA C Gates 70s Lower Lvl (Central Terminal Dr.), store 68079-301342: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM",
+  "hours": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA C Gates 70s Lower Lvl (Central Terminal Dr.), store 68079-301342: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-1040770",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1040770",
+  "evidence": "LGA Mobile Gates 80s Lower Lvl (Central Terminal Dr), store 70426-303705: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM",
+  "hours": "Mo 05:00-21:00; Tu 05:00-21:00; We 05:00-21:00; Th 05:00-21:00; Fr 05:00-21:00; Sa 05:00-21:00; Su 05:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA Mobile Gates 80s Lower Lvl (Central Terminal Dr), store 70426-303705: TU 5:00 AM to 9:00 PM; WE 5:00 AM to 9:00 PM; TH 5:00 AM to 9:00 PM; FR 5:00 AM to 9:00 PM; SA 5:00 AM to 9:00 PM; SU 5:00 AM to 9:00 PM; MO 5:00 AM to 9:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-1052803",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/1052803",
+  "evidence": "LGA Concourse D Gates 60s (Central Terminal Dr.), store 81494-307384: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM",
+  "hours": "Mo 05:00-20:00; Tu 05:00-20:00; We 05:00-20:00; Th 05:00-20:00; Fr 05:00-20:00; Sa 05:00-20:00; Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. LGA Concourse D Gates 60s (Central Terminal Dr.), store 81494-307384: TU 5:00 AM to 8:00 PM; WE 5:00 AM to 8:00 PM; TH 5:00 AM to 8:00 PM; FR 5:00 AM to 8:00 PM; SA 5:00 AM to 8:00 PM; SU 5:00 AM to 8:00 PM; MO 5:00 AM to 8:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-8817000",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/8817000",
+  "evidence": "JFK T6 East Food Hall (John F Kennedy Airport Terminal 6), store 88170-316514: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM",
+  "hours": "Mo 04:30-22:00; Tu 04:30-22:00; We 04:30-22:00; Th 04:30-22:00; Fr 04:30-22:00; Sa 04:30-22:00; Su 04:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T6 East Food Hall (John F Kennedy Airport Terminal 6), store 88170-316514: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "x-starbucks-8885600",
+  "name": "Starbucks",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.starbucks.com/store-locator/store/8885600",
+  "evidence": "JFK T4 Concourse B20 (John F Kennedy Airport Terminal 4), store 88856-318266: TU 5:00 AM to 11:45 PM; WE 5:00 AM to 11:45 PM; TH 5:00 AM to 11:45 PM; FR 5:00 AM to 11:45 PM; SA 5:00 AM to 11:45 PM; SU 5:00 AM to 11:45 PM; MO 5:00 AM to 11:45 PM",
+  "hours": "Mo 05:00-23:45; Tu 05:00-23:45; We 05:00-23:45; Th 05:00-23:45; Fr 05:00-23:45; Sa 05:00-23:45; Su 05:00-23:45",
+  "src": "brand",
+  "late": true,
+  "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T4 Concourse B20 (John F Kennedy Airport Terminal 4), store 88856-318266: TU 5:00 AM to 11:45 PM; WE 5:00 AM to 11:45 PM; TH 5:00 AM to 11:45 PM; FR 5:00 AM to 11:45 PM; SA 5:00 AM to 11:45 PM; SU 5:00 AM to 11:45 PM; MO 5:00 AM to 11:45 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+ },
+ {
+  "id": "n10767098336",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/1248-lexington-ave/store-349887/",
+  "evidence": "1248 Lexington Ave, store 349887: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is ",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 1248 Lexington Ave, store 349887: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Tu-Sa 00:00-24:00; Su 00:00-22:00; Mo 05:00-00:00."
+ },
+ {
+  "id": "n10969605150",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/525-lenox-ave/store-347623/",
+  "evidence": "525 Lenox Ave, store 347623: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this ",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 525 Lenox Ave, store 347623: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Mo 06:00-24:00; Tu-Fr 00:00-24:00; Sa 00:00-22:00; Su 06:00-22:00."
+ },
+ {
+  "id": "n12381022882",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/south-ozone-park/13320-rockaway-blvd/store-336925/",
+  "evidence": "13320 Rockaway Blvd, store 336925 (drive-through too): every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. ",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 13320 Rockaway Blvd, store 336925 (drive-through too): every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had no hours."
+ },
+ {
+  "id": "n13387059738",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/corona/37-76-junction-blvd/store-356378/",
+  "evidence": "37-76 Junction Blvd, store 356378: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 37-76 Junction Blvd, store 356378: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had no hours."
+ },
+ {
+  "id": "n13714066606",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/1976-1st-avenue/store-364138/",
+  "evidence": "1976 1st Avenue, store 364138: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is thi",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 1976 1st Avenue, store 364138: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had no hours."
+ },
+ {
+  "id": "n2535746243",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/2600-broadway/store-364122/",
+  "evidence": "2600 Broadway, store 364122: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this ",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 2600 Broadway, store 364122: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Mo-Th 00:00-24:00; Fr 00:00-22:00; Sa 06:00-22:00; Su 06:00-24:00."
+ },
+ {
+  "id": "n2847083651",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/long-island-city/4902-vernon-blvd/store-350010/",
+  "evidence": "4902 Vernon Blvd., store 350010: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is t",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 4902 Vernon Blvd., store 350010: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had: Mo 06:00-23:00; Tu 06:00-24:00; We-Sa 00:00-24:00; Su 00:00-23:00."
+ },
+ {
+  "id": "n6684023490",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-356917/",
+  "evidence": "JFK Intl Airport, 500 Terminal Dr, store 356917: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM ha",
+  "hours": "24/7",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 356917: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM had no address; the page gives none closer than the airport's. OSM's website tag is this store's page. OSM had: 24/7."
+ },
+ {
+  "id": "n5810913535",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-353847/",
+  "evidence": "JFK Intl Airport, 500 Terminal Dr, store 353847, STORE: every day 10:00-20:00 (ordering to 19:45). OSM had no address; the page gives none closer than the airport's. OSM's website tag is this store's page. OSM had no hours.",
+  "hours": "Mo-Su 10:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 353847, STORE: every day 10:00-20:00 (ordering to 19:45). OSM had no address; the page gives none closer than the airport's. OSM's website tag is this store's page. OSM had no hours."
+ },
+ {
+  "id": "x-dunkin-346725",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-346725/",
+  "evidence": "JFK Intl Airport, 500 Terminal Dr, store 346725, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an a",
+  "hours": "Mo-Su 05:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Intl Airport, 500 Terminal Dr, store 346725, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address."
+ },
+ {
+  "id": "x-dunkin-365044",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/queens/space-m4a-post-security/store-365044/",
+  "evidence": "SPACE M4a Post Security, Van Wyck Expressway, Queens, store 365044, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and posit",
+  "hours": "Mo-Su 05:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. SPACE M4a Post Security, Van Wyck Expressway, Queens, store 365044, STORE: every day 05:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address."
+ },
+ {
+  "id": "x-dunkin-366113",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/queens/jfk-airport-terminal-5-(jet-blue)/store-366113/",
+  "evidence": "JFK Airport Terminal 5 (Jet Blue), Central Rotunda Space 38CC, store 366113, STORE: every day 04:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id ",
+  "hours": "Mo-Su 04:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. JFK Airport Terminal 5 (Jet Blue), Central Rotunda Space 38CC, store 366113, STORE: every day 04:00-23:00 (ordering to 22:45). A store OpenStreetMap lacks: the chain layer has it but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it an address."
+ },
+ {
+  "id": "n6201869839",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/jamaica/jfk-intl-airport/store-350651/",
+  "note": "JFK airport store 350651 (OSM's link): the page answers 404. Late but no address on the to-confirm list; left as is."
+ },
+ {
+  "id": "n7613111258",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/queens/laguardia-airport/store-357836/",
+  "note": "LaGuardia store 357836 (5 Marine Terminal Rd): status TEMP_CLOSED on the chain's page (hours 05:00-21:30 when open). Left off; the OSM node and the chain layer's store are the same shop."
+ },
+ {
+  "id": "x-dunkin-357836",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/queens/laguardia-airport/store-357836/",
+  "note": "LaGuardia store 357836 (5 Marine Terminal Rd): status TEMP_CLOSED on the chain's page (hours 05:00-21:30 when open). Left off; the OSM node and the chain layer's store are the same shop."
+ },
+ {
+  "id": "n7070706561",
+  "name": "Dunkin'",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dunkindonuts.com/locations/us/ny/bronx/1-e--233rd-st/store-347530/",
+  "note": "Not reread today: batch 7 found 00:00-00:00 every day with the 24-hour flag false; hours stay unknown."
+ },
+ {
+  "id": "n6814990054",
+  "name": "Omonia Cafe",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://omoniacafe.com/locations",
+  "evidence": "Omonia Cafe - Bayridge / 7612-14 3rd Ave, Brooklyn, NY 11209 / Location Hours: Mon, Tue, Wed, Thur, Sun: 8AM - 1AM | Fri, Sat: 8AM - 2AM",
+  "hours": "Mo-Th 08:00-01:00; Fr-Sa 08:00-02:00; Su 08:00-01:00",
+  "src": "shop",
+  "late": true,
+  "note": "Omonia Cafe's own locations page, visible text: Omonia Cafe - Bayridge / 7612-14 3rd Ave, Brooklyn, NY 11209 / Location Hours: Mon, Tue, Wed, Thur, Sun: 8AM - 1AM | Fri, Sat: 8AM - 2AM. OSM had no hours; OSM's link (/bayridge/) answers 404."
+ },
+ {
+  "id": "n8047166470",
+  "name": "Omonia Cafe",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://omoniacafe.com/locations",
+  "evidence": "Omonia Cafe - Astoria / 32-20 Broadway, Astoria, NY 11106 / Location Hours: All days: 6AM - 1:30AM",
+  "hours": "Mo-Su 06:00-01:30",
+  "src": "shop",
+  "late": true,
+  "note": "Omonia Cafe's own locations page, visible text: Omonia Cafe - Astoria / 32-20 Broadway, Astoria, NY 11106 / Location Hours: All days: 6AM - 1:30AM (the home page's schema.org hours for 3220 Broadway say the same). OSM had 06:00-13:30 every day, likely 1:30 AM written as 13:30, which kept it off the late map."
+ },
+ {
+  "id": "n6376980023",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Brooklyn, NY / 155 5th Ave / Brooklyn, NY 11217 / Opening Hours / Mon - Fri: 11am - 11pm / Saturday: 11am - 11pm / Sunday: 11am - 11pm",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "T Baar's own locations page, visible text: Brooklyn, NY / 155 5th Ave / Brooklyn, NY 11217 / Opening Hours / Mon - Fri: 11am - 11pm / Saturday: 11am - 11pm / Sunday: 11am - 11pm. NYC GeoSearch (PAD) puts 155 5th Ave, Brooklyn (BBL 3009470005) on the OSM node. OSM had no hours or address."
+ },
+ {
+  "id": "x-tbaar-flushing",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Flushing, NY / 135-50 Roosevelt Ave / Flushing, NY 11354 / Tel: (917) 563-1007 / Opening Hours / Mon - Thur: 9am - 11pm / Fri - Sat : 9am - 12am / Sunday: 9am - 11pm",
+  "hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 09:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Flushing, NY / 135-50 Roosevelt Ave / Flushing, NY 11354 / Tel: (917) 563-1007 / Opening Hours / Mon - Thur: 9am - 11pm / Fri - Sat : 9am - 12am / Sunday: 9am - 11pm. Coordinates: NYC GeoSearch (PAD): 135-50 Roosevelt Avenue, BBL 4050360036."
+ },
+ {
+  "id": "x-tbaar-bayside",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Bayside, NY / 3835 Bell Blvd / Bayside, NY 11361 / Tel: 347-838-8484 / Opening Hours / Mon - Fri: 11am - 10pm / Saturday: 11am - 10 pm / Sunday: 11am - 10 pm",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Bayside, NY / 3835 Bell Blvd / Bayside, NY 11361 / Tel: 347-838-8484 / Opening Hours / Mon - Fri: 11am - 10pm / Saturday: 11am - 10 pm / Sunday: 11am - 10 pm. Coordinates: NYC GeoSearch (PAD): 3835 Bell Boulevard, BBL 4062380001."
+ },
+ {
+  "id": "x-tbaar-sunset-park",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Brooklyn, NY / 4823 8th Ave / Brooklyn, NY 11220 / Tel: (347) 350-3522 / Opening Hours / Mon - Fri: 9:00am - 9:30pm / Saturday: 9:00am - 9:30pm / Sunday: 9:00am - 9:30pm",
+  "hours": "Mo-Su 09:00-21:30",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Brooklyn, NY / 4823 8th Ave / Brooklyn, NY 11220 / Tel: (347) 350-3522 / Opening Hours / Mon - Fri: 9:00am - 9:30pm / Saturday: 9:00am - 9:30pm / Sunday: 9:00am - 9:30pm. Coordinates: NYC GeoSearch (PAD): 4823 8 Avenue, BBL 3007780001."
+ },
+ {
+  "id": "x-tbaar-corona",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Corona, NY / 9603 37th Ave / Corona, NY 11368 / Tel: (718) 898-0616 / Opening Hours / Mon - Thur: 10am - 9:30pm / Fri - Sat : 10am - 10pm / Sunday: 10am - 10pm",
+  "hours": "Mo-Th 10:00-21:30; Fr-Sa 10:00-22:00; Su 10:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Corona, NY / 9603 37th Ave / Corona, NY 11368 / Tel: (718) 898-0616 / Opening Hours / Mon - Thur: 10am - 9:30pm / Fri - Sat : 10am - 10pm / Sunday: 10am - 10pm. Coordinates: NYC GeoSearch (PAD): 96-03 37 Avenue, BBL 4017370034."
+ },
+ {
+  "id": "x-tbaar-elmhurst",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Elmhurst, NY / 9015 Queens Blvd #K205 / Elmhurst, NY 11373 / Tel: (877) 648-2227 / Opening Hours / Mon - Fri: 10am - 9:30pm / Saturday: 10am - 9:30pm / Sunday: 10am - 8pm",
+  "hours": "Mo-Sa 10:00-21:30; Su 10:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Elmhurst, NY / 9015 Queens Blvd #K205 / Elmhurst, NY 11373 / Tel: (877) 648-2227 / Opening Hours / Mon - Fri: 10am - 9:30pm / Saturday: 10am - 9:30pm / Sunday: 10am - 8pm. Coordinates: NYC GeoSearch (PAD): 90-15 Queens Boulevard, BBL 4018600100."
+ },
+ {
+  "id": "x-tbaar-broadway",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Manhattan, NY / 2787 Broadway. / New York, NY 10025 / Tel: (917) 265-8722 / Opening Hours / Mon - Fri: 11am - 11pm / Saturday: 11am - 11pm / Sunday: 11am - 11pm",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Manhattan, NY / 2787 Broadway. / New York, NY 10025 / Tel: (917) 265-8722 / Opening Hours / Mon - Fri: 11am - 11pm / Saturday: 11am - 11pm / Sunday: 11am - 11pm. Coordinates: NYC GeoSearch (PAD): 2787 Broadway, BBL 1018920046 (OSM has a Cloud Touch at 2785 Broadway, 13 m away, closing 19:00: a different shop, left as is)."
+ },
+ {
+  "id": "x-tbaar-w46th-st",
+  "name": "T Baar",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "Manhattan, NY / 315 West 46th St. / New York, NY 10003 / Tel: (917) 409-2032 / Opening Hours / Mon - Fri: 12pm - 12am / Saturday: 12pm - 12am / Sunday: 12pm - 12am",
+  "hours": "Mo-Su 12:00-24:00",
+  "src": "brand",
+  "late": true,
+  "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Manhattan, NY / 315 West 46th St. / New York, NY 10003 / Tel: (917) 409-2032 / Opening Hours / Mon - Fri: 12pm - 12am / Saturday: 12pm - 12am / Sunday: 12pm - 12am. Coordinates: NYC GeoSearch (PAD): 315 West 46 Street, BBL 1010370024 (the page's ZIP 10003 is a typo for 10036)."
+ },
+ {
+  "id": "n2555136029",
+  "name": "Cha Cha Matcha",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://chachamatcha.com/pages/location/flatiron",
+  "evidence": "922 Broadway / New York, NY 10010 / Monday - Friday: 7am - 6pm / Saturday - Sunday: 8am - 6pm",
+  "hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00",
+  "src": "brand",
+  "late": false,
+  "note": "Cha Cha Matcha's own Flatiron page, visible text: 922 Broadway / New York, NY 10010 / Monday - Friday: 7am - 6pm / Saturday - Sunday: 8am - 6pm. Closes 18:00: not on the late map."
+ },
+ {
+  "id": "n6382251178",
+  "name": "Kaigo Coffee Room",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://kaigocoffee.com/",
+  "evidence": "139 Bridge Park Dr. / Suite H4 / Monday thru Sunday / 7:30 am - 7:00 pm / Temporarily Limited",
+  "hours": "Mo-Su 07:30-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Kaigo Coffee Room's own site, visible text: BROOKLYN / 139 Bridge Park Dr. / Suite H4 / Monday thru Sunday / 7:30 am - 7:00 pm / Temporarily Limited. Closes 19:00: not on the late map."
+ },
+ {
+  "id": "n6670244863",
+  "name": "MATTO",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://www.matto.com/locations/1st-avenue-68th-street",
+  "evidence": "Store hours / Monday-Friday 6:00 AM - 5:00 PM / Saturday 7:00 AM - 5:00 PM / Sunday 7:00 AM - 5:00 PM",
+  "hours": "Mo-Fr 06:00-17:00; Sa-Su 07:00-17:00",
+  "src": "brand",
+  "late": false,
+  "note": "Matto's own store page, visible text: 1st Avenue & 68th Street, 359 E.68th street, New York, NY 10065 / Store hours / Monday-Friday 6:00 AM - 5:00 PM / Saturday, Sunday 7:00 AM - 5:00 PM (schema.org the same). Closes 17:00: not on the late map."
+ },
+ {
+  "id": "n4760672500",
+  "name": "Breads Bakery",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://restaurants.breadsbakery.com/en/bakery/new-york-6th-avenue/",
+  "evidence": "Breads Bakery - Bryant Park, 1080 - 1090 6th Ave / Monday ... Sunday : 7:00 AM - 7:00 PM",
+  "hours": "Mo-Su 07:00-19:00",
+  "src": "brand",
+  "late": false,
+  "note": "Breads Bakery's own store page (OSM's link /location/bp/ leads there), visible text: Breads Bakery - Bryant Park, 1080 - 1090 6th Ave / Monday to Sunday : 7:00 AM - 7:00 PM (schema.org the same). Closes 19:00: not on the late map."
+ },
+ {
+  "id": "n14370104001",
+  "name": "Kona Coffee Roasters",
+  "area": "nyc",
+  "status": "confirmed",
+  "source": "https://konacoffee.nyc/pages/locations",
+  "evidence": "Chelsea, 188 7th Ave: Hours: Mon to Fri 7-7, Sat, Sun 8-7",
+  "hours": "Mo-Fr 07:00-19:00; Sa-Su 08:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Kona Coffee Roasters' own locations page: Chelsea, 188 7th Ave: 'Hours: Mon to Fri 7-7, Sat, Sun 8-7' (schema.org: 07:00-19:00, Sa-Su 08:00-19:00). The OSM node sits at 188 7th Ave (OSM also has a Matto Espresso at that address, without hours). Closes 19:00: not on the late map."
+ },
+ {
+  "id": "n7165158294",
+  "name": "390 Social",
+  "area": "nyc",
+  "status": "not_a_cafe",
+  "source": "https://www.390social.com/",
+  "note": "Not a café: its own site calls it '390 Social, Cocktail Bar and Restaurant', 390 5th Avenue, Brooklyn (Sunday 4-9pm, Monday closed, Tue-Wed 5-10pm, Thu 5-11pm, Fri 4pm-1am, Sat 5pm-1am). Excluded."
+ },
+ {
+  "id": "n10293858669",
+  "name": "Tea Time Tactics",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.teatimetactics.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n10695150094",
+  "name": "Cafe d'Avignon",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.cafedavignon.com/location/cafe-davignon-dekalb-market-hall-brooklyn/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n10695864090",
+  "name": "Venchi",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://us.venchi.com/store/broadway",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n10751283105",
+  "name": "Hutch and Waldo",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.hutchandwaldo.cafe/",
+  "note": "The site has moved to hutchandwaldo.com; hours only in page data (7am-4pm daily). Left alone."
+ },
+ {
+  "id": "n10756703060",
+  "name": "Matcha Cafe Maiko",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.matchacafe-maiko.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n10776441923",
+  "name": "Little Starry Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.littlestarrycafe.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n10885430068",
+  "name": "Daughter",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.daughter.nyc/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n10983296546",
+  "name": "Beepublic",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://beepubliccoffee.com/home",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11031452795",
+  "name": "Loco Coco",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.loco-coco.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n11062705505",
+  "name": "Fellini Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.fellinicoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11153420446",
+  "name": "Paradis in the Park",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.paradisinthepark.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n11170970980",
+  "name": "Clipper Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.clippercoffeeny.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11196521509",
+  "name": "Beloved Café & Resto",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.belovedcafe.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n11505171169",
+  "name": "Bryant Park Café",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://bryantpark.org/shop-eat/bryant-park-cafe",
+  "note": "OSM's link answers 404; the park's site gives Bryant Park's own hours (daily 7am to midnight until 2027-01-03), not the café's. Left alone."
+ },
+ {
+  "id": "n11665449521",
+  "name": "Principles GI Coffee House",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://principlesbk.nyc/",
+  "note": "Hours only in schema.org data (for 139 9th St: Mo 08-19, Tu-Sa 08-17, Su 09-16), which differ from OSM's. Left alone."
+ },
+ {
+  "id": "n11679066899",
+  "name": "Kijitora",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kijitorabrooklyn.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11687176847",
+  "name": "Mochi Dolci & 222 Speakeasy",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://mochidolci.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11725744791",
+  "name": "drip coffee makers",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dripcoffeenyc.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n11725766040",
+  "name": "drip coffee makers",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dripcoffeenyc.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n11725779437",
+  "name": "Panther Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://panthercoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n11748507792",
+  "name": "Espresso Heights",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://espressoheights.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n11862536065",
+  "name": "Intelligentsia Café",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://intelligentsiacoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n12081972242",
+  "name": "About Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.aboutcoffee.nyc/",
+  "note": "No hours on the shop's own site. Left alone."
+ },
+ {
+  "id": "n12162663961",
+  "name": "Fountainhas",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.fontainhasnyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n12200487947",
+  "name": "Love Mi Yogurt",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.lovemiusa.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n12453689094",
+  "name": "Angelina Bakery Nomad",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://angelinabakery.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n12469063673",
+  "name": "Angelina Bakery Grand Central",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://angelinabakery.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n12469111159",
+  "name": "Angelina Bakery Times Square",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://angelinabakery.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n12610669601",
+  "name": "Miss Barb's",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.missbarbs.com/",
+  "note": "The site could not be read (HTTP 401). Left alone."
+ },
+ {
+  "id": "n12853069140",
+  "name": "Cafe Chocolate",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://cafechocolatny.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n12893601984",
+  "name": "Jooy Tea Shoppe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.jooyteashoppe.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13030687357",
+  "name": "Hom",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.sipathom.com/",
+  "note": "Café and wine bar hours are separate; the café closes 17:30 and the page's days overlap (Sunday in two rows). Left alone."
+ },
+ {
+  "id": "n13064239934",
+  "name": "The Clock",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.22vanderbilt.com/hospitality",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13107967347",
+  "name": "Kijitora",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kijitorabrooklyn.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13165667001",
+  "name": "Sote Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://sotecoffeeroasters.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13389975250",
+  "name": "Stella & Fly",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.stella-and-fly.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13512486590",
+  "name": "Paloma Coffee & Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://palomacoffeebakery.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13512486591",
+  "name": "Paloma Coffee & Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://palomacoffeebakery.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13541547191",
+  "name": "Kaafi",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kaafiny.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n13788260495",
+  "name": "Chimney Cake",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://chimneycakeny.com/",
+  "note": "The site could not be read (HTTP 503). Left alone."
+ },
+ {
+  "id": "n13996762591",
+  "name": "Yafa Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.yafabrooklyn.com/",
+  "note": "The site gives Yafa Café at 4415 4th Avenue, not 505 State St (OSM). Branch not matched. Left alone."
+ },
+ {
+  "id": "n14084144241",
+  "name": "Tea Mania",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.teamanianewyork.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n14357323801",
+  "name": "Tomas",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://tomassandwichshop.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n14384969867",
+  "name": "TEO Nomad",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.teonomad.nyc/",
+  "note": "Restaurant hours (dining & bar Mon-Sat 11-6, Tue-Sat 5:30-10pm); no café hours. Left alone."
+ },
+ {
+  "id": "n14410443417",
+  "name": "Thone",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://thonenyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n1490626144",
+  "name": "Clever Blend",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.cleverblend.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n1737296859",
+  "name": "Sweet Love Snack Bar",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://hudsonriverpark.org/explore-the-park/activities/sweet-love-snack-bar",
+  "note": "Only Hudson River Park's page (the landlord's), weather permitting. Left alone."
+ },
+ {
+  "id": "n1979669269",
+  "name": "Black Brick Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://blackbrickcoffee.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n2438940207",
+  "name": "Columbus Café & Co",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.columbuscafenewyork.com/",
+  "note": "Three sets of page data that disagree (24 hours, 06:00-21:00, 06:00-17:00); no visible hours. Left alone."
+ },
+ {
+  "id": "n2547241579",
+  "name": "Citizens",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://citizens.coffee/citizens-of-soho",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n2550007703",
+  "name": "Kollectiv",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://kollectivnyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2550140535",
+  "name": "Le Paris Dekar",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.leparisdakar.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2550142989",
+  "name": "Le Paris Dekar",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.leparisdakar.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2561485165",
+  "name": "KULU Desserts",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.kuludesserts.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2561615106",
+  "name": "Mudflow Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://mudflowtea.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2568179560",
+  "name": "enRoys Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.enroys.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n2568518941",
+  "name": "Hudson Wilder",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://hudsonwilder.com/",
+  "note": "A design store; no café hours on its site. Left alone."
+ },
+ {
+  "id": "n2568576411",
+  "name": "The Concrete Jungle",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.theconcretejungle.nyc/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2583190796",
+  "name": "Blu Café",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.blucafe120.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n2702831847",
+  "name": "chalait",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://chalait.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2704023647",
+  "name": "Gramercy Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.gramercycafenyc.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n2724083007",
+  "name": "Casita of Brooklyn",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://casitaofbk.com/",
+  "note": "The Upper East Side shop is 'COMING SOON' on its own locations page. Left alone."
+ },
+ {
+  "id": "n2745010769",
+  "name": "Chanson",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.patisseriechanson.us/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n2758274696",
+  "name": "Fellini Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.fellinicoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n2796437589",
+  "name": "Molly Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://mollyteany.com/",
+  "note": "Molly Tea's locations page lists 2857 Broadway with no hours. Left alone."
+ },
+ {
+  "id": "n2826442741",
+  "name": "CC’s Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://ccscafe.nyc/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n2838525822",
+  "name": "Nyla",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://cafenyla.com/",
+  "note": "The site could not be read (HTTP 401). Left alone."
+ },
+ {
+  "id": "n2842929201",
+  "name": "Cookie Road",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.cookieroad.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n2850982606",
+  "name": "Martha's Country Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://marthascountrybakery.com/",
+  "note": "No hours on the shop's own site (address and delivery links only). Left alone."
+ },
+ {
+  "id": "n3217939901",
+  "name": "Kahve",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.kahvenyc.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n3743024926",
+  "name": "Meyers Bageri",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.margopatisserie.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n3793130998",
+  "name": "Oasis Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.theoasiscafe.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n4015736091",
+  "name": "Gotan",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.gotannyc.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n4149654228",
+  "name": "Hudson Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://hudsoncafenyc.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n4315764095",
+  "name": "Natural Blend",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://naturalblendcafe.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n4450364090",
+  "name": "Manhattanville Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.manhattanvillecoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n4815675523",
+  "name": "Light Switch",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.lightswitchnyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n4915759323",
+  "name": "Archway Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://archwaycafe.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n5236507097",
+  "name": "The Common",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.thecommonbrooklyn.com/",
+  "note": "Hours only in schema.org data; no visible hours. Left alone."
+ },
+ {
+  "id": "n5320706863",
+  "name": "Konditori",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://konditori.com/our-locations/park-slope-5th/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n5344123497",
+  "name": "Tea and Milk",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://teaandmilk.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n5476739255",
+  "name": "Queens Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.queenscoffee.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n5552408327",
+  "name": "Johnny's Grand Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.jimmysgrandcafe.com/",
+  "note": "The site could not be read (HTTP 403). Left alone."
+ },
+ {
+  "id": "n5700532141",
+  "name": "Nili",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.nilibk.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n5735248331",
+  "name": "Crossroads Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.xroads.cafe/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n5799024753",
+  "name": "Ten Ren",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://tenrenusa.com/",
+  "note": "The site could not be read (ConnectTimeout). Left alone."
+ },
+ {
+  "id": "n5978556807",
+  "name": "Dante’s",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.dantesnyc.com/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n5978792116",
+  "name": "Sons of Thunder",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.sonsofthunder.com/location/financial-district/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n6004765085",
+  "name": "City of Saints Coffee Roasters",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.cityofsaintscoffee.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n6006320286",
+  "name": "Moka Matcha",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.mokamatcha.com/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n6125305149",
+  "name": "Cilantro Club",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://joincilantro.club/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n6217348319",
+  "name": "Panda Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://pandabubbletea.com/",
+  "note": "The site shows only today's hours ('Open today 10:00 am - 9:00 pm'). Left alone."
+ },
+ {
+  "id": "n6621617751",
+  "name": "Blue stripes",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.bluestripes.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n6676466677",
+  "name": "Paneantico",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://paneantico.com/",
+  "note": "Only a site builder's schema.org placeholder (24 hours every day); no visible hours. Left alone."
+ },
+ {
+  "id": "n6761763979",
+  "name": "Marcy and Myrtle",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.marcyandmyrtle.com/marcyandmyrtlewilliamsburg",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n6816991370",
+  "name": "Smile To Go",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.smiletogonyc.com/location/smile-to-go-flatiron/",
+  "note": "The site could not be read (ConnectionError). Left alone."
+ },
+ {
+  "id": "n6898244691",
+  "name": "Da Capo",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.dacaponyc.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n6966637055",
+  "name": "Vivi's Bubble Tea",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://vivibubbletea.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n7685677612",
+  "name": "Terremoto Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://www.terremotocoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n7808355546",
+  "name": "HôM",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://thehomstore.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9036389122",
+  "name": "Astor Plate",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.plate-nyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9051241922",
+  "name": "Ceremonia Bakeshop",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.ceremoniabakeshop.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9193984153",
+  "name": "Yohevet Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.yohevetcoffee.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9330613472",
+  "name": "L’Appartement 4F",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://lappartement4f.com/",
+  "note": "Two spots on the page disagree (Mon-Fri 8am-6pm vs Mon-Tue 8am-6pm, Wed-Fri 8am-5pm); the wine bar in the evening is a separate business. Left alone."
+ },
+ {
+  "id": "n9371206973",
+  "name": "GrandLo Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.grandlocafe.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "n9543939118",
+  "name": "Paloma Coffee & Bakery",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://palomacoffeebakery.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9546428495",
+  "name": "Meadows Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.meadows.cafe/",
+  "note": "The site could not be read (HTTP 404). Left alone."
+ },
+ {
+  "id": "n9630440537",
+  "name": "The Hideout Chai Bar",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "http://thehideoutnyc.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "n9659096580",
+  "name": "Old Country Coffee",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://oldcountry.coffee/",
+  "note": "Hours only in page data (07:00-19:00 daily); OSM has none. Left alone."
+ },
+ {
+  "id": "n9717340504",
+  "name": "Meow Parlour",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.meowparlour.com/",
+  "note": "The site gives 43 Essex Street, not 46 Hester St (OSM), 11am to 6:30/7pm: the place may have moved; not late either way. Left alone."
+ },
+ {
+  "id": "n9770640988",
+  "name": "Bonjour Crepes & Waffles",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://bonjourcrepesandwine.com/",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "w1186021638",
+  "name": "Pixie Scout Canteen",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.pixiescout.com/canteen",
+  "note": "Hours only in page data for 925 Bergen St (7am-6pm); no visible hours. Left alone."
+ },
+ {
+  "id": "w1186021650",
+  "name": "Pixie Scout Canteen",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.pixiescout.com/canteen",
+  "note": "Hours only in page data for 925 Bergen St (7am-6pm); no visible hours. Left alone."
+ },
+ {
+  "id": "w1441541729",
+  "name": "Self Service Coffee Pointe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://snug-harbor.org/",
+  "note": "Only Snug Harbor's site (the landlord's); no hours for the coffee point. Left alone."
+ },
+ {
+  "id": "w1498878042",
+  "name": "Morningside Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://crabmanmikeatmorningsidecafe.square.site/",
+  "note": "A Square site whose hours are only page data (two sets that differ on Saturday, Sun-Mon empty) and differ from OSM; the site is a crab and seafood stand's. Left alone."
+ },
+ {
+  "id": "w250269766",
+  "name": "The Landing at Pier 45 by Coffeed",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://hudsonriverpark.org/explore-the-park/activities/the-landing-at-pier-45-by-coffeed",
+  "note": "No hours on the shop's own pages (front page and one hours/contact page read). Left alone."
+ },
+ {
+  "id": "w265347589",
+  "name": "Ballfields Café",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.centralparknyc.org/locations/ballfields-cafe",
+  "note": "Only the Central Park Conservancy's page (the landlord's): 'Daily, 11:00 am-8:30 pm' with no season, for what it calls a casual eatery; Panda Bubble Tea's own site lists 'Ballfields Café in Central Park' as a location 'Coming Soon!'. Left alone until the new shop has its own hours."
+ },
+ {
+  "id": "w271626093",
+  "name": "Il Caffe Latte",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://ilcaffelatte.com/",
+  "note": "The site could not be read (SSLError). Left alone."
+ },
+ {
+  "id": "w379804456",
+  "name": "Pier i Cafe",
+  "area": "nyc",
+  "status": "skipped",
+  "source": "https://www.piericafe.com/",
+  "note": "Seasonal ('Hours are always weather-dependent'); OSM says Oct-Mar off. Left alone."
+ }
+]

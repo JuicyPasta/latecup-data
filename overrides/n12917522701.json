@@ -1,0 +1,53 @@
+{
+ "id": "n12917522701",
+ "addr": "152 W 45th St",
+ "hours": [
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-22:00; Tu 05:00-22:00; We 05:00-22:00; Th 05:00-22:00; Fr 05:00-22:00; Sa 05:00-22:00; Su 05:00-22:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1018340",
+ "checked": "2026-12-01",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. 45th St. btwn Broadway & 6th, 152 W 45th St, store 49550-269466: TU 5:00 AM to 10:00 PM; WE 5:00 AM to 10:00 PM; TH 5:00 AM to 10:00 PM; FR 5:00 AM to 10:00 PM; SA 5:00 AM to 10:00 PM; SU 5:00 AM to 10:00 PM; MO 5:00 AM to 10:00 PM. 40 m; the next store is 135 m away. OSM had no hours or address."
+}

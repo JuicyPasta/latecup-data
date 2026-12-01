@@ -1,6 +1,6 @@
 {
  "id": "n5906974191",
- "name": "Starbucks",
+ "addr": "JFK Airport Terminal 8, gate C46",
  "hours": [
   [
    [
@@ -48,8 +48,6 @@
  "hours_text": "Mo 04:30-22:00; Tu 04:30-22:00; We 04:30-22:00; Th 04:30-22:00; Fr 04:30-22:00; Sa 04:30-22:00; Su 04:30-22:00",
  "src": "brand",
  "source": "https://www.starbucks.com/store-locator/store/8577100",
- "checked": "2026-11-30",
- "osm_hours": null,
- "note": "OpenStreetMap had no hours. Read from Starbucks' store locator data for store 85771-313344 (John F. Kennedy International Airport).",
- "by": "confirm_brand"
+ "checked": "2026-12-01",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T8 Gate C46, John F. Kennedy International Airport, store 85771-313344: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM. 10 m; the next store is 322 m away. Past security. OSM had no hours or address."
 }

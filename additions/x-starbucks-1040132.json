@@ -1,0 +1,59 @@
+{
+ "id": "x-starbucks-1040132",
+ "name": "Starbucks",
+ "lat": 40.77326,
+ "lon": -73.87222,
+ "addr": "LaGuardia Airport Terminal B (food court)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/1040132",
+ "checked": "2026-12-01",
+ "web": "https://www.starbucks.com/store-locator/store/1040132",
+ "note": "Starbucks' store locator data, read twice: by the chain layer and again by the desk on 2026-12-01. LGA Terminal B Food Court, store 68654-301593: isOpen24Hours true, every day 'Open 24 hours'. Past security. Not in OpenStreetMap; the publish guard held the chain layer's 24-hour reading. Written here with the chain layer's id and position.",
+ "second_look": "2026-12-01"
+}

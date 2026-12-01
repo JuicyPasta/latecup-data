@@ -1,0 +1,52 @@
+{
+ "id": "n13714066606",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/1976-1st-avenue/store-364138/",
+ "checked": "2026-12-01",
+ "note": "Dunkin's own store page (the page's own store data), read on 2026-12-01; no holiday in the week; status OPEN. 1976 1st Avenue, store 364138: every day 00:00-00:00 with isTwentyFourHourService true in every service (STORE, pickup, walk-in): open 24 hours. The chain layer leaves a locator's 00:00-00:00 days out because they can mean closed or 24 hours; this page's own flag says which. OSM's website tag is this store's page. OSM had no hours."
+}

@@ -1,0 +1,58 @@
+{
+ "id": "x-starbucks-8817000",
+ "name": "Starbucks",
+ "lat": 40.64899,
+ "lon": -73.78011,
+ "addr": "JFK Airport Terminal 6 (east food hall)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ],
+  [
+   [
+    270,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo 04:30-22:00; Tu 04:30-22:00; We 04:30-22:00; Th 04:30-22:00; Fr 04:30-22:00; Sa 04:30-22:00; Su 04:30-22:00",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/8817000",
+ "checked": "2026-12-01",
+ "web": "https://www.starbucks.com/store-locator/store/8817000",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T6 East Food Hall (John F Kennedy Airport Terminal 6), store 88170-316514: TU 4:30 AM to 10:00 PM; WE 4:30 AM to 10:00 PM; TH 4:30 AM to 10:00 PM; FR 4:30 AM to 10:00 PM; SA 4:30 AM to 10:00 PM; SU 4:30 AM to 10:00 PM; MO 4:30 AM to 10:00 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+}

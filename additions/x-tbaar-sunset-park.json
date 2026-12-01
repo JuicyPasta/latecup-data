@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-sunset-park",
+ "name": "T Baar",
+ "lat": 40.641616,
+ "lon": -74.002786,
+ "addr": "4823 8th Ave",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ],
+  [
+   [
+    540,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 09:00-21:30",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+13473503522",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Brooklyn, NY / 4823 8th Ave / Brooklyn, NY 11220 / Tel: (347) 350-3522 / Opening Hours / Mon - Fri: 9:00am - 9:30pm / Saturday: 9:00am - 9:30pm / Sunday: 9:00am - 9:30pm. Coordinates: NYC GeoSearch (PAD): 4823 8 Avenue, BBL 3007780001."
+}

@@ -1,0 +1,52 @@
+{
+ "id": "n8047166470",
+ "hours": [
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ],
+  [
+   [
+    360,
+    1530
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-01:30",
+ "src": "shop",
+ "source": "https://omoniacafe.com/locations",
+ "checked": "2026-12-01",
+ "note": "Omonia Cafe's own locations page, visible text: Omonia Cafe - Astoria / 32-20 Broadway, Astoria, NY 11106 / Location Hours: All days: 6AM - 1:30AM (the home page's schema.org hours for 3220 Broadway say the same). OSM had 06:00-13:30 every day, likely 1:30 AM written as 13:30, which kept it off the late map."
+}

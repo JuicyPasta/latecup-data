@@ -1,0 +1,44 @@
+{
+ "id": "n5296489068",
+ "hours": [
+  [
+   [
+    360,
+    960
+   ]
+  ],
+  [
+   [
+    360,
+    960
+   ]
+  ],
+  [
+   [
+    360,
+    960
+   ]
+  ],
+  [
+   [
+    360,
+    960
+   ]
+  ],
+  [
+   [
+    360,
+    960
+   ]
+  ],
+  [],
+  []
+ ],
+ "hours_text": "Mo-Fr 06:00-16:00; Sa-Su off",
+ "src": "brand",
+ "source": "https://www.dunkindonuts.com/locations/us/ny/new-york/48-w-37th-st/store-352201/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 06:00-16:00; Sa-Su 00:00-24:00",
+ "note": "Dunkin's own store page, read twice on 2026-12-01 (schema.org hours and the page's own store data, the STORE service). No holiday in the week. 48 W 37th St #56, store 352201: Mon-Fri 06:00-16:00; Sat and Sun 00:00-00:00 with isTwentyFourHourService false in every service (the same data flags its 24-hour days true at other stores), and the page's status is TEMP_CLOSED. OSM's Sa-Su 00:00-24:00 is that same 00:00-00:00 read as 24 hours. Closes 16:00: off the late map.",
+ "second_look": "2026-12-01"
+}

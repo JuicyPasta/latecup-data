@@ -1,0 +1,52 @@
+{
+ "id": "n2555136029",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00",
+ "src": "brand",
+ "source": "https://chachamatcha.com/pages/location/flatiron",
+ "checked": "2026-12-01",
+ "note": "Cha Cha Matcha's own Flatiron page, visible text: 922 Broadway / New York, NY 10010 / Monday - Friday: 7am - 6pm / Saturday - Sunday: 8am - 6pm. Closes 18:00: not on the late map."
+}

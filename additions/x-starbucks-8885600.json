@@ -1,0 +1,58 @@
+{
+ "id": "x-starbucks-8885600",
+ "name": "Starbucks",
+ "lat": 40.64277,
+ "lon": -73.78355,
+ "addr": "JFK Airport Terminal 4, Concourse B (gate B20)",
+ "cat": "coffee",
+ "hours": [
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ],
+  [
+   [
+    300,
+    1425
+   ]
+  ]
+ ],
+ "hours_text": "Mo 05:00-23:45; Tu 05:00-23:45; We 05:00-23:45; Th 05:00-23:45; Fr 05:00-23:45; Sa 05:00-23:45; Su 05:00-23:45",
+ "src": "brand",
+ "source": "https://www.starbucks.com/store-locator/store/8885600",
+ "checked": "2026-12-01",
+ "web": "https://www.starbucks.com/store-locator/store/8885600",
+ "note": "Starbucks' store locator data (the data the locator page loads), read on 2026-12-01; no holiday in the week. JFK T4 Concourse B20 (John F Kennedy Airport Terminal 4), store 88856-318266: TU 5:00 AM to 11:45 PM; WE 5:00 AM to 11:45 PM; TH 5:00 AM to 11:45 PM; FR 5:00 AM to 11:45 PM; SA 5:00 AM to 11:45 PM; SU 5:00 AM to 11:45 PM; MO 5:00 AM to 11:45 PM. A store OpenStreetMap lacks: the chain layer has it with these hours but no street address (it sat on the to-confirm list as 'late, but no street address'). Written here with the layer's id and position to give it the store's own name as the address."
+}

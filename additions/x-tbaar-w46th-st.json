@@ -1,0 +1,59 @@
+{
+ "id": "x-tbaar-w46th-st",
+ "name": "T Baar",
+ "lat": 40.760343,
+ "lon": -73.988623,
+ "addr": "315 W 46th St",
+ "cat": "tea",
+ "hours": [
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 12:00-24:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-12-01",
+ "web": "https://www.tbaar.com/locations",
+ "phone": "+19174092032",
+ "note": "Not in OpenStreetMap on 2026-12-01 (no T Baar or bubble tea shop within 70 m in the feed, the to-confirm list or the help file). Read: T Baar's own locations page (plain fetch, visible text): Manhattan, NY / 315 West 46th St. / New York, NY 10003 / Tel: (917) 409-2032 / Opening Hours / Mon - Fri: 12pm - 12am / Saturday: 12pm - 12am / Sunday: 12pm - 12am. Coordinates: NYC GeoSearch (PAD): 315 West 46 Street, BBL 1010370024 (the page's ZIP 10003 is a typo for 10036)."
+}
