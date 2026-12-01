@@ -1,0 +1,178 @@
+[
+ {
+  "id": "n11073781554",
+  "name": "Amelie's French Bakery & Café",
+  "status": "confirmed",
+  "source": "https://ameliesfrenchbakery.com/park-road-shopping-center-charlotte-nc/",
+  "evidence": "Park Road Shopping Center - Charlotte, NC Monday - Thursday: 8 AM - 9 PM Friday - Saturday: 8 AM - 11 PM Sunday: 8 AM - 8 PM 524 Brandywine Road-E, Charlotte, NC 28209 Store: 704.405.0570",
+  "hours": "Mo-Th 08:00-21:00; Fr-Sa 08:00-23:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: this café's own page on the site of Amélie's (six cafés: NoDa, Uptown, Park Road, Carmel Commons, Plaza Midwood, Rock Hill SC). Matched by phone. The page's street address (524 Brandywine Road-E) is not OSM's (4321 Park Road), but the site's own Toast ordering link for this café is named 'park-road-4321-park-road', so OSM's address is kept. The page's schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n11627463513",
+  "name": "Haraz Coffee House",
+  "status": "skipped",
+  "reason": "only ordering-page data",
+  "page": "http://harazcoffee-xg4lp0c0.toast.site/",
+  "note": "Read with tools/harvest.py on 2026-11-30; tools/harvest_browser.mjs met a bot check (HTTP 403) the same day. OSM's link is the chain's Toast ordering site (the 'Order Coffee' link of harazcoffeehouse.com): no hours in its visible text, and its ordering data (08:00 to 03:59 overnight, every day, no address) is a pickup window that differs from OSM's. The chain's North Carolina page (read with curl) lists 'Charlotte (Central) 1204 Central Ave #100, Charlotte, NC 28204' with a 'Details' link to Google Maps (not used) and no hours. A chain (Yemeni coffee, shops in 16 states; would be src brand)."
+ },
+ {
+  "id": "n11739072801",
+  "name": "The Percantile and Creamery",
+  "status": "confirmed",
+  "source": "https://www.thepercantileandcreamery.com/",
+  "evidence": "Original Concord Location 8635 Concord Mills Blvd. Concord, North Carolina 28027 Daily 7:00 AM - 8:00 PM The Nook in Concord … Concord, North Carolina 28025 Daily 7:00 AM - 8:00 PM (980) 299-6969 ... Daily Hours: 7:00 AM - 8:00 PM 8635 Concord Mills Blvd. Concord, North Carolina 28027",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page, both 'Daily 7:00 AM - 8:00 PM'; this one matched by address and phone, and the footer's hours line says the same. 'Concord's Best Coffee Shop and Ice Cream Spot' (coffee, ice cream, desserts, wine). OSM had Friday and Saturday to 21:00."
+ },
+ {
+  "id": "n13002620838",
+  "name": "Amelie’s French Bakery and Cafe",
+  "status": "confirmed",
+  "source": "https://ameliesfrenchbakery.com/noda-charlotte-nc/",
+  "evidence": "NoDa – Charlotte, NC The Original, The Icon, The Heart of Amélie’s ... Sunday – Thursday: 7 AM – 10 PM Friday – Saturday: 7 AM – Midnight 136 E 36th Street, Charlotte, NC 28206 Store: 704.376.1781",
+  "hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-24:00; Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: this café's own page on the site of Amélie's, linked from the home page (read with curl for its links); the reader had followed only the Park Road page. Matched by street address and phone. The page's schema.org says the same (Friday and Saturday to 23:59). Equal to OSM."
+ },
+ {
+  "id": "n13185138057",
+  "name": "Vavela Cafe",
+  "status": "confirmed",
+  "source": "https://vavela.com/locations",
+  "evidence": "OPEN University Charlotte’s house of gathering, in University City. ADDRESS 440 E McCullough Dr Unit 210, Charlotte, NC, 28262 TELEPHONE +17048179208 HOURS Mon - Thu · 7 AM - 1 AM Fri - Sat · 7 AM - 2 AM Sun · 7 AM - 1 AM",
+  "hours": "Mo-Th 07:00-01:00; Fr-Sa 07:00-02:00; Su 07:00-01:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw only 'Loading hours…'). One open shop; six more are 'COMING SOON'. Matched by street address and phone. The home page shows the same hours, and so does the site's location data. A Mediterranean café (coffee, patisserie, kunafa). Equal to OSM."
+ },
+ {
+  "id": "n13398533017",
+  "name": "Haraz Coffee House",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://harazcoffeehouse.com/pages/north-carolina-locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The 'Locations' page shows state names only; its North Carolina page (read with curl, not followed by the readers) lists 'Charlotte (U E Park) 8320 University Executive Park Dr B, Charlotte, NC 28262' with a 'Details' link to Google Maps (not used) and no hours. The header's 'Order Coffee' link is the chain's Toast site, which met a bot check in a browser. A chain (Yemeni coffee, shops in 16 states; would be src brand)."
+ },
+ {
+  "id": "n14144592489",
+  "name": "Haraz Coffee",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://harazcoffeehouse.com/pages/north-carolina-locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The 'Locations' page shows state names only; its North Carolina page (read with curl, not followed by the readers) lists 'Charlotte (John J D) 15205 John J Delaney Dr Ste B, Charlotte, NC 28277' with a 'Details' link to Google Maps (not used) and no hours. The header's 'Order Coffee' link is the chain's Toast site, which met a bot check in a browser. A chain (Yemeni coffee, shops in 16 states; would be src brand)."
+ },
+ {
+  "id": "n14339085961",
+  "name": "Komma Tea",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.kommatea.com/locations",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The chain's locations page (17 shops in 6 states, this the only one in North Carolina) has 'Concord Mills Mall, Concord NC HOURS Mon - Thurs: 11am-8pm Fri-Sat: 10am-9pm Sun: 12pm-6pm', whose DIRECTIONS link is a Google search for the mall: no street address or phone, so it cannot be tied to this place by the page alone (as Latte Factory, 2026-11-29). The site's store data (not visible text) has Komma Tea at 8111 Concord Mills Boulevard with Monday to Saturday the same and Sunday 00:00-18:00, and a second entry there with 09:00-17:00 on weekdays only. OSM (checked 2026-11-27, no street address): Mo-Sa 10:00-20:00; Su 11:00-18:00. A chain (would be src brand)."
+ },
+ {
+  "id": "n3313321873",
+  "name": "Amelie's French Bakery and Cafe",
+  "status": "confirmed",
+  "source": "https://ameliesfrenchbakery.com/carmel-commons-charlotte-nc/",
+  "evidence": "Carmel Commons - Charlotte, NC Sunday - Thursday: 7 AM - 9 PM Friday - Saturday: 7 AM - 10 PM 7715 Pineville Matthews Rd, Unit 34B, Charlotte, NC 28226 Store: 704.376.1782",
+  "hours": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: this café's own page on the site of Amélie's (OSM's link, /locations/carmel-commons, leads there). Matched by street address and unit (OSM has no phone). The page's schema.org says the same. OSM had 07:00-21:00 every day."
+ },
+ {
+  "id": "n7170537583",
+  "name": "Wake Coffee Co.",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://wakecoffeeco.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The home page and the contact-information page (a Shopify site: club memberships, co-working, private events, a coffee trailer, menus of coffee and of cocktails and charcuterie) give the address (3611 Mt. Holly-Huntersville Rd, Suite 201) and the phone (980) 949-8865, and no hours; no page in its menu is about hours or a visit. OSM names an Instagram account (wakecoffeeco), not read in this pass."
+ },
+ {
+  "id": "n7170572875",
+  "name": "Tea Fusion Cafe",
+  "status": "skipped",
+  "reason": "only pickup and delivery hours",
+  "page": "https://www.teafusioncafeuncc.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw only the heading 'Location & Hours'). The site is an ordering site (ORDER PICKUP, ORDER DELIVERY, 'Order directly using our app'); under 'Location & Hours' it gives '440 E McCullough Dr. Charlotte, NC 28262 Pickup & Delivery Fri - Sat 10:45 AM - 10:30 PM Sun - Thu 10:45 AM - 9:30 PM': the ordering window, not plainly the shop's own hours. OSM: Su-Th 09:00-21:30; Fr-Sa 10:45-22:30 (the same closes, a 09:00 opening Sunday to Thursday)."
+ },
+ {
+  "id": "n9222745717",
+  "name": "The Hobbyist",
+  "status": "confirmed",
+  "source": "https://www.thehobbyistclt.com/",
+  "evidence": "Looking for a local, neighborhood coffee, beer, wine, and craft cocktail shop? ... Phone 704-993-7144 ... Location 2100 N Davidson St Suite D Charlotte, NC 28205 Hours Mon-Thurs 7:30am-9pm Friday 7:30am- 10pm Sat 8am-10pm Sun 8:30am-6pm",
+  "hours": "Mo-Th 07:30-21:00; Fr 07:30-22:00; Sa 08:00-22:00; Su 08:30-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. Coffee and breakfast in the mornings, beer, wine and cocktails into the evening, under one set of hours, taken whole. Equal to OSM."
+ },
+ {
+  "id": "n9550362664",
+  "name": "Mugs Coffee",
+  "status": "confirmed",
+  "source": "https://mugsofcharlotte.com/",
+  "evidence": "Contact us Address : 5126 Park Rd #1d, Charlotte, NC 28209 EMail : mugs@mugsofcharlotte.com Phone : (704) 733-9014 Opening hours Monday 6AM - 9PM Tuesday 6AM - 9PM Wednesday 6AM - 9PM Thursday 6AM - 9PM Friday 6AM - 9PM Saturday 7AM - 9PM Sunday 7AM - 7PM",
+  "hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The footer credits a site theme ('With love by - CoffeeFix') and its two news posts are from March 2021, but the contact block with the hours carries the shop's own address, phone and email. Equal to OSM."
+ },
+ {
+  "id": "w1097999851",
+  "name": "Boba Café",
+  "status": "skipped",
+  "reason": "parked domain",
+  "page": "https://bobacafenc.com/",
+  "note": "tools/harvest.py read nothing, and tools/harvest_browser.mjs on 2026-11-30 was sent to GoDaddy's parking page ('bobacafenc.com has expired and is parked free, courtesy of GoDaddy.com.'). Not proof it closed."
+ },
+ {
+  "id": "w323194385",
+  "name": "The Lost Plot",
+  "status": "confirmed",
+  "source": "https://plottwistclt.com/",
+  "evidence": "The Lost PLOT charlotte, NC 1518 Lyon Ct Charlotte NC 28205 HOURS Monday: closed Tuesday-Thursday: 7AM-10PM Friday: 7AM-11PM Saturday: 8AM-11PM Sunday: 8AM-7PM",
+  "hours": "Tu-Th 07:00-22:00; Fr 07:00-23:00; Sa 08:00-23:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day to see what the place is. One shop; address matched (OSM has no phone). The site, titled 'Plot Twist Charlotte' (OSM's old_name), says nothing of what it serves; OSM tags it a café (coffee shop) with a bar. The page's schema.org and site data give Sunday to 21:00; the visible text (19:00) wins. Equal to OSM."
+ },
+ {
+  "id": "w744795418",
+  "name": "Villani's Bakery",
+  "status": "confirmed_second_look",
+  "source": "https://www.villanisbakery.com/",
+  "evidence": "More Than Just Coffee Our custom Villani's Blend + Fresh Nitro on tap ... See our full coffee menu Address 901 Pecan Ave Charlotte, NC 28205 Contact 704.334.0550 Hours Tues - Sun: 7am - 10pm Mon: Closed",
+  "hours": "Mo off; Tu-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched (OSM has no phone). The page's schema.org says the same. A New York-Italian bakery with a coffee menu (its own blend, nitro on tap). OSM had 07:00-22:00 every day, Monday included. Publish guard: read again with curl on 2026-11-30, it stands."
+ },
+ {
+  "id": "w867468123",
+  "name": "The Pauline Tea-bar Apothecary",
+  "status": "confirmed",
+  "source": "https://www.thepaulineteabar.com/",
+  "evidence": "2326 Arty Avenue, Charlotte, NC 28208 in the Historic Camp Greene Neighborhood 980.248.2653 ... 10 AM - 5 PM Tuesday • 10 AM - 8 PM Wednesday - Friday • 1 PM - 4 PM Saturday ... The Pauline Tea-Bar Apothecary is an herbal tea lounge",
+  "hours": "Tu 10:00-17:00; We-Fr 10:00-20:00; Sa 13:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. An herbal tea lounge that also sells its teas. Closed Sunday and Monday. Equal to OSM."
+ },
+ {
+  "id": "w882035308",
+  "name": "Forest Trail Coffee House",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://foresttrailcoffee.com/",
+  "note": "SSL error in the harvest and net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ }
+]

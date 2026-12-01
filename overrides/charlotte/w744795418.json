@@ -1,0 +1,50 @@
+{
+ "id": "w744795418",
+ "name": "Villani's Bakery",
+ "hours": [
+  [],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo off; Tu-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://www.villanisbakery.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-22:00\"; the shop's own source wins. Read: More Than Just Coffee Our custom Villani's Blend + Fresh Nitro on tap ... See our full coffee menu Address 901 Pecan Ave Charlotte, NC 28205 Contact 704.334.0550 Hours Tues - Sun: 7am - 10pm Mon: Closed Read with tools/harvest.py on 2026-11-30. One shop; address matched (OSM has no phone). The page's schema.org says the same. A New York-Italian bakery with a coffee menu (its own blend, nitro on tap). OSM had 07:00-22:00 every day, Monday included. Publish guard: read again with curl on 2026-11-30, it stands. Held by the publish guard (open days differ from OpenStreetMap's: Mo); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

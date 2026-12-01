@@ -1,0 +1,54 @@
+{
+ "id": "n9550362664",
+ "name": "Mugs Coffee",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-19:00",
+ "src": "shop",
+ "source": "https://mugsofcharlotte.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: Contact us Address : 5126 Park Rd #1d, Charlotte, NC 28209 EMail : mugs@mugsofcharlotte.com Phone : (704) 733-9014 Opening hours Monday 6AM - 9PM Tuesday 6AM - 9PM Wednesday 6AM - 9PM Thursday 6AM - 9PM Friday 6AM - 9PM Saturday 7AM - 9PM Sunday 7AM - 7PM Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The footer credits a site theme ('With love by - CoffeeFix') and its two news posts are from March 2021, but the contact block with the hours carries the shop's own address, phone and email. Equal to OSM."
+}

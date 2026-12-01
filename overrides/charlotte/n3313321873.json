@@ -1,0 +1,54 @@
+{
+ "id": "n3313321873",
+ "name": "Amelie's French Bakery and Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://ameliesfrenchbakery.com/carmel-commons-charlotte-nc/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-21:00\"; the shop's own source wins. Read: Carmel Commons - Charlotte, NC Sunday - Thursday: 7 AM - 9 PM Friday - Saturday: 7 AM - 10 PM 7715 Pineville Matthews Rd, Unit 34B, Charlotte, NC 28226 Store: 704.376.1782 Read with tools/harvest.py on 2026-11-30: this café's own page on the site of Amélie's (OSM's link, /locations/carmel-commons, leads there). Matched by street address and unit (OSM has no phone). The page's schema.org says the same. OSM had 07:00-21:00 every day."
+}
