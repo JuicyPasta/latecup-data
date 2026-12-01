@@ -1,0 +1,118 @@
+[
+ {
+  "id": "n11284687970",
+  "name": "Shady coffee and tea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.shadycoffeeandtea.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain does not resolve (ConnectionError; net::ERR_NAME_NOT_RESOLVED). Not proof it closed."
+ },
+ {
+  "id": "n11393321469",
+  "name": "Nour's Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.nourscafe.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n12610894838",
+  "name": "Rose Tea Lounge",
+  "status": "confirmed",
+  "source": "https://rosetealounge.com/",
+  "evidence": "Open Hours Elk Grove: Sun-Thu 12:00 pm - 10:30 pm, Fri-Sat 12:00 pm - 12:00 am Fremont: Sun-Thu 12:00 pm - 9:30 pm, Fri-Sat 12:00 pm - 10:30 pm ... Address Elk Grove: 9160 E Stockton Blvd, Ste 120, Elk Grove, CA, 95624",
+  "hours": "Mo-Th 12:00-22:30; Fr-Sa 12:00-24:00; Su 12:00-22:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Four shops on the page (Elk Grove, Fremont, Cupertino, Stockton), each hours line led by its city; the Elk Grove line is tied to this place by the page's address list ('Elk Grove: 9160 E Stockton Blvd, Ste 120', OSM's street address). The phone is not in the text read. 'Our hours are subject to change' sits above the list. OSM had Friday and Saturday to 23:30. A tea lounge (boba)."
+ },
+ {
+  "id": "n13057463074",
+  "name": "Bingsu Desserts and Boba Tea",
+  "status": "confirmed",
+  "source": "https://www.bingsutea.com/",
+  "evidence": "Sacramento Sunday - Thursday: 11am - 9pm Friday - Saturday: 11am - 10pm Get directions 2711 Del Paso Rd #100, Sacramento, CA 95835 ... Contact us! ... 2711 Del Paso Rd #100, Sacramento, CA 95835 (916)-418-4383",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The page's schema.org says the same. Equal to OSM. A bingsu (shaved ice) and boba shop that also serves popcorn chicken."
+ },
+ {
+  "id": "n13348863571",
+  "name": "Lazi Cow",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://lazicowusa.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n13666602798",
+  "name": "Late Mouse",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://www.latemouse.co/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). In a browser the home page's 'Visit us' block says only 'OPEN 7 DAYS/WEEK' beside a button to its Instagram (latemouseco, not fetched in this pass); its store page has no hours. The site builder's location data for 13000 Folsom Blvd Ste 302A (not visible) has 09:00-11:00 and 09:00-12:00 every day, likely ordering windows, and differs from OSM's, so it is not taken. A 'bar-style coffee house' with espresso, mocktails and games, alcohol-free."
+ },
+ {
+  "id": "n14003774101",
+  "name": "Emile's Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://emilescafe.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n14134448845",
+  "name": "Qamaria Yemeni Coffee Co.",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and contact pages; the contact page has only the roastery, 10509 Dix Ave, Dearborn, MI). One extra read of the cafés page with the browser ('Find a Qamaria Café Near You!', a Storepoint locator) drew no cafés or hours, as in Chicago, Seattle, Detroit and the Twin Cities. Nothing for 13505 Folsom Blvd. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n14256504898",
+  "name": "Haute Coffee Co.",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://hautecoffeeusa.com/pages/hours-location",
+  "note": "Read with tools/harvest.py on 2026-11-30; the page was read once more with curl the same day to see each shop's address. Five shops (three in Florida, Roseville, Elk Grove). 'Haute Coffee Elk Grove ... 8125 Elk Grove Blvd, Suite 20 Elk Grove, CA 95758 P: (279) 239-1480 ... Sunday - Thursday: 7AM - 10PM Friday - Sunday : 7AM - Midnight': Sunday is in both lines, so its close (22:00 or midnight) is not certain. OSM reads it as Su-Th 07:00-22:00, Fr-Sa 07:00-24:00. The page's street number (8125) differs from OSM's (8145); OSM has no phone. Late either way."
+ },
+ {
+  "id": "n14256504900",
+  "name": "T%",
+  "status": "confirmed",
+  "source": "https://www.teapercent.com/locations-1",
+  "evidence": "Elk Grove, CA 8161 Elk Grove Blvd, Elk Grove, CA 95758 (916) 667-8507 Monday - Sunday: 10:00AM - 10:00PM Order Pickup Order Delivery Rocklin, CA Lonetree Blvd",
+  "hours": "Mo-Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's locations page lists several T% (Tea Percent) shops, each block giving its city, address, phone, then hours; the Elk Grove block matched by street address and phone. Equal to OSM. A tea and boba shop."
+ },
+ {
+  "id": "n1609210766",
+  "name": "Gluten OFF Bakery",
+  "status": "confirmed",
+  "source": "https://www.glutenoffbakery.com/locations",
+  "evidence": "Gluten Off Bakery (store front) 9729 Fair Oaks Blvd Ste A Fair Oaks, California 95628-7086 (916) 913-2253 Get directions Monday 8:00 am - 7:00 pm ... Thursday 8:00 am - 7:00 pm Friday 10:00 am - 6:00 pm Saturday 8:00 am - 7:00 pm Sunday 10:00 am - 6:00 pm",
+  "hours": "Mo-Th 08:00-19:00; Fr 10:00-18:00; Sa 08:00-19:00; Su 10:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only the home page's schema.org, and the home page in a browser shows no hours; its 'Locations' page (the shop's Square site) shows this block, matched by address and phone. The visible block wins: the home page's schema.org and the site builder's location data have Friday and Saturday 08:00-20:00, and OSM had them to 21:00. Square's sample office sits in the page's data, not in this block. Closes before 20:00 every day: leaves the late map. A gluten-free bakery café (pizza, sandwiches, lattes)."
+ },
+ {
+  "id": "n5795005513",
+  "name": "Taichi Bubble Tea",
+  "status": "skipped",
+  "reason": "site refused the reader",
+  "page": "https://www.taichibubbleteaca.com/",
+  "note": "www.taichibubbleteaca.com answered HTTP 429 (too many requests) to tools/harvest.py and to tools/harvest_browser.mjs on 2026-11-30; not read."
+ },
+ {
+  "id": "n5850795206",
+  "name": "Tandem Coffee & Wine",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://tandem916.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ }
+]

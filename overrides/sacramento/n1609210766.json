@@ -1,0 +1,54 @@
+{
+ "id": "n1609210766",
+ "name": "Gluten OFF Bakery",
+ "hours": [
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-19:00; Fr 10:00-18:00; Sa 08:00-19:00; Su 10:00-18:00",
+ "src": "shop",
+ "source": "https://www.glutenoffbakery.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 08:00-19:00; Fr-Sa 08:00-21:00; Su 10:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Th 08:00-19:00; Fr-Sa 08:00-21:00; Su 10:00-18:00\"; the shop's own source wins. Read: Gluten Off Bakery (store front) 9729 Fair Oaks Blvd Ste A Fair Oaks, California 95628-7086 (916) 913-2253 Get directions Monday 8:00 am - 7:00 pm ... Thursday 8:00 am - 7:00 pm Friday 10:00 am - 6:00 pm Saturday 8:00 am - 7:00 pm Sunday 10:00 am - 6:00 pm Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only the home page's schema.org, and the home page in a browser shows no hours; its 'Locations' page (the shop's Square site) shows this block, matched by address and phone. The visible block wins: the home page's schema.org and the site builder's location data have Friday and Saturday 08:00-20:00, and OSM had them to 21:00. Square's sample office sits in the page's data, not in this block. Closes before 20:00 every day: leaves the late map. A gluten-free bakery café (pizza, sandwiches, lattes)."
+}
