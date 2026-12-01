@@ -1,0 +1,54 @@
+{
+ "id": "n12983032933",
+ "name": "Saladelia Cafe",
+ "hours": [
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    720,
+    1020
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-21:00; Fr 08:00-17:00; Sa 12:00-17:00; Su 12:00-21:00",
+ "src": "shop",
+ "source": "https://www.saladelia.com/location/saladelia-vondy/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 08:00-22:00; Fr 08:00-17:00; Sa 12:00-17:00; Su 12:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 08:00-22:00; Fr 08:00-17:00; Sa 12:00-17:00; Su 12:00-22:00\"; the shop's own source wins. Read: Saladelia Cafe Von der Heyden Pavilion, Perkins Library 411 Chapel Dr, Durham, NC 27705 (919) 684-2049 Mon-Thu, 8am-9pm Fri, 8am-5pm Sat, 12pm-5pm Sun, 12pm-9pm Read with tools/harvest.py on 2026-11-30. saladelia.com's own page for this shop (the site carries two of this area's places, each on its own page); matched by street address and phone. A coffeehouse in Duke University's Perkins Library ('Looking for a coffeehouse at Duke University?'); the page gives no term dates. OSM had Monday to Thursday and Sunday to 22:00."
+}

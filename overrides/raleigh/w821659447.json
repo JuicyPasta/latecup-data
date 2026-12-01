@@ -1,0 +1,54 @@
+{
+ "id": "w821659447",
+ "name": "Saladelia Cafe & Catering",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+ "src": "shop",
+ "source": "https://www.saladelia.com/location/saladelia-durham-chapel-hill-blvd/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 10:00-20:00; Sa 10:00-20:00; Su 10:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: Saladelia Cafe & Catering 3604 Durham-Chapel Hill Blvd, Durham, NC 27707 (919) 489-5776 Mon-Fri, 10am-8pm Sat, 10am-8pm Sun, 10am-7pm Read with tools/harvest.py on 2026-11-30. saladelia.com's own page for this shop (the site carries two of this area's places, each on its own page); matched by street address and phone. A Mediterranean cafe with a 'Full Cafe & Dining Menu', a beverage bar (Counter Culture coffee), beer and wine, and catering: possibly more restaurant than cafe, left for the coordinator. Equal to OSM."
+}

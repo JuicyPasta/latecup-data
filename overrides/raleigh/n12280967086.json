@@ -1,0 +1,49 @@
+{
+ "id": "n12280967086",
+ "name": "Cafe Soul Cups",
+ "hours": [
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su off",
+ "src": "shop",
+ "source": "https://www.cafesoulcups.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 08:00-21:00, Fr-Sa 08:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Cafe Soul Cups Soul Donuts™, Coffee, Bingsoo & More We're still here, just refreshing! 643 Mills Park Dr. Cary NC 27519 Hours Monday - Thursday: 8:00 AM - 9:00 PM Friday - Saturday: 8:00 AM - 10:00 PM Sunday: Closed ⏰ Last order is 30 minutes before closing. Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The reader flagged the page as a placeholder ('New Website Coming Soon' runs in its banner), but it is the shop's own holding page, with its name, address and hours. One shop; address matched. The posted hours are taken; last orders are 30 minutes before closing (8:30pm, Friday-Saturday 9:30pm). A Korean dessert cafe. Equal to OSM."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n484177896",
+ "name": "Wake Forest Coffee Company",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://wakeforestcoffee.com/find-us/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su 08:00-20:00; Mo-Fr 06:30-20:00; Sa 08:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Our Address 156 South White Street Wake Forest, NC 275877 Phone: 919-554-8914 We're Open Seven Days A Week Monday 6:30 AM - 8:00 PM ... Friday 6:30 AM - 8:00 PM Saturday 8:00 AM - 8:00 PM Sunday 8:00 AM - 8:00 8:00 PMAM Read with tools/harvest.py on 2026-11-30; this page and the home page were read again with curl the same day. One shop; address and phone matched. Sunday's closing time is printed '8:00 8:00 PMAM' on both pages (a slip in the hours widget); read as 8:00 PM, the only PM time in it and OSM's Sunday close. Equal to OSM."
+}

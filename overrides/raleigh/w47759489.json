@@ -1,0 +1,45 @@
+{
+ "id": "w47759489",
+ "name": "Purr Cup Cafe",
+ "hours": [
+  [],
+  [],
+  [
+   [
+    540,
+    1140
+   ]
+  ],
+  [
+   [
+    540,
+    1140
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu off; We-Th 09:00-19:00; Fr-Sa 09:00-20:00; Su 09:00-18:00",
+ "src": "shop",
+ "source": "https://purrcupcafe.com/new-page-1",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo 15:00-19:00; We-Th 09:00-19:00; Fr-Sa 09:00-20:30; Su 09:00-18:00",
+ "note": "OpenStreetMap said \"Mo 15:00-19:00; We-Th 09:00-19:00; Fr-Sa 09:00-20:30; Su 09:00-18:00\"; the shop's own source wins. Read: Location and Hours Hours: Monday: CLOSED Tuesday: CLOSED Wednesday: 9 am-7 pm Thursday: 9 am-7 pm Friday: 9 am-8 pm Saturday: 9 am-8 pm Sunday: 9 am-6 pm ** Cat room opens to visitors at 9:30 am Address: 210 Prospect Avenue Raleigh NC, 27603 ... 919.322.4003 Read with tools/harvest.py on 2026-11-30: the site's 'Location and Hours' page. Read with curl the same day to see Monday's line, which the reader's lines left out. One shop; address and phone matched. A cat cafe and adoption center ('Drink coffee! Save cats!'): the cafe's hours, not the cat room's (from 9:30am; reservations recommended). OSM had Monday 15:00-19:00 and Friday-Saturday to 20:30. Publish guard: read again on 2026-11-30 (curl), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Mo); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

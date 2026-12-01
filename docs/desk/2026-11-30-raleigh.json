@@ -1,0 +1,259 @@
+[
+ {
+  "id": "n11146618706",
+  "name": "Chelsea Cafe at Raleigh Brewing",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://chelseacafe-rtp.com/locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30; the locations page was read once more with curl the same day to see all of it. It lists two shops for breakfast, lunch and catering, 701 Corporate Center Dr #155, Raleigh, and 1007 Slater Rd #190, Durham; neither OSM's address (2036 Renaissance Park Pl, Cary, at Raleigh Brewing) nor its phone (919-474-8698) is on it. The FAQ's 'Chelsea Cafe locations are generally open 7:00 am - 2 pm Monday through Friday' names no shop. OSM had Mo-Fr 16:00-20:00. Not proof it closed."
+ },
+ {
+  "id": "n11388702621",
+  "name": "Asali Cafe",
+  "status": "confirmed",
+  "source": "https://www.asalidessertscafe.com/",
+  "evidence": "107 EDINBURGH DRIVE, SUITE 106-A, CARY ... 919-362-7882 Hours OPEN DAILY MON THU 7:30AM-9PM FRI 7:30AM-11PM SAT 9:00AM-11PM SUN 9:00AM-9PM",
+  "hours": "Mo-Th 07:30-21:00; Fr 07:30-23:00; Sa 09:00-23:00; Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page (the reader kept only the menu's lines). www.asalievents.com leads to www.asalidessertscafe.com, the same business ('Asali Events & Desserts'); one shop, address and phone matched. 'MON THU' (no dash on the page) is read as Monday to Thursday: the block is headed 'OPEN DAILY', and the page's schema.org and site data give 7:30am-9pm for each of those days. The menu's 'AVAILABLE FROM 9AM-9PM DAILY' (OSM's hours) is the menu's, not the shop's. A dessert cafe ('Mediterranean desserts, cakes, small plates, coffee, teas and more')."
+ },
+ {
+  "id": "n11680850865",
+  "name": "Little Native Coffee Co.",
+  "status": "confirmed",
+  "source": "https://www.drinklittlenative.com/",
+  "evidence": "426 S. Person St. Raleigh, NC | Open 7am - 5pm daily | Pup friendly + covered patio!",
+  "hours": "Mo-Su 07:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. Closes before 20:00 every day: leaves the late map. OSM had Wednesday to Friday to 20:00."
+ },
+ {
+  "id": "n11828509671",
+  "name": "Sweet Talk Cafe & Desserts",
+  "status": "confirmed",
+  "source": "https://www.sweettalkcafenc.com/",
+  "evidence": "OUR LOCATION: 2008 Creekside Landing Dr Apex, NC 27502 CONTACT US: (919)446-6068 sweettalkcafenc@gmail.com OPENING HOURS: Monday - Saturday : 8:00 AM - 8:00 PM Sunday : 8:00 AM - 6:00 PM Kitchen closes 30 minutes before café closing time.",
+  "hours": "Mo-Sa 08:00-20:00; Su 08:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The café's hours (the kitchen closes 30 minutes earlier). Equal to OSM."
+ },
+ {
+  "id": "n11901483720",
+  "name": "Feng Cha",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://fengchausa.com/store/morrisville/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and contact pages, no stores), then with curl the same day the chain's 'Locations & Order' page (fengchausa.com/order/) and, from its Store Details link, the Morrisville store page. Both give 3037 Village Market Place, Morrisville, NC 27560 (OSM's address) and (984) 333-0783, and no hours; the store page shows Google reviews only. Its 'Order Now' link goes to an ordering host (fengcha.orderexperience.net), not read. A chain (over 80 shops); would be src brand."
+ },
+ {
+  "id": "n12280967086",
+  "name": "Cafe Soul Cups",
+  "status": "confirmed",
+  "source": "https://www.cafesoulcups.com/",
+  "evidence": "Cafe Soul Cups Soul Donuts™, Coffee, Bingsoo & More We're still here, just refreshing! 643 Mills Park Dr. Cary NC 27519 Hours Monday - Thursday: 8:00 AM - 9:00 PM Friday - Saturday: 8:00 AM - 10:00 PM Sunday: Closed ⏰ Last order is 30 minutes before closing.",
+  "hours": "Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The reader flagged the page as a placeholder ('New Website Coming Soon' runs in its banner), but it is the shop's own holding page, with its name, address and hours. One shop; address matched. The posted hours are taken; last orders are 30 minutes before closing (8:30pm, Friday-Saturday 9:30pm). A Korean dessert cafe. Equal to OSM."
+ },
+ {
+  "id": "n12983032933",
+  "name": "Saladelia Cafe",
+  "status": "confirmed",
+  "source": "https://www.saladelia.com/location/saladelia-vondy/",
+  "evidence": "Saladelia Cafe Von der Heyden Pavilion, Perkins Library 411 Chapel Dr, Durham, NC 27705 (919) 684-2049 Mon-Thu, 8am-9pm Fri, 8am-5pm Sat, 12pm-5pm Sun, 12pm-9pm",
+  "hours": "Mo-Th 08:00-21:00; Fr 08:00-17:00; Sa 12:00-17:00; Su 12:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. saladelia.com's own page for this shop (the site carries two of this area's places, each on its own page); matched by street address and phone. A coffeehouse in Duke University's Perkins Library ('Looking for a coffeehouse at Duke University?'); the page gives no term dates. OSM had Monday to Thursday and Sunday to 22:00."
+ },
+ {
+  "id": "n13077990840",
+  "name": "Tea Q Boba",
+  "status": "confirmed",
+  "source": "https://www.teaqboba.com/",
+  "evidence": "Tea Q Boba TeaQBoba@Outlook.com +1 (919) 294-8202 Mon- Sat → 12:00pm - 8:30pm Sunday → 12:00pm - 8:00pm",
+  "hours": "Mo-Sa 12:00-20:30; Su 12:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; matched by phone (the page gives no street address). Equal to OSM."
+ },
+ {
+  "id": "n13535162638",
+  "name": "Gold Star Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.spice3.com/gold-star-cafe",
+  "evidence": "Monday - Friday Breakfast - 7 am - 9:30 am Lunch - 11:30 am - 1:30 pm 1636 Gold Star Dr Ground Floor Raleigh, NC 27607 Part of The SpiceCubed Group, the Gold Star Cafe is our counter service breakfast and lunch spot located in the NC National Guard Joint Force Headquarters",
+  "note": "Read with tools/harvest.py on 2026-11-30. A caterer's counter-service breakfast and lunch spot inside the NC National Guard Joint Force Headquarters; the page names no coffee. Its meal hours (weekdays, breakfast and lunch only) were not taken; OSM's Sunday 13:00-22:00 is not on the page."
+ },
+ {
+  "id": "n13785804101",
+  "name": "Ammi's Dessert Boutique and Chai House",
+  "status": "confirmed",
+  "source": "https://ammisnc.com/pages/contact",
+  "evidence": "Plan Your Visit Monday: Closed Tuesday - Thursday: 11:00 AM - 9:00 PM Friday - Saturday: 11:00 AM - 10:00 PM Sunday: 11:00 AM - 9:00 PM ... Discover Shop Hours ... Sunday - Thursday: 11am - 9pm Friday & Saturday: 11am - 10pm Monday: Closed",
+  "hours": "Mo off; Tu-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30 (home and contact pages); both were read again with curl the same day. The site gives no street address or phone; it names one shop ('Ammi's Sweet Boutique & Indian Chai House', 'Best desserts in Raleigh'; the contact page's title says 'Raleigh & Cary NC' but no second shop is named), and its two hours blocks agree. Equal to OSM (checked there 2026-05-01)."
+ },
+ {
+  "id": "n14312741801",
+  "name": "SipCha Boba",
+  "status": "confirmed",
+  "source": "https://sipchaboba.com/",
+  "evidence": "You'll find SipCha in two Triangle towns: Apex, at 1011 Beaver Creek Commons Drive in Beaver Creek Commons, and Cary, at 407 Emissary Drive. ... Both shops open daily at 11 AM - closing at 8 PM Sunday through Thursday and 9 PM on Friday and Saturday.",
+  "hours": "Mo-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "addr": "407 Emissary Drive",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. Two shops (Apex, Cary) with one set of hours for both; the Cary shop matched by street address (OSM spells the street 'Emmisary'). The holiday notice (closed Thanksgiving; December 24-25 11 AM-4 PM) is not the regular week. The page's schema.org says the same and has OSM's phone. Equal to OSM."
+ },
+ {
+  "id": "n1926599961",
+  "name": "Open Eye Cafe",
+  "status": "confirmed",
+  "source": "https://openeyecafe.com/",
+  "evidence": "OPEN EYE CAFE Standard Operating Hours: Mon-Friday: 7am-6pm Sat & Sun: 8am-6pm HOLIDAY HOURS: 12/24: 7am-5pm 12/25: CLOSED 12/26: 9am-6pm 101 S Greensboro St, Carrboro, NC 27510 (919) 968-9410",
+  "hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched (OSM has no phone). The standard hours, not the holiday ones. Closes before 20:00 every day: leaves the late map. OSM had 23:00 (Friday and Saturday midnight)."
+ },
+ {
+  "id": "n2567480260",
+  "name": "Oasis In Carr Mill",
+  "status": "skipped",
+  "reason": "domain now a casino page",
+  "page": "https://oasisincarrmill.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and once more with curl the same day: the domain now serves an Indonesian slot-gambling page ('Ceri4d', 'SLOT', 'LINK ALTERNATIF') that borrows the Carr Mill name, with a placeholder phone (021-123456789) and '24 Hours'. No longer the shop's. Not proof it closed."
+ },
+ {
+  "id": "n2805273060",
+  "name": "Moge Tea",
+  "status": "confirmed",
+  "source": "https://www.mogeteechapelhill.com/",
+  "evidence": "Our Location 151 E Franklin St, Chapel Hill, NC ... Hours of Operation SUN - THUR: 10:30AM - 9:00PM FRI - SAT: 10:30AM - 9:30PM Address & Phone 151 E Franklin St, Chapel Hill, NC",
+  "hours": "Mo-Th 10:30-21:00; Fr-Sa 10:30-21:30; Su 10:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Chapel Hill shop's own site; address matched (no phone on the page). Equal to OSM. Möge Tee is a chain."
+ },
+ {
+  "id": "n3391752475",
+  "name": "Boba Baba Tea Cafe",
+  "status": "confirmed",
+  "source": "https://www.bobababacafe.com/",
+  "evidence": "BRADFORD SHOPPING CENTER 12102 Bradford Green Square, Cary, NC 27513 SUMMER HOURS Sunday to Thursday | 11:30AM to 9:00PM Friday to Saturday | 11:30AM to 10:00PM WINTER HOURS Sunday to Thursday | 11:30AM to 8:00PM Friday to Saturday | 11:30AM to 9:00PM",
+  "hours": "Mo-Th 11:30-20:00; Fr-Sa 11:30-21:00; Su 11:30-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. The winter hours, in force now (until summer; the page gives no dates). Equal to OSM."
+ },
+ {
+  "id": "n4564412994",
+  "name": "BenGong's Tea",
+  "status": "confirmed",
+  "source": "https://www.bengongsteanc.com/",
+  "evidence": "Address 4141 Davis Dr, Morrisville, NC 27560 Tel: 919-985-5466 Opening Hours Monday 11:30AM-8:30PM Tuesday 11:30AM-8:30PM Wednesday 11:30AM-8:30PM Thursday 11:30AM-8:30PM Friday 11:30AM-9:00PM Saturday 11:30AM-9:00PM Sunday 11:30AM-8:30PM",
+  "hours": "Mo-Th 11:30-20:30; Fr-Sa 11:30-21:00; Su 11:30-20:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Morrisville shop's own site; address and phone matched. Equal to OSM."
+ },
+ {
+  "id": "n484177896",
+  "name": "Wake Forest Coffee Company",
+  "status": "confirmed",
+  "source": "https://wakeforestcoffee.com/find-us/",
+  "evidence": "Our Address 156 South White Street Wake Forest, NC 275877 Phone: 919-554-8914 We're Open Seven Days A Week Monday 6:30 AM - 8:00 PM ... Friday 6:30 AM - 8:00 PM Saturday 8:00 AM - 8:00 PM Sunday 8:00 AM - 8:00 8:00 PMAM",
+  "hours": "Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; this page and the home page were read again with curl the same day. One shop; address and phone matched. Sunday's closing time is printed '8:00 8:00 PMAM' on both pages (a slip in the hours widget); read as 8:00 PM, the only PM time in it and OSM's Sunday close. Equal to OSM."
+ },
+ {
+  "id": "n5559669536",
+  "name": "Aversboro Coffee",
+  "status": "confirmed",
+  "source": "https://www.aversborocoffee.com/locations.html",
+  "evidence": "Aversboro Coffee 1401 Aversboro Road Suite 103 Garner, NC 27529 Main Number (919) 779-9337 Now Open 7 Days A Week Monday - Saturday: 7:00 am -- 7:00 pm Sundays: 8:00 am -- 6:30 pm",
+  "hours": "Mo-Sa 07:00-19:00; Su 08:00-18:30",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's locations page (the home page says the same); one shop, address and phone matched. Closes before 20:00 every day: leaves the late map. OSM had 07:00-20:00 every day."
+ },
+ {
+  "id": "n7105920248",
+  "name": "Sir Walter Coffee",
+  "status": "confirmed",
+  "source": "https://www.sirwaltercoffee.com/",
+  "evidence": "HOURS Davie st SUNDAY: 7AM - 8PM MONDAY: 7AM - 6PM TUESDAY - THURSDAY: 7AM - 8PM FRIDAY - SATURDAY: 7AM - 10PM Fayetteville St COFFEE + KITCHEN: ... (919)-322-0019 145 East Davie Street, Raleigh, NC 27601",
+  "hours": "Mo 07:00-18:00; Tu-Th 07:00-20:00; Fr-Sa 07:00-22:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "OSM's link, raleigh.sirwaltercoffee.com, does not resolve (a connection error in tools/harvest.py and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30; no DNS record by hand). Read with curl on 2026-11-30: the front page of the same site, www.sirwaltercoffee.com (tools/harvest.py counts a subdomain as the same site). Two shops; the 'Davie st' block matched by street, with OSM's address and phone (919-322-0019) in the footer. A coffee bar that also pours cocktails: one span, taken whole; the separate cocktail bar hours are the Fayetteville St shop's. OSM had Thursday to Saturday to midnight."
+ },
+ {
+  "id": "n8409103919",
+  "name": "Heirloom - Coffee, Tea, Sake",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://heirloom-raleigh.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30 (home and contact pages), and the home page once more with curl the same day for its links. www.heirloombrewshop.com leads to heirloom-raleigh.com, at OSM's address (219 S West St). Neither page gives hours, and its menu has no hours or visit page. It now calls itself 'a cozy café and elevated eatery' (title 'Café & Restaurant'): breakfast, lunch, dinner and brunch menus, cocktails, OpenTable reservations; possibly a restaurant now. OSM had split hours with evenings to 21:00."
+ },
+ {
+  "id": "n8456137455",
+  "name": "Lorraine's Coffee House & Music",
+  "status": "skipped",
+  "reason": "a closure with no day given",
+  "page": "https://lorrainescoffeehouse.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page and the events page were read with curl the same day. 'Coffee House Hours Monday-Wednesday: 6:00am - 7:30pm Thursday, Friday: 6:00am - 9:30pm Saturday Hours: 8:00am - 9:30pm Just Jesus Church Service - 10:30am - 12:00pm (Coffee House is closed during church service) Sunday: 12:00pm - 4:00pm'. The church line, between Saturday and Sunday, names no day: OSM reads it as a Saturday closure, but it may be Sunday's, before the noon opening. The separate 'Cafe Lunch Hours' are the kitchen's. Address matched."
+ },
+ {
+  "id": "n904124147",
+  "name": "Bedford Food & Drink",
+  "status": "confirmed",
+  "source": "https://www.wearebfd.com/",
+  "evidence": "Your local cafe for high quality drinks, breakfast, lunch and an evening bite. ... Our Hours Sun, Mon, Wed, Thurs: 8:00AM-10:00 PM Fri, Sat: 8:00 AM-11:00 PM Closed Tuesdays Contact Us 3607 Falls River Ave Suite 125 Raleigh, NC 27614 hello@wearebfd.com (919) 999-3233",
+  "hours": "Mo 08:00-22:00; Tu off; We-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. One shop; address and phone matched. Coffee (Black and White Roasters) through the evening's small plates and full bar under one set of hours, taken whole. The page calls it 'Your local cafe' and also 'an exciting new restaurant' (title 'Local Restaurant North Raleigh'): possibly more restaurant than cafe, left for the coordinator. Equal to OSM."
+ },
+ {
+  "id": "w357493730",
+  "name": "Brecotea",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.brecotea.com/",
+  "note": "HTTP 403 in the harvest and a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "w47759489",
+  "name": "Purr Cup Cafe",
+  "status": "confirmed_second_look",
+  "source": "https://purrcupcafe.com/new-page-1",
+  "evidence": "Location and Hours Hours: Monday: CLOSED Tuesday: CLOSED Wednesday: 9 am-7 pm Thursday: 9 am-7 pm Friday: 9 am-8 pm Saturday: 9 am-8 pm Sunday: 9 am-6 pm ** Cat room opens to visitors at 9:30 am Address: 210 Prospect Avenue Raleigh NC, 27603 ... 919.322.4003",
+  "hours": "Mo-Tu off; We-Th 09:00-19:00; Fr-Sa 09:00-20:00; Su 09:00-18:00",
+  "src": "shop",
+  "late": true,
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30: the site's 'Location and Hours' page. Read with curl the same day to see Monday's line, which the reader's lines left out. One shop; address and phone matched. A cat cafe and adoption center ('Drink coffee! Save cats!'): the cafe's hours, not the cat room's (from 9:30am; reservations recommended). OSM had Monday 15:00-19:00 and Friday-Saturday to 20:30. Publish guard: read again on 2026-11-30 (curl), it stands."
+ },
+ {
+  "id": "w821659447",
+  "name": "Saladelia Cafe & Catering",
+  "status": "confirmed",
+  "source": "https://www.saladelia.com/location/saladelia-durham-chapel-hill-blvd/",
+  "evidence": "Saladelia Cafe & Catering 3604 Durham-Chapel Hill Blvd, Durham, NC 27707 (919) 489-5776 Mon-Fri, 10am-8pm Sat, 10am-8pm Sun, 10am-7pm",
+  "hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. saladelia.com's own page for this shop (the site carries two of this area's places, each on its own page); matched by street address and phone. A Mediterranean cafe with a 'Full Cafe & Dining Menu', a beverage bar (Counter Culture coffee), beer and wine, and catering: possibly more restaurant than cafe, left for the coordinator. Equal to OSM."
+ }
+]

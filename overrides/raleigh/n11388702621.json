@@ -1,0 +1,54 @@
+{
+ "id": "n11388702621",
+ "name": "Asali Cafe",
+ "hours": [
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1380
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:30-21:00; Fr 07:30-23:00; Sa 09:00-23:00; Su 09:00-21:00",
+ "src": "shop",
+ "source": "https://www.asalidessertscafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 09:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 09:00-21:00\"; the shop's own source wins. Read: 107 EDINBURGH DRIVE, SUITE 106-A, CARY ... 919-362-7882 Hours OPEN DAILY MON THU 7:30AM-9PM FRI 7:30AM-11PM SAT 9:00AM-11PM SUN 9:00AM-9PM Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page (the reader kept only the menu's lines). www.asalievents.com leads to www.asalidessertscafe.com, the same business ('Asali Events & Desserts'); one shop, address and phone matched. 'MON THU' (no dash on the page) is read as Monday to Thursday: the block is headed 'OPEN DAILY', and the page's schema.org and site data give 7:30am-9pm for each of those days. The menu's 'AVAILABLE FROM 9AM-9PM DAILY' (OSM's hours) is the menu's, not the shop's. A dessert cafe ('Mediterranean desserts, cakes, small plates, coffee, teas and more')."
+}
