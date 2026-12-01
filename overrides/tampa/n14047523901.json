@@ -1,0 +1,54 @@
+{
+ "id": "n14047523901",
+ "name": "Foxtail Coffee Co Riverview",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-20:00",
+ "src": "brand",
+ "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-riverview",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: RIVERVIEW, FL Foxtail Coffee, Riverview stands in the heart of one of Tampa Bay's fastest-growing suburbs ... STORE ADDRESS 3938 US-301, Riverview, FL 33578 TELEPHONE 813-999-1689 HOURS OF OPERATION 6:00AM - 8:00PM DAILY Read with curl on 2026-11-30: the chain's own page for this store, linked from its locations page (read with tools/harvest.py and tools/harvest_browser.mjs, which drew no list in its visible text; its store data has the same hours beside this address and phone), as the Atlanta pass read its Ashford Lane store. Matched by address and phone. Equal to OSM. A franchise chain (Florida, Georgia, Arizona and more)."
+}

@@ -1,0 +1,147 @@
+[
+ {
+  "id": "n1014584790",
+  "name": "Bora Bora Smoothie Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "http://boraborasmoothiecafe.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n10670114051",
+  "name": "Fast Jacks Breakfast",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.jacksonsbistro.com/",
+  "note": "OSM's link is www.jacksonsbistro.com (Jackson's Bistro). HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n11070885954",
+  "name": "Bula Kavananda Kava Bar & Coffee House",
+  "status": "confirmed",
+  "source": "https://www.bulakavananda.com/",
+  "evidence": "KAVANANDA features the finest Kava from Vanuatu, ZEAL Coffee, Ethnobotanical and Fine Teas ... BULA KAVANANDA also offers coffee, herbal and botanical teas ... Bula Kavananda 5803 N Florida Ave, Tampa, FL 33604 (813) 444-5571 Hours Monday – Sunday 7am – 2am",
+  "hours": "Mo-Su 07:00-02:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. One shop (its sister shop, Bula Kafe, is in St. Pete); address and phone matched. A kava bar that also serves coffee and teas ('a great alternative to the typical bar scene'): kept, as the San Diego pass kept a coffee & kava bar (Gather); possibly a bar to the coordinator. Equal to OSM."
+ },
+ {
+  "id": "n12988751190",
+  "name": "Sip Tea",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://sipteaboba.com/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed."
+ },
+ {
+  "id": "n13334870707",
+  "name": "Qamaria Yemeni Coffee Co",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and contact pages; the contact page has only the roastery, 10509 Dix Ave, Dearborn, MI). One extra read of the cafés page with tools/harvest_browser.mjs the same day ('Find a Qamaria Café Near You!', a Storepoint locator) drew no cafés or hours, as in Chicago, Seattle, Detroit and the Twin Cities. Nothing for 11301 N 56th St. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n14047523901",
+  "name": "Foxtail Coffee Co Riverview",
+  "status": "confirmed",
+  "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-riverview",
+  "evidence": "RIVERVIEW, FL Foxtail Coffee, Riverview stands in the heart of one of Tampa Bay's fastest-growing suburbs ... STORE ADDRESS 3938 US-301, Riverview, FL 33578 TELEPHONE 813-999-1689 HOURS OF OPERATION 6:00AM - 8:00PM DAILY",
+  "hours": "Mo-Su 06:00-20:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the chain's own page for this store, linked from its locations page (read with tools/harvest.py and tools/harvest_browser.mjs, which drew no list in its visible text; its store data has the same hours beside this address and phone), as the Atlanta pass read its Ashford Lane store. Matched by address and phone. Equal to OSM. A franchise chain (Florida, Georgia, Arizona and more)."
+ },
+ {
+  "id": "n14047581001",
+  "name": "Melt N Dip",
+  "status": "skipped",
+  "reason": "hours only from Google",
+  "page": "https://meltndip.com/select-location/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The chain's location list has 'Melt n Dip 10254 Causeway Blvd Clair-Mel City, FL 33619' with Order Online, Get Directions and View Details, and no hours. View Details fills its hours from Google's place data (the page's script asks Google Places for opening_hours), which is not a source, as for its Chicago and Dearborn Heights stores. A chain (would be src brand)."
+ },
+ {
+  "id": "n14062476517",
+  "name": "Shortwave Coffee",
+  "status": "confirmed",
+  "source": "https://shortwave.coffee/locations/tampa/",
+  "evidence": "Garrison Lot 615 Channelside Dr, Tampa, FL 33602 Visit Address 615 Channelside Dr, Suite 106, Tampa, FL 33602 Get directions Phone (813) 482-0408 Hours Monday - Sunday 7:00 AM - 8:00 PM Order ahead",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The roaster's own page for its Tampa shop (its roastery and bakery are in Columbia, MO); address and phone matched. Equal to OSM."
+ },
+ {
+  "id": "n14138272066",
+  "name": "Grassroots Kava House",
+  "status": "skipped",
+  "reason": "café or kava bar not clear; the page is behind a bot check",
+  "page": "https://grassrootskavahouse.com/grassroots-kava-house-locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30: the locations page (two shops with the same hours; the footer names St. Pete and Seminole Heights); the Seminole Heights block matched by street address and phone. The page's schema.org is for another address (1925 E 6th Ave) and was not used. A kava house: the part of the page the reader kept names no coffee or tea and says 'Must be at least 18 years of age to purchase'; three reads with curl the same day for the whole page were refused (HTTP 403). OSM tags it a cafe (cuisine coffee_shop); possibly a kava bar and not a cafe, left for the coordinator. OSM had 07:00-24:00 with no days. The reader confirmed its hours (Mon - Fri 7am - 12am, Sat - Sun 8am - 12am, matched by street address and phone). On the coordinator's re-read (2026-11-30) the page answered 403 in a browser too. Kava bars naming no coffee were set not cafés in Denver and Miami and kava bars that serve coffee were kept; with only part of this page read, the place is left alone rather than either."
+ },
+ {
+  "id": "n6114650533",
+  "name": "Pana Kava Java",
+  "status": "confirmed",
+  "source": "https://panakavajava.com/",
+  "evidence": "Pana Kava Java - Pinellas Park 10341 66th St N, Pinellas Park, FL 33782 Phone #: 727-289-4131 Hours: Monday–Thursday: 7:00 AM – 10:00 PM Friday: 7:00 AM – 12:00 AM Saturday: 9:00 AM – 10:00 PM Sunday: 9:00 AM – 10:00 PM",
+  "hours": "Mo-Th 07:00-22:00; Fr 07:00-24:00; Sa-Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. Five shops under 'All Locations'; the Pinellas Park block matched by street address and phone. The page's 'Open today 08:00 am – 10:00 pm' box is the Dunedin shop's (1348 Main St), whose weekday hours it matches. 'Kava. Kratom. Coffee. Community.': a kava bar that also serves coffee ('Serving premium locally roasted coffee'), kept as the San Diego pass kept a coffee & kava bar (Gather); possibly a bar to the coordinator. OSM had 10:00 opens and earlier closes on every day but Saturday."
+ },
+ {
+  "id": "n7185557314",
+  "name": "DI Coffee Bar",
+  "status": "confirmed",
+  "source": "https://www.dicoffeebar.com/locations",
+  "evidence": "DI Coffee Bar - Davis Islands 214 E Davis Blvd. Tampa, FL 33606 (813)915-5998 IG @dicoffeebar Hours Monday- Thursday 7am-8pm Friday 7am-10pm Saturday 8am-10pm Sunday 8am-6pm",
+  "hours": "Mo-Th 07:00-20:00; Fr 07:00-22:00; Sa 08:00-22:00; Su 08:00-18:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the site's Locations page, linked from the home page, which the reader did not follow (the home page shows only the address). Three shops (Davis Islands, Seminole Heights, Midtown); the Davis Islands block matched by street address and phone. The home page's schema.org and site data say the same. Equal to OSM."
+ },
+ {
+  "id": "n9102198896",
+  "name": "Joffrey's Coffee & Tea Company",
+  "status": "skipped",
+  "reason": "no hours on the brand's own site",
+  "page": "https://joffreys.com/midtown/",
+  "note": "OSM's link (joffreys.com/midtown/) answers 404 in the harvest and in tools/harvest_browser.mjs on 2026-11-30. The site is now an online shop (coffee, tea, Disney blends) with no cafe or store page among its links; the contact page's 'Monday - Friday, 8:30 a.m. to 5 p.m.' are customer service's hours (the contact address is 9313 Princess Palm Ave, Tampa), not a cafe's. Not proof it closed."
+ },
+ {
+  "id": "n9211216538",
+  "name": "Foxtail Coffee",
+  "status": "confirmed",
+  "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-st.-pete",
+  "evidence": "ST. PETE, FL Foxtail Coffee, Downtown St. Petersburg, is our very first cafe in the Tampa Bay area ... STORE ADDRESS 730 4th Street N, St Petersburg, FL 33701 TELEPHONE 727-592-1783 HOURS OF OPERATION 6:30AM - 6:30PM DAILY",
+  "hours": "Mo-Su 06:30-18:30",
+  "src": "brand",
+  "late": false,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the chain's own page for this store, linked from its locations page (read with tools/harvest.py and tools/harvest_browser.mjs, which drew no list in its visible text; its store data has the same hours beside this address and phone). Matched by address and phone. Beer, wine and Kelly's Homemade Ice Cream at this store. Closes before 20:00 every day: leaves the late map. OSM had 07:00-20:00 every day. A franchise chain."
+ },
+ {
+  "id": "n9403789211",
+  "name": "JahVa Coffee Lounge +",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://jahvacoffeelounge.com/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed."
+ },
+ {
+  "id": "w534997316",
+  "name": "Mad Hatter's Ethnobotanical Tea Bar",
+  "status": "not_a_cafe",
+  "source": "https://www.madhattersteabar.com/",
+  "evidence": "Mad Hatters is an award-winning kava bar that is jam-packed with a ton of exciting menu options ... Offering Hookah service and exotic teas, such as kava, kratom, and herbal loose leafs, as well as nitro coffee, kombucha, bubble teas, and more",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page ('Mad Hatter's Kava Bar St.Pete Florida'; pool table, air hockey, TVs). A kava and kratom bar with hookah service; it also pours nitro coffee, boba and loose-leaf teas. Set not a cafe as a bar with hookah, as the DC pass set Fumée (a hookah lounge) and the Denver and Miami passes set kava and kratom bars; the San Diego pass kept a coffee & kava bar (Gather). Its hours there were not taken and disagree with each other on Thursday (the list says to 3am, the text '3am Friday & Saturday'); OSM had 24/7."
+ }
+]

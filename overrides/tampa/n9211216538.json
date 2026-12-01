@@ -1,0 +1,54 @@
+{
+ "id": "n9211216538",
+ "name": "Foxtail Coffee",
+ "hours": [
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ],
+  [
+   [
+    390,
+    1110
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:30-18:30",
+ "src": "brand",
+ "source": "https://www.foxtailcoffee.com/locations/foxtail-coffee-st.-pete",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-20:00\"; the shop's own source wins. Read: ST. PETE, FL Foxtail Coffee, Downtown St. Petersburg, is our very first cafe in the Tampa Bay area ... STORE ADDRESS 730 4th Street N, St Petersburg, FL 33701 TELEPHONE 727-592-1783 HOURS OF OPERATION 6:30AM - 6:30PM DAILY Read with curl on 2026-11-30: the chain's own page for this store, linked from its locations page (read with tools/harvest.py and tools/harvest_browser.mjs, which drew no list in its visible text; its store data has the same hours beside this address and phone). Matched by address and phone. Beer, wine and Kelly's Homemade Ice Cream at this store. Closes before 20:00 every day: leaves the late map. OSM had 07:00-20:00 every day. A franchise chain."
+}

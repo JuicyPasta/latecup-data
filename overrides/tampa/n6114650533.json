@@ -1,0 +1,54 @@
+{
+ "id": "n6114650533",
+ "name": "Pana Kava Java",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-22:00; Fr 07:00-24:00; Sa-Su 09:00-22:00",
+ "src": "shop",
+ "source": "https://panakavajava.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 10:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 10:00-20:00\"; the shop's own source wins. Read: Pana Kava Java - Pinellas Park 10341 66th St N, Pinellas Park, FL 33782 Phone #: 727-289-4131 Hours: Monday–Thursday: 7:00 AM – 10:00 PM Friday: 7:00 AM – 12:00 AM Saturday: 9:00 AM – 10:00 PM Sunday: 9:00 AM – 10:00 PM Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. Five shops under 'All Locations'; the Pinellas Park block matched by street address and phone. The page's 'Open today 08:00 am – 10:00 pm' box is the Dunedin shop's (1348 Main St), whose weekday hours it matches. 'Kava. Kratom. Coffee. Community.': a kava bar that also serves coffee ('Serving premium locally roasted coffee'), kept as the San Diego pass kept a coffee & kava bar (Gather); possibly a bar to the coordinator. OSM had 10:00 opens and earlier closes on every day but Saturday."
+}
