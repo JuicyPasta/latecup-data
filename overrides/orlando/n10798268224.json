@@ -1,0 +1,54 @@
+{
+ "id": "n10798268224",
+ "name": "The Tea Spot",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://the-tea-spot.square.site/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours The tea spot 5078 W Colonial Dr Orlando, Florida 32808 (407) 995-6609 Get directions Monday 11:00 am - 9:00 pm Tuesday 11:00 am - 9:00 pm Wednesday 11:00 am - 9:00 pm Thursday 11:00 am - 9:00 pm Friday 11:00 am - 9:00 pm Saturday 11:00 am - 9:00 pm Sunday 11:00 am - 9:00 pm Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw only page data (Square's sample office, flagged) and no text, so the reader of this pass ran the browser. The shop's own Square site; one shop, address and phone matched. Its location data holds two tables (11:00-20:00 and 11:00-21:00 every day); the visible text wins. Equal to OSM."
+}

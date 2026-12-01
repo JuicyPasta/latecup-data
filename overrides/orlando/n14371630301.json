@@ -1,0 +1,54 @@
+{
+ "id": "n14371630301",
+ "name": "Bynx",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-19:00",
+ "src": "shop",
+ "source": "https://bynx.co/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: Location Bynx 420 E Church Street, #118 Orlando, FL 32801 Get Directions Store Hours Mon - Thu 7:00 AM - 10:00 PM Fri - Sat 7:00 AM - 11:00 PM Sunday 7:00 AM - 7:00 PM Read with tools/harvest.py on 2026-11-30. One shop ('Coffee, records, events, art and music in downtown Orlando'); address matched (OSM has no phone). The open mic times listed for October are events, not the store's hours. Equal to OSM."
+}

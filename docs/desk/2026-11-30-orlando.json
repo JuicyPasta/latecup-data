@@ -1,0 +1,293 @@
+[
+ {
+  "id": "n10303319609",
+  "name": "Neo Asian Kitchen and Boba Tea",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.neoasiankitchen.com/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed. OSM names an Instagram account (neo_asian_kitchen), not read in this pass. By its name a kitchen with boba (OSM cuisine bubble_tea;vietnamese)."
+ },
+ {
+  "id": "n10796634645",
+  "name": "RareTea",
+  "status": "skipped",
+  "reason": "only the ordering page's pickup window",
+  "page": "https://rareteaorlando.square.site/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch read nothing). The shop's Square ordering site shows its menu and 'Pickup from 12 N Summerlin Ave / Tomorrow: 11:45 AM - 8:45 PM', no week. Its location data, not visible text (Sunday to Thursday 11:30-20:45, Friday and Saturday 11:30-21:45), differs from OSM's (21:00 and 22:00 closes), so it is not taken; it looks like the pickup window."
+ },
+ {
+  "id": "n10796639852",
+  "name": "Mecatos Bakery & Cafe",
+  "status": "confirmed",
+  "source": "https://mecatoscafe.com/downtown/",
+  "evidence": "Mecatos Bakery & Café Downtown 20 N Orange Ave Ste 102A Orlando FL 32801 Phone: 407-704-3841 VISIT OUR STORE Store Hours Monday to Friday: 7 am – 7 pm Saturday: 8 am – 7 pm Sunday: 8 am – 6 pm",
+  "hours": "Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-18:00",
+  "src": "brand",
+  "late": false,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30 (the home page's store list: the Downtown block matched by street address and phone), and with curl the same day the store's own page, linked from that block ('Visit The Store Page'), which says the same. The store page's schema.org (Mo-Th 07:00-18:00, Fr 07:00-20:00, Sa-Su 08:00-20:00) equals OSM's but is not visible text; the visible text wins on both pages. Closes before 20:00 every day: leaves the late map. Mecatos is a Colombian bakery-cafe chain (ten Orlando-area shops, franchising)."
+ },
+ {
+  "id": "n10798187535",
+  "name": "SpringTea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.springteafl.com/",
+  "note": "A connection timeout in the harvest and 'Timeout 30000ms exceeded' in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "n10798268224",
+  "name": "The Tea Spot",
+  "status": "confirmed",
+  "source": "https://the-tea-spot.square.site/",
+  "evidence": "Location & Hours The tea spot 5078 W Colonial Dr Orlando, Florida 32808 (407) 995-6609 Get directions Monday 11:00 am - 9:00 pm Tuesday 11:00 am - 9:00 pm Wednesday 11:00 am - 9:00 pm Thursday 11:00 am - 9:00 pm Friday 11:00 am - 9:00 pm Saturday 11:00 am - 9:00 pm Sunday 11:00 am - 9:00 pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw only page data (Square's sample office, flagged) and no text, so the reader of this pass ran the browser. The shop's own Square site; one shop, address and phone matched. Its location data holds two tables (11:00-20:00 and 11:00-21:00 every day); the visible text wins. Equal to OSM."
+ },
+ {
+  "id": "n11007004668",
+  "name": "Matcha Cafe Maiko",
+  "status": "confirmed",
+  "source": "https://www.cafemaikoorl.com/contact-us",
+  "evidence": "Our Mills 50 Location: 639 N. Mills Ave Orlando, Florida 32803 Hours: Sunday - Thursday 8:00 AM - 9:00 PM Friday - Saturday 8:00 AM - 10:00 PM Info@cafemaikoorl.com +1 (407) 730-9090",
+  "hours": "Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The Orlando franchisee's own site (Matcha Cafe Maiko is a chain). Two shops on the contact page (Mills 50, Millenia), each with the same hours and phone; the Mills 50 block matched by street address and phone. Its 'Mills 50' and 'Millenia' menu links are Clover ordering pages, not read. OSM had 12:00 opens."
+ },
+ {
+  "id": "n11455406220",
+  "name": "Chewy Boba Company",
+  "status": "confirmed",
+  "source": "https://www.chewyboba.com/florida-info",
+  "evidence": "DOWNTOWN ORLANDO 1212 E Colonial Drive Orlando, FL 32803 (407) 897 - 1377 Hours of Operation 11:00am - 9:00pm Daily",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the site's Florida page (/florida-info, its 'Locations > Florida' link), which the reader did not follow (it read the home page and the Nevada page). Two Orlando shops on it (Downtown, University); this one matched by street address and phone. Equal to OSM. Chewy Boba also has shops in Nevada."
+ },
+ {
+  "id": "n11455481360",
+  "name": "Fluffy Fluffy Dessert Cafe",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://fluffyfluffy.co/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain now shows a CRM's sign-up page ('Nexus CRM', 'FRANCHISE SHOW', a form asking for a name), with nothing about the shop and no hours. Not proof it closed."
+ },
+ {
+  "id": "n11455548781",
+  "name": "Quickly",
+  "status": "confirmed",
+  "source": "https://quicklybobasnowtogo.com/",
+  "evidence": "407-270-4570 Working Hours Sunday 11:00 AM - 09:00 PM Monday 11:00 AM - 09:00 PM Tuesday 11:00 AM - 09:00 PM ... Saturday 11:00 AM - 09:00 PM ... Quickly Boba & Snow. All Rights Reserved. 3214 E Colonial Dr, Orlando, FL 32803 Call us today: 407-270-4570",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The shop's own site (Quickly Boba & Snow, with its own pickup ordering at /order/); one shop, address and phone matched; every day 11:00 AM - 09:00 PM. The page's schema.org says the same. OSM had 10:00-22:00 every day."
+ },
+ {
+  "id": "n11455597457",
+  "name": "Pom Pom's Teahouse & Sandwicheria",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://pompomsteahouse.com/",
+  "note": "The domain does not resolve: a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed."
+ },
+ {
+  "id": "n11682411569",
+  "name": "Moge Tee",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/fl",
+  "evidence": "Florida Moge Tee Downtown Orlando 636 N Mills Ave unit #a, Orlando, FL 32803, USA (407) 237-0197 Open Hours> Mon-Sun: 12:00PM - 9:00PM / Fri-Sat: 12:00PM - 10:00PM / Sun: 11:00AM - 9:00PM",
+  "hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 11:00-21:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the brand's Florida store list (store-locations-1/fl, the 'FL' tab of its store-locations page, which the readers did not follow; the plain fetch and the browser saw only the state tabs), as the New York, Austin and Detroit passes read theirs. Eight Florida shops; this one matched by street address. OSM's phone (+1-404-237-0197) differs from the page's only in the area code. The line is read as every day 12:00-21:00, with Friday and Saturday to 22:00 and Sunday from 11:00. Equal to OSM. A franchise chain."
+ },
+ {
+  "id": "n13298528650",
+  "name": "Krak Boba",
+  "status": "confirmed",
+  "source": "https://www.krakboba.com/orlando",
+  "evidence": "Krak Boba Orlando Store Information 2425 W State Rd 434 STE F-179, Longwood, FL 32779, USA (321) 972-1654 Store Hours open every day 12:00 PM - 9:00 PM",
+  "hours": "Mo-Su 12:00-21:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. Its map button says 'Show Krak Boba Ontario on Google Map', a leftover of the page template. OSM had 11:00-22:00 every day. Krak Boba is a franchise chain."
+ },
+ {
+  "id": "n13302457183",
+  "name": "407 Cafe",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.407cafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The page shows only 'For make Order Call Store 407-6586733 / Order Online / NEW WEBSITE DESIGN / UNDER DEVELOPMENT'. The site builder's business hours (page data, not visible; 9161 Narcoossee Rd #108: Sunday to Thursday 08:00-21:00, the Monday entry unnamed, Friday and Saturday 08:00-21:30) differ from OSM's (Mo-Th 08:30-20:30, Fr-Su 08:30-21:30), so they are not taken. 'Order Online' leads to munchem.com, another host, not read."
+ },
+ {
+  "id": "n13337523171",
+  "name": "Cali Coffee",
+  "status": "confirmed",
+  "source": "https://www.calicoffee.com/locations",
+  "evidence": "Find the Nearest Location Opened Locations (22) ... 5455 Gateway Village Circle, Orlando, FL 32812 Mon - Fri 5:30am - 8pm Sat - Sun 7am - 8pm Directions",
+  "hours": "Mo-Fr 05:30-20:00; Sa-Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no list; its 'Coming Soon' flag is the page's list of ten shops to come). The chain's own list of 22 open shops in Florida, each an address, its hours, then 'Directions'; this one matched by street address (OSM has no phone). OSM had 22:00 every day. Cali Coffee is a franchise chain."
+ },
+ {
+  "id": "n13570455764",
+  "name": "Boba Garden",
+  "status": "closed",
+  "source": "https://bobagarden.cafe/",
+  "evidence": "Thank you, Winter Springs, for every single cup. The full story is on Instagram, and our fundraiser is still open if you'd like to help us land softly. Donate Permanently closed ... 1184 E State Rd 434, Winter Springs (407) 777-0841",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own site, with OSM's address and phone. Its About page (bobagarden.cafe/about) ends with '© 2026 Boba Garden · 1184 E State Rd 434, Winter Springs, FL 32708 · (407) 777-0841 · Permanently closed Oct 31, 2026'."
+ },
+ {
+  "id": "n14001492340",
+  "name": "Achilles Art Cafe",
+  "status": "confirmed",
+  "source": "https://achillesartcafe.com/contact",
+  "evidence": "Contact (407) 704-7860 ... 2295 S Hiawassee Road, Unit 100, Orlando ... [ our kitchen closes an hour before the cafe does. that means last food orders may be placed before 7pm ] Mon - Sat // 8am — 8pm Sunday // closed",
+  "hours": "Mo-Sa 08:00-20:00; Su off",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with curl on 2026-11-30: the contact page, the home page's 'where & when' link ('Our hours aren't totally normal. Find out when we're open for business'), which the reader did not follow. One shop; address and phone matched. The cafe's hours, not the kitchen's (it closes an hour earlier). The page's schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n14168639261",
+  "name": "7 Brew",
+  "status": "confirmed",
+  "source": "https://locations.7brew.com/fl/kissimmee/3300-margaritaville-boulevard",
+  "evidence": "7 Brew Coffee Kissimmee, FL ... CONTACT (479) 358-9274 3300 Margaritaville Boulevard Kissimmee, FL 34747 ... HOURS Monday 5:30 AM - 10:00 PM ... Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM",
+  "hours": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM's link is the chain's home page, whose 'Find a 7 Brew' locator the readers did not follow; the store page was found with curl through the locator's Kissimmee page (the plain fetch of it saw an empty HOURS block), then read in the browser. Matched by street address and phone. schema.org says the same. Equal to OSM. A drive-through stand ('a fast, fun drive-thru experience'): possibly not a cafe for the map, left for the coordinator, as in Houston."
+ },
+ {
+  "id": "n14371630301",
+  "name": "Bynx",
+  "status": "confirmed",
+  "source": "https://bynx.co/",
+  "evidence": "Location Bynx 420 E Church Street, #118 Orlando, FL 32801 Get Directions Store Hours Mon - Thu 7:00 AM - 10:00 PM Fri - Sat 7:00 AM - 11:00 PM Sunday 7:00 AM - 7:00 PM",
+  "hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-19:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop ('Coffee, records, events, art and music in downtown Orlando'); address matched (OSM has no phone). The open mic times listed for October are events, not the store's hours. Equal to OSM."
+ },
+ {
+  "id": "n14378758501",
+  "name": "Koffee Sutra",
+  "status": "confirmed",
+  "source": "https://koffeesutra.com/location/",
+  "evidence": "Café hours Open daily 7:00 AM-10:00 PM Bar hours Mon-Fri 3:00-10:00 PM Sat-Sun 11:00 AM-10:00 PM ... +1 (407) 203-3934",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30 (the home and location pages say the same). One shop; phone matched. Separate cafe and bar hours: the cafe's are taken. Equal to OSM."
+ },
+ {
+  "id": "n1595103716",
+  "name": "Light On The Sugar Bakery Cafe",
+  "status": "confirmed",
+  "source": "https://www.lightonthesugar.com/location-contact",
+  "evidence": "CONTACT & LOCATIONS ... LOTS #4 429 N Alafaya Trail, Orlando, FL 32828 Store Hours Open Daily 9am - 9pm Phone Number: 407-203-1227",
+  "hours": "Mo-Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30 (the home page: 'LOTS #4 Waterford lakes Town center 429 N Alafaya Trail, Orlando, FL 32828 9AM - 9PM DAILY'), and with curl the same day the site's 'Location & Contact' page, which lists its four shops; this one matched by street address and phone. The home page's schema.org is another shop's (4270 Aloma Ave, Winter Park). A bakery cafe ('Although we serve a variety of drinks, our main focus is on our pastries'). Equal to OSM."
+ },
+ {
+  "id": "n3456763131",
+  "name": "Barnie's Coffee & Tea Co.",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://ucf.mydininghub.com/en/location/barnies-coffee-and-tea-company",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM's link (ucf.campusdish.com) leads to UCF's dining site (Aramark), whose list has 'Barnie's Coffee & Tea Company 12701 Pegasus Dr ... Opens on 12/1 at 8:00AM'; the reader followed another shop's page (Cafe Bustelo). This shop's own page, read once more in the browser, shows 'Today (Nov 30) All Day 8:00AM-10:00PM' and a closed 'This Week's Hours' panel: no regular week (the reader's second page was the site's sign-in page; nothing was entered). A campus cafe whose hours follow the semester."
+ },
+ {
+  "id": "n6901072019",
+  "name": "Axum Coffee",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.axumcoffee.com/pages/visit",
+  "note": "Read with tools/harvest.py on 2026-11-30; the visit page, the contact page and the home page read again with curl the same day. The visit page names two cafes with no street address or phone: 'Downtown Winter Garden Cafe' (Monday - Friday 7:00am - 9:00pm, Saturday 7:30am - 9:00pm, Sunday 7:30am - 7:00pm, equal to OSM) and 'Plant St. Market' (Monday closed, Tuesday - Thursday 10:00am - 4:00pm ...). Neither page names an address (the Directions links are Google Maps short links, not read), so 146 W Plant St cannot be tied to either. OSM has no phone."
+ },
+ {
+  "id": "n6901079226",
+  "name": "Rosallie Le French Cafe",
+  "status": "confirmed",
+  "source": "https://rosallie.com/winter-garden/",
+  "evidence": "Store Information 141 West Plant Street Winter Garden, FL 34787 (407) 347 5507 ... Store Hours Monday - Saturday: 7 am - 9 pm Sunday: 8 am - 8 pm French Bakery & Cafe in Winter Garden",
+  "hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The Winter Garden page of a two-shop site (Winter Garden, Las Vegas); address and phone matched. A French bakery and cafe (pastries, sandwiches, espresso). Equal to OSM."
+ },
+ {
+  "id": "n9136300218",
+  "name": "Drunken Monkey",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.drunkenmonkeycoffeebar.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch read nothing). OSM's link (drunkenmonkeyorders.com) leads to drunkenmonkeycoffeebar.com, the shop's Square site; its visible text ('Orlando's Local Coffee Shop', 'Visit us', 'Our little purple shop in Orlando's Milk District ...') has no hours, and its other pages are Menu and Merch. The Square location data for 444 N Bumby Ave (Monday to Friday 07:00-19:45, Saturday and Sunday 08:00-19:45; likely the pickup window) differs from OSM's 20:00 closes, so it is not taken."
+ },
+ {
+  "id": "n9316250835",
+  "name": "Lobos Coffee Roasters",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://loboscoffeeroasters.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The site lists two cafes (Corrine Drive, 3000 Corrine Drive, OSM's; SoDo, 2207 E Michigan St) with no hours and says 'Hours will be added before launch.'"
+ },
+ {
+  "id": "n9316250836",
+  "name": "Bikes Beans & Bordeaux",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://b3cafe.square.site/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch read nothing): in a browser the Square site shows only '© 2026 Powered by Square'. Its location data for 3022 Corrine Dr (Sunday to Wednesday 08:30-14:30, Thursday to Saturday 08:30-19:30) differs from OSM's (08:00-20:00, no days), so it is not taken. Neither table reaches 20:00: worth a look."
+ },
+ {
+  "id": "w238143071",
+  "name": "TBaar",
+  "status": "confirmed_second_look",
+  "source": "https://www.tbaar.com/locations",
+  "evidence": "SOUTHEAST LOCATIONS Lakemary, FL ... Orlando, FL 5816 Conroy-Windermere Rd Orlando, FL 32835 Tel: (407) 802-2088 Opening Hours Mon - Thur: 10am - 9pm Fri - Sat : 11am - 10pm Sunday: 11am - 10pm Jacksonville, FL",
+  "hours": "Mo-Th 10:00-21:00; Fr-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's locations page; each card gives its city, address and phone, then its hours, as the Twin Cities pass found. The Orlando card matched by street address and phone; the hours above it end the Lake Mary card, and 'Jacksonville, FL' starts the next one. OSM had Wednesday closed, 10:00 opens on Friday and 21:00 closes from Friday to Sunday. Publish guard: read again with curl on 2026-11-30, it stands. A franchise chain.",
+  "guard": "open days differ from OpenStreetMap's: We",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "w936876400",
+  "name": "Mecatos Bakery and Cafe",
+  "status": "confirmed",
+  "source": "https://mecatoscafe.com/hoffner/",
+  "evidence": "Mecatos Bakery & Café Edgewood 5645 Hansel Ave Edgewood, FL 32809 Phone: 407-420-0072 VISIT OUR STORE Store Hours Monday to Friday: 6 am - 9 pm Saturday & Sunday: 7 am - 8 pm",
+  "hours": "Mo-Fr 06:00-21:00; Sa-Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page (Hoffner); address and phone matched. The home page's store list (read with curl the same day) says the same for 5645 Hansel Ave. The page's schema.org is another store's (7790 Lake Underhill Rd), not used. OSM had 08:00 opens on weekdays. Mecatos is a Colombian bakery-cafe chain (ten Orlando-area shops, franchising)."
+ }
+]

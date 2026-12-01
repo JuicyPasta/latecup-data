@@ -1,0 +1,55 @@
+{
+ "id": "w238143071",
+ "name": "TBaar",
+ "hours": [
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-21:00; Fr-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.tbaar.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Tu 10:00-21:00; Th-Fr 10:00-21:00; Sa-Su 11:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Tu 10:00-21:00; Th-Fr 10:00-21:00; Sa-Su 11:00-21:00\"; the shop's own source wins. Read: SOUTHEAST LOCATIONS Lakemary, FL ... Orlando, FL 5816 Conroy-Windermere Rd Orlando, FL 32835 Tel: (407) 802-2088 Opening Hours Mon - Thur: 10am - 9pm Fri - Sat : 11am - 10pm Sunday: 11am - 10pm Jacksonville, FL Read with tools/harvest.py on 2026-11-30. The chain's locations page; each card gives its city, address and phone, then its hours, as the Twin Cities pass found. The Orlando card matched by street address and phone; the hours above it end the Lake Mary card, and 'Jacksonville, FL' starts the next one. OSM had Wednesday closed, 10:00 opens on Friday and 21:00 closes from Friday to Sunday. Publish guard: read again with curl on 2026-11-30, it stands. A franchise chain. Held by the publish guard (open days differ from OpenStreetMap's: We); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

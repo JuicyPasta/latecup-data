@@ -1,0 +1,54 @@
+{
+ "id": "w936876400",
+ "name": "Mecatos Bakery and Cafe",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-21:00; Sa-Su 07:00-20:00",
+ "src": "brand",
+ "source": "https://mecatoscafe.com/hoffner/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 08:00-21:00; Sa-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 08:00-21:00; Sa-Su 07:00-20:00\"; the shop's own source wins. Read: Mecatos Bakery & Café Edgewood 5645 Hansel Ave Edgewood, FL 32809 Phone: 407-420-0072 VISIT OUR STORE Store Hours Monday to Friday: 6 am - 9 pm Saturday & Sunday: 7 am - 8 pm Read with tools/harvest.py on 2026-11-30. The chain's own store page (Hoffner); address and phone matched. The home page's store list (read with curl the same day) says the same for 5645 Hansel Ave. The page's schema.org is another store's (7790 Lake Underhill Rd), not used. OSM had 08:00 opens on weekdays. Mecatos is a Colombian bakery-cafe chain (ten Orlando-area shops, franchising)."
+}
