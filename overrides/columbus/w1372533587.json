@@ -1,0 +1,54 @@
+{
+ "id": "w1372533587",
+ "name": "Little Moon",
+ "hours": [
+  [
+   [
+    720,
+    1200
+   ]
+  ],
+  [
+   [
+    720,
+    1200
+   ]
+  ],
+  [
+   [
+    720,
+    1200
+   ]
+  ],
+  [
+   [
+    720,
+    1200
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-20:00; Fr 12:00-21:00; Sa 10:00-20:00; Su 10:00-21:00",
+ "src": "shop",
+ "source": "https://www.littlemooncolumbus.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-We 12:15-19:30; Th 13:15-19:30; Fr-Su 12:15-20:30",
+ "note": "OpenStreetMap said \"Mo-We 12:15-19:30; Th 13:15-19:30; Fr-Su 12:15-20:30\"; the shop's own source wins. Read: Little Moon Cafe and Tea ... 2899 N High St Columbus, OH 43202 (614) 956-6468 Business Hours Mon - Thu: Noon - 8:00 PM Fri: Noon - 9:00 PM Sat: 10:00 AM - 8:00 PM Sun: 10:00 AM - 9:00 PM Carryout Hours Mon - Thu: 12:15 PM - 7:50 PM ... Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The business hours, not the carryout and delivery hours below them; on Saturday those run to 8:50 and 8:30 pm, past the business hours' 8 pm (every other day they end inside them). A tea and coffee cafe (milk tea, fruit tea, lemon tart). OSM had 12:15-19:30 (Thursday from 13:15) and 12:15-20:30 Friday to Sunday."
+}

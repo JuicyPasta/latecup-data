@@ -1,0 +1,171 @@
+[
+ {
+  "id": "n12228651047",
+  "name": "Bambu Dessert Drinks",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://bambudessertdrinks.com/",
+  "note": "HTTP 521 (Cloudflare: the shop's own server did not answer) in the harvest and in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "n12488907864",
+  "name": "Vivi Bubble Tea",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://www.vivibubbleteacolumbus.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30: the home page gives the address and phone (2408 N High St, 614-817-1268) and no hours; read once more with curl the same day for its links (About, Menu, Online Order). Its own ordering page (order.vivibubbleteacolumbus.com, Honorpos) was read with tools/harvest_browser.mjs on 2026-11-30: phone, address and the menu; its weekly hours sit in a store-info panel that opens on a click (not clicked), and no hours came in its data. Vivi Bubble Tea is a chain ('over 70 branches', by its page)."
+ },
+ {
+  "id": "n13073067981",
+  "name": "Qamaria Yemeni Coffee Co",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (the cafés and contact pages). The cafés page ('Find a Qamaria Café Near You!', a Storepoint locator) drew no cafés or hours in the browser: its locator script loaded, no store list, as in Chicago, Seattle, the Twin Cities and Detroit. The contact page has only the roastery (10509 Dix Ave, Dearborn, MI). Nothing for 3221 Hilliard Rome Rd. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n13104279897",
+  "name": "Qamaria Yemeni Coffee Co",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://order.qamariacoffee.com/order/dublin-oh",
+  "note": "OSM's link is the chain's ordering page for 6181 Sawmill Rd; HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; not gone through. An ordering page would give a pickup window at best. OSM has 24/7. A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n1709043639",
+  "name": "Kafe Kerouac",
+  "status": "confirmed",
+  "source": "https://kafekerouac.com/",
+  "evidence": "Coffee House and Bar ... Located at 2250 North High St., Columbus OH ... Hours: Mon-Thu: 8am-midnight, Fri: 8am-1am, Sat: 10am-1am, Sun: 10am-10pm Phone: (614) 299-2672",
+  "hours": "Mo-Th 08:00-24:00; Fr 08:00-01:00; Sa 10:00-01:00; Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the hours are on the page twice, the same. A coffee house and bar by its own words ('Coffee House and Bar': house coffee, beer and wine, books and records, shows) with one set of hours, taken whole. OSM had Saturday from 09:45."
+ },
+ {
+  "id": "n506394455",
+  "name": "Buckeye Donuts",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://buckeyedonuts.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. buckeyedonuts.net leads to buckeyedonuts.com, the shop's Squarespace site (its site data names 1998 North High Street). In a browser the page shows only its menu bar (ORDER NOW (5 MINS), MERCH, CATERING, MENU) over a picture. The tagline 'Always Open, Closed Never!' is hidden (site data and a display:none line): a slogan, not visible hours. Its order link is its BentoBox page (buckeyedonuts.getbento.com), another host, not read. OSM has 24/7."
+ },
+ {
+  "id": "n6048445218",
+  "name": "Winans Chocolates + Coffee",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "http://winanschocolatesandcoffees.com/locations/columbus/",
+  "note": "The domain does not resolve (name servers but no address record; dig on 2026-11-30): a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed. A chocolate shop with coffee (OSM also tags it shop=chocolate)."
+ },
+ {
+  "id": "n6325176804",
+  "name": "Plantain Café",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.plantaincafe.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and once more with curl the same day: www.plantaincafe.com leads to plantaincafe.com, a Thai online-lottery betting page (title 'แทงหวย ไม่มีขั้นต่ํา หวยออนไลน์'); its schema.org names 'godgaming168' at an address in Nonthaburi, Thailand. Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n6326730730",
+  "name": "Sweetwaters Coffee & Tea",
+  "status": "confirmed",
+  "source": "https://www.sweetwaterscafe.com/oh-dublin-bridge-park/",
+  "evidence": "Sweetwaters Bridge Park 4587 Bridge Park Ave., Dublin, OH, 43017 (614) 389-6119 Hours Monday-Thursday 6am - 7pm Friday 6am - 8pm Saturday 7am - 8pm Sunday 7am - 7pm * Hours may vary based on unexpected weather related or other events.",
+  "hours": "Mo-Th 06:00-19:00; Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-19:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own page for this café; address and phone matched. The holiday lines below the hours (11/25 to 11/27, past) were ignored. Equal to OSM. Sweetwaters is a franchise chain."
+ },
+ {
+  "id": "n6965370598",
+  "name": "Finjani Cafe",
+  "status": "confirmed",
+  "source": "https://basmahalsohbany.github.io/finjanicafe/",
+  "evidence": "Contact Us Location: 4734 Cemetery Rd, Hilliard, OH 43026 Open Hours: All The Day of Week : 8:00 AM - 11:00 PM ... Call: +1 614-742-7018",
+  "hours": "Mo-Su 08:00-23:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. A one-page site on GitHub Pages ('Designed by Basmah Al-Sohbani'), the website OSM gives; it carries the shop's address, phone and email. One shop; address and phone matched. Equal to OSM."
+ },
+ {
+  "id": "n8264172364",
+  "name": "One Line Coffee",
+  "status": "confirmed",
+  "source": "https://www.onelinecoffee.com/pages/locations",
+  "evidence": "Franklinton Cafe at River & Rich 471 West Rich Street, Columbus, Ohio Cafe Hours: Mon-Fri: 7 AM-7 PM Sat & Sun: 8 AM-7 PM Dylan Dawson OLC Franklinton General Manager",
+  "hours": "Mo-Fr 07:00-19:00; Sa-Su 08:00-19:00",
+  "src": "shop",
+  "late": false,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link (/one-line-coffee-at-river-rich/) answers 404; the reader took the site's Locations page, which lists three cafés; this block matched by street address (OSM has no phone). The other sets are Short North's and Capital Square's. Closes before 20:00 every day: leaves the late map. OSM had 20:00, Friday and Saturday 22:00."
+ },
+ {
+  "id": "w1372533587",
+  "name": "Little Moon",
+  "status": "confirmed",
+  "source": "https://www.littlemooncolumbus.com/",
+  "evidence": "Little Moon Cafe and Tea ... 2899 N High St Columbus, OH 43202 (614) 956-6468 Business Hours Mon - Thu: Noon - 8:00 PM Fri: Noon - 9:00 PM Sat: 10:00 AM - 8:00 PM Sun: 10:00 AM - 9:00 PM Carryout Hours Mon - Thu: 12:15 PM - 7:50 PM ...",
+  "hours": "Mo-Th 12:00-20:00; Fr 12:00-21:00; Sa 10:00-20:00; Su 10:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The business hours, not the carryout and delivery hours below them; on Saturday those run to 8:50 and 8:30 pm, past the business hours' 8 pm (every other day they end inside them). A tea and coffee cafe (milk tea, fruit tea, lemon tart). OSM had 12:15-19:30 (Thursday from 13:15) and 12:15-20:30 Friday to Sunday."
+ },
+ {
+  "id": "w567883914",
+  "name": "Two Dollar Radio Headquarters",
+  "status": "confirmed",
+  "source": "https://twodollarradiohq.com/",
+  "evidence": "Two Dollar Radio Headquarters 1124 Parsons Avenue ... Columbus, OH 43206-3558 Phone (614) 725-1505 Store Hours Sun: 10:00am - 4:00pm Mon: Closed Tue - Fri: 11:00am - 8:00pm Sat: 10:00am - 8:00pm",
+  "hours": "Mo off; Tu-Fr 11:00-20:00; Sa 10:00-20:00; Su 10:00-16:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. A bookstore with a cafe (the site's menu: Books; Cafe, with a drink menu and a weekly food menu; Events); the store hours, no separate cafe hours given. Equal to OSM."
+ },
+ {
+  "id": "w605356419",
+  "name": "Northstar Café",
+  "status": "not_a_cafe",
+  "source": "https://www.thenorthstarcafe.com/location/northstar-cafe-easton/",
+  "evidence": "Hours & Location 4015 Townsfair Way, Columbus, OH 43219 (614) 532-5444 Open 8:30am to 10pm Daily Join us in our dining rooms for: Breakfast ... Lunch ... Brunch ... Dinner 3pm - 10pm (Daily) Walk-ins are welcome; our restaurant does not take reservations.",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. A restaurant by its own page (breakfast, lunch, brunch and dinner in its dining rooms; lunch, dinner, brunch and kids menus); address and phone matched. Its hours there ('Open 8:30am to 10pm Daily'; OSM 09:00-22:00) were not taken."
+ },
+ {
+  "id": "w605555019",
+  "name": "Koko Tea Salon and Bakery",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.kokoteasalon.com/",
+  "note": "The domain does not resolve (no name servers; dig on 2026-11-30): a connection error in the harvest and net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs on 2026-11-30. Not proof it closed."
+ },
+ {
+  "id": "w627432161",
+  "name": "One Line Coffee",
+  "status": "confirmed",
+  "source": "https://www.onelinecoffee.com/pages/locations",
+  "evidence": "Short North Cafe 745 North High Street, Columbus, Ohio Cafe Hours: Our newly-renovated Short North Store is open! ... Mon-Thur: 7 AM-7 PM Fri: 7 AM-8 PM Sat: 8 AM-9 PM Sun: 8 AM-7 PM Sky Bradley OLC Short North General Manager",
+  "hours": "Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa 08:00-21:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is the home page (no hours); the reader took the site's Locations page, which lists three cafés; this block matched by street address (the phone is not on the page). Equal to OSM."
+ },
+ {
+  "id": "w764361382",
+  "name": "Roaming Goat Coffee",
+  "status": "confirmed",
+  "source": "https://www.roaminggoatcoffee.com/Coffee-Shop-a/272.htm",
+  "evidence": "Coffee Shop Shop Hours Sunday 8AM–6PM Monday 7AM–6PM Tuesday 7AM–6PM Wednesday 7AM–6PM Thursday 7AM–6PM Friday 7AM–6PM Saturday 8AM–6PM",
+  "hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00",
+  "src": "shop",
+  "late": false,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30 (the site's 'Coffee Shop' page, from its menu), and with curl the same day that page again (the same hours) and its Contact Us page (a form only). A roaster's web store with one coffee shop; no address or phone on either page. Closes before 20:00 every day: leaves the late map. OSM (check date 2026-10-01) had 20:00, Sunday 19:00."
+ }
+]

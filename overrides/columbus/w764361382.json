@@ -1,0 +1,54 @@
+{
+ "id": "w764361382",
+ "name": "Roaming Goat Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ],
+  [
+   [
+    480,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00",
+ "src": "shop",
+ "source": "https://www.roaminggoatcoffee.com/Coffee-Shop-a/272.htm",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00\"; the shop's own source wins. Read: Coffee Shop Shop Hours Sunday 8AM–6PM Monday 7AM–6PM Tuesday 7AM–6PM Wednesday 7AM–6PM Thursday 7AM–6PM Friday 7AM–6PM Saturday 8AM–6PM Read with tools/harvest.py on 2026-11-30 (the site's 'Coffee Shop' page, from its menu), and with curl the same day that page again (the same hours) and its Contact Us page (a form only). A roaster's web store with one coffee shop; no address or phone on either page. Closes before 20:00 every day: leaves the late map. OSM (check date 2026-10-01) had 20:00, Sunday 19:00."
+}
