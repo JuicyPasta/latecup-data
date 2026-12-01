@@ -1,0 +1,9 @@
+{
+ "id": "n8132850317",
+ "name": "Fitz on 4th",
+ "exclude": true,
+ "source": "https://fitzon4th.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Tu off; We-Th 16:00-22:00; Fr-Sa 12:00-23:00; Su 10:00-16:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A vegan restaurant by its own footer (reservations, drinks, wine, desserts). Its hours end 'close', with no time; not taken. Read: Make a Reservation Call 215.315.8989 Today Reserve Now ... Hours: Sunday 12pm - close Monday Closed Tuesday 4pm - close ... © 2026 • Fitz on 4th • Vegan Restaurant • Queen Village • Philadelphia"
+}

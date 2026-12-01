@@ -1,0 +1,45 @@
+{
+ "id": "n2862624521",
+ "name": "RIM Cafe",
+ "hours": [
+  [],
+  [],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "We-Su 12:00-22:00",
+ "src": "shop",
+ "source": "https://rimcafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-We off; Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00",
+ "note": "OpenStreetMap said \"Mo-We off; Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00\"; the shop's own source wins. Read: Business Hours ... Monday Closed Tuesday Closed Wednesday 12:00 PM -10:00PM Thursday 12:00 PM - 10:00PM Friday 12:00 PM - 10:00PM Saturday 12:00 PM - 10:00 PM Sunday 12:00 PM - 10:00PM 1172 S. 9th Street, Philadelphia, PA 19147 Phone: (215) 465-3515 Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. A dessert café by its own words ('our famous Hot Chocolate Volcano ... handcrafted cannoli, gourmet espresso'); the same pages also speak of 'French and Italian cuisine'. OSM had Wednesday closed and 21:00 on Thursday and Sunday. Publish guard: read again with curl on 2026-11-30, it stands. Held by the publish guard (open days differ from OpenStreetMap's: We); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

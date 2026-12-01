@@ -1,0 +1,9 @@
+{
+ "id": "n5534091526",
+ "name": "Dining Car",
+ "exclude": true,
+ "source": "https://thediningcar.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "07:30-21:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A diner with a bakery and market, by its own page. Its hours (Open Daily 7:00 am - 9:00 pm) were not taken. Read: The Dining Car & Market Since 1976 ... Featured twice on Diners, Drive-Ins and Dives ... Our diner is the perfect spot for a delicious breakfast, a hearty lunch, or a cozy dinner. We celebrate classic American fare with a modern twist."
+}

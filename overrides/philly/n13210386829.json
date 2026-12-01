@@ -1,0 +1,54 @@
+{
+ "id": "n13210386829",
+ "name": "Prince Tea House",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1380
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00",
+ "src": "brand",
+ "source": "https://www.princeteahouse.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 12:00-22:00; Fr,Sa 12:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Philadelphia ... Address: 203 North 9th St., Philadelphia, PA 19107 Phone No.: 215-560-8912 Open Hours: Sun-Thu 12pm - 10pm Fri-Sat 12pm - 11pm Princeton View Menu Address: 4437 Route 27 Princeton, NJ 08540 Read with tools/harvest.py on 2026-11-30. The chain's own list of its shops (about a dozen in New York, New Jersey and Pennsylvania); the Philadelphia card matched by street address and phone; its hours sit between its phone and the next card (Princeton). Equal to OSM."
+}

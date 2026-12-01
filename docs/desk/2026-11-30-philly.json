@@ -1,0 +1,306 @@
+[
+ {
+  "id": "n1033918289",
+  "name": "Almaz Cafe",
+  "status": "not_a_cafe",
+  "source": "https://almazcafes.com/menu-philadelphia",
+  "evidence": "Authentic Ethiopian Cuisine ... Join us for a meal to remember! (home page) ... Starters ... Ethiopian Dishes: FIRFIR ... DORO WOT ... KITFO ... almaz cafe is family owned restaurant stableshed in 2007 proudely serving ethiopian dishes and more (Philadelphia menu page)",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day (contact, home and Philadelphia menu pages; three extra reads). An Ethiopian restaurant by its own words; the menu has salads, stews and desserts, no coffee. Its Philadelphia hours on the contact page (Wed-Sat 11:00 am - 09:00 pm, Mon, Tue and Sun closed; equal to OSM) were not taken."
+ },
+ {
+  "id": "n10682285034",
+  "name": "The Board and Brew",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.theboardandbrew.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 403 in the plain fetch; the browser reader got a bot check too. It was not gone through."
+ },
+ {
+  "id": "n11073579905",
+  "name": "Mr. Wish",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://www.mrwishusa.com/pa",
+  "note": "Read with tools/harvest.py on 2026-11-30. Then the Location page with curl and tools/harvest_browser.mjs (three extra reads, with the Contact page). In a browser too it shows only 'VA', 'MD' and the headquarters (6846 Bustleton Ave, 'Office Hours Mon-Fri 10am - 5pm', the office's); no shop at 216 N 10th St. The site has state pages (/pa, /nj, /ny, /de, /va) that no reader followed; /pa was not read because the pass allows three extra pages a site. Worth one more read: https://www.mrwishusa.com/pa. A chain (fruit tea). The coordinator read https://www.mrwishusa.com/pa in a browser on 2026-11-30: the Chinatown shop is listed (216 N 10th St, Philadelphia, PA 19107, Phone: (267) 457-2650) with no hours; the only hours on the page are the office's."
+ },
+ {
+  "id": "n11110283046",
+  "name": "Fetch Park",
+  "status": "not_a_cafe",
+  "source": "https://fetchpark.com/locations/philadelphia",
+  "evidence": "Fetch Park Philadelphia | Off-Leash Dog Park & Bar ... Philly's favorite off-leash dog park and bar ... 3720 Main St Suite E, Philadelphia, PA 19127 Park Information Hours ... Indoor Dining Fetch Cafe Come join use for coffee, tea and food",
+  "note": "Read with curl on 2026-11-30: OSM's link (/locations/phildelphia, misspelled) answers 404 to both readers, and the Locations page links /locations/philadelphia (two extra reads). A dog park and bar (membership for dogs, trivia, karaoke) with a café counter inside; the park's hours (Su 10-21, Mo 10-18, Tu-Th 14-21, Fr-Sa 10-21) are not the café's own and were not taken. OSM: was:name Bark Social."
+ },
+ {
+  "id": "n11231061184",
+  "name": "Ali Cafe",
+  "status": "confirmed",
+  "source": "https://alicafepa.com/",
+  "evidence": "- Ali Cafe - More than coffee, it's your daily retreat. ... From your first morning coffee to a satisfying lunch break ... 5134 Rochelle Ave, Philadelphia, PA 267 - 600 - 9026 ... Hours Monday - Sunday: 8:00am - 8:00pm",
+  "hours": "Mo-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. Matched by street address and phone. A breakfast-and-lunch café by its own words ('pick up your favorite breakfast and lunch dishes', 'our cozy nook'); possibly a diner to the coordinator. The page's script data says the same. Equal to OSM."
+ },
+ {
+  "id": "n11359231669",
+  "name": "You Cha Poke Bowl Cafe",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://you-cha-cafe.business.site/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A business.site page (Google's site builder, discontinued); the TLS certificate is not for this host in either reader. OSM has no other site for it."
+ },
+ {
+  "id": "n11922062269",
+  "name": "Black Turtle Coffee",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://blackturtlewholesale.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain does not resolve in either reader."
+ },
+ {
+  "id": "n13072802801",
+  "name": "The Turkish Brew",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.turkishbrewofficial.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain does not resolve in either reader. OSM also names an Instagram account (theturkishbrew), not read in this pass."
+ },
+ {
+  "id": "n13095386334",
+  "name": "Luck You",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.luckyoucafe.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A TLS error in both readers. By hand the host answers with a self-signed certificate named 'kube-apiserver' (not a web site), and plain http does not connect."
+ },
+ {
+  "id": "n13210386829",
+  "name": "Prince Tea House",
+  "status": "confirmed",
+  "source": "https://www.princeteahouse.com/locations",
+  "evidence": "Philadelphia ... Address: 203 North 9th St., Philadelphia, PA 19107 Phone No.: 215-560-8912 Open Hours: Sun-Thu 12pm - 10pm Fri-Sat 12pm - 11pm Princeton View Menu Address: 4437 Route 27 Princeton, NJ 08540",
+  "hours": "Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own list of its shops (about a dozen in New York, New Jersey and Pennsylvania); the Philadelphia card matched by street address and phone; its hours sit between its phone and the next card (Princeton). Equal to OSM."
+ },
+ {
+  "id": "n13588696135",
+  "name": "Haraz Coffee House",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://harazcoffeehouse.com/pages/pennsylvania-locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The Locations page shows state names only; its Pennsylvania page (read with curl, two extra reads) lists 'Philadelphia (U City) 3421 Chestnut St, Philadelphia, PA 19104' with a 'Details' link that goes to Google Maps (not used) and no hours. The header's 'Order Coffee' link is a Toast site, another host, not read. A chain (Yemeni coffee)."
+ },
+ {
+  "id": "n13608609612",
+  "name": "MOTW Coffee",
+  "status": "skipped",
+  "reason": "one day's hours incomplete",
+  "page": "https://motw.coffee/location/",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. The chain's list of its shops; the block under '2101 Market St Suite 1, Philadelphia, PA 19103' (Phone: 267-500-9055) gives Sunday 7:30 AM–10 PM, Monday to Wednesday 6:30 AM–10 PM, Friday 6:30 AM–12 AM, Saturday 7:30 AM–12 AM, and 'Thursday: 6:30 AM PM', with no closing time (the page's HTML says the same). Not guessed. OSM has Mo-Fr 06:00-21:00, Sa-Su 06:00-23:00. MOTW is a chain."
+ },
+ {
+  "id": "n13685117291",
+  "name": "Shibam Coffee",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.shibamphilly.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 404 in both readers; by hand the host says 'The deployment could not be found on Vercel. DEPLOYMENT_NOT_FOUND'. Possibly a shop of the Shibam Coffee chain, whose own site was not fetched in this pass."
+ },
+ {
+  "id": "n1479235296",
+  "name": "Anthony's Italian Coffee & Chocolate House",
+  "status": "confirmed",
+  "source": "https://www.italiancoffeehouse.com/",
+  "evidence": "Anthony's Italian Coffee House 903 S. 9th St. Philadelphia, PA 19147 In the Historic S. 9th St. Italian Market 215-627-2586 Open Daily 7am-6pm; Saturday 7am-7pm; Sunday 7:30am-5pm Thanksgiving Day & Christmas Day - Closed",
+  "hours": "Mo-Fr 07:00-18:00; Sa 07:00-19:00; Su 07:30-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. 'Open Daily 7am-6pm' with Saturday and Sunday given apart, read as Monday to Friday. The two holiday closings are not regular hours. Closes before 20:00 every day: leaves the late map. OSM had 19:00 on weekdays and 20:00 on Saturday."
+ },
+ {
+  "id": "n1707863137",
+  "name": "Bleri’s Beanery Cafe",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.blerisbeanerycafe.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Square Online site: in a browser it shows 'Pickup from 1745 South St', the menu, the address and the phone, no hours. The site's store data (not visible text) has 07:00-19:30 every day; OSM has 07:00-20:00, so it is not taken. Its Instagram (blerisbeanerycafe) was not read in this pass."
+ },
+ {
+  "id": "n2114069977",
+  "name": "Alif Brew & Mini Market",
+  "status": "confirmed",
+  "source": "https://www.alifamilyrestaurants.com/alif-brew",
+  "evidence": "Alif brew & mini mart Ethiopian coffee shop serving injera platters and wraps. Come shopping at our Mini Mart inside! 4501 Baltimore Ave. - University City (215) 315-8427 Open Daily! 7am - 8pm",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The owners' restaurant group's site, this shop's page; matched by street address and phone. An Ethiopian coffee shop by its own words. Hours with 'Open Daily', so every day. Equal to OSM."
+ },
+ {
+  "id": "n2247020277",
+  "name": "Smile Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.smilecafepa.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 429 to both; by hand the page is a 'Vercel Security Checkpoint', not gone through. OSM has it as a Thai café with lunch and dinner hours: possibly a restaurant."
+ },
+ {
+  "id": "n2699346738",
+  "name": "Madison K Cookies",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://madisonkcookies.com/pages/our-location",
+  "note": "Read with tools/harvest.py on 2026-11-30. The Our Location page gives '800 N 2nd St Philadelphia, PA 19123 215-660-9616' and directions, no hours; the home page has none either. A cookie shop."
+ },
+ {
+  "id": "n2795220436",
+  "name": "Good Karma Café",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://thegoodkarmacafe.com/philadelphia-center-city-good-karma-cafe-locations",
+  "note": "Read with tools/harvest.py on 2026-11-30. The Locations page read with curl the same day. The site lists three shops: Wilma Theater (265 Broad Street, 267-318-7229), Society Hill (928 Pine St, 267-519-8860) and Fitler Square (331 S. 22nd St, 215-546-1479, 'the original Good Karma Cafe'). Neither OSM's address (2319 Walnut St) nor its phone (267-239-2068) is among them; the home page says 'We currently have 3 stores open'. Not marked closed: the site does not say so."
+ },
+ {
+  "id": "n2862624521",
+  "name": "RIM Cafe",
+  "status": "confirmed_second_look",
+  "source": "https://rimcafe.com/",
+  "evidence": "Business Hours ... Monday Closed Tuesday Closed Wednesday 12:00 PM -10:00PM Thursday 12:00 PM - 10:00PM Friday 12:00 PM - 10:00PM Saturday 12:00 PM - 10:00 PM Sunday 12:00 PM - 10:00PM 1172 S. 9th Street, Philadelphia, PA 19147 Phone: (215) 465-3515",
+  "hours": "We-Su 12:00-22:00",
+  "src": "shop",
+  "late": true,
+  "guard": "open days differ from OpenStreetMap's: We",
+  "second_look": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. A dessert café by its own words ('our famous Hot Chocolate Volcano ... handcrafted cannoli, gourmet espresso'); the same pages also speak of 'French and Italian cuisine'. OSM had Wednesday closed and 21:00 on Thursday and Sunday. Publish guard: read again with curl on 2026-11-30, it stands."
+ },
+ {
+  "id": "n3118475655",
+  "name": "Grindcore House",
+  "status": "confirmed",
+  "source": "https://www.grindcorehouse.com/",
+  "evidence": "South Philly 1515 S 4th St Philadelphia, PA 19147, USA +1 (215) 839-3333 7am - 3pm Mon - Fri 8am - 4pm Sat - Sun Order Online Directions",
+  "hours": "Mo-Fr 07:00-15:00; Sa-Su 08:00-16:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 20:00 closes every day."
+ },
+ {
+  "id": "n5534091526",
+  "name": "Dining Car",
+  "status": "not_a_cafe",
+  "source": "https://thediningcar.com/",
+  "evidence": "The Dining Car & Market Since 1976 ... Featured twice on Diners, Drive-Ins and Dives ... Our diner is the perfect spot for a delicious breakfast, a hearty lunch, or a cozy dinner. We celebrate classic American fare with a modern twist.",
+  "note": "Read with tools/harvest.py on 2026-11-30. A diner with a bakery and market, by its own page. Its hours (Open Daily 7:00 am - 9:00 pm) were not taken."
+ },
+ {
+  "id": "n5602572081",
+  "name": "All The Way Live",
+  "status": "confirmed",
+  "source": "https://allthewaylivecafe.com/",
+  "evidence": "All The way live Organic Alkaline Meals ... Find Us Where 6108 Germantown Ave, Philadelphia Pennsylvania 19144 When Thursday 12:00 PM - 7:00 PM Friday & Saturday 12:00 PM - 9:00 PM Sunday 2:00 PM - 7:00 PM ... All The Way Live Cafe ... (215)-821-7298",
+  "hours": "Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 14:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link (www.alllivefood.com) leads to allthewaylivecafe.com, the shop's site under its full name: same address and phone. Days not listed (Monday to Wednesday) are closed, as in OSM. A raw vegan food café by its name ('Organic Alkaline Meals'); possibly a restaurant to the coordinator. Equal to OSM."
+ },
+ {
+  "id": "n6217483362",
+  "name": "Saxby's Coffee",
+  "status": "skipped",
+  "reason": "branch not on the chain's page",
+  "page": "https://www.saxbyscoffee.com/locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's locations page (its schema.org list: 24 cafés, all on college campuses, eight of them in Philadelphia at Drexel, Temple, Saint Joseph's, Holy Family and the Community College) has no shop at 234 S 11th St. Not marked closed: the site does not say so. Saxbys is a chain."
+ },
+ {
+  "id": "n6223847439",
+  "name": "Tea Do",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "http://www.tea-do.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 503 to both. By hand, tea-do.com leads to teadocafe.com, which answers 503 'Usage exceeded' (its host's limit). The same site as Tea-Do on Chestnut St (n9995231386)."
+ },
+ {
+  "id": "n6223847440",
+  "name": "A La Mousse",
+  "status": "skipped",
+  "reason": "the site leads to Instagram",
+  "page": "https://alamousse.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain redirects to Instagram, which this pass does not read."
+ },
+ {
+  "id": "n6532994469",
+  "name": "White Horse Coffee & Creamery",
+  "status": "confirmed",
+  "source": "https://whitehorsecoffeeroasters.com/pages/jenkintown",
+  "evidence": "White Horse Coffee & Creamery Jenkintown 700 West Ave. Jenkintown, PA 19046 215-543-6868 Monday - Friday: 7:00 am to 5:00 pm Saturday: 8:00 am to 6:00 pm Sunday: 8:00 am to 5:00 pm View Menu Location Details Café Seating: Indoor (15 seats)",
+  "hours": "Mo-Fr 07:00-17:00; Sa 08:00-18:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link (whitehorsecoffeecreamery.com) leads to whitehorsecoffeeroasters.com, the same company's site; its Jenkintown page, matched by street address (OSM has no phone). Closes before 20:00 every day: leaves the late map. OSM had 21:00 on Tuesday, Friday and Saturday."
+ },
+ {
+  "id": "n7265222641",
+  "name": "Good Karma",
+  "status": "confirmed",
+  "source": "https://thegoodkarmacafe.com/philadelphia-center-city-good-karma-cafe-locations",
+  "evidence": "SOCIETY HILL Address: 928 Pine St. (Between 9th &10th St.) Philadelphia, PA 19107 ... Location Hours: Mon - Sun: 7:00 AM - 8:00 PM Our flagship cafe features a private room ... Phone: 267-519-8860",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The home page's hours list (Wilma Theater, Society Hill, Fitler Square) gives Society Hill 'Mon - Sun 7:00 am - 8:00 pm'; the Locations page, read with curl the same day (one extra read), puts the same hours on the 928 Pine St card. Matched by street address and phone. Equal to OSM."
+ },
+ {
+  "id": "n8132850317",
+  "name": "Fitz on 4th",
+  "status": "not_a_cafe",
+  "source": "https://fitzon4th.com/",
+  "evidence": "Make a Reservation Call 215.315.8989 Today Reserve Now ... Hours: Sunday 12pm - close Monday Closed Tuesday 4pm - close ... © 2026 • Fitz on 4th • Vegan Restaurant • Queen Village • Philadelphia",
+  "note": "Read with tools/harvest.py on 2026-11-30. A vegan restaurant by its own footer (reservations, drinks, wine, desserts). Its hours end 'close', with no time; not taken."
+ },
+ {
+  "id": "n9915336019",
+  "name": "Mango Mango Dessert",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://www.mangomangodessert.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day: the chain's Locations page lists '1013 Cherry St, Philadelphia, PA 19107' among about 40 shops, addresses only, no hours. A chain (dessert)."
+ },
+ {
+  "id": "n9995231386",
+  "name": "Tea-Do",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.teadocafe.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 503 to both; by hand it answers 503 'Usage exceeded' (its host's limit). The same site as Tea Do on N 10th St (n6223847439)."
+ },
+ {
+  "id": "w1037766441",
+  "name": "Mad Anthony Wayne Cafe",
+  "status": "confirmed",
+  "source": "https://madanthonywaynecafe.com/",
+  "evidence": "484-367-7249 ... Cafe Hours 135 North Wayne Avenue, Wayne, Pennsylvania 19087, United States Hours Open today 07:30 am - 07:00 pm Sunday - Wednesday; 7:30am - 7:00pm Thursday - Friday - Saturday; 7:30am - 9:30pm Holiday hours may vary",
+  "hours": "Mo-We 07:30-19:00; Th-Sa 07:30-21:30; Su 07:30-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café at the Wayne train station; matched by street address and phone (its second spot, at the Lancaster County Farmers Market, is another place). The page's schema.org says the same. OSM had 21:00 Thursday to Saturday. Coffee and gelato."
+ },
+ {
+  "id": "w439036332",
+  "name": "B2",
+  "status": "skipped",
+  "reason": "OSM's link is not the shop's",
+  "page": "https://farmtocity.org/Home.asp?mname=Philly+Foodworks",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link is a 404 on farmtocity.org, which leads to Farm to City's farmers' market site (www.farmtocitymarkets.com), not the café's. OSM marks B2 as a farm-box pickup point."
+ },
+ {
+  "id": "w439036343",
+  "name": "Essen Bakery",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.essenbakery.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The domain does not resolve in either reader. OSM's own hours string is odd ('We-Su 08:30-03:00' next to daytime hours)."
+ }
+]

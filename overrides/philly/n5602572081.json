@@ -1,0 +1,39 @@
+{
+ "id": "n5602572081",
+ "name": "All The Way Live",
+ "hours": [
+  [],
+  [],
+  [],
+  [
+   [
+    720,
+    1140
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    840,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 14:00-19:00",
+ "src": "shop",
+ "source": "https://allthewaylivecafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Th 12:00-19:00; Fr 12:00-21:00; Sa 12:00-21:00; Su 14:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: All The way live Organic Alkaline Meals ... Find Us Where 6108 Germantown Ave, Philadelphia Pennsylvania 19144 When Thursday 12:00 PM - 7:00 PM Friday & Saturday 12:00 PM - 9:00 PM Sunday 2:00 PM - 7:00 PM ... All The Way Live Cafe ... (215)-821-7298 Read with tools/harvest.py on 2026-11-30. OSM's link (www.alllivefood.com) leads to allthewaylivecafe.com, the shop's site under its full name: same address and phone. Days not listed (Monday to Wednesday) are closed, as in OSM. A raw vegan food café by its name ('Organic Alkaline Meals'); possibly a restaurant to the coordinator. Equal to OSM."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n1479235296",
+ "name": "Anthony's Italian Coffee & Chocolate House",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    450,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-18:00; Sa 07:00-19:00; Su 07:30-17:00",
+ "src": "shop",
+ "source": "https://www.italiancoffeehouse.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-19:00; Sa 07:00-20:00; Su 07:30-17:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-19:00; Sa 07:00-20:00; Su 07:30-17:00\"; the shop's own source wins. Read: Anthony's Italian Coffee House 903 S. 9th St. Philadelphia, PA 19147 In the Historic S. 9th St. Italian Market 215-627-2586 Open Daily 7am-6pm; Saturday 7am-7pm; Sunday 7:30am-5pm Thanksgiving Day & Christmas Day - Closed Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. 'Open Daily 7am-6pm' with Saturday and Sunday given apart, read as Monday to Friday. The two holiday closings are not regular hours. Closes before 20:00 every day: leaves the late map. OSM had 19:00 on weekdays and 20:00 on Saturday."
+}

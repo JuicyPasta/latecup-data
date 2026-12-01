@@ -1,0 +1,54 @@
+{
+ "id": "n3118475655",
+ "name": "Grindcore House",
+ "hours": [
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-15:00; Sa-Su 08:00-16:00",
+ "src": "shop",
+ "source": "https://www.grindcorehouse.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00\"; the shop's own source wins. Read: South Philly 1515 S 4th St Philadelphia, PA 19147, USA +1 (215) 839-3333 7am - 3pm Mon - Fri 8am - 4pm Sat - Sun Order Online Directions Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 20:00 closes every day."
+}

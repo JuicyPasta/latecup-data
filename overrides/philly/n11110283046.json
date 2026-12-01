@@ -1,0 +1,9 @@
+{
+ "id": "n11110283046",
+ "name": "Fetch Park",
+ "exclude": true,
+ "source": "https://fetchpark.com/locations/philadelphia",
+ "checked": "2026-11-30",
+ "osm_hours": "Th-Fr 14:00-21:00; Sa-Su 09:00-22:00; Mo-We, PH off",
+ "note": "Read with curl on 2026-11-30: OSM's link (/locations/phildelphia, misspelled) answers 404 to both readers, and the Locations page links /locations/philadelphia (two extra reads). A dog park and bar (membership for dogs, trivia, karaoke) with a café counter inside; the park's hours (Su 10-21, Mo 10-18, Tu-Th 14-21, Fr-Sa 10-21) are not the café's own and were not taken. OSM: was:name Bark Social. Read: Fetch Park Philadelphia | Off-Leash Dog Park & Bar ... Philly's favorite off-leash dog park and bar ... 3720 Main St Suite E, Philadelphia, PA 19127 Park Information Hours ... Indoor Dining Fetch Cafe Come join use for coffee, tea and food"
+}
