@@ -1,0 +1,54 @@
+{
+ "id": "w153348429",
+ "name": "Luana's Coffee & Beer",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo 07:00-21:00; Tu-Th 07:00-22:00; Fr 07:00-24:00; Sa 08:00-24:00; Su 08:00-21:00",
+ "src": "shop",
+ "source": "https://www.luanascoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su 08:00-19:00; Mo 07:00-19:00; Tu-Sa 07:00-22:00",
+ "note": "OpenStreetMap said \"Su 08:00-19:00; Mo 07:00-19:00; Tu-Sa 07:00-22:00\"; the shop's own source wins. Read: MONDAY 7AM-9PM TUES-THURS 7am-10pm Friday 7am-12am SAT 8am-12am SUN 8am-9pm Hollar (a button that dials 602-314-5557) Read with tools/harvest.py on 2026-11-30, and again with curl: the page shows only the hours and a 'Hollar' button that dials 602-314-5557, OSM's phone; the site's data names 1502 W Thomas Rd. One shop. Coffee and beer. OSM had Monday and Sunday to 19:00 and Friday-Saturday to 22:00."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n11883030357",
+ "name": "Barnaby's Cafe and Wine Bar",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-20:00",
+ "src": "shop",
+ "source": "https://www.thescottsdaleresort.com/dine-drink/overview",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: schema.org on the resort's dining page: 'Barnaby's Cafe & Wine Bar', 7700 East McCormick Parkway Scottsdale 85258, 4809919000: Mo-Su 06:00-20:00 Read with tools/harvest.py on 2026-11-30: OSM's link (the resort's Barnaby's page) leads to the resort's dining overview. The visible hours the reader kept (La Fogata, its bar, The Madam) stop at its cap before Barnaby's; a second read with curl and with tools/harvest_browser.mjs met a Cloudflare block (HTTP 403). The page's schema.org alone is taken because it equals OSM's hours (docs/accuracy.md); for La Fogata and The Madam it matches their visible hours. A cafe and wine bar in The Scottsdale Resort & Spa."
+}

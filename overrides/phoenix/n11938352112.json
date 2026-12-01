@@ -1,0 +1,54 @@
+{
+ "id": "n11938352112",
+ "name": "Four Silos",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 08:00-19:00",
+ "src": "shop",
+ "source": "https://foursilos.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 08:00-19:00",
+ "note": "Agrees with OpenStreetMap. Read: Four Silos Brewery Craft beer, good coffee, and community - all under one roof. Location Four Silos Craft Coffee & Beer House 143 S. Higley Rd. Gilbert, AZ 85296 (480) 210-7456 Hours Mon - Thurs: 7am - 9pm Fri - Sat: 7am - 10pm Sun: 8am - 7pm Read with tools/harvest.py on 2026-11-30. www.foursilosbrewery.com leads to foursilos.com, the same business. One shop; address and phone matched. A brewery's 'Craft Coffee & Beer House', open from 7am: coffee and beer under one span, taken whole. Possibly more brewery than cafe, left for the coordinator. Equal to OSM."
+}

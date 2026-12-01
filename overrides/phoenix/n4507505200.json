@@ -1,0 +1,54 @@
+{
+ "id": "n4507505200",
+ "name": "Bobaholic Milk Tea Lounge",
+ "hours": [
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ],
+  [
+   [
+    720,
+    1230
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 12:00-20:30",
+ "src": "shop",
+ "source": "https://www.ilovebobaholic.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 12:00-20:30",
+ "note": "Agrees with OpenStreetMap. Read: Location & Hours Bobaholic Milk Tea Lounge 6135 North 35th Avenue Ste 143 Phoenix, Arizona 85017 (602) 293-3456 ... Monday 12:00 pm - 8:30 pm Tuesday 12:00 pm - 8:30 pm ... Saturday 12:00 pm - 8:30 pm Sunday 12:00 pm - 8:30 pm Read with tools/harvest_browser.mjs on 2026-11-30: the reader ran it, since the plain fetch saw only page data (with Square's template placeholder). The shop's own Square site; its visible 'Location & Hours' block gives this address and phone and all seven days. Its pickup data says the same. Equal to OSM."
+}

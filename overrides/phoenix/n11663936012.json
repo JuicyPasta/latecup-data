@@ -1,0 +1,54 @@
+{
+ "id": "n11663936012",
+ "name": "Driftwood Coffee Co.",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-18:00",
+ "src": "shop",
+ "source": "https://www.driftwoodaz.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-21:00\"; the shop's own source wins. Read: 8295 West Jefferson Street Peoria, AZ, 85345 United States 6027569051 driftwoodcoffeeaz@gmail.com Hours Everyday: 7:00am to 6:00pm Address 8295 W Jefferson St Peoria, AZ 85345 Contact Driftwoodcoffeeaz@gmail.com 623-322-4472 Read with curl on 2026-11-30: the site's 'Locations' page, linked from the home page, which the reader did not follow (the home page shows no hours). One shop; address and phone matched. The home page's schema.org and site data (7:00am to 9:00pm every day) equal OSM's but are not visible text; the visible text wins. Closes before 20:00 every day: leaves the late map."
+}

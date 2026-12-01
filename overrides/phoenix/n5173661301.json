@@ -1,0 +1,54 @@
+{
+ "id": "n5173661301",
+ "name": "Yellow Spruce Roasters",
+ "hours": [
+  [
+   [
+    330,
+    1140
+   ]
+  ],
+  [
+   [
+    330,
+    1140
+   ]
+  ],
+  [
+   [
+    330,
+    1140
+   ]
+  ],
+  [
+   [
+    330,
+    1140
+   ]
+  ],
+  [
+   [
+    330,
+    1260
+   ]
+  ],
+  [
+   [
+    330,
+    1260
+   ]
+  ],
+  [
+   [
+    330,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 05:30-19:00; Fr-Sa 05:30-21:00; Su 05:30-19:00",
+ "src": "shop",
+ "source": "https://www.yellowspruceroasters.net/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 07:00-19:00; Fr-Sa 07:00-20:00",
+ "note": "OpenStreetMap said \"Su-Th 07:00-19:00; Fr-Sa 07:00-20:00\"; the shop's own source wins. Read: Old Town Scottsdale, AZ Our Scottsdale location is your all-day coffee spot in Old Town! ... Sunday - Thursday: 5:30am to 7:00pm Friday - Saturday: 5:30am to 9:00pm 3902 North Brown Avenue, Suite 101 Scottsdale, Arizona 85251 480.590.1935 Read with tools/harvest.py on 2026-11-30. Two shops on the page (Old Town and a library kiosk); each card gives its hours, then its address; this card matched by address and phone. Coffee by day, wine and espresso martinis in the evening, under one span, taken whole. OSM had 07:00 openings and Friday-Saturday to 20:00."
+}

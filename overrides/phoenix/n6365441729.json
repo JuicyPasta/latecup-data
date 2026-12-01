@@ -1,0 +1,54 @@
+{
+ "id": "n6365441729",
+ "name": "Coffee Rush",
+ "hours": [
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-19:00",
+ "src": "shop",
+ "source": "https://www.coffeerush.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 05:00-23:00; Sa,Su 06:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Fr 05:00-23:00; Sa,Su 06:00-23:00\"; the shop's own source wins. Read: Coffee Rush - Val Vist 53 N Val Vista Dr, Ste 100 | Gilbert, AZ 85234 Hours: Daily: 6am - 7pm GET DIRECTIONS Read with tools/harvest.py on 2026-11-30, and again with curl with the locations and Chandler store pages (no hours on either). Three shops on the home page; this block matched by street address. OSM had the other two shops' hours (to 23:00). The same block's 'Sat-Sun: 6am - 11am' for the other two shops looks like a slip, so this page is worth a second read. Closes before 20:00 every day: leaves the late map."
+}

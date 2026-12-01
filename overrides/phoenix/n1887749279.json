@@ -1,0 +1,54 @@
+{
+ "id": "n1887749279",
+ "name": "Lux Central",
+ "hours": [
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ],
+  [
+   [
+    360,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-22:00",
+ "src": "shop",
+ "source": "https://www.luxcoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Lux Central 4402 N Central Ave, Phoenix, AZ 85012 (602) 327-1396 • Open daily 6am-10pm Lux Max Annex 16220 N Scottsdale Rd, Scottsdale, AZ 85254 (480) 553-0307 • Open daily 7am-5pm Read with tools/harvest.py on 2026-11-30. Two shops on the page; this block matched by address and phone. Equal to OSM."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n9273521225",
+ "name": "Black Cat Coffee House",
+ "hours": [
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ],
+  [
+   [
+    360,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-18:00",
+ "src": "shop",
+ "source": "https://www.blackcatcoffeeaz.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 06:00-20:00\"; the shop's own source wins. Read: Phone (602) 553-2228 Location 4730 E Indian School RD Suite 120 Phoenix, AZ, 85018 Hours M-Su 6a-6p Holidays hours may vary Open 365 days a year. ... Call (602) 553-2228 from 6a - 6p Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The page's schema.org and site data (6am-8pm every day) equal OSM's but are not visible text; the visible text wins. Closes before 20:00 every day: leaves the late map."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n12077945418",
+ "name": "Urban Boba Tea House",
+ "hours": [
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ],
+  [
+   [
+    720,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 12:00-21:00",
+ "src": "shop",
+ "source": "https://www.urbanboba.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 12:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Site data (Wix business hours) of the shop's own site, which shows '2470 W Happy Valley Rd#1183 - Phoenix, AZ 85085 | 623-581-2622': SUNDAY 12:00-21:00, one period 12:00-21:00 with no day named, TUESDAY to SATURDAY 12:00-21:00 Read with tools/harvest.py on 2026-11-30, and again with curl to see the whole data. No hours in the visible text (address and phone only). Of the seven periods, the one with no day name sits between Sunday and Tuesday, where Monday is the only day missing. Taken because it then equals OpenStreetMap's hours (docs/accuracy.md); not visible text."
+}

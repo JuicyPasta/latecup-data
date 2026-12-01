@@ -1,0 +1,54 @@
+{
+ "id": "n14178641502",
+ "name": "Bobazona Tempe",
+ "hours": [
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.bobazona.com/locations/tempe",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 12:00-20:00; Fr-Sa 12:00-21:00",
+ "note": "OpenStreetMap said \"Su-Th 12:00-20:00; Fr-Sa 12:00-21:00\"; the shop's own source wins. Read: Tempe 6436 S. McClintock Dr, Tempe AZ 85283 (480) 590-0933 ... Hours Sunday Monday Tuesday Wednesday Thursday Friday Saturday 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 10 PM 11 AM - 10 PM Read with tools/harvest.py on 2026-11-30, then by the reader with tools/harvest_browser.mjs and curl (no week in the served page), then by the coordinator in the headless browser the same day: the Tempe store page shows a day column (Sunday to Saturday) and a time column in order, Friday and Saturday to 10 PM. The week is the site's own: its Tempe store script holds the same seven times beside this address and phone (Google is only the map). A franchise. OSM had 12:00-20:00, Friday-Saturday to 21:00."
+}

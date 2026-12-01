@@ -1,0 +1,54 @@
+{
+ "id": "n8593959575",
+ "name": "Hava Java",
+ "hours": [
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1260
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa 06:30-20:00; Su 07:00-19:00",
+ "src": "shop",
+ "source": "https://havajavamesa.com/contact-us",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa 05:30-20:00; Su 07:00-19:00",
+ "note": "OpenStreetMap said \"Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa 05:30-20:00; Su 07:00-19:00\"; the shop's own source wins. Read: Hava java mesa 2849 North Power Road, Mesa, Arizona 85215, United States 480-912-5282 ... Hours Monday - Thursday: 5:30am - 8pm Friday: 5:30am - 9:00pm Saturday: 6:30am - 8pm Sunday: 7:00am - 7:00pm Read with tools/harvest.py on 2026-11-30: the site's contact page. One shop; address and phone matched. Coffee, wine and craft beer on tap. OSM had Saturday from 05:30."
+}

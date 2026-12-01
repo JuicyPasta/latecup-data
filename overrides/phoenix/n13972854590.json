@@ -1,0 +1,9 @@
+{
+ "id": "n13972854590",
+ "name": "Otro Cafe",
+ "exclude": true,
+ "source": "https://otrocafe.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 08:00-21:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. A Mexican restaurant with a full bar ('Daily Brunch 8a - 4p', 'Dinner 4p - 9p', 'Visit our sister restaurant: galloblancocafe.com'); the home page names no coffee. Its hours ('Everyday 8a to 9p') equal OSM's and were not taken. Read: Otro (translation: other), is a neighborhood restaurant conveniently located on 7th Street just north of Bethany Home Rd. The family run restaurant concept ... is grounded in Mexico City style cuisine ... Our specialties include street tacos, a savory weekend brunch ... and an full bar"
+}

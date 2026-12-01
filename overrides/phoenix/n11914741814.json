@@ -1,0 +1,54 @@
+{
+ "id": "n11914741814",
+ "name": "Duplex Boba Tea Station",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1350
+   ]
+  ],
+  [
+   [
+    720,
+    1350
+   ]
+  ],
+  [
+   [
+    720,
+    1350
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-22:00; Fr-Su 12:00-22:30",
+ "src": "shop",
+ "source": "https://www.duplexteastations.com/contact",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 12:00-22:00; Fr-Su 12:00-22:30",
+ "note": "Agrees with OpenStreetMap. Read: 1845 E Broadway Rd, Suite 121 Tempe, AZ 85282 Tel: (480) 265-9131 We are open Mon - Thur 12:00pm -10:00pm Fri - Sun 12:00pm - 10:30pm Read with tools/harvest.py on 2026-11-30. The site's contact page; address and phone matched. Equal to OSM."
+}

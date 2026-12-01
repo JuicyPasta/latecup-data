@@ -1,0 +1,434 @@
+[
+ {
+  "id": "n10158967012",
+  "name": "Provision",
+  "status": "confirmed",
+  "source": "https://provisioncoffee.com/pages/7th-street-location",
+  "evidence": "Restaurant & Cocktail Bar ... Hours: Monday - Wednesday: 7am to 6pm | Kitchen 7:30am - 5:30pm Thursday - Sunday: 7am to 8pm | Kitchen 7:30am - 8:30pm Happy Hours: ... Address & Phone: 711 E Missouri Ave Ste 115 Phoenix, AZ 85014",
+  "hours": "Mo-We 07:00-18:00; Th-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: the site's 'Location & Menu' page. One shop; address matched. The shop's hours, not the kitchen's (as printed, the kitchen runs to 8:30pm Thursday to Sunday). The home page (read with curl) calls Provision 'a specialty coffee roaster, cocktail bar, and restaurant' and this page heads its block 'Restaurant & Cocktail Bar': possibly more restaurant than cafe, left for the coordinator. OSM had Sunday to Wednesday to 17:00 and Thursday to Saturday to 22:00."
+ },
+ {
+  "id": "n10296345014",
+  "name": "Sweet Desert Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://sweetdesertcafe.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n10311938950",
+  "name": "Sweetwaters Coffee & Tea",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.sweetwaterscafe.com/locations/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). The chain's locations page lists its shops in 11 states, Illinois to Texas, none in Arizona, and gives no hours; neither OSM's address (14850 N 87th St, Scottsdale) nor its phone is on it. A franchise chain (would be src brand). Not proof it closed."
+ },
+ {
+  "id": "n10560601256",
+  "name": "Coffee Rush",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://www.coffeerush.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, then with curl the home page, the locations page and the Chandler store page (the site's three extra reads). 'Coffee Rush - Gilber 1555 N Gilbert Rd, Ste 107 | Gilbert, AZ 85234 Hours: Mon-Fri: 5am - 11pm Sat-Sun: 6am - 11am': 11am after an 11pm weekday close looks like a slip for 11pm, which the page has to fix before it can be written down. The Chandler block has the same line; the locations and store pages give no hours ('Open late - perfect for evening visits'). OSM: Mo-Fr 05:00-23:00, Sa-Su 06:00-23:00."
+ },
+ {
+  "id": "n10916987247",
+  "name": "Brick Road Coffee",
+  "status": "confirmed",
+  "source": "https://www.brickroadcc.com/",
+  "evidence": "Tempe 4415 S Rural Rd, Ste 10 Tempe, Arizona 85282 (480) 590-7246 Everyday: 7am - 10pm Mesa (602) 595-4470 Everyday: 6am - 8pm Phoenix (623) 281-2384 M-Th: 6am - 6pm Fri: 6am - 9pm Sat: 7am - 9pm Sun: 7am - 2pm",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. www.brickroadtempe.com leads to www.brickroadcc.com, the same business's site (three shops: Tempe, Mesa, Phoenix); each block gives the city, address, phone, then hours, and the Tempe block matched by address and phone. Equal to OSM."
+ },
+ {
+  "id": "n11048650826",
+  "name": "Valley Coffee Company",
+  "status": "confirmed_second_look",
+  "source": "https://www.valley-coffee.com/",
+  "evidence": "Welcome to Valley 100 W Portland St. Suite 108 Phoenix, Arizona 85003 Hours Monday-Friday 6:30am-8pm Saturday 7:30am-8pm Sunday 7:30am-6:00pm ... Find us 100 W Portland St Suite 108 Phoenix, AZ 85003 Connect (602) 734-5550",
+  "hours": "Mo-Fr 06:30-20:00; Sa 07:30-20:00; Su 07:30-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page's second hours block says the same. An art-centric coffee shop with beer and wine on tap. OSM's tag ('Sa 07:30-20:00,07:30-18:00') reads as Sunday closed and looks like a slip for Sunday 07:30-18:00. Publish guard: read again with curl on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n11055723304",
+  "name": "Coffee Rush",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://www.coffeerush.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, then with curl the home page, the locations page and this shop's own page (the site's three extra reads). 'Coffee Rush - Chandler 1949 W Ray Rd, Ste 40 | Chandler, AZ 85224 Hours: Mon-Fri: 5am - 11pm Sat-Sun: 6am - 11am': 11am after an 11pm weekday close looks like a slip for 11pm, which the page has to fix before it can be written down. The Chandler store page gives no hours ('Open late - perfect for evening visits'). OSM: Mo-Fr 05:00-23:00, Sa-Su 06:00-23:00."
+ },
+ {
+  "id": "n11663936012",
+  "name": "Driftwood Coffee Co.",
+  "status": "confirmed",
+  "source": "https://www.driftwoodaz.com/locations",
+  "evidence": "8295 West Jefferson Street Peoria, AZ, 85345 United States 6027569051 driftwoodcoffeeaz@gmail.com Hours Everyday: 7:00am to 6:00pm Address 8295 W Jefferson St Peoria, AZ 85345 Contact Driftwoodcoffeeaz@gmail.com 623-322-4472",
+  "hours": "Mo-Su 07:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with curl on 2026-11-30: the site's 'Locations' page, linked from the home page, which the reader did not follow (the home page shows no hours). One shop; address and phone matched. The home page's schema.org and site data (7:00am to 9:00pm every day) equal OSM's but are not visible text; the visible text wins. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n11663936014",
+  "name": "Elevate Coffee Co.",
+  "status": "confirmed",
+  "source": "https://www.elevatecoffee.com/",
+  "evidence": "Hours Norterra Mon-Thurs: 6am - 8pm *Friday: 6am - 8pm *Saturday: 7am - 8pm Sunday: 7am - 6pm *Open until 9pm on Live Music Nights Park West Monday-Friday: 6am - 8pm ... Norterra 2530 W Happy Valley Rd Suite #1273 Phoenix, AZ 85085 (602) 341-5480",
+  "hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page (Norterra, Park West); the Norterra block matched by address and phone. The later close on live music nights (to 21:00, some Fridays and Saturdays) is not the regular week and was not taken. OSM had Sunday from 08:00."
+ },
+ {
+  "id": "n11688955258",
+  "name": "The Grove Artisan Cafe and Bakery",
+  "status": "confirmed",
+  "source": "https://thegrovehighstreet.com/",
+  "evidence": "The Grove Artisan Cafe and Bakery 5415 East High Street #103, Phoenix, AZ, USA P: 480-264-5888 Hours Mon 07:00 am - 06:00 pm Tue 07:00 am - 06:00 pm Wed 07:00 am - 11:00 pm Thu 07:00 am - 01:00 am Fri 07:00 am - 01:00 am Sat 07:00 am - 01:00 am Sun 07:00 am - 11:00 pm",
+  "hours": "Mo-Tu 07:00-18:00; We 07:00-23:00; Th-Sa 07:00-01:00; Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl to see the whole page. One shop (a second, downtown, is listed only as 'M-F: 7am -2pm'); matched by address and phone. Star 78, a speakeasy entered through a phone booth inside the cafe (its own site, star78az.com, same address and phone), likely makes the late evenings; the page gives no separate cafe hours, so the whole span was taken. OSM had Wednesday to Sunday to 23:00 and weekends from 08:00."
+ },
+ {
+  "id": "n11883030357",
+  "name": "Barnaby's Cafe and Wine Bar",
+  "status": "confirmed",
+  "source": "https://www.thescottsdaleresort.com/dine-drink/overview",
+  "evidence": "schema.org on the resort's dining page: 'Barnaby's Cafe & Wine Bar', 7700 East McCormick Parkway Scottsdale 85258, 4809919000: Mo-Su 06:00-20:00",
+  "hours": "Mo-Su 06:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: OSM's link (the resort's Barnaby's page) leads to the resort's dining overview. The visible hours the reader kept (La Fogata, its bar, The Madam) stop at its cap before Barnaby's; a second read with curl and with tools/harvest_browser.mjs met a Cloudflare block (HTTP 403). The page's schema.org alone is taken because it equals OSM's hours (docs/accuracy.md); for La Fogata and The Madam it matches their visible hours. A cafe and wine bar in The Scottsdale Resort & Spa."
+ },
+ {
+  "id": "n11914741814",
+  "name": "Duplex Boba Tea Station",
+  "status": "confirmed",
+  "source": "https://www.duplexteastations.com/contact",
+  "evidence": "1845 E Broadway Rd, Suite 121 Tempe, AZ 85282 Tel: (480) 265-9131 We are open Mon - Thur 12:00pm -10:00pm Fri - Sun 12:00pm - 10:30pm",
+  "hours": "Mo-Th 12:00-22:00; Fr-Su 12:00-22:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's contact page; address and phone matched. Equal to OSM."
+ },
+ {
+  "id": "n11938352112",
+  "name": "Four Silos",
+  "status": "confirmed",
+  "source": "https://foursilos.com/",
+  "evidence": "Four Silos Brewery Craft beer, good coffee, and community - all under one roof. Location Four Silos Craft Coffee & Beer House 143 S. Higley Rd. Gilbert, AZ 85296 (480) 210-7456 Hours Mon - Thurs: 7am - 9pm Fri - Sat: 7am - 10pm Sun: 8am - 7pm",
+  "hours": "Mo-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 08:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. www.foursilosbrewery.com leads to foursilos.com, the same business. One shop; address and phone matched. A brewery's 'Craft Coffee & Beer House', open from 7am: coffee and beer under one span, taken whole. Possibly more brewery than cafe, left for the coordinator. Equal to OSM."
+ },
+ {
+  "id": "n12077945418",
+  "name": "Urban Boba Tea House",
+  "status": "confirmed",
+  "source": "https://www.urbanboba.com/",
+  "evidence": "Site data (Wix business hours) of the shop's own site, which shows '2470 W Happy Valley Rd#1183 - Phoenix, AZ 85085 | 623-581-2622': SUNDAY 12:00-21:00, one period 12:00-21:00 with no day named, TUESDAY to SATURDAY 12:00-21:00",
+  "hours": "Mo-Su 12:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl to see the whole data. No hours in the visible text (address and phone only). Of the seven periods, the one with no day name sits between Sunday and Tuesday, where Monday is the only day missing. Taken because it then equals OpenStreetMap's hours (docs/accuracy.md); not visible text."
+ },
+ {
+  "id": "n12306430678",
+  "name": "Jarrod's Coffee, Tea, & Gallery",
+  "status": "confirmed",
+  "source": "https://www.jarrodscoffeeteaandgallery.com/",
+  "evidence": "- 109 W UNIVERSITY DR. MESA AZ - Your destination for great coffee, tea, art and local events. HOURS Tue-wed 9am-5pm thu-Sat 9am-9pm Sun-10am-4pm mon-closed ... jarrodmartinez@icloud.com (480) 822-7146",
+  "hours": "Mo off; Tu-We 09:00-17:00; Th-Sa 09:00-21:00; Su 10:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The page's site data (Tuesday to Thursday to 19:00) disagrees; the visible text wins. Equal to OSM."
+ },
+ {
+  "id": "n12644703120",
+  "name": "Boba Tea & Snow Ice House",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.bobateaandsnowicehouse.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl to see past the reader's cap. The page's one 'Store Hours' block (Monday to Saturday 11 AM - 9 PM, Sunday 11 AM - 7 PM) sits with the Lynn, MA shop (1 City Hall Square); 2710 W Southern Ave, Phoenix is one of 14 addresses under 'Our Locations', with no hours. The Location page says only 'Our store hours may be different during the Holidays.' A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n12920649501",
+  "name": "Meraki Kava & Tea",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "https://www.merakikava.com/",
+  "note": "HTTP 404 for the front page in the harvest and in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "n13191760925",
+  "name": "Milk Run",
+  "status": "confirmed_second_look",
+  "source": "https://www.milkrunboba.com/",
+  "evidence": "HOURS LOCATION Sunday 11:00 am - 8:30 pm Monday 11:00 am - 8:30 pm Tuesday Closed Wednesday 11:00 am - 8:30 pm Thursday 11:00 am - 8:30 pm Friday 11:00 am - 8:30 pm Saturday 11:00 am - 8:30 pm ... (602) 795-1863 1702 W Camelback Rd Phoenix, AZ 85015",
+  "hours": "Mo 11:00-20:30; Tu off; We-Su 11:00-20:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. OSM had Saturday closed. Publish guard: read again with curl on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Sa",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n13287760648",
+  "name": "Grounds on 2nd",
+  "status": "confirmed",
+  "source": "https://www.groundson2nd.com/",
+  "evidence": "Monday - Saturday 7:00 AM - 8:00 PM Sunday: 7:00 AM - 1:00 PM From the reliable Wi-Fi, comfortable seating, and chill atmosphere, our space is perfect ... (contact page: 3703 N 69th St #1, Scottsdale, AZ 85251 480-590-6489)",
+  "hours": "Mo-Sa 07:00-20:00; Su 07:00-13:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; the site's contact page gives OSM's address and phone. The page's site data agrees as far as the reader kept it (Tuesday to Saturday 07:00-20:00). Equal to OSM."
+ },
+ {
+  "id": "n13972854590",
+  "name": "Otro Cafe",
+  "status": "not_a_cafe",
+  "source": "https://otrocafe.com/",
+  "evidence": "Otro (translation: other), is a neighborhood restaurant conveniently located on 7th Street just north of Bethany Home Rd. The family run restaurant concept ... is grounded in Mexico City style cuisine ... Our specialties include street tacos, a savory weekend brunch ... and an full bar",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. A Mexican restaurant with a full bar ('Daily Brunch 8a - 4p', 'Dinner 4p - 9p', 'Visit our sister restaurant: galloblancocafe.com'); the home page names no coffee. Its hours ('Everyday 8a to 9p') equal OSM's and were not taken."
+ },
+ {
+  "id": "n14022606067",
+  "name": "Mochi Fresh",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.mochifresh.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n14178641502",
+  "name": "Bobazona Tempe",
+  "status": "confirmed",
+  "source": "https://www.bobazona.com/locations/tempe",
+  "evidence": "Tempe 6436 S. McClintock Dr, Tempe AZ 85283 (480) 590-0933 ... Hours Sunday Monday Tuesday Wednesday Thursday Friday Saturday 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 9 PM 11 AM - 10 PM 11 AM - 10 PM",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, then by the reader with tools/harvest_browser.mjs and curl (no week in the served page), then by the coordinator in the headless browser the same day: the Tempe store page shows a day column (Sunday to Saturday) and a time column in order, Friday and Saturday to 10 PM. The week is the site's own: its Tempe store script holds the same seven times beside this address and phone (Google is only the map). A franchise. OSM had 12:00-20:00, Friday-Saturday to 21:00."
+ },
+ {
+  "id": "n14324049601",
+  "name": "Qamaria Yemeni Coffee",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://order.qamariacoffee.com/order/qamaria-yemeni-coffee-phoenix-az",
+  "note": "OSM's link is the chain's ordering page for 4251 W Bell Rd; HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; not gone through. A franchise chain (would be src brand); the Twin Cities pass found its cafe locator (qamariacoffee.com/cafes) draws no list in a browser."
+ },
+ {
+  "id": "n1887749279",
+  "name": "Lux Central",
+  "status": "confirmed",
+  "source": "https://www.luxcoffee.com/",
+  "evidence": "Lux Central 4402 N Central Ave, Phoenix, AZ 85012 (602) 327-1396 • Open daily 6am-10pm Lux Max Annex 16220 N Scottsdale Rd, Scottsdale, AZ 85254 (480) 553-0307 • Open daily 7am-5pm",
+  "hours": "Mo-Su 06:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page; this block matched by address and phone. Equal to OSM."
+ },
+ {
+  "id": "n2291914198",
+  "name": "Polba Tea",
+  "status": "confirmed",
+  "source": "https://www.polbatea.com/",
+  "evidence": "2040 S ALMA SCHOOL CHANDLER, AZ 85286 (480) 963-9767 Business Hours Mon - Thu: 10:00 AM - 10:00 PM Fri & Sat: 10:00 AM - 11:00 PM Sun: 10:00 AM - 10:00 PM",
+  "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own site (an ordering service's template: 'Order online for carryout or delivery!'), whose 'Business Hours' are the shop's. Address and phone matched. OSM had 12:00-21:00 every day."
+ },
+ {
+  "id": "n4233062844",
+  "name": "Tres Leches Cafe",
+  "status": "closed",
+  "source": "https://treslechesaz.com/",
+  "evidence": "Stop by one of our 2 locations today! ... Coronado location (1302 e mcdowell RD) Mon - Fri | 6am - 7pm Sat - Sun | 7am - 7pm South PHx Location (5602 S Central Ave) Mon - Fri | 6am - 7pm Sat - Sun | 7am - 7pm van Buren Location PERMANENTLY CLOSED",
+  "note": "Read with tools/harvest.py on 2026-11-30 (its snippets stop at 'van Buren Location'), then again with curl the same day. The shop's own site marks its Van Buren location permanently closed; the page's schema.org still lists that shop at 1714 W Van Buren St, OSM's address. The other two shops are open."
+ },
+ {
+  "id": "n4507505200",
+  "name": "Bobaholic Milk Tea Lounge",
+  "status": "confirmed",
+  "source": "https://www.ilovebobaholic.com/",
+  "evidence": "Location & Hours Bobaholic Milk Tea Lounge 6135 North 35th Avenue Ste 143 Phoenix, Arizona 85017 (602) 293-3456 ... Monday 12:00 pm - 8:30 pm Tuesday 12:00 pm - 8:30 pm ... Saturday 12:00 pm - 8:30 pm Sunday 12:00 pm - 8:30 pm",
+  "hours": "Mo-Su 12:00-20:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the reader ran it, since the plain fetch saw only page data (with Square's template placeholder). The shop's own Square site; its visible 'Location & Hours' block gives this address and phone and all seven days. Its pickup data says the same. Equal to OSM."
+ },
+ {
+  "id": "n5173661301",
+  "name": "Yellow Spruce Roasters",
+  "status": "confirmed",
+  "source": "https://www.yellowspruceroasters.net/locations",
+  "evidence": "Old Town Scottsdale, AZ Our Scottsdale location is your all-day coffee spot in Old Town! ... Sunday - Thursday: 5:30am to 7:00pm Friday - Saturday: 5:30am to 9:00pm 3902 North Brown Avenue, Suite 101 Scottsdale, Arizona 85251 480.590.1935",
+  "hours": "Mo-Th 05:30-19:00; Fr-Sa 05:30-21:00; Su 05:30-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page (Old Town and a library kiosk); each card gives its hours, then its address; this card matched by address and phone. Coffee by day, wine and espresso martinis in the evening, under one span, taken whole. OSM had 07:00 openings and Friday-Saturday to 20:00."
+ },
+ {
+  "id": "n6365441729",
+  "name": "Coffee Rush",
+  "status": "confirmed",
+  "source": "https://www.coffeerush.com/",
+  "evidence": "Coffee Rush - Val Vist 53 N Val Vista Dr, Ste 100 | Gilbert, AZ 85234 Hours: Daily: 6am - 7pm GET DIRECTIONS",
+  "hours": "Mo-Su 06:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl with the locations and Chandler store pages (no hours on either). Three shops on the home page; this block matched by street address. OSM had the other two shops' hours (to 23:00). The same block's 'Sat-Sun: 6am - 11am' for the other two shops looks like a slip, so this page is worth a second read. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n8593959575",
+  "name": "Hava Java",
+  "status": "confirmed",
+  "source": "https://havajavamesa.com/contact-us",
+  "evidence": "Hava java mesa 2849 North Power Road, Mesa, Arizona 85215, United States 480-912-5282 ... Hours Monday - Thursday: 5:30am - 8pm Friday: 5:30am - 9:00pm Saturday: 6:30am - 8pm Sunday: 7:00am - 7:00pm",
+  "hours": "Mo-Th 05:30-20:00; Fr 05:30-21:00; Sa 06:30-20:00; Su 07:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: the site's contact page. One shop; address and phone matched. Coffee, wine and craft beer on tap. OSM had Saturday from 05:30."
+ },
+ {
+  "id": "n9273521225",
+  "name": "Black Cat Coffee House",
+  "status": "confirmed",
+  "source": "https://www.blackcatcoffeeaz.com/",
+  "evidence": "Phone (602) 553-2228 Location 4730 E Indian School RD Suite 120 Phoenix, AZ, 85018 Hours M-Su 6a-6p Holidays hours may vary Open 365 days a year. ... Call (602) 553-2228 from 6a - 6p",
+  "hours": "Mo-Su 06:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. The page's schema.org and site data (6am-8pm every day) equal OSM's but are not visible text; the visible text wins. Closes before 20:00 every day: leaves the late map."
+ },
+ {
+  "id": "n9931974495",
+  "name": "Café Maiko",
+  "status": "confirmed",
+  "source": "https://www.matchaaz.com/",
+  "evidence": "Cafe Hours 920 E University Dr Suite 106 Tempe, AZ 85281 Sun Mon Tues Wed Thurs 11:00 AM - 9:30 PM (five times) Fri Sat 11:00 AM - 10:00 PM (twice)",
+  "hours": "Mo-Th 11:00-21:30; Fr-Sa 11:00-22:00; Su 11:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. A day column and a time column: five days with 11:00 AM - 9:30 PM, then Friday and Saturday with 11:00 AM - 10:00 PM. The page's embedded Instagram post ('NEW HOURS ... Sun- Thurs 11am-9:30pm Fri & Sat 11am-10pm') says the same. The Arizona franchisee's own site (Matcha Cafe Maiko). OSM had closes 30 minutes earlier."
+ },
+ {
+  "id": "w1484826914",
+  "name": "Laymoon Cafe",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://www.laymoon.cafe/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The site (Wix) shows 'OFFICIALLY OPEN DOWNTOWN TEMPE ON THE CORNER OF FOREST AND 7TH 616 S FOREST AVE' and no hours; its 'ORDER ONLINE' button leads to DoorDash (a delivery app) and the rest to Instagram (not read in this pass). OSM says 24/7 (checked 2026-10-12)."
+ },
+ {
+  "id": "w153348429",
+  "name": "Luana's Coffee & Beer",
+  "status": "confirmed",
+  "source": "https://www.luanascoffee.com/",
+  "evidence": "MONDAY 7AM-9PM TUES-THURS 7am-10pm Friday 7am-12am SAT 8am-12am SUN 8am-9pm Hollar (a button that dials 602-314-5557)",
+  "hours": "Mo 07:00-21:00; Tu-Th 07:00-22:00; Fr 07:00-24:00; Sa 08:00-24:00; Su 08:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl: the page shows only the hours and a 'Hollar' button that dials 602-314-5557, OSM's phone; the site's data names 1502 W Thomas Rd. One shop. Coffee and beer. OSM had Monday and Sunday to 19:00 and Friday-Saturday to 22:00."
+ },
+ {
+  "id": "w266903696",
+  "name": "The Black Sheep",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "https://www.theblacksheepaz.com/",
+  "note": "HTTP 404 for the front page in the harvest and in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "w356403368",
+  "name": "Kneaders Bakery & Cafe",
+  "status": "needs_browser",
+  "reason": "store page not reached: the locator needs a search",
+  "page": "https://www.kneaders.com/locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The chain's front page names no store; its locations page ('Find', a zip box and a list of states: Arizona, Colorado, Idaho, Nevada, Texas, Utah) lists no stores until a state is clicked or a zip typed in, which the reader does not do. Nothing for 14183 W Bell Rd, Surprise. A chain (would be src brand)."
+ },
+ {
+  "id": "w548635061",
+  "name": "Sip Coffee & Beer House",
+  "status": "confirmed",
+  "source": "https://sipcoffeeandbeer.com/",
+  "evidence": "Hours SIP COFFEE AND BEER SCOTTSDALE 3617 N. Goldwater Blvd. Scottsdale, AZ 85251 (480) 625-3878 7am - 8pm SIP COFFEE AND BEER PHOENIX 3620 E. Indian School Rd. Phoenix, AZ 85018 ...",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl to see the whole footer (the reader's snippet set this address next to the Phoenix shop's week). Two shops in the footer; this block matched by address and phone. The hours carry no days; read as every day because OSM's table is the same every day. A coffee shop and tap house. Equal to OSM."
+ },
+ {
+  "id": "w595945545",
+  "name": "The Coffee Shop",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://thecoffeeshopaz.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop (3000 E Ray Rd, Agritopia), two blocks: 'Hours Monday - Saturday: 7am - 8pm Sunday: 8am - 4pm' and 'Open Hours Monday - Thursday: 7 am - 8 pm Friday - Saturday: 7 am - 9 pm Sunday: 8 am - 4pm'; Friday and Saturday differ. OSM has the second."
+ },
+ {
+  "id": "w635049216",
+  "name": "Sip Coffee and Beer Garage",
+  "status": "confirmed",
+  "source": "https://sipcoffeeandbeer.com/",
+  "evidence": "SIP COFFEE AND BEER PHOENIX 3620 E. Indian School Rd. Phoenix, AZ 85018 (480) 912-1699 Sun 7am - 8pm Mon 7am - 6pm Tues - Thur 7am - 8pm Fri & Sat 7am - 10pm Drive-Thru Daily 7am - 2pm",
+  "hours": "Mo 07:00-18:00; Tu-Th 07:00-20:00; Fr-Sa 07:00-22:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl to see the whole footer. Two shops in the footer; this block matched by street address (its phone, (480) 912-1699, is not OSM's; the site's locations page gives the Garage OSM's (602) 900-5188). The shop's hours, not the drive-thru's (7am-2pm daily). OSM had Sunday to Thursday to 21:00 and Friday-Saturday to midnight."
+ },
+ {
+  "id": "w835163175",
+  "name": "SoZo Coffeehouse",
+  "status": "confirmed",
+  "source": "https://sozocoffee.org/",
+  "evidence": "Come on In! Monday-Saturday 7AM-10PM Sundays CLOSED Playroom hours 8AM-12PM (Thursday-Friday Only) Live Music Every Friday and Saturday from 7PM-10PM ... +(480) 726-SOZO ... 1982 N. Alma School Rd. Chandler, AZ 85224",
+  "hours": "Mo-Sa 07:00-22:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl ('CLOSED' after 'Sundays' was not in the reader's snippets). One shop; address and phone (726-SOZO) matched. A church meets there on Sunday mornings. Equal to OSM."
+ },
+ {
+  "id": "w934510536",
+  "name": "Xanadu Coffee Co.",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.xanaducoffee.com/home",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. www.xanaducoffee.com leads to linanailspa.com, an Indonesian slot-betting page (the harvest's casino flag). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "w935169122",
+  "name": "Xtreme Bean Coffee",
+  "status": "confirmed",
+  "source": "https://xtremebean.co/",
+  "evidence": "Hours Monday - Thursday: 5:00AM to 8:00PM Friday - Sunday: 5:00AM to 8:00PM Follow Us ... Contact (480) 820-0333 1707 E. Southern Avenue Tempe, AZ 85282",
+  "hours": "Mo-Su 05:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the contact page says the same. OSM had Monday to Thursday to 18:00."
+ },
+ {
+  "id": "w986464282",
+  "name": "Maple House",
+  "status": "confirmed",
+  "source": "https://maplehouseaz.com/",
+  "evidence": "HOURS Sunday - Thursday | 7am - 9pm Friday - Saturday | 7am - 11pm ... hours & info 198 W Boston St | Chandler | Arizona 85225 480-247-8727 Sunday - Thursday | 7am - 9pm Friday - Saturday | 7am - 11pm",
+  "hours": "Mo-Th 07:00-21:00; Fr-Sa 07:00-23:00; Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. Coffee, craft beer, wine, cocktails and food under one span, taken whole. Equal to OSM."
+ }
+]
