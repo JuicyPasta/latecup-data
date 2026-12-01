@@ -1,0 +1,54 @@
+{
+ "id": "n3344262963",
+ "name": "Mojo Coffee House",
+ "hours": [
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-19:00",
+ "src": "shop",
+ "source": "https://mojocoffeehouse.com/pages/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00\"; the shop's own source wins. Read: Locations Lower Garden District 1500 Magazine Street New Orleans, LA 70130 Mon - Sun: 6am to 7pm CALL US Uptown 4700 Freret Street New Orleans LA 70115 Mon - Sun: 6am to 7pm CALL US Irish Channel - Mojo Coffee Roasters Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The site's locations page: three shops, each its name, street and city, then its hours; the Uptown card matched by street address (OSM has no phone). Closes before 20:00 every day: leaves the late map. OSM had 23:00 closes and 07:00 opens on the weekend."
+}

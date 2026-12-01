@@ -1,0 +1,9 @@
+{
+ "id": "n3519334671",
+ "name": "The Market Cafe",
+ "exclude": true,
+ "source": "https://www.marketcafenola.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "08:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A Cajun and Creole restaurant with cocktails, a breakfast buffet and live jazz on its patio; the page names no coffee. Its hours there (Tue, Wed 8:00 AM - 5:00 PM; Fri, Sat to 10:00 PM; Sun, Mon, Thur to 9:00 PM) differ from OSM's and were not taken. Read: The Market Cafe, a family-owned and operated dining establishment since 1982, occupies the second oldest building in the French Market ... Please review our menus to view all of our Cajun and Creole Cuisine selections ... We serve delicious cocktails made from scratch"
+}

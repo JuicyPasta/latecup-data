@@ -1,0 +1,54 @@
+{
+ "id": "n332239446",
+ "name": "EnVie",
+ "hours": [
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-23:00; Fr-Sa 07:00-24:00; Su 07:00-23:00",
+ "src": "shop",
+ "source": "http://www.cafeenvie.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:00-00:00; Sa-Su 07:00-01:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-00:00; Sa-Su 07:00-01:00\"; the shop's own source wins. Read: Envie Espresso Bar & Cafe Espresso - breakfast - full bar 1241 decatur 7am-11pm Sun-Thu 7am-midnight Fri-Sat ... 1241 decatur st. nola 70116 504.524.3689 su-th 7a–11p fri-sa 7a–midnight Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. The page gives this shop's hours twice, the same both times; address and phone matched. Two more addresses on the page (307 Chartres St, 637 N. Carrollton Ave) have their own hours. An espresso bar and cafe with a full bar: one span, taken whole. OSM had Monday to Friday to midnight and the weekend to 01:00."
+}

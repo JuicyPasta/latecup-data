@@ -1,0 +1,9 @@
+{
+ "id": "n1506447918",
+ "name": "Cochon Butcher",
+ "exclude": true,
+ "source": "https://cochonbutcher.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 10:00-22:00;Fr-Sa 10:00-23:00;Su 10:00-16:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A butcher shop and counter-service sandwich restaurant with a bar ('Butcher is a casual counter service type of place'; its sister restaurant Cochon is next door); the page names no coffee. OSM tags it a cafe and a butcher. Its hours there (Daily, 11 am - 10 pm) differ from OSM's and were not taken. Read: Cochon Butcher is a tribute to Old-World butcher and charcuterie shops ... Our menu features specialty sandwiches, small plates and daily lunch and dinner specials ... Enjoy our curated cocktail and wine lists and craft beers ... Serving Lunch & Dinner Daily, 11 am - 10 pm"
+}

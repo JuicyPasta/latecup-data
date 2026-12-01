@@ -1,0 +1,99 @@
+[
+ {
+  "id": "n13731657528",
+  "name": "Royal Roastery",
+  "status": "confirmed",
+  "source": "https://royalroastery.com/pages/new-orleans",
+  "evidence": "Visible: 'Open Till Midnight · Four Locations' ... 1180 Terry Parkway, Suite 103 Terrytown, LA 70056 (504) 800-8555 ... Open Until Midnight Every Night. schema.org: CafeOrCoffeeShop 'Royal Roastery New Orleans', 1180 Terry Parkway, Suite 103, +15048008555, openingHours 'Mo-Su 07:00-00:00'",
+  "hours": "Mo-Su 07:00-24:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The shop's page for its first branch; address and phone matched. The visible text gives only the close (midnight every night), no opening time; the page's schema.org (not visible text) is taken because it equals OSM's hours (docs/accuracy.md), and its midnight close is the visible one. A cafe, roastery and nut shop (Arabic coffee, gelato, Middle Eastern sweets; dine in); four shops (Terrytown, Houston, two in Richardson, TX)."
+ },
+ {
+  "id": "n1506447918",
+  "name": "Cochon Butcher",
+  "status": "not_a_cafe",
+  "source": "https://cochonbutcher.com/",
+  "evidence": "Cochon Butcher is a tribute to Old-World butcher and charcuterie shops ... Our menu features specialty sandwiches, small plates and daily lunch and dinner specials ... Enjoy our curated cocktail and wine lists and craft beers ... Serving Lunch & Dinner Daily, 11 am - 10 pm",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. A butcher shop and counter-service sandwich restaurant with a bar ('Butcher is a casual counter service type of place'; its sister restaurant Cochon is next door); the page names no coffee. OSM tags it a cafe and a butcher. Its hours there (Daily, 11 am - 10 pm) differ from OSM's and were not taken."
+ },
+ {
+  "id": "n332239446",
+  "name": "EnVie",
+  "status": "confirmed",
+  "source": "http://www.cafeenvie.com/",
+  "evidence": "Envie Espresso Bar & Cafe Espresso - breakfast - full bar 1241 decatur 7am-11pm Sun-Thu 7am-midnight Fri-Sat ... 1241 decatur st. nola 70116 504.524.3689 su-th 7a–11p fri-sa 7a–midnight",
+  "hours": "Mo-Th 07:00-23:00; Fr-Sa 07:00-24:00; Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. The page gives this shop's hours twice, the same both times; address and phone matched. Two more addresses on the page (307 Chartres St, 637 N. Carrollton Ave) have their own hours. An espresso bar and cafe with a full bar: one span, taken whole. OSM had Monday to Friday to midnight and the weekend to 01:00."
+ },
+ {
+  "id": "n3344262963",
+  "name": "Mojo Coffee House",
+  "status": "confirmed",
+  "source": "https://mojocoffeehouse.com/pages/locations",
+  "evidence": "Locations Lower Garden District 1500 Magazine Street New Orleans, LA 70130 Mon - Sun: 6am to 7pm CALL US Uptown 4700 Freret Street New Orleans LA 70115 Mon - Sun: 6am to 7pm CALL US Irish Channel - Mojo Coffee Roasters",
+  "hours": "Mo-Su 06:00-19:00",
+  "src": "shop",
+  "late": false,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The site's locations page: three shops, each its name, street and city, then its hours; the Uptown card matched by street address (OSM has no phone). Closes before 20:00 every day: leaves the late map. OSM had 23:00 closes and 07:00 opens on the weekend."
+ },
+ {
+  "id": "n3519334671",
+  "name": "The Market Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.marketcafenola.com/",
+  "evidence": "The Market Cafe, a family-owned and operated dining establishment since 1982, occupies the second oldest building in the French Market ... Please review our menus to view all of our Cajun and Creole Cuisine selections ... We serve delicious cocktails made from scratch",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. A Cajun and Creole restaurant with cocktails, a breakfast buffet and live jazz on its patio; the page names no coffee. Its hours there (Tue, Wed 8:00 AM - 5:00 PM; Fri, Sat to 10:00 PM; Sun, Mon, Thur to 9:00 PM) differ from OSM's and were not taken."
+ },
+ {
+  "id": "n5473737121",
+  "name": "Envie",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "http://www.cafeenvie.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the whole page. The site gives Envie at 1241 Decatur St (504.524.3689) and two more addresses (307 Chartres St, (504) 529-9641; 637 N. Carrollton Ave, (504) 324-8176); neither 308 Decatur St nor OSM's phone ((504) 598-5374) is on it. Not proof it closed."
+ },
+ {
+  "id": "n9762759037",
+  "name": "Mochi Machi",
+  "status": "confirmed_second_look",
+  "source": "https://mochimachidonut.com/",
+  "evidence": "About Our Donut Cafe ... Location Contact Us Map View 丨 1820 Dickory Ave #F, Harahan, LA 70123 Tel: 504-354-1812 Mon. - Sun.: 11:00am - 8:30pm",
+  "hours": "Mo-Su 11:00-20:30",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own site (built by its point-of-sale, Honorpos, with online ordering); the hours sit in its Location block with the address and phone, which matched. A mochi donut cafe. OSM had Monday closed and 08:30 opens. Publish guard: read again with curl on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "w317878465",
+  "name": "Fair Grinds Coffeehouse",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "http://fairgrinds.com/",
+  "note": "HTTP 404 for the front page in the harvest and in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "w327271025",
+  "name": "Zotz Coffee",
+  "status": "confirmed",
+  "source": "https://www.zotzcafe.com/",
+  "evidence": "ADDRESS 8210 Oak St New Orleans, LA 70118 HOURS Mon - Fri: 7am - 11pm Sat - Sun: 7am - 11pm CONTACT 504-861-2224 Owner@zotzcafe.com",
+  "hours": "Mo-Su 07:00-23:00",
+  "src": "shop",
+  "late": true,
+  "addr": "8210 Oak St",
+  "checked": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the address. One shop; phone matched; the page's house number is 8210 (its site data says the same), OSM's 8212. The page's site data (Wix business hours: 07:00 to 01:00, Saturday to midnight) is not visible text and disagrees; the visible text wins. OSM had 07:00-01:00 every day."
+ }
+]

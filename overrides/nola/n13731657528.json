@@ -1,0 +1,54 @@
+{
+ "id": "n13731657528",
+ "name": "Royal Roastery",
+ "hours": [
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-24:00",
+ "src": "shop",
+ "source": "https://royalroastery.com/pages/new-orleans",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-24:00",
+ "note": "Agrees with OpenStreetMap. Read: Visible: 'Open Till Midnight · Four Locations' ... 1180 Terry Parkway, Suite 103 Terrytown, LA 70056 (504) 800-8555 ... Open Until Midnight Every Night. schema.org: CafeOrCoffeeShop 'Royal Roastery New Orleans', 1180 Terry Parkway, Suite 103, +15048008555, openingHours 'Mo-Su 07:00-00:00' Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The shop's page for its first branch; address and phone matched. The visible text gives only the close (midnight every night), no opening time; the page's schema.org (not visible text) is taken because it equals OSM's hours (docs/accuracy.md), and its midnight close is the visible one. A cafe, roastery and nut shop (Arabic coffee, gelato, Middle Eastern sweets; dine in); four shops (Terrytown, Houston, two in Richardson, TX)."
+}
