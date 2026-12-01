@@ -1,0 +1,21 @@
+[
+ {
+  "id": "n12902761636",
+  "name": "Tennessee Cobbler Company",
+  "status": "skipped",
+  "reason": "hours only in a food-truck calendar",
+  "page": "https://www.tncobblerco.com/",
+  "note": "Read with tools/harvest.py and, by the reader, tools/harvest_browser.mjs on 2026-11-30. The home page says '1312 MCGAVOCK PIKE IN EAST NASHVILLE! *See schedule below for hours!'; the schedule below is an embedded StreetFoodFinder calendar of the trucks' stops (the embed read once with curl; the listing site itself not read): dated stops, not regular weekly hours, and not the shop's own page. The footer gives the commissary kitchen, 975 Main Street Suite 4 ('This is not a Brick & Mortar site!'). A cobbler bakery with food trucks; OSM tags it a dessert restaurant."
+ },
+ {
+  "id": "n13711979348",
+  "name": "7 Brew",
+  "status": "confirmed",
+  "source": "https://locations.7brew.com/tn/smyrna/800-isabella-lane",
+  "evidence": "800 Isabella Lane 7 Brew Coffee Smyrna, TN ... CONTACT (479) 358-9274 800 Isabella Lane Smyrna, TN 37167 ... HOURS Monday 5:30 AM - 10:00 PM ... Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM",
+  "hours": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM's link is the chain's home page; its 'Find a 7 Brew' locator (locations.7brew.com; the Smyrna list read with curl) leads to this stand's own page, whose HOURS block the plain fetch saw empty, so the reader ran the browser on it. Matched by street address and phone. schema.org says the same. Equal to OSM. A drive-thru stand ('a high-energy drive-thru'): no seats, possibly not a cafe for the map, left for the coordinator."
+ }
+]
