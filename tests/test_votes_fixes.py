@@ -604,6 +604,10 @@ def test_no_install_id_in_any_output_file(site, repo, tmp_path, monkeypatch, cap
     monkeypatch.setattr(votes.http, "get", lambda url, **_: csv(*rows).encode())
     monkeypatch.setattr(votes, "now_iso", lambda: NOW)
     monkeypatch.setattr(votes, "allows", allows_of(site))
+    # The repository's own quarantine.json changes with each app release (an
+    # App Review window is quarantined by platform and date); this test is
+    # about what is published, not about those windows.
+    monkeypatch.setattr(votes, "load_quarantine", lambda path=None: [])
     assert votes.main(["--site", str(site), "--repo", str(repo), "--plan", str(plan)]) == 0
     said = capsys.readouterr()
     assert out.read_text() == "changed=true\nledger=true\nproblem=false\n"
