@@ -1,0 +1,49 @@
+{
+ "id": "w379194369",
+ "name": "West China Tea House",
+ "hours": [
+  [],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    600,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo off; Tu-Th 10:00-22:00; Fr-Su 11:00-23:00",
+ "src": "shop",
+ "source": "https://westchinatea.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Th 10:00-20:00; Fr-Su 11:00-21:00",
+ "note": "OpenStreetMap said \"Tu-Th 10:00-20:00; Fr-Su 11:00-21:00\"; the shop's own source wins. Read: West China Tea Company 1715 E 7th St Austin, TX 78702 United States of America Tuesday-Thursday 10am-10pm Friday-Sunday 11am-11pm Closed Monday Call us at 512-887-8324 Read with tools/harvest.py on 2026-11-30. One shop; matched by street address and phone. Tea service and retail ('Join us for tea service or retail. Walk-ins always welcome!'). OSM had 20:00 and 21:00 closes."
+}

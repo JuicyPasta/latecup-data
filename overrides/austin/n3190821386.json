@@ -1,0 +1,9 @@
+{
+ "id": "n3190821386",
+ "name": "Kerbey Lane Cafe",
+ "exclude": true,
+ "source": "https://www.kerbeylanecafe.com/locations/south",
+ "checked": "2026-11-30",
+ "osm_hours": "Fr-Sa 07:00-24:00; Su-Th 07:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. A restaurant by its own page (all-day breakfast, lunch and dinner, 'since 1980'; Kerbey Lane Cafe has several Austin locations). Its schema.org hours (Su-Th 07:00-22:00, Fr-Sa 07:00-24:00) equal OSM's and were not taken; the visible text gives only the holiday schedule. Read: Our South Lamar location is known for all day breakfast, lunch, and dinner, featuring Austin favorites like fluffy pancakes, Kerbey queso, housemade entrées ... As a go to dog friendly restaurant in Austin, our South Lamar patio makes it easy to dine out"
+}

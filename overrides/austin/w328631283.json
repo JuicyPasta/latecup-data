@@ -1,0 +1,54 @@
+{
+ "id": "w328631283",
+ "name": "Halcyon",
+ "hours": [
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ],
+  [
+   [
+    420,
+    1560
+   ]
+  ],
+  [
+   [
+    420,
+    1560
+   ]
+  ],
+  [
+   [
+    420,
+    1560
+   ]
+  ],
+  [
+   [
+    420,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 07:00-24:00; Th-Sa 07:00-02:00; Su 07:00-24:00",
+ "src": "shop",
+ "source": "https://www.halcyoncoffeebar.com/warehouse-district",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-We 07:30-00:00; Th-Fr 07:30-02:00; Sa 08:00-02:00; Su 08:00-00:00",
+ "note": "OpenStreetMap said \"Mo-We 07:30-00:00; Th-Fr 07:30-02:00; Sa 08:00-02:00; Su 08:00-00:00\"; the shop's own source wins. Read: Warehouse District • Located on the iconic 4th street in Downtown Austin ... Hours 7am to 12am Sun-Wed 7am to 2am Thu-Sat Come find your Halcyon! Read with tools/harvest.py on 2026-11-30; the page was read once more with curl the same day. The site has three shops in three cities (Warehouse District in Austin, Blue Star in San Antonio, Dallas); this is its Austin page. It gives no street number or phone (its Contact link is an email address), so the tie is the city and '4th street in Downtown Austin' (OSM: 218 Lavaca St, 78701). A coffee and cocktail bar with one set of hours, taken whole. OSM had 07:30 and 08:00 openings."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n8958597038",
+ "name": "Café Crème",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://cafecremeaustin.com/locations/downtown",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Café Crème - Downtown Full dine-in café in downtown Austin ... 710 W Cesar Chavez St, Austin, TX 78701 Get Directions (512) 730-0377 info@cafecremeaustin.com Daily: 7:00 AM - 9:00 PM ... Café Crème - Downtown ... Open Every Day from 7am-9pm Read with tools/harvest_browser.mjs on 2026-11-30: the plain fetch saw only the page's schema.org (the same hours), so the reader of this pass ran the browser on it. Two shops on the site (Downtown, Oltorf); matched by street address and phone. Coffee, crêpes and cocktails under one set of hours. Equal to OSM."
+}

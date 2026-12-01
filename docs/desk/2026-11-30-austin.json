@@ -1,0 +1,419 @@
+[
+ {
+  "id": "n10919929226",
+  "name": "La Madeleine",
+  "status": "confirmed",
+  "source": "https://lamadeleine.com/locations/austin-mueller",
+  "evidence": "Austin Mueller ... Mueller 1201 Barbara Jordan Boulevard Bldg 11, Ste 100 Austin, TX 78723 512-366-3825 Sunday 7:00am-9:30pm Monday 7:00am-9:30pm Tuesday 7:00am-9:30pm Wednesday 7:00am-9:30pm Thursday 7:00am-9:30pm Friday 7:00am-9:30pm Saturday 7:00am-9:30pm",
+  "hours": "Mo-Su 07:00-21:30",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the chain's own store page. OSM's link is the chain's home page, which shows only MENU and ORDER NOW (in a browser too), and its locations page draws nothing with curl or in a browser (read once each); the store page's address follows the pattern of the one the DFW pass read (lamadeleine.com/locations/addison-montfort). Matched by street address and phone. The site's library of notices (page data, among them 'Dining Room closed - open for Catering only') names no store and is not on this page. Equal to OSM. A chain (French bakery-café, over 85 shops)."
+ },
+ {
+  "id": "n11111850805",
+  "name": "Cuppa Austin Coffee",
+  "status": "confirmed",
+  "source": "https://www.cuppaaustin.com/",
+  "evidence": "HOURS Mon - Fri 6:30 am - 7:00 pm Sat - Sun 7:00 am - 7:00 pm CONTACT Info@cuppaaustin.com 9225 W Parmer Ln b101 Austin, TX 78717",
+  "hours": "Mo-Fr 06:30-19:00; Sa-Su 07:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. Closes before 20:00 every day: leaves the late map. OSM had 21:00 every day."
+ },
+ {
+  "id": "n11534850749",
+  "name": "Hui Lau Shan",
+  "status": "skipped",
+  "reason": "no hours on the brand's page",
+  "page": "https://huilaushan.us/locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30; the locations page was read once more with curl to see past the reader's cap. The chain's list (15 shops) has 'Austin ... 7020 Easy Wind Drive Ste 150, Austin TX' (OSM's address) with no hours and no phone; its 'Order Now' link is DoorDash's order.online, not a source. Hui Lau Shan is a Hong Kong dessert chain (would be src brand)."
+ },
+ {
+  "id": "n12863458629",
+  "name": "Terrazzo Tea",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://www.terrazzotea.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Squarespace site: in a browser the home and About pages show the shop's story, catering and a contact form, with no address or hours. Its 'ORDER HERE' link is its Square site (terrazzo-tea.square.site), another host, not read."
+ },
+ {
+  "id": "n13294809756",
+  "name": "Super Burrito at The Water Tank",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://ilovesuperburrito.com/superburritoatthewatertank",
+  "note": "HTTP 403 in the harvest and a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through. By its name a burrito shop: possibly not a café."
+ },
+ {
+  "id": "n13776620882",
+  "name": "Neighbors Café",
+  "status": "confirmed",
+  "source": "https://www.1hotels.com/austin/taste/neighbors",
+  "evidence": "Neighbors Café & Wine Bar ... (737) 415-9815 ... grab and go snacks, cold pressed juices, coffee and more ... FOOD HOURS: Sun - Thurs | 6:30am - 8pm Fri - Sat | 6:30am - 9pm BAR HOURS: Sun - Thurs | 6:30am - 10pm Fri - Sat | 6:30am - 11pm ... 1 Hotel Austin 96 Red River Street",
+  "hours": "Mo-Th 06:30-20:00; Fr-Sa 06:30-21:00; Su 06:30-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. The café of the 1 Hotel Austin ('Neighbors Café & Wine Bar'). Separate food and bar hours: the FOOD HOURS are taken as the café's; the BAR HOURS (to 22:00, Fri-Sat 23:00) are the wine bar's and were not. Matched by phone and street address. OSM had 06:00-21:00 every day."
+ },
+ {
+  "id": "n14006967001",
+  "name": "Sa-Tén",
+  "status": "confirmed",
+  "source": "https://www.sa-ten.com/location/second-location/",
+  "evidence": "Hours & Location 916 Springdale Rd Bldg 3, Ste 101, Austin, TX 78702 512-524-1544 Monday - Sunday 7 am - 9 pm",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's one 'Hours & Location' page (its home page, read once more with curl, names no other shop). Matched by street address and phone. Equal to OSM. OSM has this shop twice: n14069363401 'Sa-Tén @ Canopy' is the same address and site. A coffee lounge with Japanese-inspired dishes 'from breakfast through dinner'."
+ },
+ {
+  "id": "n14049407601",
+  "name": "Purely Provisions",
+  "status": "confirmed",
+  "source": "https://www.purelyprovisions.com/",
+  "evidence": "Purely Provisions is a vibrant hybrid destination where coffee, cuisine, and craft beverages come together ... 8am - 2pm 8am - 9pm 8am - 9pm 8am - 9pm 8am - 11pm 8am - 11pm 10am - 2pm OUR HOURS: MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY",
+  "hours": "Mo 08:00-14:00; Tu-Th 08:00-21:00; Fr-Sa 08:00-23:00; Su 10:00-14:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl to see the whole table (the reader kept three of its lines). A time column and a day column, in order. One shop, 'in downtown Round Rock' by the site's own description; the page gives no street address. Coffee, food and cocktails under one set of hours, taken whole. Equal to OSM. Possibly a restaurant and bar to the coordinator."
+ },
+ {
+  "id": "n14069363401",
+  "name": "Sa-Tén @ Canopy",
+  "status": "confirmed",
+  "source": "https://www.sa-ten.com/location/second-location/",
+  "evidence": "Hours & Location 916 Springdale Rd Bldg 3, Ste 101, Austin, TX 78702 512-524-1544 Monday - Sunday 7 am - 9 pm",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by street address (OSM has no phone for this node). Equal to OSM. The same shop as n14006967001 'Sa-Tén' (same address and site): OSM has it twice."
+ },
+ {
+  "id": "n14069371202",
+  "name": "Ani's Day & Night",
+  "status": "confirmed",
+  "source": "https://anisdayandnight.com/",
+  "evidence": "Ani's Day and Night is a community-oriented coffee shop and bar ... 7107 East Riverside Drive Austin, TX 78741 ... Hours Wed, Thur, Fri, Sat : 7:00 AM - 11:00 PM Sun, Mon, Tue : 7:00 AM - 9:00 PM ... Call us at (737)-738-1850",
+  "hours": "Mo-Tu 07:00-21:00; We-Sa 07:00-23:00; Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl to see the whole hours block. One shop; address matched (OSM has no phone). A coffee shop and bar with one set of hours, taken whole. Equal to OSM."
+ },
+ {
+  "id": "n14212927069",
+  "name": "Shake Smart",
+  "status": "confirmed",
+  "source": "https://shakesmart.com/store_locations/university-of-texas/",
+  "evidence": "Shake Smart is located at the University of Texas directly inside the Texas Union ... phone 512.222.8915 ... hours monday-friday: 10am-7pm closed on weekends! University of Texas 2308 Whitis Ave, Austin, TX, USA",
+  "hours": "Mo-Fr 10:00-19:00; Sa-Su off",
+  "src": "brand",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. A shake and smoothie bar that also serves coffee (its menu: shakes, bowls, coffee, sandwiches, oatmeal, wraps). Closes before 20:00 every day: leaves the late map. OSM had 11:00-20:00. Shake Smart is a chain."
+ },
+ {
+  "id": "n14269246001",
+  "name": "Strangelove",
+  "status": "confirmed",
+  "source": "https://strangelove.wine/",
+  "evidence": "Bottles of wine, wine club subscriptions, roasted coffee beans, merch, and coffee catering orders are available to order online ... MENUS CAFE MENU ... 2614 E Cesar Chavez Street Austin, TX 78702 Hours Tuesday-Saturday 5pm-1am ... (512)-337-2170",
+  "hours": "Tu-Sa 17:00-01:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page and its two menu pages were read with curl the same day (the menus are PDF links, not read; the pages carry the same hours). A café and wine bar ('Cafe Menu', a wine shop and wine club; the site asks visitors whether they are 21) with one set of hours, evenings only, taken whole. Matched by street address and phone. Equal to OSM. Possibly a wine bar to the coordinator. Google reviews on the page mention coffee on a Sunday morning; not used."
+ },
+ {
+  "id": "n1488693500",
+  "name": "Conscious Cravings",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.consciouscravingsaustin.com/",
+  "note": "HTTP 403 in the harvest and a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n1937536449",
+  "name": "El Chilito Cafe y Cantina",
+  "status": "not_a_cafe",
+  "source": "https://www.elchilito.com/",
+  "evidence": "El Chilito was born as a fast-casual approach to El Chile, a contemporary take on modern Tex-Mex dining ... We offer a full espresso bar that complements our Tex-Mex and interior Mexican influences. ... Join El Chilito Tacos y Cafe Rewards",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day for the whole page. A fast-casual Tex-Mex taco restaurant with an espresso bar, by its own words. Its Manor Rd hours there (Monday - Saturday 7:30am - 10pm, Sunday 7:30am - 9pm; matched by street address) were not taken."
+ },
+ {
+  "id": "n2507491258",
+  "name": "Cherrywood Coffee House",
+  "status": "confirmed",
+  "source": "https://cherrywoodcoffeehouse.com/",
+  "evidence": "1400 E 38 1/2 St | SUN - FRI: 7 AM - 9 PM | SAT: 7 AM - 10 PM ... Hours SUN - FRI: 7 AM - 9 PM SAT: 7 AM - 10 PM ... 1400 E 38 1/2 St Austin, TX 78722",
+  "hours": "Mo-Fr 07:00-21:00; Sa 07:00-22:00; Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. The page's schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n3181892455",
+  "name": "Bennu Coffee",
+  "status": "confirmed",
+  "source": "https://www.bennucoffee.com/2001-e-mlk-blvd",
+  "evidence": "LOCATION 2001 E MLK BLVD Austin, TX 78702 PHONE (512) 478-4700 ... What are your hours of operation? Bennu Coffee is open 24 hours a day, 7 days a week",
+  "hours": "Mo-Su 00:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the shop's own page (Bennu Coffee East), linked from the home page's Locations menu, which the reader did not follow. Matched by street address and phone. The home page says the same for all three shops ('3 LOCATIONS ... 24 HOURS A DAY, 7 DAYS A WEEK'). Equal to OSM."
+ },
+ {
+  "id": "n3190821386",
+  "name": "Kerbey Lane Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.kerbeylanecafe.com/locations/south",
+  "evidence": "Our South Lamar location is known for all day breakfast, lunch, and dinner, featuring Austin favorites like fluffy pancakes, Kerbey queso, housemade entrées ... As a go to dog friendly restaurant in Austin, our South Lamar patio makes it easy to dine out",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. A restaurant by its own page (all-day breakfast, lunch and dinner, 'since 1980'; Kerbey Lane Cafe has several Austin locations). Its schema.org hours (Su-Th 07:00-22:00, Fr-Sa 07:00-24:00) equal OSM's and were not taken; the visible text gives only the holiday schedule."
+ },
+ {
+  "id": "n3533712652",
+  "name": "Wright Bros. Brew & Brew",
+  "status": "confirmed",
+  "source": "https://www.thebrewandbrew.com/",
+  "evidence": "The Brew and Brew is an old-school East Austin coffee shop, bar and all-day cafe ... LOCATION 500 San Marcos Street #105 Austin, Texas 78702 HOURS 7:00am - 8:00pm Everyday ... Mon 7:00AM to 8PM ... Sun 7:00AM to 8PM",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. A coffee shop, bar and all-day café with one set of hours, taken whole. The page's schema.org and data say the same. OSM had 08:00-24:00 every day."
+ },
+ {
+  "id": "n3849771106",
+  "name": "Picnik",
+  "status": "not_a_cafe",
+  "source": "https://picnikaustin.com/",
+  "evidence": "At our flagship restaurant in Austin, TX you can enjoy a full kitchen menu, including all-day brunch, enhanced coffee drinks + bone broth, and our signature cocktails and more! ... we are walk-in only and do not take reservations unless it is for parties of 8 or more",
+  "note": "Read with tools/harvest.py on 2026-11-30. A restaurant by its own page (4801 Burnet Road, matched by address and phone). Its hours there ('Grab & Go: Open daily starting at 7am', no closing time; 'Dining Room & Full Menu: Mon - Sunday: 9am - 8pm') were not taken."
+ },
+ {
+  "id": "n4388701189",
+  "name": "Teapioca Lounge",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://teapiocalounge.com/store-locator/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and support pages: no shops). Then the chain's store locator, once with curl and once in a browser: it lists 'Scofield Farms 1700 W Parmer Ln Suite 210 Austin Texas 78727' (OSM's address and branch) with a Directions link and no hours. Its search data was not read (three pages already read on the site). A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n4484662938",
+  "name": "Houndstooth Coffee",
+  "status": "confirmed",
+  "source": "https://houndstoothcoffee.com/cafes/rock-rose/",
+  "evidence": "Rock Rose ... All cafes open 7 days a week. (512) 243-7963 11501 ROCK ROSE STE 118 AUSTIN, TX 78758 MON - SUN: 7 AM - 9 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's own page on the Houndstooth site; matched by street address and phone. Coffee, beer, wine and cocktails under one set of hours. Equal to OSM."
+ },
+ {
+  "id": "n4486035546",
+  "name": "The Yard Milkshake Bar",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.theyardmilkshakebar.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch read nothing). The home page's store list (a Storepoint locator) shows no hours in its visible text. Its data for 3400 Esperanza Xing has Mo-We and Su 11:00-21:00, Fr-Sa 11:00-22:00 and Thursday CLOSED, as at most of the chain's shops (Thanksgiving left in, likely). OSM says 12:00-22:00 every day, so it is not taken. A milkshake chain (28 shops)."
+ },
+ {
+  "id": "n573843025",
+  "name": "Epoch Coffee",
+  "status": "confirmed",
+  "source": "https://epochcoffee.com/",
+  "evidence": "Stores Epoch @ North Loop 221 W North Loop Blvd, Austin, Texas 78751 (512) 454-3762 Open 24/6! Monday we close at midnight and then reopen at 6am the following day!",
+  "hours": "Mo 00:00-24:00; Tu 06:00-24:00; We-Su 00:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl the same day. Three shops on the page; the North Loop block matched by street address (OSM has no phone). Read as open around the clock but for Monday midnight to Tuesday 6 AM. The 'holiday hours' line is the caption of an Instagram post in the page's feed, not the shops' hours. OSM had 24/7."
+ },
+ {
+  "id": "n6039911717",
+  "name": "Better Half Coffee & Cocktails",
+  "status": "confirmed",
+  "source": "https://www.betterhalfbar.com/",
+  "evidence": "406 WALSH ST (512) 645-0786 (voicemail only) REGULAR HOURS Monday: 8:00am - 3:00pm Tuesday - Thursday: 8:00am - 10:00pm Friday: 8:00am - 11:00pm (8am - 10:30pm kitchen) Saturday: 8:00am - 11:00pm (8am - 10:30pm kitchen) Sunday: 8:00am - 10:00pm",
+  "hours": "Mo 08:00-15:00; Tu-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The regular hours, not the holiday list beside them. An all-day café with coffee and cocktails, one set of hours, taken whole; the doors' hours, not the kitchen's. Matched by street address and phone. OSM had Sunday to 20:00."
+ },
+ {
+  "id": "n7111030356",
+  "name": "The Pershing Café",
+  "status": "confirmed",
+  "source": "https://thepershing.com/pershing-cafe/",
+  "evidence": "Pershing Cafe 2501 E 5th St., Austin, TX 78702 MON-SUN 7AM-8PM",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. The café's own page; matched by street address. The hours after it in the footer (SUN-MON: CLOSED, TUES-FRI: 4PM - 12AM, SAT: 4PM - 1AM) are Pershing House's, the group's other venue at 2415B E 5th St, and were not used. Equal to OSM."
+ },
+ {
+  "id": "n7857825863",
+  "name": "85°C",
+  "status": "skipped",
+  "reason": "only locator data, differs from OSM",
+  "page": "https://www.85cbakerycafe.com/location/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the chain's 'Find a Location' page lists six California stores by default and needs a search. Its own locator data near Austin (the store search the page makes, read once with curl: wp-admin/admin-ajax.php?action=store_search) has '85°C Austin, TX (Airport Blvd)', 6929 Airport Blvd. #197, (512) 436-8198, 12:00 PM - 8:00 PM every day; OSM has Mo-Th 08:45-20:00, Fr-Su 08:45-20:30 (phone 436-8189), so it is not taken. A chain."
+ },
+ {
+  "id": "n8534834263",
+  "name": "Teapioca",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://teapiocalounge.com/store-locator/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and support pages: no shops). Then the chain's store locator, once with curl and once in a browser: it lists 'Parkline 11301 Lakeline Blvd. Suite 220 Austin Texas 78717' (OSM's address and branch) with a Directions link and no hours. Its search data was not read (three pages already read on the site). A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n8535263950",
+  "name": "85°C",
+  "status": "confirmed",
+  "source": "https://www.85cbakerycafe.com/location/",
+  "evidence": "Locator data for '85°C Lakeline, TX', 11301 Lakeline Blvd. #140, Austin TX 78717, (512) 614-1331: Monday 9:00 AM - 8:00 PM, Tuesday to Saturday the same, Sunday 9:00 AM - 8:00 PM",
+  "hours": "Mo-Su 09:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the store search of the chain's own locator. Its 'Find a Location' page (read in a browser) lists California stores by default and shows Austin's only after a search; the data is the search near Austin (wp-admin/admin-ajax.php?action=store_search). Matched by street address and phone. Not visible text: taken because it equals OSM's hours. A chain (bakery café)."
+ },
+ {
+  "id": "n8660640956",
+  "name": "Whipped Bakery & Cafe",
+  "status": "confirmed",
+  "source": "https://www.whippedatx.com/",
+  "evidence": "Order on website NOT IG Mon-Sat 8am to 8pm 15609 Ronald Reagan Blvd Bldg B220, Leander, TX 78641 10700 Anderson Mill Rd UNIT 109, Austin, TX 78750 ... HOURS Monday - Saturday 8:00 AM to 8:00 PM",
+  "hours": "Mo-Sa 08:00-20:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops (Leander, Anderson Mill) under one set of hours; matched by street address. Sunday is not listed: closed, as OSM has it. The page's script data (Tuesday to Friday from 07:00) is not visible text and was not used. Equal to OSM."
+ },
+ {
+  "id": "n8958597038",
+  "name": "Café Crème",
+  "status": "confirmed",
+  "source": "https://cafecremeaustin.com/locations/downtown",
+  "evidence": "Café Crème - Downtown Full dine-in café in downtown Austin ... 710 W Cesar Chavez St, Austin, TX 78701 Get Directions (512) 730-0377 info@cafecremeaustin.com Daily: 7:00 AM - 9:00 PM ... Café Crème - Downtown ... Open Every Day from 7am-9pm",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the plain fetch saw only the page's schema.org (the same hours), so the reader of this pass ran the browser on it. Two shops on the site (Downtown, Oltorf); matched by street address and phone. Coffee, crêpes and cocktails under one set of hours. Equal to OSM."
+ },
+ {
+  "id": "n9139971187",
+  "name": "Teapioca Lounge",
+  "status": "needs_browser",
+  "reason": "no hours in a browser either",
+  "page": "https://teapiocalounge.com/store-locator/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (home and support pages: no shops). Then the chain's store locator, once with curl and once in a browser: it lists 'Sky Ridge 2000 S Interstate 35 Suite N1 Round Rock TX 78681' (OSM's address and branch) with a Directions link and no hours. Its search data was not read (three pages already read on the site). A franchise chain (would be src brand)."
+ },
+ {
+  "id": "n919335942",
+  "name": "Bennu Coffee Shop",
+  "status": "confirmed",
+  "source": "https://www.bennucoffee.com/515-s-congress-ave",
+  "evidence": "Bennu Coffee South Congress LOCATION 515 S Congress Ave Austin, TX 78704 PHONE (512) 448-3919 ... What are the hours of Bennu Coffee on South Congress? Bennu Coffee is open 24 hours a day, seven days a week.",
+  "hours": "Mo-Su 00:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own page; matched by street address and phone. The home page says the same for all three shops. OSM had 06:00-01:00 every day."
+ },
+ {
+  "id": "n9431562138",
+  "name": "Spokesman - Highland",
+  "status": "skipped",
+  "reason": "hours only in a picture",
+  "page": "https://www.spokesmancoffee.com/highland",
+  "note": "Read with tools/harvest.py on 2026-11-30 (home and South pages: addresses, no hours), then with curl the Highland page linked from the home page, which the reader did not follow. It has the address and phone (6015 Dillard Circle, Unit B; (512)586-9657) and its hours only as a picture ('HL-Spring_Hours26.png', spring 2026 hours), no text; not read."
+ },
+ {
+  "id": "w1509586272",
+  "name": "Cuvée Coffee",
+  "status": "confirmed",
+  "source": "https://cuveecoffee.com/pages/locations",
+  "evidence": "Cuvée Coffee at Natiivo Coffee • Cocktails • Wine • Beer Located inside Natiivo Austin 48 East Ave. Austin, TX 78701 Sun-Thu: 7 AM-8 PM Fri-Sat: 7 AM-10 PM Holiday Hours Thanksgiving Day: Closed Christmas Eve: Closing at 6 PM Christmas Day: Closed",
+  "hours": "Mo-Th 07:00-20:00; Fr-Sa 07:00-22:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The roaster's locations page; this block matched by street address (its other café, in 78704, lists the same hours). The holiday lines are apart from the week. Coffee and drinks under one set of hours. OSM had Thursday to 22:00."
+ },
+ {
+  "id": "w328631283",
+  "name": "Halcyon",
+  "status": "confirmed",
+  "source": "https://www.halcyoncoffeebar.com/warehouse-district",
+  "evidence": "Warehouse District • Located on the iconic 4th street in Downtown Austin ... Hours 7am to 12am Sun-Wed 7am to 2am Thu-Sat Come find your Halcyon!",
+  "hours": "Mo-We 07:00-24:00; Th-Sa 07:00-02:00; Su 07:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the page was read once more with curl the same day. The site has three shops in three cities (Warehouse District in Austin, Blue Star in San Antonio, Dallas); this is its Austin page. It gives no street number or phone (its Contact link is an email address), so the tie is the city and '4th street in Downtown Austin' (OSM: 218 Lavaca St, 78701). A coffee and cocktail bar with one set of hours, taken whole. OSM had 07:30 and 08:00 openings."
+ },
+ {
+  "id": "w379194369",
+  "name": "West China Tea House",
+  "status": "confirmed",
+  "source": "https://westchinatea.com/",
+  "evidence": "West China Tea Company 1715 E 7th St Austin, TX 78702 United States of America Tuesday-Thursday 10am-10pm Friday-Sunday 11am-11pm Closed Monday Call us at 512-887-8324",
+  "hours": "Mo off; Tu-Th 10:00-22:00; Fr-Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; matched by street address and phone. Tea service and retail ('Join us for tea service or retail. Walk-ins always welcome!'). OSM had 20:00 and 21:00 closes."
+ },
+ {
+  "id": "w380922467",
+  "name": "Möge Tee",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/tx",
+  "evidence": "Texas Moge Tee Austin 2000 Guadalupe St, Austin, TX 78705, USA (929) 380-7727 Open Hours> Sun-Thur: 11:00AM - 10:00PM / Fri-Sat: 11:00AM - 11:00PM",
+  "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the chain's Texas store list (store-locations-1/<state>, the page the New York passes read for New York); the store-locations page the readers saw shows only state tabs. Nine Texas shops on it; this one matched by street address and phone. Equal to OSM. A franchise chain."
+ },
+ {
+  "id": "w382446228",
+  "name": "The Buzz Mill",
+  "status": "confirmed",
+  "source": "https://www.buzzmillcoffee.com/",
+  "evidence": "Location The Buzz Mill (riverside) 1505 Town Creek Dr. Austin, TX 78741 Contact Phone: 512-547-9909 ... Hours Riverside| Open 24 HRS",
+  "hours": "Mo-Su 00:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. 'Open 24 HRS' with no days: read as every day, as OSM's table (24/7) is the same every day. The 'Mon-Sun 8am-10pm' above it is Santo Patio's (IG: @sptacotrailerbuzzmill), a taco trailer, not the café's. Equal to OSM."
+ },
+ {
+  "id": "w382450481",
+  "name": "OPA! Greek Cafe",
+  "status": "confirmed",
+  "source": "https://opasola.com/",
+  "evidence": "welcome to our cozy Greek oasis ... At Opa, we bring the essence of Greece to your table. Enjoy our rich, aromatic coffee, hand-crafted cocktails, fine wine ... Mon-Sat 8:30am-11pm, Sun 8:30am-10pm (512) 326-8742 2050 S Lamar Blvd, Austin, TX, 78704",
+  "hours": "Mo-Sa 08:30-23:00; Su 08:30-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. Matched by street address and phone. Coffee, cocktails, wine and Greek food under one set of hours, taken whole. The page's schema.org and data (Sunday to 23:00) differ from the visible text and were not used. OSM had 08:00-23:00 every day. Possibly a restaurant to the coordinator."
+ },
+ {
+  "id": "w382464706",
+  "name": "Vegan Yacht",
+  "status": "not_a_cafe",
+  "source": "https://www.theveganyacht.com/",
+  "evidence": "Austin's longest standing, family owned and operated, plant based food trailer moved into a building in 2020 and is thriving!!! ... Offering plant-based goodness from their octopus adorned 1967 Airstream Land Yacht ... The Best Burritos and Bowls in Austin",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. A vegan burrito and bowl restaurant (a food trailer until 2020) by its own page. Its two hours spots disagree (Mon-Sat 12pm-8pm and Sun 11am-3pm under an older address, 5212 Manchaca Road; 'MON-SUN 12-5pm TUES-SAT 12-8PM' under 2000 Southern Oaks Dr) and were not taken."
+ },
+ {
+  "id": "w383379312",
+  "name": "The Meteor Cafe",
+  "status": "confirmed",
+  "source": "https://espressochampagnechainlube.com/",
+  "evidence": "THE METEOR Espresso • Champagne • Chain Lube An unexpected mash-up of all-day cafe, natural wine shop and boutique bike shop. ... AUSTIN 2110 S. Congress Avenue Austin, TX 78704 CAFE HOURS Sun - Thurs: 7 AM - 10 PM Fri - Sat: 7 AM - 11 PM (512) 351-9541",
+  "hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Four shops on the page (Austin, Bentonville, Dallas, Fayetteville); the Austin block matched by street address and phone. The café's hours; the bike shop's (Mon - Sat 10 AM - 6 PM) are not. Equal to OSM."
+ },
+ {
+  "id": "w384058531",
+  "name": "The Hive",
+  "status": "skipped",
+  "reason": "two spots on the site disagree",
+  "page": "https://www.hiveaustin.com/contact-us",
+  "note": "Read with tools/harvest.py on 2026-11-30; both pages read again with curl the same day. Separate coffee and cocktail bars ('COFFEE BAR: Daily from 7am - 8pm', 'COCKTAIL BAR: Daily from 3pm - 10pm' on both pages). The home page's FAQ says the coffee counter is open '7am - 8pm daily'; the contact page's FAQ says '7am - 8pm daily (closed Tuesdays)'. OSM has Monday closed. Which day, if any, it closes cannot be told."
+ }
+]

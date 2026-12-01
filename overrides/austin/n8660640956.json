@@ -1,0 +1,49 @@
+{
+ "id": "n8660640956",
+ "name": "Whipped Bakery & Cafe",
+ "hours": [
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Sa 08:00-20:00; Su off",
+ "src": "shop",
+ "source": "https://www.whippedatx.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 08:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: Order on website NOT IG Mon-Sat 8am to 8pm 15609 Ronald Reagan Blvd Bldg B220, Leander, TX 78641 10700 Anderson Mill Rd UNIT 109, Austin, TX 78750 ... HOURS Monday - Saturday 8:00 AM to 8:00 PM Read with tools/harvest.py on 2026-11-30. Two shops (Leander, Anderson Mill) under one set of hours; matched by street address. Sunday is not listed: closed, as OSM has it. The page's script data (Tuesday to Friday from 07:00) is not visible text and was not used. Equal to OSM."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n3181892455",
+ "name": "Bennu Coffee",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 00:00-24:00",
+ "src": "shop",
+ "source": "https://www.bennucoffee.com/2001-e-mlk-blvd",
+ "checked": "2026-11-30",
+ "osm_hours": "24/7",
+ "note": "Agrees with OpenStreetMap. Read: LOCATION 2001 E MLK BLVD Austin, TX 78702 PHONE (512) 478-4700 ... What are your hours of operation? Bennu Coffee is open 24 hours a day, 7 days a week Read with curl on 2026-11-30: the shop's own page (Bennu Coffee East), linked from the home page's Locations menu, which the reader did not follow. Matched by street address and phone. The home page says the same for all three shops ('3 LOCATIONS ... 24 HOURS A DAY, 7 DAYS A WEEK'). Equal to OSM."
+}

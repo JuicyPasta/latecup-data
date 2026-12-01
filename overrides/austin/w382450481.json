@@ -1,0 +1,54 @@
+{
+ "id": "w382450481",
+ "name": "OPA! Greek Cafe",
+ "hours": [
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1380
+   ]
+  ],
+  [
+   [
+    510,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 08:30-23:00; Su 08:30-22:00",
+ "src": "shop",
+ "source": "https://opasola.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 08:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Su 08:00-23:00\"; the shop's own source wins. Read: welcome to our cozy Greek oasis ... At Opa, we bring the essence of Greece to your table. Enjoy our rich, aromatic coffee, hand-crafted cocktails, fine wine ... Mon-Sat 8:30am-11pm, Sun 8:30am-10pm (512) 326-8742 2050 S Lamar Blvd, Austin, TX, 78704 Read with tools/harvest.py on 2026-11-30; read again with curl the same day. Matched by street address and phone. Coffee, cocktails, wine and Greek food under one set of hours, taken whole. The page's schema.org and data (Sunday to 23:00) differ from the visible text and were not used. OSM had 08:00-23:00 every day. Possibly a restaurant to the coordinator."
+}

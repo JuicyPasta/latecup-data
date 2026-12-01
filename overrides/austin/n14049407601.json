@@ -1,0 +1,54 @@
+{
+ "id": "n14049407601",
+ "name": "Purely Provisions",
+ "hours": [
+  [
+   [
+    480,
+    840
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    600,
+    840
+   ]
+  ]
+ ],
+ "hours_text": "Mo 08:00-14:00; Tu-Th 08:00-21:00; Fr-Sa 08:00-23:00; Su 10:00-14:00",
+ "src": "shop",
+ "source": "https://www.purelyprovisions.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Th 08:00-21:00; Mo 08:00-14:00; Fr-Sa 08:00-23:00; Su 10:00-14:00",
+ "note": "Agrees with OpenStreetMap. Read: Purely Provisions is a vibrant hybrid destination where coffee, cuisine, and craft beverages come together ... 8am - 2pm 8am - 9pm 8am - 9pm 8am - 9pm 8am - 11pm 8am - 11pm 10am - 2pm OUR HOURS: MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl to see the whole table (the reader kept three of its lines). A time column and a day column, in order. One shop, 'in downtown Round Rock' by the site's own description; the page gives no street address. Coffee, food and cocktails under one set of hours, taken whole. Equal to OSM. Possibly a restaurant and bar to the coordinator."
+}

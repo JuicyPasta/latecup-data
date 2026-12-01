@@ -1,0 +1,54 @@
+{
+ "id": "n14069363401",
+ "name": "Sa-Tén @ Canopy",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://www.sa-ten.com/location/second-location/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours & Location 916 Springdale Rd Bldg 3, Ste 101, Austin, TX 78702 512-524-1544 Monday - Sunday 7 am - 9 pm Read with tools/harvest.py on 2026-11-30. Matched by street address (OSM has no phone for this node). Equal to OSM. The same shop as n14006967001 'Sa-Tén' (same address and site): OSM has it twice."
+}

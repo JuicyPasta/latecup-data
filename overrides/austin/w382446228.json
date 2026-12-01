@@ -1,0 +1,54 @@
+{
+ "id": "w382446228",
+ "name": "The Buzz Mill",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 00:00-24:00",
+ "src": "shop",
+ "source": "https://www.buzzmillcoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "24/7",
+ "note": "Agrees with OpenStreetMap. Read: Location The Buzz Mill (riverside) 1505 Town Creek Dr. Austin, TX 78741 Contact Phone: 512-547-9909 ... Hours Riverside| Open 24 HRS Read with tools/harvest.py on 2026-11-30. Matched by street address and phone. 'Open 24 HRS' with no days: read as every day, as OSM's table (24/7) is the same every day. The 'Mon-Sun 8am-10pm' above it is Santo Patio's (IG: @sptacotrailerbuzzmill), a taco trailer, not the café's. Equal to OSM."
+}

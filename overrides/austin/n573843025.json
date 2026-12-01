@@ -1,0 +1,54 @@
+{
+ "id": "n573843025",
+ "name": "Epoch Coffee",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    360,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo 00:00-24:00; Tu 06:00-24:00; We-Su 00:00-24:00",
+ "src": "shop",
+ "source": "https://epochcoffee.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "24/7",
+ "note": "OpenStreetMap said \"24/7\"; the shop's own source wins. Read: Stores Epoch @ North Loop 221 W North Loop Blvd, Austin, Texas 78751 (512) 454-3762 Open 24/6! Monday we close at midnight and then reopen at 6am the following day! Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl the same day. Three shops on the page; the North Loop block matched by street address (OSM has no phone). Read as open around the clock but for Monday midnight to Tuesday 6 AM. The 'holiday hours' line is the caption of an Instagram post in the page's feed, not the shops' hours. OSM had 24/7."
+}

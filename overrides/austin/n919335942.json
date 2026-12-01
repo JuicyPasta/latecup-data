@@ -1,0 +1,54 @@
+{
+ "id": "n919335942",
+ "name": "Bennu Coffee Shop",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 00:00-24:00",
+ "src": "shop",
+ "source": "https://www.bennucoffee.com/515-s-congress-ave",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 06:00-01:00",
+ "note": "OpenStreetMap said \"Mo-Su 06:00-01:00\"; the shop's own source wins. Read: Bennu Coffee South Congress LOCATION 515 S Congress Ave Austin, TX 78704 PHONE (512) 448-3919 ... What are the hours of Bennu Coffee on South Congress? Bennu Coffee is open 24 hours a day, seven days a week. Read with tools/harvest.py on 2026-11-30. The shop's own page; matched by street address and phone. The home page says the same for all three shops. OSM had 06:00-01:00 every day."
+}

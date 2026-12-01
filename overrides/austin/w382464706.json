@@ -1,0 +1,9 @@
+{
+ "id": "w382464706",
+ "name": "Vegan Yacht",
+ "exclude": true,
+ "source": "https://www.theveganyacht.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Su 12:00-17:00; Th-Sa 12:00-20:00",
+ "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. A vegan burrito and bowl restaurant (a food trailer until 2020) by its own page. Its two hours spots disagree (Mon-Sat 12pm-8pm and Sun 11am-3pm under an older address, 5212 Manchaca Road; 'MON-SUN 12-5pm TUES-SAT 12-8PM' under 2000 Southern Oaks Dr) and were not taken. Read: Austin's longest standing, family owned and operated, plant based food trailer moved into a building in 2020 and is thriving!!! ... Offering plant-based goodness from their octopus adorned 1967 Airstream Land Yacht ... The Best Burritos and Bowls in Austin"
+}

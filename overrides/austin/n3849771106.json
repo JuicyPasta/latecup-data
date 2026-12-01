@@ -1,0 +1,9 @@
+{
+ "id": "n3849771106",
+ "name": "Picnik",
+ "exclude": true,
+ "source": "https://picnikaustin.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 07:00-21:00; Fr-Sa 07:00-22:00",
+ "note": "Read with tools/harvest.py on 2026-11-30. A restaurant by its own page (4801 Burnet Road, matched by address and phone). Its hours there ('Grab & Go: Open daily starting at 7am', no closing time; 'Dining Room & Full Menu: Mon - Sunday: 9am - 8pm') were not taken. Read: At our flagship restaurant in Austin, TX you can enjoy a full kitchen menu, including all-day brunch, enhanced coffee drinks + bone broth, and our signature cocktails and more! ... we are walk-in only and do not take reservations unless it is for parties of 8 or more"
+}

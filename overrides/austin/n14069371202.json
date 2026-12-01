@@ -1,0 +1,54 @@
+{
+ "id": "n14069371202",
+ "name": "Ani's Day & Night",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 07:00-21:00; We-Sa 07:00-23:00; Su 07:00-21:00",
+ "src": "shop",
+ "source": "https://anisdayandnight.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Tu 07:00-21:00; We-Sa 07:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Ani's Day and Night is a community-oriented coffee shop and bar ... 7107 East Riverside Drive Austin, TX 78741 ... Hours Wed, Thur, Fri, Sat : 7:00 AM - 11:00 PM Sun, Mon, Tue : 7:00 AM - 9:00 PM ... Call us at (737)-738-1850 Read with tools/harvest.py on 2026-11-30; the home page was read once more with curl to see the whole hours block. One shop; address matched (OSM has no phone). A coffee shop and bar with one set of hours, taken whole. Equal to OSM."
+}

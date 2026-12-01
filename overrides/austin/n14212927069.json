@@ -1,0 +1,44 @@
+{
+ "id": "n14212927069",
+ "name": "Shake Smart",
+ "hours": [
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [],
+  []
+ ],
+ "hours_text": "Mo-Fr 10:00-19:00; Sa-Su off",
+ "src": "brand",
+ "source": "https://shakesmart.com/store_locations/university-of-texas/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 11:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Fr 11:00-20:00\"; the shop's own source wins. Read: Shake Smart is located at the University of Texas directly inside the Texas Union ... phone 512.222.8915 ... hours monday-friday: 10am-7pm closed on weekends! University of Texas 2308 Whitis Ave, Austin, TX, USA Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. A shake and smoothie bar that also serves coffee (its menu: shakes, bowls, coffee, sandwiches, oatmeal, wraps). Closes before 20:00 every day: leaves the late map. OSM had 11:00-20:00. Shake Smart is a chain."
+}
