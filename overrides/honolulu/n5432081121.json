@@ -1,0 +1,9 @@
+{
+ "id": "n5432081121",
+ "name": "Over Easy",
+ "exclude": true,
+ "source": "https://www.overeasyhi.com/over-easy",
+ "checked": "2026-11-30",
+ "osm_hours": "We-Fr 07:00-13:00; Sa-Su 07:00-01:30; Mo-Tu off",
+ "note": "Read with tools/harvest.py on 2026-11-30; the page read again with curl the same day. A breakfast restaurant by its own page: the site's menu heads its places 'EASY RESTAURANTS', and Over Easy keeps a waitlist, tables and a host stand. Its hours (We-Fr 07:00-13:00, Sa-Su 07:00-13:30) were not taken; OSM's 'Sa-Su 07:00-01:30' looks like a slip for 1:30 pm. Read: EASY RESTAURANTS ... Wednesday - Friday 7am - 1pm Saturday - Sunday 7am - 1:30pM ... RESERVATIONS are NOT accepted at Over Easy. We are happy to take a call ahead if you are with in a half hour of arrival of the restaurant. ... your table ... checked in at host stand"
+}

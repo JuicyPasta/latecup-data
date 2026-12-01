@@ -1,0 +1,50 @@
+{
+ "id": "n10796722884",
+ "name": "Leilani Taiwanese Kitchen",
+ "hours": [
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [
+   [
+    660,
+    1170
+   ]
+  ],
+  [],
+  [
+   [
+    660,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr,Su 11:00-19:30; Sa off",
+ "src": "shop",
+ "source": "https://www.leilanitaiwanesekitchen.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Su 11:00-20:30",
+ "note": "OpenStreetMap said \"Tu-Su 11:00-20:30\"; the shop's own source wins. Read: Leilani Taiwanese Kitchen (originally known as Dragon Tea) first opened its doors on Waikiki in 2013. ... relocated to Kalihi in November 2019. ... 1339 N School St Ste 104 Honolulu, HI 96817 (808) 847-4838 Business Hours Mon - Fri: 11:00 AM - 7:30 PM Sat: Closed Sun: 11:00 AM - 7:30 PM Read with tools/harvest.py on 2026-11-30 and again with curl the same day; it stands. OSM's link, dragonteahawaii.com, leads to leilanitaiwanesekitchen.com, whose page says the shop was originally Dragon Tea and gives OSM's address (OSM has no phone): the place is renamed (OSM: Dragon Tea Cafe). The shop's business hours; its carryout and delivery hours are the same. OSM had Tuesday to Sunday 11:00-20:30. Closes before 20:00 every day: leaves the late map. A bubble tea shop that also serves Taiwanese street food, noodles and dumplings (the page heads itself 'Taiwanese Cuisine'): possibly a restaurant, left for the coordinator. Held by the publish guard (open days differ from OpenStreetMap's: Mo,Sa); read a second time on 2026-11-30.",
+ "second_look": "2026-11-30"
+}

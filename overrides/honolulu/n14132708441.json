@@ -1,0 +1,54 @@
+{
+ "id": "n14132708441",
+ "name": "Nana's Green Tea",
+ "hours": [
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ],
+  [
+   [
+    660,
+    1305
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:45",
+ "src": "brand",
+ "source": "https://nanasgreenteausa.com/locations/honolulu/",
+ "checked": "2026-11-30",
+ "osm_hours": "11:00-21:45",
+ "note": "Agrees with OpenStreetMap. Read: nana’s green tea - Honolulu 2250 Kalākaua Ave. Lower Level 100 Honolulu, Hawaii 96815 (808) 888-0242 Monday 11:00 AM - 9:45 PM Tuesday 11:00 AM - 9:45 PM ... Sunday 11:00 AM - 9:45 PM *No Food Menu Read with tools/harvest.py on 2026-11-30. The chain's own Honolulu page; matched by street address and phone; all seven days listed alike. Equal to OSM. A Japanese matcha cafe chain; this shop has no food menu."
+}

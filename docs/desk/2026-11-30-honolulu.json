@@ -1,0 +1,217 @@
+[
+ {
+  "id": "n10189306221",
+  "name": "Kai Coffee",
+  "status": "confirmed",
+  "source": "https://kaicoffeehawaii.com/pages/locations",
+  "evidence": "Kai Coffee Hawaii @ Alohilani Resort 2490 Kalakaua Ave, Suite #131Honolulu, Hawaii 96815in the ‘Alohilani Resort Waikiki Beach Hotel (808) 926-1131 6:00AM - 9:00PM HST (UTC-10), 7 days a week Get Directions",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the whole page read again with curl the same day to see each card. Five shops on the page, each card giving name, address, phone (all but one) and hours; this card matched by street address and phone. Another card, Kai Coffee Hawaii @ Queens Arbor ('2490 Kalakaua Ave, Beachside', 6:30am - 4pm, no phone), shares the street address; OSM's phone is the Alohilani Resort card's. Equal to OSM. Kai Coffee runs five shops in Honolulu (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n10764748472",
+  "name": "Mr. Tea",
+  "status": "skipped",
+  "reason": "domain for sale",
+  "page": "https://mrtea.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw no text; in the browser mrtea.com leads to GoDaddy's for-sale page (forsale.godaddy.com, which answered 'Access Denied'). Not proof it closed."
+ },
+ {
+  "id": "n10796722884",
+  "name": "Leilani Taiwanese Kitchen",
+  "status": "confirmed_second_look",
+  "source": "https://www.leilanitaiwanesekitchen.com/",
+  "evidence": "Leilani Taiwanese Kitchen (originally known as Dragon Tea) first opened its doors on Waikiki in 2013. ... relocated to Kalihi in November 2019. ... 1339 N School St Ste 104 Honolulu, HI 96817 (808) 847-4838 Business Hours Mon - Fri: 11:00 AM - 7:30 PM Sat: Closed Sun: 11:00 AM - 7:30 PM",
+  "hours": "Mo-Fr,Su 11:00-19:30; Sa off",
+  "src": "shop",
+  "late": false,
+  "guard": "open days differ from OpenStreetMap's: Mo,Sa",
+  "second_look": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30 and again with curl the same day; it stands. OSM's link, dragonteahawaii.com, leads to leilanitaiwanesekitchen.com, whose page says the shop was originally Dragon Tea and gives OSM's address (OSM has no phone): the place is renamed (OSM: Dragon Tea Cafe). The shop's business hours; its carryout and delivery hours are the same. OSM had Tuesday to Sunday 11:00-20:30. Closes before 20:00 every day: leaves the late map. A bubble tea shop that also serves Taiwanese street food, noodles and dumplings (the page heads itself 'Taiwanese Cuisine'): possibly a restaurant, left for the coordinator."
+ },
+ {
+  "id": "n13294465821",
+  "name": "The Sunrise Shack",
+  "status": "confirmed",
+  "source": "https://www.sunriseshackhawaii.com/pages/locations",
+  "evidence": "Twin Fin Waikiki 2570 Kalakaua Ave Honolulu, HI 96815 +1 808-913-2055 Open Daily 6:00 AM to 8:00 PM HST DirectionsOrder Online from Twin Fin Waikiki",
+  "hours": "Mo-Su 06:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the site's locations page, linked from the home page ('See hours and addresses'), which the reader did not follow (the home and menu pages read with tools/harvest.py show no hours). 14 shacks on the page, each as name, address, phone, hours; this one matched by street address and phone. Equal to OSM. Sunrise Shack has seven shacks in Hawaii and sells franchises (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n13366327406",
+  "name": "Dean & Deluca",
+  "status": "confirmed",
+  "source": "https://www.deandeluca-hawaii.com/location/royal-hawaiian-center/",
+  "evidence": "2233 KALAKAUA AVE., BUILDING B, #B110F HONOLULU, HI 96815 Store Hours DAILY 7AM - 9PM Customer Service 808 492 1015 ... THE ROYAL HAWAIIAN CENTER STORE ... THIS GRAB & GO CONCEPT HEAVILY FEATURES LOCAL-STYLE TAKEOUT LUNCHES",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The brand's own page for its Royal Hawaiian Center store; matched by street address and phone. Equal to OSM. The page calls it a 'GRAB & GO CONCEPT' with takeout lunches, Hawaii-only merchandise, local snacks, seasonal drink menus and its own coffee blend; it says nothing of seats: a shop with a coffee counter, possibly not a cafe for the map, left for the coordinator."
+ },
+ {
+  "id": "n13429683190",
+  "name": "Le Crepe Cafe",
+  "status": "confirmed",
+  "source": "https://www.lecrepecafe.com/manoa-market-cafe/",
+  "evidence": "LE CREPE CAFE MANOA Hours & Location ... Open daily from 9 AM to 8 PM Dine-in and takeout available Indoor and outdoor seating ... 2752 Woodlawn Drive Honolulu, Hawaii 96822 Tel: (808)429-8240 ... Manoa | Everyday: 09:00 AM - 08:00 PM",
+  "hours": "Mo-Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Manoa shop's own page (the site also has a Kailua shop); address and phone matched; the page's two hours lines agree. Equal to OSM. A crepe cafe ('a 100% plastic-free café')."
+ },
+ {
+  "id": "n14023935437",
+  "name": "Westman Cafe",
+  "status": "confirmed",
+  "source": "https://westman-cafe.com/restaurant/",
+  "evidence": "RESTAURANT INFORMATION Westman Cafe Hours of Operation Breakfast: Daily 7:30AM-3:00PM Brunch: Daily 11:00AM-3:00PM Dinner: Daily 5:00PM-9:00PM Weekend Specials: Fri-Sun 11:00AM-3:00PM Address 1000 Auahi St, Honolulu, HI 96814 Phone +1(808)798-0372",
+  "hours": "Mo-Su 07:30-15:00,17:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page read again with curl the same day. One shop; address and phone matched. The hours are given as meal services with no separate cafe hours, so the place's whole day was taken: 7:30-15:00 and 17:00-21:00 every day. The site's news of 2026-11-24: 'Westman Cafe Now Serves Dinner Seven Nights a Week'; OSM had dinner Monday to Friday only. It calls itself 'a neighborhood café in the heart of Kakaʻako' (souffle pancakes, 'brunch through dinner') but heads its details 'RESTAURANT INFORMATION', takes OpenTable reservations and ran a Honolulu Restaurant Week prix fixe dinner: possibly a restaurant, left for the coordinator."
+ },
+ {
+  "id": "n14132708441",
+  "name": "Nana's Green Tea",
+  "status": "confirmed",
+  "source": "https://nanasgreenteausa.com/locations/honolulu/",
+  "evidence": "nana’s green tea - Honolulu 2250 Kalākaua Ave. Lower Level 100 Honolulu, Hawaii 96815 (808) 888-0242 Monday 11:00 AM - 9:45 PM Tuesday 11:00 AM - 9:45 PM ... Sunday 11:00 AM - 9:45 PM *No Food Menu",
+  "hours": "Mo-Su 11:00-21:45",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own Honolulu page; matched by street address and phone; all seven days listed alike. Equal to OSM. A Japanese matcha cafe chain; this shop has no food menu."
+ },
+ {
+  "id": "n14301751201",
+  "name": "HiBlend Health Bar & Cafe",
+  "status": "confirmed",
+  "source": "https://www.hiblendcafe.com/location/hiblend-health-bar-cafe-keeaumoku/",
+  "evidence": "HiBlend Health Bar & Cafe - Kaheka 1481 S King St #134 A, Honolulu, HI 96814 (808) 721-7303 hiblendcoffee@gmail.com Monday - Sunday 9:00 am - 7:30 pm",
+  "hours": "Mo-Su 09:00-19:30",
+  "src": "shop",
+  "late": false,
+  "note": "Read with curl on 2026-11-30: the site's BentoBox location page, named in the home page's schema.org, which the reader did not follow (the home page read with tools/harvest.py shows the address and no hours). One shop; address and phone matched. The schema.org on both pages has Saturday and Sunday to 17:30; the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had Mo-Fr 09:00-20:00, Sa-Su 09:00-18:00. Acai bowls, smoothies, juices, coffee and sandwiches."
+ },
+ {
+  "id": "n1739899081",
+  "name": "Honolulu Coffee Company",
+  "status": "confirmed",
+  "source": "https://www.honolulucoffee.com/pages/cafe-locations",
+  "evidence": "Ala Moana Cafe 1450 Ala Moana Blvd., Level 3, Ewa Wing Honolulu, HI 96814 Mon - Sun 9:00am - 8:00pm order online Moana Surfrider 2365 Kalakaua Ave.",
+  "hours": "Mo-Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the page read again with curl the same day. Each card gives name, address, hours, then an order link; the Ala Moana Cafe card is the only one at 1450 Ala Moana Blvd, matched by street address (OSM has no phone). Equal to OSM. Honolulu Coffee lists seven cafes in Honolulu, one of them closing on Nov 25 (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n2707157945",
+  "name": "Island Vintage Coffee",
+  "status": "confirmed",
+  "source": "https://www.islandvintagecoffee.com/pages/locations",
+  "evidence": "ISLAND VINTAGE COFFEE Royal Hawaiian Center Located in the heart of Waikiki on the second floor of the Royal Hawaiian Center, above the Royal Grove Daily 5AM - 10PM Kitchen Hours 5AM - 9:30PM ... 2301 Kalakaua Avenue #C215, Honolulu 808.926.5662",
+  "hours": "Mo-Su 05:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the whole page read again with curl the same day, because the reader's block began at this card's phone and ran into the next card (Island Vintage Wine Bar, #C214, 808.799.9463, Daily 5:30AM - 10PM), which is not this place. Each card gives name, place, hours, links, then address and phone; this card matched by street address and phone. The shop's hours, not the kitchen's (to 9:30PM). OSM had 06:00-22:00. Island Vintage lists nine shops on Oahu under its name (coffee, wine bar, shave ice; a chain by the 5-location rule)."
+ },
+ {
+  "id": "n3740804349",
+  "name": "Rabbit Rabbit Tea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://rabbitrabbitteahi.com/",
+  "note": "tools/harvest.py (connection error) and tools/harvest_browser.mjs (ERR_NAME_NOT_RESOLVED) on 2026-11-30: the domain has mail records but no web address (checked with host the same day). Not proof it closed."
+ },
+ {
+  "id": "n4259274319",
+  "name": "Kai Coffee",
+  "status": "confirmed",
+  "source": "https://kaicoffeehawaii.com/pages/locations",
+  "evidence": "Kai Coffee Hawaii @ Waikiki Shopping Plaza 2250 Kalākaua Ave, Honolulu, HI 96815, Kiosk on ground level facing Kalakaua. (808) 888-0281 6:30AM - 9:00PM HST (UTC-10), 7 days a week Get Directions",
+  "hours": "Mo-Su 06:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the whole page read again with curl the same day. Five shops on the page; this card matched by street address and phone. Equal to OSM. A kiosk on the ground level of the Waikiki Shopping Plaza; the page says nothing of seats, left for the coordinator. Kai Coffee runs five shops in Honolulu (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n4515779689",
+  "name": "Premium Matcha Cafe Maiko",
+  "status": "skipped",
+  "reason": "no hours on the brand's page",
+  "page": "https://www.matchacafe-maiko.com/eng/store/index.html?country=usa&region=hi&target=hi-honolulu-main-store",
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own page for its Honolulu main store (2310 Kuhio Ave. #143, 808-369-8031: OSM's address and phone) gives 'Hours - Please call store for updated hours -'. The chain's store list shows no hours either."
+ },
+ {
+  "id": "n5104847324",
+  "name": "Island Vintage Coffee",
+  "status": "confirmed",
+  "source": "https://www.islandvintagecoffee.com/pages/locations",
+  "evidence": "ISLAND VINTAGE COFFEE Ala Moana Center Located on the first floor, next to the Center Stage Mon to Sat 7:30AM - 8PM Sun 7:30AM - 7PM ▶︎ ONLINE ORDER FOR PICK UP◀︎ 1450 Ala Moana Boulevard #1128, Honolulu 808.941.9300",
+  "hours": "Mo-Sa 07:30-20:00; Su 07:30-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the page read again with curl the same day. Each card gives name, place, hours, links, then address and phone; this card matched by street address and phone. Equal to OSM. Island Vintage lists nine shops on Oahu under its name (a chain by the 5-location rule)."
+ },
+ {
+  "id": "n5432081121",
+  "name": "Over Easy",
+  "status": "not_a_cafe",
+  "source": "https://www.overeasyhi.com/over-easy",
+  "evidence": "EASY RESTAURANTS ... Wednesday - Friday 7am - 1pm Saturday - Sunday 7am - 1:30pM ... RESERVATIONS are NOT accepted at Over Easy. We are happy to take a call ahead if you are with in a half hour of arrival of the restaurant. ... your table ... checked in at host stand",
+  "note": "Read with tools/harvest.py on 2026-11-30; the page read again with curl the same day. A breakfast restaurant by its own page: the site's menu heads its places 'EASY RESTAURANTS', and Over Easy keeps a waitlist, tables and a host stand. Its hours (We-Fr 07:00-13:00, Sa-Su 07:00-13:30) were not taken; OSM's 'Sa-Su 07:00-01:30' looks like a slip for 1:30 pm."
+ },
+ {
+  "id": "n6065283803",
+  "name": "Hawai'i Cat Cafe",
+  "status": "confirmed",
+  "source": "https://www.hawaiicatcafe.org/",
+  "evidence": "Walk-ins welcome! Kapahulu Hours: Monday-Friday 10am-7pm Saturday 10am-8pm Sunday 10am-5pm Waikiki Beach Walk Hours: Everyday 9am - 9pm ... (FAQ page) Where are you located? 415 Kapahulu Avenue. We are located right next to the Texaco gas station. 226 Lewers St.",
+  "hours": "Mo-Fr 10:00-19:00; Sa 10:00-20:00; Su 10:00-17:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page and the site's FAQ page (https://www.hawaiicatcafe.org/faqs) read with curl the same day. Two shops; the home page names each hours block only by place (Kapahulu, Waikiki Beach Walk), and the FAQ gives the Kapahulu shop as 415 Kapahulu Avenue (OSM's address) and the other as 226 Lewers St; the FAQ's phone, (808) 744-3192, is OSM's. A cat adoption cafe: at Kapahulu 'handcrafted beverages and freshly baked pastries ... locally roasted coffee, a variety of teas', bought separately from the cat lounge. Equal to OSM."
+ },
+ {
+  "id": "n7505086385",
+  "name": "Cowcow’s Tea",
+  "status": "confirmed",
+  "source": "https://www.cowcowstea.com/",
+  "evidence": "Everyday 11:00am - 9:30pm Cowcow's Tea Tel: 808-888-0708 ... opening hours Everyday : 11:00AM - 9:30PM Location 3620 Waialae Ave A, Honolulu, HI 96816",
+  "hours": "Mo-Su 11:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page's two hours lines agree. OSM had Tuesday from 13:30. Purple rice yogurt drinks and milk tea ('Hawaii's first purple rice yogurt store')."
+ },
+ {
+  "id": "n7636912199",
+  "name": "Hana Tea",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.hanatea808.com/visit",
+  "note": "Read with tools/harvest.py on 2026-11-30; the home, Visit and About pages read with curl the same day. The visible text names only the Kaka'ako store (665 Halekauwila St #107, (808) 535-5585): 'Tuesday -Sunday 11AM - 7:00PM, Closed - Monday' on the Visit page, while the home page has Monday 11:00am-6:00pm. 1111 Dillingham Blvd (OSM's address) appears only in the site's page data (schema.org and the site builder's business hours, equal to OSM's), in no visible text, so the shop may have moved; not taken. Not proof it closed."
+ },
+ {
+  "id": "w1357574523",
+  "name": "Lunar Tea",
+  "status": "skipped",
+  "reason": "a listing site as OSM's link",
+  "page": "http://places.singleplatform.com/lunar-tea/menu",
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link is the place's SinglePlatform menu page, a menu listing service ('Claim this business'), not the shop's own site; it gives the address and phone (2334 South King Street, 808-892-1018) and no hours."
+ },
+ {
+  "id": "w256450377",
+  "name": "Liliha Bakery",
+  "status": "confirmed",
+  "source": "https://www.lilihabakery.com/locations",
+  "evidence": "6 LOCATIONS TO SATISFY YOUR CRAVINGS walk-in seating only* ... Original Liliha 515 N. Kuakini St. Honolulu, HI 96817 808.531.1651 Monday ~ Sunday: 6 am~10 pm info@lilihabakery.com Order for Pick-up",
+  "hours": "Mo-Su 06:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30 (the home page); the site's Locations and Our Story pages read with curl the same day. Six shops; the Original Liliha card matched by street address and phone. The home page's list says the same, but a second line set outside the page's main column says 'Original Liliha: 6 am ~ 4 pm (coffee shop until 3 pm)' and leaves out the Waikiki Beach Walk shop opened in July 2026 (Our Story), so it looks older; the Locations page has only the 6 am~10 pm line. 'A full-service bakery and coffee shop' since 1950, with counter seating (Our Story); 'Join us for breakfast, lunch, and dinner': possibly a diner to the coordinator. Equal to OSM. Six shops on Oahu (a chain by the 5-location rule)."
+ }
+]

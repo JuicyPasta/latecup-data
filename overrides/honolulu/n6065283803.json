@@ -1,0 +1,54 @@
+{
+ "id": "n6065283803",
+ "name": "Hawai'i Cat Cafe",
+ "hours": [
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1140
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 10:00-19:00; Sa 10:00-20:00; Su 10:00-17:00",
+ "src": "shop",
+ "source": "https://www.hawaiicatcafe.org/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 10:00-19:00; Sa 10:00-20:00; Su 10:00-17:00",
+ "note": "Agrees with OpenStreetMap. Read: Walk-ins welcome! Kapahulu Hours: Monday-Friday 10am-7pm Saturday 10am-8pm Sunday 10am-5pm Waikiki Beach Walk Hours: Everyday 9am - 9pm ... (FAQ page) Where are you located? 415 Kapahulu Avenue. We are located right next to the Texaco gas station. 226 Lewers St. Read with tools/harvest.py on 2026-11-30; the home page and the site's FAQ page (https://www.hawaiicatcafe.org/faqs) read with curl the same day. Two shops; the home page names each hours block only by place (Kapahulu, Waikiki Beach Walk), and the FAQ gives the Kapahulu shop as 415 Kapahulu Avenue (OSM's address) and the other as 226 Lewers St; the FAQ's phone, (808) 744-3192, is OSM's. A cat adoption cafe: at Kapahulu 'handcrafted beverages and freshly baked pastries ... locally roasted coffee, a variety of teas', bought separately from the cat lounge. Equal to OSM."
+}

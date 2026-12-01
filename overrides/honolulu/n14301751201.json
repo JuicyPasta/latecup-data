@@ -1,0 +1,54 @@
+{
+ "id": "n14301751201",
+ "name": "HiBlend Health Bar & Cafe",
+ "hours": [
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ],
+  [
+   [
+    540,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 09:00-19:30",
+ "src": "shop",
+ "source": "https://www.hiblendcafe.com/location/hiblend-health-bar-cafe-keeaumoku/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 09:00-20:00; Sa-Su 09:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Fr 09:00-20:00; Sa-Su 09:00-18:00\"; the shop's own source wins. Read: HiBlend Health Bar & Cafe - Kaheka 1481 S King St #134 A, Honolulu, HI 96814 (808) 721-7303 hiblendcoffee@gmail.com Monday - Sunday 9:00 am - 7:30 pm Read with curl on 2026-11-30: the site's BentoBox location page, named in the home page's schema.org, which the reader did not follow (the home page read with tools/harvest.py shows the address and no hours). One shop; address and phone matched. The schema.org on both pages has Saturday and Sunday to 17:30; the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had Mo-Fr 09:00-20:00, Sa-Su 09:00-18:00. Acai bowls, smoothies, juices, coffee and sandwiches."
+}

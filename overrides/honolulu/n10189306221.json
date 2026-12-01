@@ -1,0 +1,54 @@
+{
+ "id": "n10189306221",
+ "name": "Kai Coffee",
+ "hours": [
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ],
+  [
+   [
+    360,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 06:00-21:00",
+ "src": "shop",
+ "source": "https://kaicoffeehawaii.com/pages/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "06:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Kai Coffee Hawaii @ Alohilani Resort 2490 Kalakaua Ave, Suite #131Honolulu, Hawaii 96815in the ‘Alohilani Resort Waikiki Beach Hotel (808) 926-1131 6:00AM - 9:00PM HST (UTC-10), 7 days a week Get Directions Read with tools/harvest.py on 2026-11-30; the whole page read again with curl the same day to see each card. Five shops on the page, each card giving name, address, phone (all but one) and hours; this card matched by street address and phone. Another card, Kai Coffee Hawaii @ Queens Arbor ('2490 Kalakaua Ave, Beachside', 6:30am - 4pm, no phone), shares the street address; OSM's phone is the Alohilani Resort card's. Equal to OSM. Kai Coffee runs five shops in Honolulu (a chain by the 5-location rule)."
+}

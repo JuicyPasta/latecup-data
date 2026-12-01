@@ -1,0 +1,82 @@
+{
+ "id": "n14023935437",
+ "name": "Westman Cafe",
+ "hours": [
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ],
+  [
+   [
+    450,
+    900
+   ],
+   [
+    1020,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:30-15:00,17:00-21:00",
+ "src": "shop",
+ "source": "https://westman-cafe.com/restaurant/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 07:30-15:00, 17:00-21:00; Sa-Su 07:30-15:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:30-15:00, 17:00-21:00; Sa-Su 07:30-15:00\"; the shop's own source wins. Read: RESTAURANT INFORMATION Westman Cafe Hours of Operation Breakfast: Daily 7:30AM-3:00PM Brunch: Daily 11:00AM-3:00PM Dinner: Daily 5:00PM-9:00PM Weekend Specials: Fri-Sun 11:00AM-3:00PM Address 1000 Auahi St, Honolulu, HI 96814 Phone +1(808)798-0372 Read with tools/harvest.py on 2026-11-30; the home page read again with curl the same day. One shop; address and phone matched. The hours are given as meal services with no separate cafe hours, so the place's whole day was taken: 7:30-15:00 and 17:00-21:00 every day. The site's news of 2026-11-24: 'Westman Cafe Now Serves Dinner Seven Nights a Week'; OSM had dinner Monday to Friday only. It calls itself 'a neighborhood café in the heart of Kakaʻako' (souffle pancakes, 'brunch through dinner') but heads its details 'RESTAURANT INFORMATION', takes OpenTable reservations and ran a Honolulu Restaurant Week prix fixe dinner: possibly a restaurant, left for the coordinator."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n2707157945",
+ "name": "Island Vintage Coffee",
+ "hours": [
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ],
+  [
+   [
+    300,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-22:00",
+ "src": "shop",
+ "source": "https://www.islandvintagecoffee.com/pages/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "06:00-22:00",
+ "note": "OpenStreetMap said \"06:00-22:00\"; the shop's own source wins. Read: ISLAND VINTAGE COFFEE Royal Hawaiian Center Located in the heart of Waikiki on the second floor of the Royal Hawaiian Center, above the Royal Grove Daily 5AM - 10PM Kitchen Hours 5AM - 9:30PM ... 2301 Kalakaua Avenue #C215, Honolulu 808.926.5662 Read with tools/harvest.py on 2026-11-30; the whole page read again with curl the same day, because the reader's block began at this card's phone and ran into the next card (Island Vintage Wine Bar, #C214, 808.799.9463, Daily 5:30AM - 10PM), which is not this place. Each card gives name, place, hours, links, then address and phone; this card matched by street address and phone. The shop's hours, not the kitchen's (to 9:30PM). OSM had 06:00-22:00. Island Vintage lists nine shops on Oahu under its name (coffee, wine bar, shave ice; a chain by the 5-location rule)."
+}
