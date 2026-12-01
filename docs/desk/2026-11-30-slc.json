@@ -1,0 +1,302 @@
+[
+ {
+  "id": "n11107491804",
+  "name": "Peace on Earth Coffee",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "https://peaceonearthcoffee.squarespace.com/",
+  "note": "peaceonearthcoffee.squarespace.com answered HTTP 404 to tools/harvest.py and to tools/harvest_browser.mjs on 2026-11-30; not read. Not proof it closed. OSM's check date is 2023-08-11."
+ },
+ {
+  "id": "n11447369546",
+  "name": "Cozy Coffee",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://cozycoffeelounge.godaddysites.com/",
+  "note": "cozycoffeelounge.godaddysites.com's certificate is for another name (SSLError in tools/harvest.py, ERR_CERT_COMMON_NAME_INVALID in tools/harvest_browser.mjs) on 2026-11-30; not read. Not proof it closed."
+ },
+ {
+  "id": "n11577870159",
+  "name": "Space Tea",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.spaceteaslc.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Square Online ordering site: in a browser the home and contact pages show the menu, '1085 South State Street', '(385) 528 - 0141' and 'Pickup from 1085 S State St, Today at 9:10 PM', and no hours. Its store data (not visible text) has a pickup window of 10:30-22:50 every day and a second set of 00:00-23:59; OSM has 10:30-24:00 every day, so it is not taken."
+ },
+ {
+  "id": "n11602520820",
+  "name": "LTH Coffee & Social",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.daybreakbrew.com/",
+  "note": "www.daybreakbrew.com failed the TLS handshake (SSLError in tools/harvest.py, ERR_SSL_VERSION_OR_CIPHER_MISMATCH in tools/harvest_browser.mjs) on 2026-11-30; not read. Not proof it closed. OSM's link (daybreakbrew.com) does not carry the place's name."
+ },
+ {
+  "id": "n11762348513",
+  "name": "Bonnie & Clyde's",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.bonniexclydes.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n12711048090",
+  "name": "Cielito Lindo Cafe",
+  "status": "confirmed",
+  "source": "https://cielitolindo.cafe/",
+  "evidence": "Service Hours Monday - Saturday: 7:00 AM - 8:30 PM Sunday: 7:00 AM - 3:00 PM ... Coffee shop 4936 West 3500 South West Valley City, UT 84120 info@cielitolindo.cafe (385) 378-8700 Opening Hour Monday - Saturday: 7:00 AM - 8:30 PM Sunday: 7:00 AM - 3:00 PM",
+  "hours": "Mo-Sa 07:00-20:30; Su 07:00-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page's two hours blocks say the same. 'A vibrant Mexican coffee shop'. OSM had 06:30 opens."
+ },
+ {
+  "id": "n12881557433",
+  "name": "Counterpart",
+  "status": "confirmed",
+  "source": "https://www.asheradamshotel.com/dine/counterpart/",
+  "evidence": "Counterpart brings the very best selection of artisan pastries, craft confections, and La Colombe coffee for guests on the go. Morning, noon, and night, get fueled up to explore Salt Lake City. ... restaurant HOURS Daily 6:00 am - 8:00 pm",
+  "hours": "Mo-Su 06:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the page read once more with curl the same day to see what Counterpart is. The Asher Adams Hotel's pastry and coffee counter (pastries, confections, La Colombe coffee; salads and sandwiches at lunch). 'restaurant HOURS' is the hotel site's label for each of its outlets. The page's only street address is the hotel's (2 S 400 W); OSM has 4 S 400 West. Equal to OSM."
+ },
+ {
+  "id": "n13021885365",
+  "name": "The Coffee Shop",
+  "status": "confirmed",
+  "source": "https://www.thecoffeeshoput.com/locations",
+  "evidence": "Hours & Locations RIVERTON LOCATION - MONDAY - FRIDAY 6AM - 3PM SATURDAY 7AM - 3PM SUNDAY 8AM - 2PM 12571 S. PASTURE RD STE A RIVERTON, UT 84096 AMERICAN FORK - MONDAY - FRIDAY 6AM - 4PM SATURDAY 7AM - 4PM SUNDAY 8AM - 1PM 529 S 500 E Suite E",
+  "hours": "Mo-Fr 06:00-15:00; Sa 07:00-15:00; Su 08:00-14:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with curl on 2026-11-30: the site's 'Hours & Locations' page, linked from the home page, which neither reader followed (the home page shows only the address, phone and email, in a browser too). Two shops on the page; this block matched by street address (the other is in American Fork). The home page's schema.org and site data (to 22:00, Friday to midnight, Sunday to 17:30) disagree; the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had Monday to Friday to 21:00."
+ },
+ {
+  "id": "n13206248359",
+  "name": "Parfé Diem",
+  "status": "confirmed",
+  "source": "https://parfediem.com/",
+  "evidence": "2040 S 1000 E, Salt Lake City, UT 84105 11am-11pm Daily (Yes, Sundays!) ... Open 11am-11pm Daily (Yes, Sundays!) ... What are your hours? We're open daily 11am-11pm. Holidays may affect operating hours.",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the page read once more with curl the same day to see what it serves. A dessert shop: pudding parfaits, dessert bars and brownies ('Handcrafted pudding parfaits, built in layers, made from scratch'); the page names no coffee or tea. schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n13477375096",
+  "name": "Sunroom Coffee",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.sunroomcoffeeco.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A Square Online ordering site: in a browser it shows the menu and 'Pickup from 470 W 200 N Ste 100, Tomorrow at 7:15 AM', and no hours; the contact page gives '455 W Hardware Ave, SLC, UT 84103' and (833) 250-9926. Its store data (not visible text) has a pickup window of 07:00-20:45 every day and a second set of Monday to Friday 07:00-14:00; OSM has 07:00-22:00, Friday and Saturday to midnight, so it is not taken."
+ },
+ {
+  "id": "n13513642517",
+  "name": "Café Trang Bistro",
+  "status": "not_a_cafe",
+  "source": "http://www.cafetrangbistro.com/sites/cafetrangbistro/",
+  "evidence": "Pho, Noodles, Salads, Wraps, Sandwiches, Coffee, Boba Drinks Phở - Beef Noodle Soup Locations West Jordan - UT 5642 West 7800 South West Jordan Utah, 84081 Menu 801-282-1888",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). A Vietnamese noodle restaurant (pho, noodles, salads, wraps, sandwiches) that also sells coffee and boba drinks, with five shops in Utah; the Twin Cities pass set a Vietnamese restaurant (Pho Mai Cafe) the same way. This shop's block, matched by address and phone: 'Closed on Monday. Tuesday-Thursday 11:00 am - 8:00 pm. Friday-Saturday 11:00 am - 8:30 pm. Sunday 12:00 pm - 7:00 pm', equal to OSM's; not taken."
+ },
+ {
+  "id": "n13704028663",
+  "name": "Coffee & Chai",
+  "status": "confirmed",
+  "source": "https://coffeeandchaico.com/",
+  "evidence": "Daily Hours 7:00am - Midnight Now Open 1286 W 9000 S, West Jordan Utah ... Find us at 1286 West 9000 South, West Jordan, Utah 801-849-0137 Daily 7:00am - Midnight",
+  "hours": "Mo-Su 07:00-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. OSM had 23:59 for midnight."
+ },
+ {
+  "id": "n14346346397",
+  "name": "It's Tea Time",
+  "status": "skipped",
+  "reason": "only temporary hours",
+  "page": "https://www.itsteatimecafe.com/contact",
+  "note": "Read with tools/harvest.py (home page: no hours) and tools/harvest_browser.mjs on 2026-11-30, which also read the contact page: '2838 W Lehman Ave West Valley City, UT 84119 Temporary Hours Sun, Mon, Tues: CLOSED Weds & Thurs: 10am - 6pm Fri: 1pm - 9pm Sat: 9am - 3pm'. Labelled temporary, with no end date: not the regular hours, so not taken. They equal OSM's."
+ },
+ {
+  "id": "n1696989812",
+  "name": "Cafe Zupas",
+  "status": "skipped",
+  "reason": "the brand's pages answer 'page not found'",
+  "page": "https://cafezupas.com/location/south-jordan-near-106-s",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link leads to cafezupas.com/location/south-jordan-near-106-s, which shows 'Oops! We Couldn't Find The Page.' in a browser; so does the chain's /locations page, read in a browser from this link and again from the home page. No hours for 10680 S River Front Pkwy. Cafe Zupas is a chain (80+ shops); its home page offers protein bowls, combos, sides and party trays ('Open kitchens from Utah to Minnesota'): possibly not a café, left for the coordinator."
+ },
+ {
+  "id": "n2353028682",
+  "name": "Biscotts",
+  "status": "confirmed_second_look",
+  "source": "https://www.biscotts.com/locations",
+  "evidence": "LOCATIONS Biscotts has multiple locations around the Salt Lake Valley! South Jordan 1098 W South Jordan Pkwy. #110 South Jordan, UT 84095 (801) 890-0659 HOURS 9 AM - 8 PM Everyday ORDER ONLINE : SOUTH JORDAN Daybreak 6172 W Lake Avenue ... HOURS 7 AM - 6 PM M-S 9AM-4 PM Sunday",
+  "hours": "Mo-Su 09:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: the locations page, where the home page's 'Click here for current hours' leads. Two shops on the page; this block matched by street address and phone (the other is Daybreak, 6172 W Lake Avenue). The site's schema.org and site data (7:30am-8pm every day) disagree; the visible text wins. A bakery café (cakes, savory puffs, cake slices, macarons, drinks and smoothies, afternoon tea). OSM had Tuesday closed and 10:00 opens. Publish guard: read again with curl on 2026-11-30, it stands.",
+  "guard": "open days differ from OpenStreetMap's: Tu",
+  "second_look": "2026-11-30"
+ },
+ {
+  "id": "n2573227552",
+  "name": "Cafe Zupas",
+  "status": "skipped",
+  "reason": "the brand's pages answer 'page not found'",
+  "page": "https://cafezupas.com/location/draper",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link leads to cafezupas.com/location/draper, which shows 'Oops! We Couldn't Find The Page.' in a browser; so does the chain's /locations page. No hours for 75 E 12300 South. Cafe Zupas is a chain (80+ shops); its home page (read in a browser) offers protein bowls, combos, sides and party trays, and OSM tags this one cuisine sandwich: possibly not a café, left for the coordinator."
+ },
+ {
+  "id": "n3713816521",
+  "name": "3 Cups",
+  "status": "confirmed",
+  "source": "https://www.postholladayhub.com/",
+  "evidence": "POST is your neighborhood gathering space, building on a foundation started more than a decade ago as 3 Cups Coffee. ... POST Holladay Hub 4670 S Holladay Village Plaza Holladay, Utah 84117 (385) 237-3091 ... Monday 6:30 a.m. - 5:30 p.m. ... Sunday 6:30 a.m. - 5:30 p.m.",
+  "hours": "Mo-Su 06:30-17:30",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no hours text). www.3cups.coffee leads to www.postholladayhub.com: the same shop under a new name, POST Holladay Hub, which still roasts and serves 3 Cups coffee. Matched by phone (OSM's) and house number; the page's street is Holladay Village Plaza, OSM's S 2300 East. Every day is listed 6:30 a.m. - 5:30 p.m. The page's store data (pickup, 06:30-16:00) and a site template's sample hours (73 Elgin Ave) are not this; the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had evening hours (18:00 to 22:00 or 23:00, Tuesday to Saturday)."
+ },
+ {
+  "id": "n4543847111",
+  "name": "85°C Bakery Cafe",
+  "status": "confirmed",
+  "source": "https://www.85cbakerycafe.com/location/",
+  "evidence": "Locator data for '85°C Salt Lake City, UT', 3390 S State St. #18, South Salt Lake UT 84115, 385-355-9991: Monday 8:00 AM - 9:00 PM, Tuesday to Saturday the same, Sunday 8:00 AM - 9:00 PM",
+  "hours": "Mo-Su 08:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the store search of the chain's own locator. Its 'Find a Location' page (read in a browser) lists California stores by default and needs a search; the data is the search at the shop's coordinates (wp-admin/admin-ajax.php?action=store_search), as in the Austin pass. Matched by street address and phone; the store has no page of its own. Not visible text: taken because it equals OSM's hours. A chain (bakery café)."
+ },
+ {
+  "id": "n6086155589",
+  "name": "Coffee Garden",
+  "status": "skipped",
+  "reason": "only page data, differs from OSM",
+  "page": "https://www.coffeegardenslc.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and with tools/harvest_browser.mjs the same day: the page shows 'COFFEE GARDEN', 'ORDER NOW' and a map, and no hours. Its site data and schema.org (not visible text) have Monday to Saturday 6am - 8pm, Sunday 7am - 8pm; OSM has 21:00 closes, so it is not taken. 'ORDER NOW' leads to coffeegardenslc.mobilebytes.com, an ordering site on another host, not read."
+ },
+ {
+  "id": "n8795872620",
+  "name": "Vitality Bowls",
+  "status": "confirmed",
+  "source": "https://vitalitybowls.com/locations/salt-lake-city/",
+  "evidence": "City Creek Center 51 South Main Street Space #140 Salt Lake City, UT 84102 Get Directions HOURS Mon - Fri: 9:00 AM - 8:00 PM Sat: 9:00 AM - 9:00 PM Sun: Closed Dine-in Outdoor Dining CONTACT US Tel: 801-883-9065",
+  "hours": "Mo-Fr 09:00-20:00; Sa 09:00-21:00; Su off",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. Dine-in. OSM had Saturday to 20:00. Vitality Bowls is a chain."
+ },
+ {
+  "id": "n9102259105",
+  "name": "Sweethoney Dessert",
+  "status": "skipped",
+  "reason": "no hours on the brand's pages",
+  "page": "https://www.sweethoneydessert.com/storelocations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The chain's 'Our Locations' page lists 'Salt Lake City Store 3390 South State Street unit 22, Salt Lake City, Utah 84115' (OSM's address) and a Colma store, with no hours or phone; in a browser the home and store pages show only the footer (headquarters in Oakland, CA). A dessert chain (would be src brand)."
+ },
+ {
+  "id": "n9644407681",
+  "name": "Blue Blue",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "http://blueblueslc.com/",
+  "note": "blueblueslc.com answered HTTP 404 to tools/harvest.py and to tools/harvest_browser.mjs on 2026-11-30; not read. Not proof it closed."
+ },
+ {
+  "id": "n9654029907",
+  "name": "Quickly",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://quicklyutah.com/",
+  "note": "quicklyutah.com refused the connection (ConnectionError in tools/harvest.py, ERR_CONNECTION_REFUSED in tools/harvest_browser.mjs) on 2026-11-30; not read. Not proof it closed."
+ },
+ {
+  "id": "n9898708118",
+  "name": "Royal Coffee",
+  "status": "confirmed",
+  "source": "https://royalcoffeeroasting.com/pages/royal-locations",
+  "evidence": "UTAH Riverton Our Riverton location is now open in Mountain View Village. 13299 S. Teal Ridge Way, Suite PD-K, Riverton UT 84096 (white food court building across from the Cinemark, Lulu Lemon & Sephora) Open Monday - Saturday: 9:00 AM - 8:00 PM Open Sunday: 9:00 AM - 6:00 PM",
+  "hours": "Mo-Sa 09:00-20:00; Su 09:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The roaster's locations page lists shops in Oregon, Utah and Nevada; this block matched by street address (OSM has no phone). Equal to OSM."
+ },
+ {
+  "id": "w1493241931",
+  "name": "7 Brew Coffee",
+  "status": "confirmed",
+  "source": "https://locations.7brew.com/ut/millcreek/877-e-4500-s",
+  "evidence": "7 Brew Coffee Millcreek, UT ... CONTACT (479) 358-9274 877 E 4500 S Millcreek, UT 84107 ... HOURS Monday 5:30 AM - 10:00 PM Tuesday 5:30 AM - 10:00 PM Wednesday 5:30 AM - 10:00 PM Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM",
+  "hours": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty Hours block, so the reader of this pass ran the browser. The chain's own store page; matched by street address and phone. schema.org says the same. Equal to OSM. A drive-through stand ('We're an exciting drive-through experience for coffee lovers'): no seats, possibly not a cafe for the map, left for the coordinator, as Seven Brew in the Houston pass."
+ },
+ {
+  "id": "w1531249387",
+  "name": "7 Brew Drive-Thru Coffee",
+  "status": "confirmed",
+  "source": "https://locations.7brew.com/ut/riverton/4004-west-13400-south",
+  "evidence": "7 Brew Coffee Riverton, UT ... CONTACT (479) 358-9274 4004 West 13400 South Riverton, UT 84096 ... HOURS Monday 5:30 AM - 10:00 PM ... Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM",
+  "hours": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty Hours block, so the reader of this pass ran the browser. OSM's link (7brew.com/location/utah-riverton-000199) leads to the chain's own store page; matched by street address (OSM has no phone). schema.org says the same. Equal to OSM. A drive-thru ('This drive-thru experience is built for coffee lovers of all kinds'): no seats, possibly not a cafe for the map, left for the coordinator."
+ },
+ {
+  "id": "w213277645",
+  "name": "Sugar House Coffee",
+  "status": "confirmed",
+  "source": "https://www.sugarhousecoffee.com/",
+  "evidence": "Location & Hours Sugar House Coffee 2011 S 1100 E Salt Lake City, Utah 84106-2318 (801) 893-0458 ... Monday 7:00 am - 9:00 pm Tuesday 7:00 am - 9:00 pm Wednesday 7:00 am - 9:00 pm Thursday 7:00 am - 9:00 pm Friday 7:00 am - 9:00 pm Saturday 7:00 am - 8:00 pm Sunday 8:00 am - 8:00 pm",
+  "hours": "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the plain fetch saw only Square's template placeholder in the page data, so the reader of this pass ran the browser. A Square Online site; its 'Location & Hours' block, matched by address and phone. The store data's pickup window (Monday to Friday 07:00-20:00: 'Online orders available Mon-Fri 7am-8pm') is not the shop's hours. A coffee shop with a full food menu, beer and wine. Equal to OSM."
+ },
+ {
+  "id": "w306461531",
+  "name": "SodaBoba",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.sodaboba.net/",
+  "note": "www.sodaboba.net failed the TLS handshake (SSLError in tools/harvest.py, ERR_SSL_VERSION_OR_CIPHER_MISMATCH in tools/harvest_browser.mjs) on 2026-11-30; not read. Not proof it closed."
+ },
+ {
+  "id": "w377643147",
+  "name": "Bruges Waffles & Frites",
+  "status": "skipped",
+  "reason": "the page at its domain calls itself a design mockup",
+  "page": "https://brugeswaffles.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30; the home page read once more with curl the same day for the whole page. Bruges Belgian Bistro, a restaurant by its own words: Liège waffles, frites, burgers, sandwiches and stew; the page names no coffee. Its Sugar House hours there (Monday - Thursday 9 AM - 8 PM, Friday - Saturday 9 AM - 9 PM, Sunday 9 AM - 2 PM; matched by address and phone) equal OSM's and were not taken. The page's footer says 'Design mockup — not the live site.' The reader set it not a café ('we established our charming restaurant near the Downtown Farmers Market'). On the coordinator's re-read (2026-11-30, in a browser) the page's footer reads 'Design mockup — not the live site.', so it is not taken as the shop's own word either way; left alone, and its restaurant reading is listed for a person to look at."
+ },
+ {
+  "id": "w439745494",
+  "name": "Corner Bakery",
+  "status": "skipped",
+  "reason": "no hours on the store page",
+  "page": "https://cornerbakerycafe.com/location/corner-bakery-cafe-red-butte/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (home and locations pages; the locator needs an address typed in), then with curl: the chain's list (/locations/all) and, from it, the store page, which gives 'Corner Bakery Cafe Red Butte 610 Foothill Blvd Salt Lake City, UT 84113 (801) 583-2000' and no hours. OSM's phone is 801-503-2000. A chain (82 shops); the San Diego and DC passes found its store pages without hours too."
+ },
+ {
+  "id": "w531103740",
+  "name": "Tea Zaanti",
+  "status": "confirmed",
+  "source": "https://www.teazaanti.com/",
+  "evidence": "Explore 85+ varieties of premium loose-leaf tea, full café menu, sip wine or espresso ... HOURS LOCATION: 1944 S. 1100 E, Salt Lake City, UT 84106 ... Monday - Closed Tues-Wed: 9am - 7pm Thurs-Fri: 9am - 8pm Sat-Sun: 9am - 7pm",
+  "hours": "Mo off; Tu-We 09:00-19:00; Th-Fr 09:00-20:00; Sa-Su 09:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. The page's two schema.org blocks and its site data (10am opens, or 9am to 5pm/6pm) disagree; the visible text wins and equals OSM."
+ },
+ {
+  "id": "w701474908",
+  "name": "High Point Coffee",
+  "status": "skipped",
+  "reason": "domain parked",
+  "page": "https://www.highpointcoffeehouse.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. highpointcoffeehouse.com leads to a GoDaddy parking page ('highpointcoffeehouse.com is parked free, courtesy of GoDaddy.com'); the plain fetch saw no text. Not the shop's page and not proof it closed. OSM's check date is 2025-11-08."
+ }
+]

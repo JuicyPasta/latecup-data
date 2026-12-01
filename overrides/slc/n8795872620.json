@@ -1,0 +1,49 @@
+{
+ "id": "n8795872620",
+ "name": "Vitality Bowls",
+ "hours": [
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Fr 09:00-20:00; Sa 09:00-21:00; Su off",
+ "src": "brand",
+ "source": "https://vitalitybowls.com/locations/salt-lake-city/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 09:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 09:00-20:00\"; the shop's own source wins. Read: City Creek Center 51 South Main Street Space #140 Salt Lake City, UT 84102 Get Directions HOURS Mon - Fri: 9:00 AM - 8:00 PM Sat: 9:00 AM - 9:00 PM Sun: Closed Dine-in Outdoor Dining CONTACT US Tel: 801-883-9065 Read with tools/harvest.py on 2026-11-30. The chain's own store page; matched by street address and phone. Dine-in. OSM had Saturday to 20:00. Vitality Bowls is a chain."
+}

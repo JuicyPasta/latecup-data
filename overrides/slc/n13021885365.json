@@ -1,0 +1,54 @@
+{
+ "id": "n13021885365",
+ "name": "The Coffee Shop",
+ "hours": [
+  [
+   [
+    360,
+    900
+   ]
+  ],
+  [
+   [
+    360,
+    900
+   ]
+  ],
+  [
+   [
+    360,
+    900
+   ]
+  ],
+  [
+   [
+    360,
+    900
+   ]
+  ],
+  [
+   [
+    360,
+    900
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    840
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-15:00; Sa 07:00-15:00; Su 08:00-14:00",
+ "src": "shop",
+ "source": "https://www.thecoffeeshoput.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-21:00; Sa 07:00-17:00; Su 08:00-15:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:00-21:00; Sa 07:00-17:00; Su 08:00-15:00\"; the shop's own source wins. Read: Hours & Locations RIVERTON LOCATION - MONDAY - FRIDAY 6AM - 3PM SATURDAY 7AM - 3PM SUNDAY 8AM - 2PM 12571 S. PASTURE RD STE A RIVERTON, UT 84096 AMERICAN FORK - MONDAY - FRIDAY 6AM - 4PM SATURDAY 7AM - 4PM SUNDAY 8AM - 1PM 529 S 500 E Suite E Read with curl on 2026-11-30: the site's 'Hours & Locations' page, linked from the home page, which neither reader followed (the home page shows only the address, phone and email, in a browser too). Two shops on the page; this block matched by street address (the other is in American Fork). The home page's schema.org and site data (to 22:00, Friday to midnight, Sunday to 17:30) disagree; the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had Monday to Friday to 21:00."
+}

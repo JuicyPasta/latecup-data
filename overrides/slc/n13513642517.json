@@ -1,0 +1,9 @@
+{
+ "id": "n13513642517",
+ "name": "Café Trang Bistro",
+ "exclude": true,
+ "source": "http://www.cafetrangbistro.com/sites/cafetrangbistro/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Th 11:00-20:00; Fr-Sa 11:00-20:30; Su 12:00-19:00",
+ "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). A Vietnamese noodle restaurant (pho, noodles, salads, wraps, sandwiches) that also sells coffee and boba drinks, with five shops in Utah; the Twin Cities pass set a Vietnamese restaurant (Pho Mai Cafe) the same way. This shop's block, matched by address and phone: 'Closed on Monday. Tuesday-Thursday 11:00 am - 8:00 pm. Friday-Saturday 11:00 am - 8:30 pm. Sunday 12:00 pm - 7:00 pm', equal to OSM's; not taken. Read: Pho, Noodles, Salads, Wraps, Sandwiches, Coffee, Boba Drinks Phở - Beef Noodle Soup Locations West Jordan - UT 5642 West 7800 South West Jordan Utah, 84081 Menu 801-282-1888"
+}

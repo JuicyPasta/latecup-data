@@ -1,0 +1,54 @@
+{
+ "id": "n12711048090",
+ "name": "Cielito Lindo Cafe",
+ "hours": [
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    1230
+   ]
+  ],
+  [
+   [
+    420,
+    900
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 07:00-20:30; Su 07:00-15:00",
+ "src": "shop",
+ "source": "https://cielitolindo.cafe/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 06:30-20:30; Su 06:30-15:00",
+ "note": "OpenStreetMap said \"Mo-Sa 06:30-20:30; Su 06:30-15:00\"; the shop's own source wins. Read: Service Hours Monday - Saturday: 7:00 AM - 8:30 PM Sunday: 7:00 AM - 3:00 PM ... Coffee shop 4936 West 3500 South West Valley City, UT 84120 info@cielitolindo.cafe (385) 378-8700 Opening Hour Monday - Saturday: 7:00 AM - 8:30 PM Sunday: 7:00 AM - 3:00 PM Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page's two hours blocks say the same. 'A vibrant Mexican coffee shop'. OSM had 06:30 opens."
+}

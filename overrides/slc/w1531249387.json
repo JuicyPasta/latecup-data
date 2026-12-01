@@ -1,0 +1,54 @@
+{
+ "id": "w1531249387",
+ "name": "7 Brew Drive-Thru Coffee",
+ "hours": [
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+ "src": "brand",
+ "source": "https://locations.7brew.com/ut/riverton/4004-west-13400-south",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 05:30-22:00; Fr-Sa 05:30-23:00",
+ "note": "Agrees with OpenStreetMap. Read: 7 Brew Coffee Riverton, UT ... CONTACT (479) 358-9274 4004 West 13400 South Riverton, UT 84096 ... HOURS Monday 5:30 AM - 10:00 PM ... Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty Hours block, so the reader of this pass ran the browser. OSM's link (7brew.com/location/utah-riverton-000199) leads to the chain's own store page; matched by street address (OSM has no phone). schema.org says the same. Equal to OSM. A drive-thru ('This drive-thru experience is built for coffee lovers of all kinds'): no seats, possibly not a cafe for the map, left for the coordinator."
+}

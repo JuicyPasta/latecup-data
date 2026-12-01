@@ -1,0 +1,54 @@
+{
+ "id": "w1493241931",
+ "name": "7 Brew Coffee",
+ "hours": [
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1380
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 05:30-22:00; Fr-Sa 05:30-23:00; Su 05:30-22:00",
+ "src": "brand",
+ "source": "https://locations.7brew.com/ut/millcreek/877-e-4500-s",
+ "checked": "2026-11-30",
+ "osm_hours": "Su-Th 05:30-22:00; Fr-Sa 05:30-23:00",
+ "note": "Agrees with OpenStreetMap. Read: 7 Brew Coffee Millcreek, UT ... CONTACT (479) 358-9274 877 E 4500 S Millcreek, UT 84107 ... HOURS Monday 5:30 AM - 10:00 PM Tuesday 5:30 AM - 10:00 PM Wednesday 5:30 AM - 10:00 PM Thursday 5:30 AM - 10:00 PM Friday 5:30 AM - 11:00 PM Saturday 5:30 AM - 11:00 PM Sunday 5:30 AM - 10:00 PM Read with tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw an empty Hours block, so the reader of this pass ran the browser. The chain's own store page; matched by street address and phone. schema.org says the same. Equal to OSM. A drive-through stand ('We're an exciting drive-through experience for coffee lovers'): no seats, possibly not a cafe for the map, left for the coordinator, as Seven Brew in the Houston pass."
+}
