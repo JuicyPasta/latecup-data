@@ -1,0 +1,86 @@
+[
+ {
+  "id": "n10584795674",
+  "name": "Trailblazer Café",
+  "status": "skipped",
+  "reason": "site leads to a listing site",
+  "page": "https://www.trailblazercafe.biz/",
+  "note": "Read with tools/harvest.py on 2026-11-30: www.trailblazercafe.biz redirects to a listing site, which was not followed. tools/harvest_browser.mjs timed out (30 s) the same day. Not proof it closed."
+ },
+ {
+  "id": "n11177905143",
+  "name": "Boba Tea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://boba-tea-tx.business.site/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The TLS certificate does not fit the name (SSLError; net::ERR_CERT_COMMON_NAME_INVALID): a page on Google's retired business.site builder. Not proof it closed."
+ },
+ {
+  "id": "n12036989227",
+  "name": "Philo Coffee",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://www.philocoffeesa.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop (606 W. French Pl., 210-314-8450). One spot says 'Weekdays 7-9 Sat 7:30-9:00 & Sun 8-7', another 'Open M-F 7-9 & S-S 8-9': they disagree on Saturday's opening and Sunday's close. The weekdays agree (7-9, read as 07:00-21:00), so it is late either way. OSM has Mo-Fr 07:00-18:00, Sa 07:30-20:00, Su 08:00-20:00. A neighborhood café with beer, wine and 'late night bites'."
+ },
+ {
+  "id": "n12253600628",
+  "name": "Artea",
+  "status": "confirmed",
+  "source": "https://www.drinkartea.com/",
+  "evidence": "Artea-De Zavala 6362 De Zavala Road, #108 San Antonio, TX 78249 Open Daily 11:30am - 10:30pm P: 210.462.1388 Artea-Culebra Commons 7010 W Loop 1604 N #201 San Antonio, TX 78254 Open Daily 11:00am - 10:00pm",
+  "hours": "Mo-Su 11:30-22:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Three shops on the page, each block giving its name, address, hours, then phone; the De Zavala block matched by street address and phone. Equal to OSM. A loose-leaf tea and boba shop."
+ },
+ {
+  "id": "n12355194654",
+  "name": "85°C Bakery Cafe",
+  "status": "skipped",
+  "reason": "only locator data, differs from OSM",
+  "page": "https://www.85cbakerycafe.com/location/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the chain's 'Find a Location' page lists six California stores by default and needs a search. Its own locator data at the shop's coordinates (the store search the page makes, read once with curl: wp-admin/admin-ajax.php?action=store_search) has '85°C San Antonio, TX', 12710 I-10 Suite 150, 210-257-8725, 8:00 AM - 8:00 PM with 'Wednesday Closed'; OSM has 08:00-20:00 every day, so it is not taken (not visible text). A chain (bakery café; would be src brand)."
+ },
+ {
+  "id": "n12941424753",
+  "name": "Kerbey Lane Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.kerbeylanecafe.com/locations/san-antonio",
+  "evidence": "Whether you’re searching for breakfast near me in San Antonio, brunch near Six Flags Fiesta Texas, or a restaurant near Loop 1604 or I-10, Kerbey Lane Café offers a relaxed, family friendly dining ...",
+  "note": "Read with tools/harvest.py on 2026-11-30. A restaurant by its own page (breakfast and brunch, 'a restaurant near Loop 1604'), as the Austin pass found for Kerbey Lane Cafe's South Lamar location. Its schema.org hours (07:00-22:00 every day) equal OSM's and were not taken; the visible text gives only the holiday schedule."
+ },
+ {
+  "id": "n3303450159",
+  "name": "Merit Coffee",
+  "status": "confirmed",
+  "source": "https://meritcoffee.com/pages/alamo-heights",
+  "evidence": "San Antonio Coffee Shops - Alamo Heights Alamo Heights 5903 Broadway St. San Antonio, TX 78209 p. (210) 267-5494 Hours Mon thru Fri – 6:30am to 7pm Sat – 7am to 7pm Sun – 7am to 6pm ORDER NOW",
+  "hours": "Mo-Fr 06:30-19:00; Sa 07:00-19:00; Su 07:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with curl on 2026-11-30: the café's own page on the Merit site, linked from its cafés page, which the reader read without following the links (its 'Locations & Hours' and cafés pages show only city and café names; both read once more with curl). Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had weekdays and Saturday to 21:00. Merit has about 15 cafés in Texas, each with its own page."
+ },
+ {
+  "id": "n4667690915",
+  "name": "Merit Coffee Co.",
+  "status": "confirmed",
+  "source": "https://meritcoffee.com/pages/leon-springs",
+  "evidence": "LEON SPRINGS SAN ANTONIO, TX ... Leon Springs 24175 IH-10 W Suite #110 San Antonio, TX 78257 P. (210) 530-4349 Hours Mon thru Fri – 6am to 7pm Sat – 7am to 7pm Sun – 7am to 6pm",
+  "hours": "Mo-Fr 06:00-19:00; Sa 07:00-19:00; Su 07:00-18:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read by the coordinator in a browser on 2026-11-30: the chain's own page for its Leon Springs café, which the reader named but could not read (the site's three extra reads were used). Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 20:00 Monday to Saturday. Merit Coffee is a chain."
+ },
+ {
+  "id": "n9670972017",
+  "name": "Cafe Vida",
+  "status": "confirmed",
+  "source": "https://www.cafevidasa.com/",
+  "evidence": "Located inside Gold's Gym Open to the public ... LOCATION & CONTACT CAFE VIDA 2711 TREBLE CREEK SAN ANTONIO TX 78258 210.265.1449 MON-THU: 7AM - 8PM FRI: 7AM - 3PM SAT 8AM - 3PM SUN 9 AM - 3 PM **Kitchen closes 30 minutes before close**",
+  "hours": "Mo-Th 07:00-20:00; Fr 07:00-15:00; Sa 08:00-15:00; Su 09:00-15:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop, inside Gold's Gym and open to the public; address and phone matched. The Sunday line is split over three lines on the page ('SUN 9', 'AM - 3', 'PM'). The kitchen closes 30 minutes earlier; the café's hours were taken. OSM had Sunday 08:00-14:00. Breakfast all day, smoothies, cold-pressed juices and Latin American dishes: possibly a restaurant to the coordinator."
+ }
+]

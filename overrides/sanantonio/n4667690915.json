@@ -1,0 +1,54 @@
+{
+ "id": "n4667690915",
+ "name": "Merit Coffee Co.",
+ "hours": [
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    360,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:00-19:00; Sa 07:00-19:00; Su 07:00-18:00",
+ "src": "shop",
+ "source": "https://meritcoffee.com/pages/leon-springs",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-18:00\"; the shop's own source wins. Read: LEON SPRINGS SAN ANTONIO, TX ... Leon Springs 24175 IH-10 W Suite #110 San Antonio, TX 78257 P. (210) 530-4349 Hours Mon thru Fri – 6am to 7pm Sat – 7am to 7pm Sun – 7am to 6pm Read by the coordinator in a browser on 2026-11-30: the chain's own page for its Leon Springs café, which the reader named but could not read (the site's three extra reads were used). Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had 20:00 Monday to Saturday. Merit Coffee is a chain."
+}

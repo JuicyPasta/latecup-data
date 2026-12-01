@@ -1,0 +1,54 @@
+{
+ "id": "n3303450159",
+ "name": "Merit Coffee",
+ "hours": [
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    390,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:30-19:00; Sa 07:00-19:00; Su 07:00-18:00",
+ "src": "shop",
+ "source": "https://meritcoffee.com/pages/alamo-heights",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 06:30-21:00; Sa 07:00-21:00; Su 07:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Fr 06:30-21:00; Sa 07:00-21:00; Su 07:00-18:00\"; the shop's own source wins. Read: San Antonio Coffee Shops - Alamo Heights Alamo Heights 5903 Broadway St. San Antonio, TX 78209 p. (210) 267-5494 Hours Mon thru Fri – 6:30am to 7pm Sat – 7am to 7pm Sun – 7am to 6pm ORDER NOW Read with curl on 2026-11-30: the café's own page on the Merit site, linked from its cafés page, which the reader read without following the links (its 'Locations & Hours' and cafés pages show only city and café names; both read once more with curl). Matched by street address and phone. Closes before 20:00 every day: leaves the late map. OSM had weekdays and Saturday to 21:00. Merit has about 15 cafés in Texas, each with its own page."
+}
