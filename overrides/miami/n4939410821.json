@@ -1,0 +1,54 @@
+{
+ "id": "n4939410821",
+ "name": "Shepherd Artisan Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://shepherdartisan.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-21:00\"; the shop's own source wins. Read: 919 Collins Ave Miami Beach, FL 33139 Everyday from 7am - 8pm ... Opening Hours Everyday 7am - 8pm ... Open every day from 7 am to 8 pm. Contact 919 Collins Ave Miami Beach, FL 33139 Phone: (305) 422-9770 Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page gives the hours three times. OSM had 21:00 every day."
+}

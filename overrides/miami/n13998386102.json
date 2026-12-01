@@ -1,0 +1,54 @@
+{
+ "id": "n13998386102",
+ "name": "Cali Coffee",
+ "hours": [
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    330,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 05:30-22:00; Sa-Su 07:00-22:00",
+ "src": "brand",
+ "source": "https://www.calicoffee.com/locations",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 05:30-22:00; Sa-Su 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Opened Locations (22) ... 1049 Lyons Road, Coconut Creek, FL 33063 Mon - Fri 5:30am - 10pm Sat - Sun 7am - 10pm Directions Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). The chain's locations page lists 22 open shops and 10 coming soon (the 'Coming Soon' the plain fetch flagged as a placeholder is that list); this one matched by street address (OSM's phone is not on the page). Equal to OSM. Cali Coffee sells franchises."
+}

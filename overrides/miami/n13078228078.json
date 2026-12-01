@@ -1,0 +1,54 @@
+{
+ "id": "n13078228078",
+ "name": "Pura Vida Miami",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
+ "src": "brand",
+ "source": "https://www.puravidamiami.com/locations/florida/daniapointe",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: A PURA VIDA MIAMI CAFÉ Dania Pointe ... HOURS MONDAY 7 am - 9 pm TUESDAY 7 am - 9 pm WEDNESDAY 7 am - 9 pm THURSDAY 7 am - 9 pm FRIDAY 7 am - 9 pm SATURDAY 7 am - 9 pm SUNDAY 7 am - 8 pm ADDRESS 111 North Pointe Drive Dania Beach, FL 33004 PHONE (305) 535-4142 Read with tools/harvest_browser.mjs on 2026-11-30 by this reader: the plain fetch saw the HOURS heading with nothing under it. The chain's own page for this shop; matched by street address (the phone is the one all three Pura Vida shops here share). schema.org says the same. Equal to OSM. All-day breakfast, bowls and specialty coffee; the page calls it a café."
+}

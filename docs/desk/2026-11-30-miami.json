@@ -1,0 +1,270 @@
+[
+ {
+  "id": "n10138464476",
+  "name": "I Think She Is",
+  "status": "confirmed",
+  "source": "https://ithinksheis.com/",
+  "evidence": "Location i think she is 169 Southwest 7th Street Miami, FL 33130 Get Directions Hours Mon, Tue, Wed, Thur 7:30 AM - 8:00 PM Fri, Sat 7:00 AM - 8:00 PM Sun 8:30 AM - 4:00 PM",
+  "hours": "Mo-Th 07:30-20:00; Fr-Sa 07:00-20:00; Su 08:30-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. Equal to OSM.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n10795933662",
+  "name": "Dolce Vita Gelati",
+  "status": "skipped",
+  "reason": "a placeholder page, no hours",
+  "page": "https://www.dolcevitagelati.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The plain fetch saw a 'Coming soon' placeholder; in a browser the page shows only an email, a phone ((305) 244-0397) and 'Florida, United States.': no hours and no address. Not proof it closed."
+ },
+ {
+  "id": "n11512949967",
+  "name": "Cortadito",
+  "status": "skipped",
+  "reason": "today's hours only",
+  "page": "https://cortaditocoffeehouse.com/locations/",
+  "note": "Read with tools/harvest.py on 2026-11-30, then, since the plain fetch saw only the Thanksgiving line, with tools/harvest_browser.mjs on 2026-11-30 by this reader. The store locator gives each shop's hours for today only: 'LINCOLN ROAD 1656 Meridian Ave Miami Beach FL 33139 PHONE : (786) 730-3548 HOURS Today 7:00 AM - 9:00 PM' (a Monday), under 'THANKSGIVING HOURS · Thursday, November 26: open 7am to 7pm'. No weekly hours on the site. OSM: Mo-Th 07:00-21:00; Fr-Su 07:00-22:00."
+ },
+ {
+  "id": "n11853268869",
+  "name": "Miss Tea",
+  "status": "confirmed",
+  "source": "https://www.missteamiami.com/",
+  "evidence": "Contact Us Mon - Sun 11:30 AM - 11:00 PM 305-456-1002 ... 10067 Southwest 72nd St, Miami, FL 33173",
+  "hours": "Mo-Su 11:30-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. A boba and Thai tea shop (OSM tags it a restaurant, cuisine bubble_tea;dessert;cake). OSM had Monday to Saturday 12:00-23:00 and Sunday 12:00-22:00.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n12161103084",
+  "name": "Crema Gourmet Espresso Bar Miami Beach",
+  "status": "confirmed",
+  "source": "https://cremagourmet.com/locations/faena",
+  "evidence": "Crema Gourmet Faena ... 3400 Collins Ave Miami Beach, FL 33140 (786) 630-6653 ... Hours Monday 7:00 AM - 9:00 PM Tuesday 7:00 AM - 9:00 PM Wednesday 7:00 AM - 9:00 PM Thursday 7:00 AM - 9:00 PM Friday 7:00 AM - 9:00 PM Saturday 7:00 AM - 9:00 PM Sunday 7:00 AM - 9:00 PM",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the shop's own page on the chain's site, linked from the home page, which the reader read (the home page lists about 30 shops without visible hours). Address and phone matched; the home page's schema.org for 'Crema Gourmet Faena' says the same. Equal to OSM. The page heads it 'All-day breakfast & brunch restaurant in Mid-Beach' and calls it 'a European-inspired café' with a coffee bar; kept as a café (the chain is Crema Gourmet Espresso Bar), left for the coordinator.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n12798895852",
+  "name": "Carmela Parkland",
+  "status": "skipped",
+  "reason": "no hours on the brand's pages",
+  "page": "https://www.carmelacoffee.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30, and with tools/harvest_browser.mjs on 2026-11-30 by this reader (the plain fetch saw no hours). The locations page lists 'Carmela Coffee - Parkland ... 7967 N University Dr Parkland FL 33076 GET DIRECTIONS' with no hours, and shows 'This element was blocked due to your functional cookie settings' where something did not load (not gone through). The contact page's '(Mon-Fri, 9am-5pm EST)' is phone support. Carmela has about 18 cafés and sells franchises. OSM: Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-17:00."
+ },
+ {
+  "id": "n12803203179",
+  "name": "Midtown Boba",
+  "status": "confirmed",
+  "source": "https://www.midtownboba.com/location/brickell/",
+  "evidence": "Miami 18 Southwest 8th St, Miami, FL 33130 305-390-4074 Now Open! Sunday - Thursday 11 AM - 11 PM Friday & Saturday 11 AM - 12 AM",
+  "hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The Brickell shop's own page; address and phone matched. Equal to OSM. A boba shop.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n13078228078",
+  "name": "Pura Vida Miami",
+  "status": "confirmed",
+  "source": "https://www.puravidamiami.com/locations/florida/daniapointe",
+  "evidence": "A PURA VIDA MIAMI CAFÉ Dania Pointe ... HOURS MONDAY 7 am - 9 pm TUESDAY 7 am - 9 pm WEDNESDAY 7 am - 9 pm THURSDAY 7 am - 9 pm FRIDAY 7 am - 9 pm SATURDAY 7 am - 9 pm SUNDAY 7 am - 8 pm ADDRESS 111 North Pointe Drive Dania Beach, FL 33004 PHONE (305) 535-4142",
+  "hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 by this reader: the plain fetch saw the HOURS heading with nothing under it. The chain's own page for this shop; matched by street address (the phone is the one all three Pura Vida shops here share). schema.org says the same. Equal to OSM. All-day breakfast, bowls and specialty coffee; the page calls it a café.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n13115643023",
+  "name": "café americano",
+  "status": "not_a_cafe",
+  "source": "https://www.cafeamericano.com/collins-ave/",
+  "evidence": "CA Collins ... Offers a wide variety of comfort food with a Latin twist for breakfast, lunch, and dinner ... Cafe Americano is an all-day diner with an abundant morning breakfast, an extensive all day brunch menu, great variety for Lunch & Dinner plus an elaborated cocktail program",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day. A restaurant by its own page (Breakfast, Lunch, Dinner and Happy Hour menus, reservations, group dining), one of the chain's restaurants in Las Vegas and Miami. Its hours there (Sunday to Thursday 8 am - 10:30 pm, Friday & Saturday 8 am - 11:30 pm, under the chain's contact-center phone, which is OSM's) were not taken.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n13444668657",
+  "name": "Ladurée - Aventura",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://laduree.com/en-us/pages/store/laduree-aventura-mall",
+  "note": "Read with tools/harvest.py on 2026-11-30. The brand's own page for this shop; address and phone matched: 'Monday - Friday: 11:00 - 20:00 Saturday: 11:00 - 21:00 Sunday: 00:00 - 20:00'. A Sunday opening at midnight in a mall looks like a slip, which the page has to fix before it can be written down; schema.org and the brand's US store list (read with curl the same day) say the same. OSM: Mo-Sa 11:00-21:00; Su 11:00-20:00."
+ },
+ {
+  "id": "n13611824107",
+  "name": "Sky Coffee Buenos Aires",
+  "status": "skipped",
+  "reason": "the shop's page gives another address",
+  "page": "https://skycoffeebuenosaires.com/contact-us",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (the front page shows no hours; its schema.org gives 710 Brickell Ave), then the Contact Us page with curl on 2026-11-30: 'Come Grab a Cup 710 Brickell Avenue, Miami, FL ... 305.850.1070' (OSM's phone) with two sets of hours that disagree: a table Mon-Thu 07:00 am - 08:00 pm, Fri 07:00 am - 09:00 pm, Sat 07:00 am - 10:00 pm, Sun 07:00 am - 09:00 pm (equal to OSM's) and below it 'Monday and Thursday:7am-12:30pm Friday:7am-5pm ... Tuesday 7am-2pm'. OSM has 1825 Biscayne Blvd: the shop may have moved; the pin is worth a look."
+ },
+ {
+  "id": "n13684692194",
+  "name": "The Press",
+  "status": "confirmed",
+  "source": "https://www.diplomatresort.com/dining/",
+  "evidence": "The Press Coffee & Connection House-baked pastries, refreshing smoothies, hand-crafted coffees, and more. Our all-day café is here whether you need a pause ... SUN - THURS: 6 AM - 7 PM FRI - SAT: 6 AM - 8 PM ... 3555 South Ocean Drive Hollywood, Florida, 33019",
+  "hours": "Mo-Th 06:00-19:00; Fr-Sa 06:00-20:00; Su 06:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: OSM's link (the resort's page for The Press) leads to the Diplomat Beach Resort's dining page, where the reader's lines stop at its cap before The Press. The resort's own site; its address in the footer is OSM's. Equal to OSM. The resort's café.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n13912897001",
+  "name": "Living Green Cafe - Boca",
+  "status": "confirmed",
+  "source": "https://www.livinggreencafe.com/boca-raton",
+  "evidence": "Top Healthy Restaurant and Cafe in Boca Raton ... Boca Raton Hours Mon - Sun 7:00am - 9:30pm Address 2202 N Federal Hwy Boca Raton, FL 33431 Contact (561) 245-7833 ... Living Green Cafe in Boca Raton is a cafe.",
+  "hours": "Mo-Su 07:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the shop's own page, in the home page's Locations menu (OSM's link, /l/lgc, answers 404, and both readers read only the home page). Address and phone matched; the page's day-by-day table says the same. Equal to OSM. Living Green runs six cafés (healthy food, juices, coffee) and a produce market.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n13936376952",
+  "name": "La Boulagerie",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.laboulangerieusa.com/",
+  "note": "HTTP 403 in the harvest and HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-11-30; it was not gone through."
+ },
+ {
+  "id": "n13998386102",
+  "name": "Cali Coffee",
+  "status": "confirmed",
+  "source": "https://www.calicoffee.com/locations",
+  "evidence": "Opened Locations (22) ... 1049 Lyons Road, Coconut Creek, FL 33063 Mon - Fri 5:30am - 10pm Sat - Sun 7am - 10pm Directions",
+  "hours": "Mo-Fr 05:30-22:00; Sa-Su 07:00-22:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). The chain's locations page lists 22 open shops and 10 coming soon (the 'Coming Soon' the plain fetch flagged as a placeholder is that list); this one matched by street address (OSM's phone is not on the page). Equal to OSM. Cali Coffee sells franchises.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n14095799446",
+  "name": "Pura Vida - Aventura",
+  "status": "confirmed",
+  "source": "https://www.puravidamiami.com/locations/florida/aventuraparksquare",
+  "evidence": "A PURA VIDA MIAMI CAFÉ Aventura Park Square ... HOURS MONDAY 7 am - 9 pm TUESDAY 7 am - 9 pm WEDNESDAY 7 am - 9 pm THURSDAY 7 am - 9 pm FRIDAY 7 am - 9 pm SATURDAY 7 am - 9 pm SUNDAY 7 am - 8 pm ADDRESS 2980 Northeast 207th Street Aventura, FL 33180 PHONE (305) 535-4142",
+  "hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 by this reader: the plain fetch saw the HOURS heading with nothing under it. The chain's own page for this shop; matched by street address (the phone is the one all three Pura Vida shops here share). schema.org says the same. Equal to OSM.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n14175275813",
+  "name": "Pura Vida Miami",
+  "status": "confirmed",
+  "source": "https://www.puravidamiami.com/locations/florida/rivermarket",
+  "evidence": "A PURA VIDA MIAMI CAFÉ River Market ... HOURS MONDAY 7 am - 8 pm TUESDAY 7 am - 8 pm WEDNESDAY 7 am - 8 pm THURSDAY 7 am - 8 pm FRIDAY 7 am - 8 pm SATURDAY 7 am - 8 pm SUNDAY 7 am - 8 pm ADDRESS 2364 North Federal Highway Fort Lauderdale, FL 33305 PHONE (305) 535-4142",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 by this reader: the plain fetch saw nothing on the page. The chain's own page for this shop; matched by street address (the phone is the one all three Pura Vida shops here share). schema.org says the same. Equal to OSM.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n14371233585",
+  "name": "Komic Kava",
+  "status": "not_a_cafe",
+  "source": "https://komickava.wordpress.com/",
+  "evidence": "Sip. Chill. Level Up. Traditional kava • Botanical mocktails • Game nights • Open mic & more in Boca Raton, FL ... At Komic Kava, we serve kratom as hot or iced tea with optional flavors. ... Important: Must be 21+.",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day for the whole page. A kava and kratom bar for 21 and over; the page names no coffee. Its hours there (Fri-Sat 12 PM-2 AM, Sun-Thu to 12 AM, Tuesday from 1 PM) are near OSM's and were not taken. OSM tags it a café (cuisine tea;kava). The Denver pass set a kava and kratom bar (The Karma House) not a café; the San Diego pass kept a coffee & kava bar (Gather), which serves coffee.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n2773797419",
+  "name": "Panther Coffee",
+  "status": "confirmed",
+  "source": "https://panthercoffee.com/pages/retail-store-locations",
+  "evidence": "Retail Store Information Wynwood EST. 2010 2390 NW 2nd Ave Miami FL 33127 Monday-Sunday, 7am-7pm Coconut Grove EST. 2014 3407 Main Hwy Miami, FL 33133 Monday-Sunday, 7am-7pm",
+  "hours": "Mo-Su 07:00-19:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Read the page again with curl the same day to see each block whole. Six shops on the page (Miami, New York, Traverse City); the Wynwood block matched by street address. OSM had Monday to Saturday 07:00-21:00 and Sunday 08:00-21:00. Closes before 20:00 every day: leaves the late map.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n3999743520",
+  "name": "Segafredo",
+  "status": "skipped",
+  "reason": "site answers 404",
+  "page": "https://www.sze-originale.com/",
+  "note": "HTTP 404 for the front page in the harvest and in tools/harvest_browser.mjs on 2026-11-30: nothing read. Not proof it closed."
+ },
+ {
+  "id": "n4939410821",
+  "name": "Shepherd Artisan Coffee",
+  "status": "confirmed",
+  "source": "https://shepherdartisan.com/",
+  "evidence": "919 Collins Ave Miami Beach, FL 33139 Everyday from 7am - 8pm ... Opening Hours Everyday 7am - 8pm ... Open every day from 7 am to 8 pm. Contact 919 Collins Ave Miami Beach, FL 33139 Phone: (305) 422-9770",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched; the page gives the hours three times. OSM had 21:00 every day.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n6077802585",
+  "name": "Buenos Aires Bakery & Cafe",
+  "status": "confirmed",
+  "source": "https://www.buenosairesbakeryandcafe.com/visit",
+  "evidence": "- come visit us - Miami Beach 230 71 Street, Miami Beach FL 33141 Phone: 305-861-7887 Fax: 305-864-2021 contact@babcfam.com Mon - Sun 7:00am - 9:00pm Pembroke Pines 2208 N. Flamingo Road, Pembroke Pines, FL 33028 ... Mon - Sun 7:00am - 8:00pm",
+  "hours": "Mo-Su 07:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Read the page again with curl the same day to see the blocks whole (the reader's block skipped a part). Two shops; the Miami Beach block matched by address and phone, and the page's second listing says the same. Equal to OSM.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n6114227986",
+  "name": "La Colada Gourmet",
+  "status": "confirmed",
+  "source": "https://www.lacoladagourmet.com/our-store",
+  "evidence": "1518 Sw 8th Street Opening Hours Monday - Sunday 10am - 10pm BUY COFFEE",
+  "hours": "Mo-Su 10:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The site's 'Our Store' page. One shop; address matched (the phone is not on the page). Equal to OSM.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "n8063296597",
+  "name": "Ladurée Miami Design District",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://laduree.com/en-us/pages/store/laduree-miami-design-district",
+  "note": "OSM's link, www.laduree.us, leads to the brand's site laduree.com, whose front and contact pages (tools/harvest.py and tools/harvest_browser.mjs, 2026-11-30) give no hours. Read with curl on 2026-11-30: the brand's US store list and this shop's page (address and phone matched): 'Monday - Saturday: 10:00 - 20:00 Sunday: 10:00 - 07:00'. A Sunday close at 7 in the morning looks like a slip, which the page has to fix before it can be written down; schema.org says the same. The page tags it 'Restaurant' and 'Tea salon'. OSM: Mo-Sa 10:00-20:00; Su 10:00-18:00."
+ },
+ {
+  "id": "w380861924",
+  "name": "News Cafe",
+  "status": "not_a_cafe",
+  "source": "https://newscafesouthbeach.com/",
+  "evidence": "An iconic South Beach restaurant that was opened more than three decades ago by restaurateur Mark Soyka. ... Miami Spice is here! Your story starts here with our iconic 3-course lunches and dinners. ... Reserve your table through OpenTable. ... © Copyright 2024 - News Cafe Restaurant",
+  "note": "Read with tools/harvest.py on 2026-11-30. Read again with curl the same day for the whole page. A restaurant by its own page (it also calls itself an 'Italian American Café'; breakfast, all-day, happy hour and late-night menus, reservations, group dining). Its hours were not taken, and they disagree anyway: the contact page has 'Sun - Thu 8 am to 10:45 pm Fri - Sat 8 am to 11:45 pm' (equal to OSM) and 'Mon - Sun 8 am to 10.45 pm', and every page's header says 'Open 24hrs a day 365 days of the year'.",
+  "checked": "2026-11-30"
+ },
+ {
+  "id": "w414841067",
+  "name": "Airport Cafe & Liquors",
+  "status": "not_a_cafe",
+  "source": "https://www.airportcafeandliquors.com/",
+  "evidence": "Airport Cafe and Liquors maintains a full liquor store and restaurant. However, unlike your typical liquor store, our customers enjoy the distinct advantage of enjoying the bottles they purchase on premises. Our patrons therefore can complement our succulent churrasco steaks",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 by this reader (the plain fetch saw an empty HOURS block). A restaurant and liquor store by its own page (Cuban coffee and breakfast before 11am on the menu). Its hours there ('M- 6a-10p Tue-Thu 6a-11p Fri- 6a-12a Sat-Sun- 6a-10p') equal OSM's and were not taken.",
+  "checked": "2026-11-30"
+ }
+]

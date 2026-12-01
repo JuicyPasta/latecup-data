@@ -1,0 +1,9 @@
+{
+ "id": "w414841067",
+ "name": "Airport Cafe & Liquors",
+ "exclude": true,
+ "source": "https://www.airportcafeandliquors.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Sa-Mo 06:00-22:00; Tu-Th 06:00-23:00; Fr 06:00-24:00",
+ "note": "Read with tools/harvest_browser.mjs on 2026-11-30 by this reader (the plain fetch saw an empty HOURS block). A restaurant and liquor store by its own page (Cuban coffee and breakfast before 11am on the menu). Its hours there ('M- 6a-10p Tue-Thu 6a-11p Fri- 6a-12a Sat-Sun- 6a-10p') equal OSM's and were not taken. Read: Airport Cafe and Liquors maintains a full liquor store and restaurant. However, unlike your typical liquor store, our customers enjoy the distinct advantage of enjoying the bottles they purchase on premises. Our patrons therefore can complement our succulent churrasco steaks"
+}
