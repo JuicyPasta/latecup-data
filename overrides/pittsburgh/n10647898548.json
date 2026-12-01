@@ -1,0 +1,54 @@
+{
+ "id": "n10647898548",
+ "name": "Dr’tea",
+ "hours": [
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 11:00-21:30; Su 11:00-21:00",
+ "src": "shop",
+ "source": "https://www.drteapa.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 11:00-20:00\"; the shop's own source wins. Read: Contact Us Mon - Sat 11:00 AM - 9:30 PM Sun 11:00 AM - 9:00 PM ... 736 Bellefonte St. 1th Floor, Pittsburgh, PA 15232 Powered by Menusifu. DR Tea all rights reserved. Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page. One shop; address matched (OSM has no phone; the page's phone slot reads 'null'). The site is built by Menusifu, its ordering service, and leads with online ordering ('Order your favorite drink online'); the hours sit under 'Contact Us' with the address and were taken as the shop's. OSM had 11:00-20:00 every day."
+}

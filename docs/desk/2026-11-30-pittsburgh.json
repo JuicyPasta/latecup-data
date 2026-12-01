@@ -1,0 +1,190 @@
+[
+ {
+  "id": "n10647898548",
+  "name": "Dr’tea",
+  "status": "confirmed",
+  "source": "https://www.drteapa.com/",
+  "evidence": "Contact Us Mon - Sat 11:00 AM - 9:30 PM Sun 11:00 AM - 9:00 PM ... 736 Bellefonte St. 1th Floor, Pittsburgh, PA 15232 Powered by Menusifu. DR Tea all rights reserved.",
+  "hours": "Mo-Sa 11:00-21:30; Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page. One shop; address matched (OSM has no phone; the page's phone slot reads 'null'). The site is built by Menusifu, its ordering service, and leads with online ordering ('Order your favorite drink online'); the hours sit under 'Contact Us' with the address and were taken as the shop's. OSM had 11:00-20:00 every day."
+ },
+ {
+  "id": "n10922209308",
+  "name": "Scratch & Co",
+  "status": "not_a_cafe",
+  "source": "https://www.scratchandcopgh.com/",
+  "evidence": "As a chef-led neighborhood restaurant, our cocktail menus are the result of kitchen and bar collaboration ... Kitchen Hours Sat & Sun Brunch 10-1 Sunday Dinner 4:30-8:30 Wednesday - Thursday 5-9 Friday - Saturday 5-9:30 Visit Us 1720 Lowrie St",
+  "note": "Read with tools/harvest.py on 2026-11-30. A restaurant and cocktail bar by its own words (dinner Wednesday to Sunday, weekend brunch), with no cafe hours; address and phone matched. OSM tags it a cafe (We-Th 17:00-22:00; Fr-Sa 17:00-23:00; Su 09:00-14:00)."
+ },
+ {
+  "id": "n12051914161",
+  "name": "Mango Mango Dessert",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://www.mangomangodessert.com/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30, and the locations page again with curl the same day for a store link: it lists '5845 Forbes Avenue, Pittsburgh, PA 15217' under Pennsylvania among about 50 shops and openings, addresses only, no hours and no store pages; the home page has none either. A chain (as in the Denver and Philadelphia passes). OSM names an Instagram account (mangomango.pittsburgh), not read in this pass."
+ },
+ {
+  "id": "n12153205739",
+  "name": "The Butterwood Bake Consortium",
+  "status": "confirmed",
+  "source": "https://www.thebutterwoodbakeconsortium.com/",
+  "evidence": "CONTACT PHONE: 412-781-0218 info@thebutterwood.com ... ADDRESS 5222 BUTLER ST PITTSBURGH PA 15201 HOURS WED-SUN NOON - 11PM",
+  "hours": "We-Su 12:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page (titled 'Dessert cafe and coffee shop'). One shop; address and phone matched. Closed Monday and Tuesday, as OSM has it. Equal to OSM."
+ },
+ {
+  "id": "n1371572659",
+  "name": "61c Café",
+  "status": "skipped",
+  "reason": "site unreachable from here",
+  "page": "https://61ccafe.com/",
+  "note": "Not read on 2026-11-30: from this desk the domain 61ccafe.com did not lead to the shop's site (a certificate error in tools/harvest.py and tools/harvest_browser.mjs alike). Not proof it closed; a later pass from another network may read it."
+ },
+ {
+  "id": "n13797315735",
+  "name": "Hilltop Coffee and Tea",
+  "status": "skipped",
+  "reason": "two spots on the page disagree (Tuesday)",
+  "page": "https://hilltopcoffeepgh.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page (www.hilltopcoffeepgh.com leads to hilltopcoffeepgh.com). One shop; address matched (OSM's phone is not on the page). The page's schema.org gives no hours ('Open seven days'). Closes at 18:00 every day: leaves the late map. OSM had Tuesday to 20:00. On the coordinator's re-read (2026-11-30, in a browser) the page also draws a second hours block, 'MONDAY 7am – 6pm TUESDAY 7am – 8pm WEDNESDAY – FRIDAY 7am – 6pm SATURDAY – SUNDAY 8am – 6pm', beside 'Live music every Tuesday | 6 to 8 in the evening, and we stay open until 8 for it.', while the served page's 'Find us' block still says Monday - Friday 7:00am - 6:00pm. Two spots disagree on Tuesday, so it is left alone; OSM's table (Tuesday to 20:00) is the second block's."
+ },
+ {
+  "id": "n14146057079",
+  "name": "Tsaocaa",
+  "status": "confirmed",
+  "source": "https://www.tsaocaapa.com/",
+  "evidence": "ADDRESS & CONTACT ... Pittsburg Oakland 124 Oakland Ave Pittsburgh PA 15213 TEL 412-246-3032 HOURS ... Pittsburg Oakland Monday-Thursday 11:00am-9:00pm Friday & Saturday 11:00am-9:30pm Sunday 11:30am-9:00pm",
+  "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-21:30; Su 11:30-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page. Two shops on the page (built by Chowbus, its ordering service): it gives each shop's address and phone under a name, then the hours under the same names; 'Pittsburg Oakland' is 124 Oakland Ave, OSM's address (OSM has no phone). The Squirrel Hill set is n9659344798's. Equal to OSM."
+ },
+ {
+  "id": "n14146057081",
+  "name": "TapiLab",
+  "status": "confirmed",
+  "source": "https://www.tapilab.com/contact-5",
+  "evidence": "Contact Address 3606 Fifth Avenue Pittsburgh, PA 15213 Contact support@tapilab.com Opening Hours Mon - Thurs 11am - 9pm Friday 11am - 9pm Saturday 12pm - 8pm Sunday 12pm - 7pm",
+  "hours": "Mo-Fr 11:00-21:00; Sa 12:00-20:00; Su 12:00-19:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30: the site's Contact page. One shop; address matched (OSM has no phone). The front page (read again with curl the same day) shows Thanksgiving-weekend holiday hours for Nov. 26-29, now past, and 'New Drinks Coming Soon', which is what the harvest's placeholder flag caught; it is the shop's page. Equal to OSM."
+ },
+ {
+  "id": "n14213363379",
+  "name": "Treats 'N Beans",
+  "status": "confirmed",
+  "source": "http://treatsandbeans.com/us/default.aspx",
+  "evidence": "ABOUT US Our mouthwatering recipes will blow your mind Waffles, Crepes, Coffee, and MORE... 118 Meyran Ave, Pittsburgh, PA 15213, USA ... WORK TIME Sunday - Thursday 11:00 am - 11:00 pm Friday - Saturday 11:00 am - 11:00 pm",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The franchise's site (pages for the United States, Jordan, Libya and Saudi Arabia); its US page gives this one shop, matched by address (OSM's phone is not on the page). Waffles, crepes and coffee: a dessert cafe. Equal to OSM."
+ },
+ {
+  "id": "n14310953981",
+  "name": "COLOMBINO Coffee",
+  "status": "confirmed",
+  "source": "https://www.colombino.com/pages/shadyside",
+  "evidence": "COLOMBINO Coffee Shadyside is our Colombian coffee truck with outdoor seating at 5726 Ellsworth Ave ... Phone: (412) 909-8967 ... Hours Monday to Thursday: 7am to 4pm Friday: 7am to 7pm Saturday: 8am to 8pm Sunday: 8am to 4pm",
+  "hours": "Mo-Th 07:00-16:00; Fr 07:00-19:00; Sa 08:00-20:00; Su 08:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30 (the locations page: two shops, the Shadyside block matched by address and phone: 'Mon-Thu: 7am-4pm Fri: 7am-7pm Sat: 8am-8pm Sun: 8am-4pm'), then with curl the same day the Shadyside page that block points to for hours, which says the same; so does the schema.org. A coffee truck with outdoor seating, not a shop: possibly not a cafe for the map, left for the coordinator. Late only on Saturday (to 20:00). Equal to OSM."
+ },
+ {
+  "id": "n1707487993",
+  "name": "Convive Coffee",
+  "status": "skipped",
+  "reason": "site private",
+  "page": "https://crazymocha.com/",
+  "note": "HTTP 401 in tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30; read once more with curl the same day: Squarespace's 'Private Site' page ('This site is currently private'), behind a log-in, not gone through. OSM's link is crazymocha.com, not a Convive Coffee domain. Not proof it closed. OSM: Mo-Fr 06:30-20:00; Sa-Su 08:00-20:00."
+ },
+ {
+  "id": "n1837683867",
+  "name": "Bubble Bee",
+  "status": "confirmed",
+  "source": "https://www.bubblebeeus.com/",
+  "evidence": "Bubble Bee @ Shadyside 4815 Centre Ave STE 103, Pittsburgh, PA 15213 ... ADDRESS 4815 Centre Ave STE 103, Pittsburgh, PA 15213 CONTACT info@bubblebeeus.com Tel: 412-502-2773 HOURS OPEN DAILY 9AM-9PM",
+  "hours": "Mo-Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The page lists five shops (three in mall food courts, one a franchise) with addresses only; the footer gives the Shadyside shop's address and phone with the hours, matched by both. Equal to OSM."
+ },
+ {
+  "id": "n2841064683",
+  "name": "Uptown Coffee",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://uptowncoffeepgh.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30; again with curl and with tools/harvest_browser.mjs the same day, both blocks visible. The body says 'HOURS Monday - Saturday | 7am - 8pm Sunday | 7am - 6pm'; the footer says 'Mon 7am to 8pm Tue 7am to 8pm Wed 7am to 6pm Thu 7am to 8pm Fri 7am to 8pm Sat 7am to 8 pm Sun 7am to 6pm' (its schema.org too). They differ on Wednesday. OSM: 07:00-20:00 every day."
+ },
+ {
+  "id": "n2903201122",
+  "name": "Waffallonia",
+  "status": "confirmed",
+  "source": "https://www.waffallonia.com/",
+  "evidence": "SHOP INFO 412-521-4902 wafels@waffallonia.com 1709 Murray Ave Pittsburgh, PA 15217 Sat. & Sun. 9 AM - 10 PM Mon. - Fri. 12 PM - 10 PM © 2026 Waffallonia, Inc.",
+  "hours": "Mo-Fr 12:00-22:00; Sa-Su 09:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "OSM's link (waffalonia.com, one l) does not resolve. Read by the coordinator in a browser on 2026-11-30 at the shop's own spelling, waffallonia.com, which gives OSM's address. One shop. Equal to OSM. A Belgian waffle shop."
+ },
+ {
+  "id": "n3315400423",
+  "name": "The Coffee Tree Roasters",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://coffeetree.store/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30 and, as its 'Hours' heading was empty, with tools/harvest_browser.mjs by this reader the same day: the locations page lists 'Shadyside 5524 Walnut St. Pittsburgh, PA 15232 (412) 621-6880' among its shops with no hours; the 'Hours' is a hidden, empty footer heading (the site's business hours are blank). Its banner sends mobile orders to a Square site, another host, not read: an ordering page's hours are its pickup window. OSM: Su-We 06:00-20:00; Th-Sa 06:00-21:00."
+ },
+ {
+  "id": "n392953745",
+  "name": "Wushiland",
+  "status": "confirmed",
+  "source": "https://www.wushiland-usa.com/location-list.asp?type=22",
+  "evidence": "Pittsburgh CMU (412) 681-8889 ... 300 South Craig St, Pittsburgh, PA15213 Opening hours: MON-SUN 11:00-21:00",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The chain's own US store list (its Pennsylvania tab, one shop); matched by address and phone. The 'AM 9:00 ~ PM 6:00' further down is the company's contact hours, not the shop's. OSM had Sunday to Thursday 08:00-20:00 and Friday-Saturday 08:00-22:00."
+ },
+ {
+  "id": "n5240338994",
+  "name": "Fuku Tea",
+  "status": "confirmed",
+  "source": "https://www.fukutea.com/",
+  "evidence": "Location Forbes Ave. 3800 Forbes Ave. Pittsburgh PA 15213 412.681.8888 ... Hours Forbes Ave. Mon - Fri: 9 AM - 9 PM Sat - Sun: 11 AM - 9 PM ... HOURS: Mon - Fri: 9am-9pm Sat - Sun: 11am-9pm",
+  "hours": "Mo-Fr 09:00-21:00; Sa-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. One shop; address and phone matched; the body and the footer agree. The page's schema.org and Squarespace data (Saturday 9am-9pm, Sunday 12pm-9pm) are not visible text and differ; the visible text wins. Equal to OSM."
+ },
+ {
+  "id": "n9659344798",
+  "name": "Tsaocaa",
+  "status": "confirmed",
+  "source": "https://www.tsaocaapa.com/",
+  "evidence": "ADDRESS & CONTACT Pittsburgh Squirrel Hill 5871 Forbes Ave Pittsburgh PA 15217 TEL 412-421-8888 ... HOURS Pittsburgh Squirrel Hill Monday-Thursday 11:30am-9:30pm Friday & Saturday 11:30am-10:00pm Sunday 12:00pm-9:30pm",
+  "hours": "Mo-Th 11:30-21:30; Fr-Sa 11:30-22:00; Su 12:00-21:30",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. Two shops on the page (built by Chowbus, its ordering service): it gives each shop's address and phone under a name, then the hours under the same names; 'Pittsburgh Squirrel Hill' is 5871 Forbes Ave, 412-421-8888, OSM's address and phone. The Oakland set is n14146057079's. Equal to OSM."
+ },
+ {
+  "id": "w537115337",
+  "name": "Cup-Ka-Joe",
+  "status": "confirmed",
+  "source": "https://www.cupkajoe.com/",
+  "evidence": "Welcome To Cup-Ka-Joe 31 South 27th Street, Pittsburgh, Pennsylvania 15213 is where to find us. Look for the BIG parking lot and outdoor seating! (412) 390-1563 is how to call us. 6:00 am - 8:00 pm is when to visit us.",
+  "hours": "Mo-Su 06:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. One shop; address and phone matched. Hours with no days, taken as every day because OSM's table is the same every day. The theme's sample text (the harvest's flag) sits in pop-ups apart from this block, which is the shop's own. Equal to OSM."
+ }
+]

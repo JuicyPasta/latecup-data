@@ -1,0 +1,54 @@
+{
+ "id": "n2903201122",
+ "name": "Waffallonia",
+ "hours": [
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    720,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 12:00-22:00; Sa-Su 09:00-22:00",
+ "src": "shop",
+ "source": "https://www.waffallonia.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Fr 12:00-22:00; Sa,Su 09:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: SHOP INFO 412-521-4902 wafels@waffallonia.com 1709 Murray Ave Pittsburgh, PA 15217 Sat. & Sun. 9 AM - 10 PM Mon. - Fri. 12 PM - 10 PM © 2026 Waffallonia, Inc. OSM's link (waffalonia.com, one l) does not resolve. Read by the coordinator in a browser on 2026-11-30 at the shop's own spelling, waffallonia.com, which gives OSM's address. One shop. Equal to OSM. A Belgian waffle shop."
+}
