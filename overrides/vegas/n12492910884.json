@@ -1,0 +1,54 @@
+{
+ "id": "n12492910884",
+ "name": "Brew Tea Bar",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.brewteabar.us/s/store-locator",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: HENDERSON LOCATION 9480 S Eastern Ave Ste 160 Las Vegas, NV 89123-8030 +1 702-750-2017 Open until 10:00 pm [the page's Square location data for this shop: business hours SUN to SAT 11:00-22:00] Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). thebrewteabar.com leads to www.brewteabar.us, the shop's own Square site; its store locator lists five Las Vegas shops and this one matched by street address and phone. The visible text gives only today's status ('Open until 10:00 pm', read on Monday evening). The shop's business hours in the page's location data (not visible text) equal OSM's hours, so they are taken alone (the rule for page data); the pickup and delivery windows in the same data (11:30-21:00) are not the door. Boba tea."
+}

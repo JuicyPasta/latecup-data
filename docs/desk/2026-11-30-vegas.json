@@ -1,0 +1,168 @@
+[
+ {
+  "id": "n10060252530",
+  "name": "Madhouse Coffee",
+  "status": "confirmed",
+  "source": "https://madhouse.coffee/",
+  "evidence": "MADHOUSE COFFEE ... COFFEE. AMONG OTHER THINGS. Since 2006. ... OPEN LATE. 5:30 AM–MIDNIGHT WE SERVE HOOKAHS. ... THE ORIGINAL LOCATION · EST. 2006 8470 W. Desert Inn Road, Las Vegas 5:30 AM – midnight · Drive-thru available",
+  "hours": "Mo-Su 05:30-24:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page. One shop; address matched. The hours are printed with no days; taken as every day because OSM's table (24/7) is the same every day, and the page's schema.org says 05:30-24:00 every day. A coffee shop with a drive-thru that also serves hookahs (its own description: 'Coffee drinks, gourmet bites and a drive-thru'): kept as a cafe, left for the coordinator."
+ },
+ {
+  "id": "n11639971859",
+  "name": "85°C Bakery Cafe",
+  "status": "skipped",
+  "reason": "only locator data, differs from OSM",
+  "page": "https://www.85cbakerycafe.com/location/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30: the chain's 'Find a Location' page lists six California stores by default and needs a search. Its own locator data at the shop's coordinates (the store search the page makes, read once with curl on 2026-11-30: wp-admin/admin-ajax.php?action=store_search) has '85°C Henderson, NV', 673 N Stephanie St., 725-205-3431: Monday to Thursday 7:30 AM - 8:00 PM, Friday to Sunday 7:00 AM - 9:00 PM. OSM has Mo-Su 08:00-21:00, so it is not taken. The store has no page of its own. A chain (bakery cafe)."
+ },
+ {
+  "id": "n12425903101",
+  "name": "Gäbi Coffee and Bakery",
+  "status": "confirmed",
+  "source": "https://www.gabicafe.com/",
+  "evidence": "Visit Gäbi 5808 Spring Mountain Rd #104, Las Vegas 702-331-1144 Open Daily: 8AM - 10PM Gäbi Coffee & Bakery 5808 Spring Mountain Rd, STE 104, Las Vegas, NV 89146",
+  "hours": "Mo-Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address and phone matched. Equal to OSM. Specialty coffee, matcha, Korean herbal drinks and a bakery."
+ },
+ {
+  "id": "n12492910884",
+  "name": "Brew Tea Bar",
+  "status": "confirmed",
+  "source": "https://www.brewteabar.us/s/store-locator",
+  "evidence": "HENDERSON LOCATION 9480 S Eastern Ave Ste 160 Las Vegas, NV 89123-8030 +1 702-750-2017 Open until 10:00 pm [the page's Square location data for this shop: business hours SUN to SAT 11:00-22:00]",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). thebrewteabar.com leads to www.brewteabar.us, the shop's own Square site; its store locator lists five Las Vegas shops and this one matched by street address and phone. The visible text gives only today's status ('Open until 10:00 pm', read on Monday evening). The shop's business hours in the page's location data (not visible text) equal OSM's hours, so they are taken alone (the rule for page data); the pickup and delivery windows in the same data (11:30-21:00) are not the door. Boba tea."
+ },
+ {
+  "id": "n12505733880",
+  "name": "Eight Turn Crepe",
+  "status": "skipped",
+  "reason": "site refused the reader",
+  "page": "https://order.snackpass.co/eightturncrepelv",
+  "note": "OSM's link, the shop's Snackpass ordering page, answered HTTP 429 (too many requests) to tools/harvest.py and to tools/harvest_browser.mjs on 2026-11-30; not read. OSM names no other site."
+ },
+ {
+  "id": "n12548032240",
+  "name": "Afterlife Tea and Boba Room",
+  "status": "confirmed",
+  "source": "https://veganfoodlasvegas.com/",
+  "evidence": "VEGAN CAFE AFTERLIFE TEA AND BOBA ROOM ... 4568 Spring Mountain Rd #10, Las Vegas, NV 89102 (725) 204-1990 ... HOURS OF OPERATION MON: 12PM - 8PM TUE: 12PM - 8PM WED: 12PM - 8PM THU: 12PM - 8PM FRI: 12PM - 8PM SAT: 12PM - 9PM SUN: CLOSED",
+  "hours": "Mo-Fr 12:00-20:00; Sa 12:00-21:00; Su off",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own site (veganfoodlasvegas.com); one shop, address matched (OSM has no phone). Equal to OSM. The page's schema.org has Sunday open all day, which the visible text does not say; not used. A vegan boba and tea cafe."
+ },
+ {
+  "id": "n12697936201",
+  "name": "The Human Bean",
+  "status": "skipped",
+  "reason": "branch not on the chain's page",
+  "page": "https://thehumanbean.com/blogs/stores",
+  "note": "Read with tools/harvest.py on 2026-11-30: OSM's link is the chain's home page, and the reader reached only its contact page (customer-service hours). The chain's store list ('Find Us', a StoreRocket locator whose data was read once with curl on 2026-11-30) has 179 stands, 8 of them in Nevada: none at 8860 S Durango Dr and none with OSM's phone (702-948-8929). Not proof it closed. A drive-thru chain (would be src brand)."
+ },
+ {
+  "id": "n12776527319",
+  "name": "Mi Chi Boba & Tea",
+  "status": "skipped",
+  "reason": "site answering 404",
+  "page": "https://mrchibobateavegas.dine.online/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's link, an ordering page on dine.online, shows 'We can't seem to find the page you're looking for. Error code: 404'. Not proof it closed."
+ },
+ {
+  "id": "n13069968501",
+  "name": "Boba Master",
+  "status": "confirmed",
+  "source": "https://bobamasterlv.com/",
+  "evidence": "LOCATION 5655 Centennial Center Blvd #110 Las Vegas, NV 89149 HOURS OPEN DAILY 9:00AM-9:00PM FOLLOW US",
+  "hours": "Mo-Su 09:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One shop; address matched. Equal to OSM."
+ },
+ {
+  "id": "n13113416401",
+  "name": "Presotea",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://presoteanv.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (the plain fetch saw no text). Presotea Nevada's site gives the brand's story, a contact form and 'Presotea Nevada, Nevada, USA' with an email: no shop, address or hours."
+ },
+ {
+  "id": "n13159184974",
+  "name": "Nana's Green Tea",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://nanasgreentealasvegas.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day. The contact block reads 'Business Hours Monday - Sunday: 8 AM–10 PM' beside a template's placeholder phone ('+1 (555) 000-0000') and the address 6925 S Buffalo Dr #140; the page keeps other template lines ('Enjoy 20% off example!', 'Other deal here'), and its schema.org says 08:00-20:00 every day. OSM has 11:00-22:00. The shop's Toast ordering page answered curl with a bot check (HTTP 403); not gone through."
+ },
+ {
+  "id": "n13256759325",
+  "name": "Boba All Day",
+  "status": "skipped",
+  "reason": "page's hours not certain",
+  "page": "https://bobaallday.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30. 'Business Hours Monday To Saturday 11am - 8pm Sunday 11am - 7am ... 2654 W Horizon Ridge Pkwy SUITE B15, Henderson, NV 89052' (address and phone matched): a 7am close after an 11am open looks like a slip for 7pm, which the page has to fix before it can be written down. OSM: Mo-Sa 11:00-20:00, Su 11:00-19:00."
+ },
+ {
+  "id": "n13793214918",
+  "name": "Ole Churros",
+  "status": "confirmed",
+  "source": "https://olechurro.com/",
+  "evidence": "Henderson Location: 9310 S Eastern Ave - Suite 106, Las Vegas NV 89123 (702) 640-0483 Order Online Get Direction Opening Hours Monday - Sunday 11am - 9pm",
+  "hours": "Mo-Su 11:00-21:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day to see the whole page. Four on the page (Henderson, the Ole Churros Cafe on Festival Plaza Dr, Town Square, a food truck); each block gives its address and phone, then its hours, and the Henderson block matched by street address and suite (OSM has no phone). OSM had 16:00-21:00, the food truck's 'Monday - Sunday 4pm - 9pm'. Churros and coffee."
+ },
+ {
+  "id": "n14403956295",
+  "name": "The Human Bean",
+  "status": "confirmed",
+  "source": "https://thehumanbean.com/pages/store-location/nv-las-vegas-camino-al-norte",
+  "evidence": "NV - Las Vegas, Camino Al Norte Store Details 5265 Camino Al Norte North Las Vegas, NV 89031 +1 702-399-6300 ... Hours Monday we are open 05:00 AM to 08:00 PM Tuesday we are open 05:00 AM to 08:00 PM ... Sunday we are open 05:00 AM to 08:00 PM",
+  "hours": "Mo-Su 05:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the Monday line, which the reader's snippets left out; all seven days read the same. OSM's link is the chain's own store page; matched by street address (the page's phone, 702-399-6300, is not OSM's 805-952-2292). The chain's store list says the same. Equal to OSM. A drive-thru stand ('a two-window drive-thru'): no seats, possibly not a cafe for the map, left for the coordinator."
+ },
+ {
+  "id": "w1395647856",
+  "name": "Tea Maison",
+  "status": "confirmed",
+  "source": "https://www.theteamaison.com/",
+  "evidence": "Location data for 'Tea Maison-Maryland PKWY', 9770 S Maryland PKWY #5, +1 725-204-1028: business hours SUN to SAT 11:00-22:00. [The visible 'Location & Hours' block is the other shop's: Tea Maison-Shanghai Plaza, 4284 Spring Mountain Rd.]",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only Square's template placeholder. The shop's own Square site serves two shops ('PLEASE CHOOSE THE CORRECT PICK UP LOCATION'); the only visible hours are Shanghai Plaza's. This shop's business hours in the site's location data (not visible text), matched by street address and phone, equal OSM's hours, so they are taken alone (the rule for page data); its pickup window in the same data (11:00-21:30) is not the door. Boba tea and desserts."
+ },
+ {
+  "id": "w751365210",
+  "name": "Makers & Finders",
+  "status": "confirmed",
+  "source": "https://www.makerslv.com/",
+  "evidence": "ARTS DISTRICT 1120 S. MAIN ST STE 110 LAS VEGAS, NV 89104 MONDAY - SATURDAY 7 A.M. - 4 P.M. Last Seating: 3:30 p.m. Kitchen Closes at 3:45 p.m. SUNDAY BRUNCH 8 A.M. - 4 P.M. Last Seating: 3:30 p.m. Kitchen Closes at 3:45 p.m.",
+  "hours": "Mo-Sa 07:00-16:00; Su 08:00-16:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest.py on 2026-11-30. Five shops on the page; the Arts District block matched by street address. The shop's hours, not last seating or the kitchen's. The page's schema.org and site data (08:00-17:00, Sunday 09:00-17:00) are the week printed for Downtown Summerlin (89135) and were not used. It calls itself a 'brunch and Coffee Shop' (sit-down brunch, last seating): kept as a cafe. Closes before 20:00 every day: leaves the late map. OSM had 21:00 Monday to Saturday."
+ },
+ {
+  "id": "w967716945",
+  "name": "Sweetea",
+  "status": "confirmed",
+  "source": "https://sweetealv.square.site/",
+  "evidence": "Location & Hours SWEETEA 9775 S MARYLAND PKWY SUITE E LAS VEGAS, NEVADA 89183 (702) 361-1966 ... Monday 11:00 am - 8:00 pm ... Saturday 11:00 am - 8:00 pm Sunday 11:00 am - 8:00 pm",
+  "hours": "Mo-Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only Square's template placeholder. One shop on its own Square site; address and phone matched. Square's sample office sits in the page's data, not in this block; the site's location data has the same business hours, and its pickup window (to 19:30) is not the door. Equal to OSM. Boba tea."
+ }
+]

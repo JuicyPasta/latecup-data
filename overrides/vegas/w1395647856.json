@@ -1,0 +1,54 @@
+{
+ "id": "w1395647856",
+ "name": "Tea Maison",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.theteamaison.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Location data for 'Tea Maison-Maryland PKWY', 9770 S Maryland PKWY #5, +1 725-204-1028: business hours SUN to SAT 11:00-22:00. [The visible 'Location & Hours' block is the other shop's: Tea Maison-Shanghai Plaza, 4284 Spring Mountain Rd.] Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only Square's template placeholder. The shop's own Square site serves two shops ('PLEASE CHOOSE THE CORRECT PICK UP LOCATION'); the only visible hours are Shanghai Plaza's. This shop's business hours in the site's location data (not visible text), matched by street address and phone, equal OSM's hours, so they are taken alone (the rule for page data); its pickup window in the same data (11:00-21:30) is not the door. Boba tea and desserts."
+}

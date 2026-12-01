@@ -1,0 +1,54 @@
+{
+ "id": "n14403956295",
+ "name": "The Human Bean",
+ "hours": [
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ],
+  [
+   [
+    300,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-20:00",
+ "src": "brand",
+ "source": "https://thehumanbean.com/pages/store-location/nv-las-vegas-camino-al-norte",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 05:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: NV - Las Vegas, Camino Al Norte Store Details 5265 Camino Al Norte North Las Vegas, NV 89031 +1 702-399-6300 ... Hours Monday we are open 05:00 AM to 08:00 PM Tuesday we are open 05:00 AM to 08:00 PM ... Sunday we are open 05:00 AM to 08:00 PM Read with tools/harvest.py on 2026-11-30, and again with curl the same day for the Monday line, which the reader's snippets left out; all seven days read the same. OSM's link is the chain's own store page; matched by street address (the page's phone, 702-399-6300, is not OSM's 805-952-2292). The chain's store list says the same. Equal to OSM. A drive-thru stand ('a two-window drive-thru'): no seats, possibly not a cafe for the map, left for the coordinator."
+}

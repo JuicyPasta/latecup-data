@@ -1,0 +1,54 @@
+{
+ "id": "w751365210",
+ "name": "Makers & Finders",
+ "hours": [
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    420,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 07:00-16:00; Su 08:00-16:00",
+ "src": "shop",
+ "source": "https://www.makerslv.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 07:00-21:00; Su 09:00-17:00",
+ "note": "OpenStreetMap said \"Mo-Sa 07:00-21:00; Su 09:00-17:00\"; the shop's own source wins. Read: ARTS DISTRICT 1120 S. MAIN ST STE 110 LAS VEGAS, NV 89104 MONDAY - SATURDAY 7 A.M. - 4 P.M. Last Seating: 3:30 p.m. Kitchen Closes at 3:45 p.m. SUNDAY BRUNCH 8 A.M. - 4 P.M. Last Seating: 3:30 p.m. Kitchen Closes at 3:45 p.m. Read with tools/harvest.py on 2026-11-30. Five shops on the page; the Arts District block matched by street address. The shop's hours, not last seating or the kitchen's. The page's schema.org and site data (08:00-17:00, Sunday 09:00-17:00) are the week printed for Downtown Summerlin (89135) and were not used. It calls itself a 'brunch and Coffee Shop' (sit-down brunch, last seating): kept as a cafe. Closes before 20:00 every day: leaves the late map. OSM had 21:00 Monday to Saturday."
+}
