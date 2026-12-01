@@ -1,0 +1,54 @@
+{
+ "id": "n3074088119",
+ "name": "Möge Tee",
+ "hours": [
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-21:30",
+ "src": "brand",
+ "source": "https://www.mogeteeusa.com/store-locations-1/mi",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 11:00-21:30",
+ "note": "Agrees with OpenStreetMap. Read: Michigan Moge Tee Ann Harbor 2603 Plymouth Rd, Ann Arbor, MI 48105, USA (734) 773-3922 Open Hours> Mon-Sun: 11:00AM - 9:30PM Location Read with curl on 2026-11-30: the brand's Michigan store list, linked from its store-locations page as the 'MI' tab, which the readers did not follow (the plain fetch and the browser saw only the state tabs). Matched by address and phone. A franchise chain. Equal to OSM."
+}

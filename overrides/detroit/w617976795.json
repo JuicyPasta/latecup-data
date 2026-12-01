@@ -1,0 +1,49 @@
+{
+ "id": "w617976795",
+ "name": "Haru Cafe",
+ "hours": [
+  [],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo off; Tu-Su 11:00-20:00",
+ "src": "shop",
+ "source": "https://www.harucafe26.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Tu-Sa 10:00-21:00; Su 10:00-20:00",
+ "note": "OpenStreetMap said \"Tu-Sa 10:00-21:00; Su 10:00-20:00\"; the shop's own source wins. Read: HOURS Monday: Closed Tuesday - Sunday: 11 am - 8:00 pm Closed On Holidays FIND US 11445 15 Mile Rd, Sterling Heights, MI 48312 (586) 883-6071 Read with tools/harvest_browser.mjs on 2026-11-30. Address and phone matched. Fresh juice, coffee drinks and manga. OSM had 10:00 opens and Tuesday to Saturday to 21:00."
+}

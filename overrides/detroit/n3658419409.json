@@ -1,0 +1,49 @@
+{
+ "id": "n3658419409",
+ "name": "Moon Winks Cafe",
+ "hours": [
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  [
+   [
+    480,
+    960
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Sa 08:00-16:00; Su off",
+ "src": "shop",
+ "source": "https://www.moonwinksa2.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Sa 08:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 08:00-20:00\"; the shop's own source wins. Read: Cafe by day. Tavern by night. ... 5151 Plymouth Rd, Ann Arbor, MI 48105 HOURS Cafe: Mon-Sat 8am-4pm Tavern: Tue-Thu 4-9pm • Fri-Sat 4-10pm HAPPY HOUR EVERY DAY 4-6PM PHONE 734-994-5151 Read with tools/harvest_browser.mjs on 2026-11-30. OSM's moonwinkscafea2.com leads to moonwinksa2.com, the same business (OSM's address and phone on the page). The café's hours were taken; the tavern (appetizers, wings, pizza, craft cocktails, drafts) keeps its own evening hours and is not the café. Closes before 20:00 every day: leaves the late map. OSM had Monday to Saturday to 20:00."
+}

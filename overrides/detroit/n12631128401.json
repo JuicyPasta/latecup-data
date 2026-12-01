@@ -1,0 +1,54 @@
+{
+ "id": "n12631128401",
+ "name": "Dessert Oasis Coffee Roasters",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://docr.coffee/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su,PH 06:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su,PH 06:00-20:00\"; the shop's own source wins. Read: Ferndale VISIT US: 927 Hilton Rd. Ferndale, MI 48220 HOURS: Open daily: 7am-8pm Learn more ... Public-facing classes and guided training at our Ferndale Cafe & HQ Read with tools/harvest.py on 2026-11-30. The home page lists four cafés (Rochester, Detroit, Royal Oak, Ferndale), each as name, address, hours; this block matched by street address. The Black Friday sale line ('ends Monday, Nov. 30, at 10pm') is a sale, not hours. The page's schema.org is the Rochester café's. OSM had 06:00 opens."
+}

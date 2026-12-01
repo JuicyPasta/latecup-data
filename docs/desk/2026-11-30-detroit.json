@@ -1,0 +1,354 @@
+[
+ {
+  "id": "n11047093101",
+  "name": "The Congregation",
+  "status": "confirmed",
+  "source": "https://thecongregationdetroit.com/",
+  "evidence": "MONDAY | Closed TUESDAY - FRIDAY | 8am - 9pm SATURDAY | 9am - 9pm SUNDAY | 9am - 6pm ... 313-307-5518 9321 Rosa Parks Blvd Detroit, Michigan 48206",
+  "hours": "Mo off; Tu-Fr 08:00-21:00; Sa 09:00-21:00; Su 09:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One set of hours on the home page; its address and phone are OSM's. Equal to OSM."
+ },
+ {
+  "id": "n11816965075",
+  "name": "YORK Food & Drink",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://www.yorka2.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. The 'Find Us' block gives 'hours Monday: Closed Tues - Thurs: 8:00a - 9:00p Fri - Sat: 8:00a - 10:00p Sun: 8:00a - 7:00p' (as OSM) beside separate 'BAR hours' (from 3 pm; Sunday from noon). The footer of the same page says 'Hours Mon 7am - 9pm ... Thu 7am - 9pm Fri 7am - 10pm Sat 7am - 10pm Sun 8am - 7pm' (Monday open, 7 am opens; the schema.org and site data agree with the footer). Both are shown. The footer sits beside an email at another domain (morganandyork.com), so it may be old site settings. Late either way. A café, bar and wine store."
+ },
+ {
+  "id": "n12070720131",
+  "name": "Bambu",
+  "status": "skipped",
+  "reason": "branch not on the brand's page",
+  "page": "https://www.drinkbambu.com/properties",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. OSM's store page (/location-pages/bambu-ann-arbor) is a 404. The brand's locations list (its 'Locations' link, read once with curl) has Michigan shops in Grand Rapids, Madison Heights, Northville and Holland, and nothing at 3354 Washtenaw Ave or anywhere in Ann Arbor. Not proof it closed. A chain (would be src brand)."
+ },
+ {
+  "id": "n12552394003",
+  "name": "Cupsnchai",
+  "status": "confirmed",
+  "source": "https://cupsnchai.com/",
+  "evidence": "Where are your locations? We're located in Canton and Ann Arbor, Michigan ... What are your opening hours? Monday to Thursday: 8 AM - 10:00 PM Friday: 8 AM - 12:00 AM Saturday: 8 AM - 12:00 AM Sunday: 8 AM - 10:00 PM (schema.org: 'CupsnChai - Ann Arbor', 214 S 4th Ave: the same)",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-24:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the home and locations pages read again with curl the same day. Two shops (Canton, Ann Arbor) sharing one phone, and one week in the site's FAQ, not tied to a shop in the visible text; the page's schema.org gives the same week to the Ann Arbor shop at OSM's address (and to Canton). The locations page has the two addresses and no hours. OSM (checked 2025-02-26) opens at 11:00 Monday to Thursday and 10:00 Friday to Sunday; the closing times agree. A South Asian chai café."
+ },
+ {
+  "id": "n12631128401",
+  "name": "Dessert Oasis Coffee Roasters",
+  "status": "confirmed",
+  "source": "https://docr.coffee/",
+  "evidence": "Ferndale VISIT US: 927 Hilton Rd. Ferndale, MI 48220 HOURS: Open daily: 7am-8pm Learn more ... Public-facing classes and guided training at our Ferndale Cafe & HQ",
+  "hours": "Mo-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The home page lists four cafés (Rochester, Detroit, Royal Oak, Ferndale), each as name, address, hours; this block matched by street address. The Black Friday sale line ('ends Monday, Nov. 30, at 10pm') is a sale, not hours. The page's schema.org is the Rochester café's. OSM had 06:00 opens."
+ },
+ {
+  "id": "n12855731301",
+  "name": "Cafe Origns",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://originsbirmingham.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 403 to the plain fetch and a bot check in the browser; it was not gone through."
+ },
+ {
+  "id": "n13809495132",
+  "name": "Uyu Coffee",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://uyucoffeehouse.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 403 to the plain fetch and a bot check in the browser; it was not gone through."
+ },
+ {
+  "id": "n13959108537",
+  "name": "Ayse's Turkish Cafe",
+  "status": "not_a_cafe",
+  "source": "https://www.aysesturkishcafeannarbor.com/",
+  "evidence": "The Real Deal on Turkish Food Home Cooking & Catering in Ann Arbor, Michigan ... Ayse's Turkish Cafe is a premier and authentic Turkish Restaurant that has been proudly serving the Ann Arbor area and beyond since 1993 ... one extraordinary dining experience ... Let us prepare your next meal",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. A Turkish restaurant by its own page (daily menu, catering), though its name says café. Its hours there ('Tues thru Thur: 12:00-8:00pm, Friday: 12:00-9:00pm, Saturday: 4:00-9:00pm, Closed Sunday and Monday') equal OSM's and were not taken."
+ },
+ {
+  "id": "n14057403373",
+  "name": "Melt n Dip",
+  "status": "skipped",
+  "reason": "hours only from Google",
+  "page": "https://meltndip.com/select-location/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The chain's location list has 'Melt n Dip, 24606 Ford Rd, Dearborn Heights, MI' with Order Online, Get Directions and View Details, and no hours. View Details fills its hours from Google's place data (the page's script asks Google Places for opening_hours), which is not a source, as for its Chicago store on 2026-11-29. A chain (would be src brand)."
+ },
+ {
+  "id": "n14135275052",
+  "name": "Qahwati Café",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://qahwaticafes.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. A pre-opening page ('Mark your calendars for our grand opening in 2024!', placeholder products 'Qahwati Cafe Product #1' to '#6'); no hours on the home or contact page, and its 'Location' links open Google Maps."
+ },
+ {
+  "id": "n14371697472",
+  "name": "Blue Cafe and Market",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://dining.umich.edu/menus-locations/markets/blue-market-and-cafe/wolverine-village/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The university's dining site answered HTTP 403 to the plain fetch and a bot check in the browser; it was not gone through."
+ },
+ {
+  "id": "n3072665436",
+  "name": "M-36 Coffee Roasters",
+  "status": "confirmed_second_look",
+  "source": "https://m36coffeeroasters.com/pages/m36-coffee-south-university-cafe",
+  "evidence": "SOUTH UNIVERSITY - ANN ARBOR Contact Info: 1101 S. University Ave. Ann Arbor, Michigan 48104 Phone: 734-369-3120 Hours: Monday-Friday: 6:30AM-8PM Saturday & Sunday: 7AM - 8PM Check Google for Holiday hours/Seasonal Hours",
+  "hours": "Mo-Fr 06:30-20:00; Sa-Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-11-30",
+  "note": "Read with tools/harvest.py on 2026-11-30: the café's own page on the roaster's site. Read again with curl on 2026-11-30 for the publish guard: the same. Regular hours; only holiday and seasonal hours are left to Google, which was not read. OSM had no Sunday (its tag 'Mo-Fr 06:30-20:00, Fr,Sa 07:00-20:00' looks like a slip for Sa,Su)."
+ },
+ {
+  "id": "n3074088119",
+  "name": "Möge Tee",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/mi",
+  "evidence": "Michigan Moge Tee Ann Harbor 2603 Plymouth Rd, Ann Arbor, MI 48105, USA (734) 773-3922 Open Hours> Mon-Sun: 11:00AM - 9:30PM Location",
+  "hours": "Mo-Su 11:00-21:30",
+  "src": "brand",
+  "late": true,
+  "note": "Read with curl on 2026-11-30: the brand's Michigan store list, linked from its store-locations page as the 'MI' tab, which the readers did not follow (the plain fetch and the browser saw only the state tabs). Matched by address and phone. A franchise chain. Equal to OSM."
+ },
+ {
+  "id": "n3465693327",
+  "name": "Qahwah House Ann Arbor",
+  "status": "confirmed",
+  "source": "https://qahwahhouse.com/locations",
+  "evidence": "Qahwah House Ann Arbor 211 North Maple Road, Ann Arbor, MI, USA 8am - 11pm +1 (734) 369-2109 Google Page Order on DoorDash",
+  "hours": "Mo-Su 08:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Qahwah House's own locations page (a chain); the Ann Arbor card by address and OSM's phone: address, then hours, then phone, as on the other cards. The times have no days; OSM's are the same every day (08:00-23:00), so they count as every day. The page's schema.org (00:00-23:59 every day for every shop) is not visible and was not used."
+ },
+ {
+  "id": "n3658419409",
+  "name": "Moon Winks Cafe",
+  "status": "confirmed",
+  "source": "https://www.moonwinksa2.com/",
+  "evidence": "Cafe by day. Tavern by night. ... 5151 Plymouth Rd, Ann Arbor, MI 48105 HOURS Cafe: Mon-Sat 8am-4pm Tavern: Tue-Thu 4-9pm • Fri-Sat 4-10pm HAPPY HOUR EVERY DAY 4-6PM PHONE 734-994-5151",
+  "hours": "Mo-Sa 08:00-16:00; Su off",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. OSM's moonwinkscafea2.com leads to moonwinksa2.com, the same business (OSM's address and phone on the page). The café's hours were taken; the tavern (appetizers, wings, pizza, craft cocktails, drafts) keeps its own evening hours and is not the café. Closes before 20:00 every day: leaves the late map. OSM had Monday to Saturday to 20:00."
+ },
+ {
+  "id": "n4497330682",
+  "name": "Shatila Bakery",
+  "status": "confirmed",
+  "source": "https://shop.shatila.com/t-contact.aspx",
+  "evidence": "14300 W. Warren Ave Dearborn, MI . 48126 (313) 582-1952 Business Hours: Sunday-Thursday: 7:30am - 11pm Friday-Saturday: 7:30am - 12am Get Directions",
+  "hours": "Mo-Th 07:30-23:00; Fr-Sa 07:30-24:00; Su 07:30-23:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the contact page read again with curl the same day. shatila.com leads to shop.shatila.com, the bakery's own site. The contact page lists three addresses (this one, 5741 W Maple Rd in West Bloomfield, 8505 W. Warren Ave), each as address, phone, hours; matched by street address. A Lebanese bakery and pastry shop (OSM tags it a café and a bakery). OSM had 23:00 on Friday and Saturday."
+ },
+ {
+  "id": "n4802256331",
+  "name": "Quickly",
+  "status": "skipped",
+  "reason": "hours only from Google",
+  "page": "https://quicklybobacafeannarbor.com/",
+  "note": "Read with tools/harvest.py on 2026-11-30; read again with curl the same day. The domain serves the shop's Google Business Profile website ('Powered by Google', 'Report abuse' to Google's business help, review and map links to its Google place); its 'Business Hours' (11:30 AM - 10:00 PM every day, as OSM) are the Google listing's, which is not a source. Its ordering link is Snackpass, an ordering app."
+ },
+ {
+  "id": "n4854334139",
+  "name": "Moka and Co",
+  "status": "confirmed",
+  "source": "https://mokanco.com/ann-arbor/",
+  "evidence": "Address 333 S Main St, Ann Arbor, MI 48104 Hours Monday 8:00 AM - 9:00 PM Tuesday 8:00 AM - 9:00 PM Wednesday 8:00 AM - 9:00 PM Thursday 8:00 AM - 9:00 PM Friday 8:00 AM - 9:00 PM Saturday 8:00 AM - 9:00 PM Sunday 8:00 AM - 9:00 PM",
+  "hours": "Mo-Su 08:00-21:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. OSM's link (/locations/ann-arbor) leads to the chain's own Ann Arbor page; address matched. Moka & Co. is a franchise chain of Yemeni cafés. Equal to OSM."
+ },
+ {
+  "id": "n4919630431",
+  "name": "Café Zola",
+  "status": "confirmed",
+  "source": "https://www.cafezola.com/content/",
+  "evidence": "Hours Sunday - Thursday 8am - 10pm Friday + Saturday 8am - 11pm Order Online ... 112 West Washington Street Ann Arbor, MI 48104 | 734-769-2020",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30; the 'About Zola' page read with curl the same day. Address and phone matched. Equal to OSM. The site calls itself 'the best place for breakfast, lunch and dinner in Ann Arbor', with brunch, dinner and bar menus and reservations, and serves 'fresh, strong coffee ... espresso beverages' and TeaHaus tea; it never calls itself a restaurant: possibly more restaurant than café, left for the coordinator."
+ },
+ {
+  "id": "n4964930186",
+  "name": "Lowertown Bar & Cafe",
+  "status": "confirmed",
+  "source": "https://lowertowna2.com/",
+  "evidence": "1031 Broadway Ann Arbor, MI 48105 ... Hours Monday 8am-4pm Tuesday-Thursday 8am-10pm Friday-Saturday 8am-11pm Sunday 8am-4pm Ann Arbor's Neighborhood Coffee Shop & Cocktail Bar ... a coffee shop that turns into a cocktail bar around dinnertime",
+  "hours": "Mo 08:00-16:00; Tu-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-16:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. One set of hours for coffee by day and cocktails at night ('the same room and the same seats all day'): the whole span was taken, though the page says the bar takes over 'once the espresso machine clocks out' (zero-proof drinks and food trucks in the evening). schema.org says the same. Equal to OSM."
+ },
+ {
+  "id": "n4997286406",
+  "name": "Cafe Verde",
+  "status": "skipped",
+  "reason": "no café hours on the shop's own pages",
+  "page": "https://peoplesfood.coop/store-cafe/",
+  "note": "Read with tools/harvest.py on 2026-11-30, and by the reader with tools/harvest_browser.mjs the same day (one extra read): OSM's link, the co-op's store page, lists the grocery's departments and never mentions a café ('HOURS' there is a menu link). The co-op's front page gives 'STORE HOURS Mon.-Sun. 8am-9pm' for People's Food Co-op, 'a community-owned grocery store' at 216 N. Fourth Avenue: the grocery's hours (equal to OSM's for the café), not the café's."
+ },
+ {
+  "id": "n4997286409",
+  "name": "TeaHaus",
+  "status": "confirmed",
+  "source": "https://teahaus.com/pages/visit-us-in-ann-arbor",
+  "evidence": "CONTACT US 734.622.0460 ... OUR STORE ... Store and Tea Bar & Lounge Hours Tues-Sat: 10-10 Sun: 11-6 (closed Monday) Closed Dec 25-26 ... 200-204 N. 4th Avenue",
+  "hours": "Mo off; Tu-Sa 10:00-22:00; Su 11:00-18:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The shop's own 'Visit us in Ann Arbor' page; phone and address matched. The times carry no am/pm ('10-10', '11-6'): 10 am to 10 pm and 11 am to 6 pm. The Christmas closing and an old pickup notice in the page's scripts were ignored. A tea shop with a tea bar and lounge. Equal to OSM."
+ },
+ {
+  "id": "n6255159323",
+  "name": "Atomic Coffee",
+  "status": "confirmed",
+  "source": "https://www.atomiccoffee.net/",
+  "evidence": "LOCATION 401 S. Main St. Royal Oak, MI 48067 248.397.8036 - HOURS - Open daily from 7AM - 10PM Kitchen open daily until 3PM",
+  "hours": "Mo-Su 07:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The café's hours; the kitchen's (to 15:00) are not the doors. The page's schema.org and site data (Monday closed, to 23:00 on other days) are not visible and disagree; the visible text wins. Equal to OSM."
+ },
+ {
+  "id": "n7012890551",
+  "name": "City Coffeehouse",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://city-coffeehouse.business.site/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The TLS certificate does not fit the name (SSLError; net::ERR_CERT_COMMON_NAME_INVALID): a page on Google's retired business.site builder. Not proof it closed."
+ },
+ {
+  "id": "n7046886523",
+  "name": "Z's Bubble Tear",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.zsbubbletea.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. HTTP 403 to the plain fetch and a bot check in the browser; it was not gone through."
+ },
+ {
+  "id": "n7048529185",
+  "name": "19 Drips",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.19drips.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. www.19drips.com leads to viralbos.com, an Indonesian slot-betting page ('Situs Slot Gacor'). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "n8515841938",
+  "name": "Coco Rico Cafe",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://coco-rico-cafe.business.site/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The TLS certificate does not fit the name (SSLError; net::ERR_CERT_COMMON_NAME_INVALID): a page on Google's retired business.site builder. Not proof it closed."
+ },
+ {
+  "id": "n8779519248",
+  "name": "Socotra Coffee House",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://socotracoffeehouse.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The TLS certificate does not fit the name (SSLError; net::ERR_CERT_COMMON_NAME_INVALID); nothing read. Not proof it closed."
+ },
+ {
+  "id": "w1370661638",
+  "name": "Northern Grind Coffee",
+  "status": "skipped",
+  "reason": "domain no longer the shop's",
+  "page": "https://www.northerngrindcoffee.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. www.northerngrindcoffee.com leads to luxury777super.com, an Indonesian online casino ('LUXURY777 | Link Bermain Agen Slot'). Not the shop's page and not proof it closed."
+ },
+ {
+  "id": "w1464872048",
+  "name": "#1 Coffee & Sweets",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://1coffeesweets.com/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30. The site shows only 'Website In Progress. We are currently restoring 1coffeesweets.com. Please check back later.' Not proof it closed."
+ },
+ {
+  "id": "w1486350188",
+  "name": "Qahwah House",
+  "status": "confirmed",
+  "source": "https://qahwahhouse.com/locations",
+  "evidence": "Qahwah House Sterling Heights 3743 15 Mile Rd, Sterling Heights, MI 48310, USA 7am - 11pm +1 (586) 883-7928 Google Page Order on DoorDash",
+  "hours": "Mo-Su 07:00-23:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Qahwah House's own locations page (a chain); the Sterling Heights card by address and OSM's phone: address, then hours, then phone, as on the other cards. The times have no days; OSM's are the same every day (07:00-23:00), so they count as every day. The page's schema.org (00:00-23:59 every day for every shop) is not visible and was not used."
+ },
+ {
+  "id": "w201798925",
+  "name": "Astoria Pastry Shop",
+  "status": "confirmed",
+  "source": "https://astoriapastryshop.com/",
+  "evidence": "GREEKTOWN address 541 Monroe St. Detroit hours Sunday - Thursday 8 am - 10 pm Friday & Saturday 8 am - 11 pm contact 313.963.9603 ROYAL OAK address",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. Two shops on the page; Greektown matched by address and phone (the 'Everyday 8 am - 11 pm' below it is Royal Oak's). A Greek pastry shop (OSM tags it a café and a confectionery). Equal to OSM."
+ },
+ {
+  "id": "w465344323",
+  "name": "Jabal Coffee House",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://jabalcoffeehouse.com/pages/locations",
+  "note": "Read with tools/harvest.py on 2026-11-30; the locations page and its 'Order' link read with curl the same day. The chain's locations page lists 'Jabal Ann Arbor 341 E Huron St, Ann Arbor, MI 48104' with only 'Direction' (Google Maps) and 'Order' links, no hours. The Order link is the chain's ordering app (order.jabalcoffeehouse.com, an appfront page that draws nothing without scripts), whose times would be pickup windows. A chain (would be src brand)."
+ },
+ {
+  "id": "w496169358",
+  "name": "Espy Cafe",
+  "status": "confirmed",
+  "source": "https://www.espy.cafe/",
+  "evidence": "NEIGHBORHOOD CAFE AND BAKERY IN ANN ARBOR, MICHIGAN ... VISIT US 404 W Huron St Ann Arbor, Michigan 48103-4206 Monday 8:00 am - 3:00 pm Tuesday 8:00 am - 3:00 pm ... Saturday 8:00 am - 3:00 pm Sunday 9:00 am - 5:00 pm",
+  "hours": "Mo-Sa 08:00-15:00; Su 09:00-17:00",
+  "src": "shop",
+  "late": false,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only Square's template placeholder. The shop's Square site; its 'Visit us' block at OSM's address lists all seven days. The Square location data (not visible) has another week (Wednesday and Saturday from 11:00, Sunday 08:00-15:00); the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had 08:00-03:00 every day, likely a slip for 15:00."
+ },
+ {
+  "id": "w502195831",
+  "name": "Argus Farm Stop - Packard Cafe",
+  "status": "confirmed",
+  "source": "https://www.argusfarmstop.com/",
+  "evidence": "Argus Farm Stop - Packard Cafe 1200 Packard St, Ann Arbor, MI 48104 | (734) 585-5441 We are a cafe, a tavern, a community space ... Craft beers? Yes. Fancy coffee? Yes. Open 8 AM to 8 PM daily Special Hours Wednesday, November 25: 8 AM - 5 PM Thanksgiving Thursday, November 26: CLOSED",
+  "hours": "Mo-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest.py on 2026-11-30. The farm stop's page lists three spots (Liberty St, the Packard Cafe, the Packard Market), each with its own hours; the Packard Cafe matched by street address (OSM's phone, (734) 997-5448, is the Packard Market's at 1226 Packard St). The Thanksgiving special hours are past. Café and tavern under one span, taken whole. OSM had 20:45."
+ },
+ {
+  "id": "w617976795",
+  "name": "Haru Cafe",
+  "status": "confirmed",
+  "source": "https://www.harucafe26.com/",
+  "evidence": "HOURS Monday: Closed Tuesday - Sunday: 11 am - 8:00 pm Closed On Holidays FIND US 11445 15 Mile Rd, Sterling Heights, MI 48312 (586) 883-6071",
+  "hours": "Mo off; Tu-Su 11:00-20:00",
+  "src": "shop",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-11-30. Address and phone matched. Fresh juice, coffee drinks and manga. OSM had 10:00 opens and Tuesday to Saturday to 21:00."
+ },
+ {
+  "id": "w678136903",
+  "name": "Qamaria Yemeni Coffee Co.",
+  "status": "needs_browser",
+  "reason": "nothing on the page in a browser either",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-11-30 (front and contact pages; the contact page has only the roastery, 10509 Dix Ave, Dearborn). One extra read of the cafés page with the browser ('Find a Qamaria Café Near You!', a Storepoint locator) drew no cafés or hours, as in Chicago, Seattle and the Twin Cities. Nothing for 7706 Allen Rd. A franchise chain (would be src brand)."
+ }
+]

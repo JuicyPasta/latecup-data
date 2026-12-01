@@ -1,0 +1,54 @@
+{
+ "id": "n6255159323",
+ "name": "Atomic Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-22:00",
+ "src": "shop",
+ "source": "https://www.atomiccoffee.net/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: LOCATION 401 S. Main St. Royal Oak, MI 48067 248.397.8036 - HOURS - Open daily from 7AM - 10PM Kitchen open daily until 3PM Read with tools/harvest.py on 2026-11-30. The café's hours; the kitchen's (to 15:00) are not the doors. The page's schema.org and site data (Monday closed, to 23:00 on other days) are not visible and disagree; the visible text wins. Equal to OSM."
+}

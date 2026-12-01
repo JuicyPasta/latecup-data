@@ -1,0 +1,54 @@
+{
+ "id": "w496169358",
+ "name": "Espy Cafe",
+ "hours": [
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    480,
+    900
+   ]
+  ],
+  [
+   [
+    540,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 08:00-15:00; Su 09:00-17:00",
+ "src": "shop",
+ "source": "https://www.espy.cafe/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Su 08:00-03:00",
+ "note": "OpenStreetMap said \"Mo-Su 08:00-03:00\"; the shop's own source wins. Read: NEIGHBORHOOD CAFE AND BAKERY IN ANN ARBOR, MICHIGAN ... VISIT US 404 W Huron St Ann Arbor, Michigan 48103-4206 Monday 8:00 am - 3:00 pm Tuesday 8:00 am - 3:00 pm ... Saturday 8:00 am - 3:00 pm Sunday 9:00 am - 5:00 pm Read with tools/harvest_browser.mjs on 2026-11-30, by the reader: the plain fetch saw only Square's template placeholder. The shop's Square site; its 'Visit us' block at OSM's address lists all seven days. The Square location data (not visible) has another week (Wednesday and Saturday from 11:00, Sunday 08:00-15:00); the visible text wins. Closes before 20:00 every day: leaves the late map. OSM had 08:00-03:00 every day, likely a slip for 15:00."
+}

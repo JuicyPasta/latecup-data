@@ -1,0 +1,54 @@
+{
+ "id": "n12552394003",
+ "name": "Cupsnchai",
+ "hours": [
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1440
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-22:00; Fr-Sa 08:00-24:00; Su 08:00-22:00",
+ "src": "shop",
+ "source": "https://cupsnchai.com/",
+ "checked": "2026-11-30",
+ "osm_hours": "Mo-Th 11:00-22:00; Fr-Sa 10:00-24:00; Su 10:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 11:00-22:00; Fr-Sa 10:00-24:00; Su 10:00-22:00\"; the shop's own source wins. Read: Where are your locations? We're located in Canton and Ann Arbor, Michigan ... What are your opening hours? Monday to Thursday: 8 AM - 10:00 PM Friday: 8 AM - 12:00 AM Saturday: 8 AM - 12:00 AM Sunday: 8 AM - 10:00 PM (schema.org: 'CupsnChai - Ann Arbor', 214 S 4th Ave: the same) Read with tools/harvest.py on 2026-11-30; the home and locations pages read again with curl the same day. Two shops (Canton, Ann Arbor) sharing one phone, and one week in the site's FAQ, not tied to a shop in the visible text; the page's schema.org gives the same week to the Ann Arbor shop at OSM's address (and to Canton). The locations page has the two addresses and no hours. OSM (checked 2025-02-26) opens at 11:00 Monday to Thursday and 10:00 Friday to Sunday; the closing times agree. A South Asian chai café."
+}
