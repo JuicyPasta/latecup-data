@@ -1,0 +1,9 @@
+{
+ "id": "n566760230",
+ "name": "Keys Cafe",
+ "exclude": true,
+ "source": "https://keyscafe.com/restaurants/st-paul-robert/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00",
+ "note": "Read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. A family restaurant by its own page: the site files its eight places under 'Restaurants' (this page is /restaurants/st-paul-robert/), calls itself 'your favorite family restaurant' and offers box lunches, catering and a meeting room; it also calls itself a 'Cafe and Bakery'. Tied by OSM's phone and an address on Robert Street North, the pin's street. Its hours there ('M-F 7:00am - 8:00pm Sa-Su 8:00am - 8:00pm', under 'Please call to confirm hours of operation.') equal OSM's and were not taken. Read: Minnesota's Most Awarded Family Owned Cafe and Bakery Keys Cafe St. Paul Robert 504 Robert St N, St Paul, MN 55101 651-222-4083 ... Download Menu Box Lunch Form ... Join the Extended Keys Family and stay in touch to learn about what's new at your favorite family restaurant"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "w403118289",
+ "name": "Dogwood Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://www.dogwoodcoffee.com/pages/locations",
+ "checked": "2026-12-01",
+ "osm_hours": "06:30-20:00",
+ "note": "OpenStreetMap said \"06:30-20:00\"; the shop's own source wins. Read: EAST LAKE 4021 East Lake Street Minneapolis, MN 55406 612-886-1585 Monday - Friday // 7AM - 7PM Saturday // 8AM - 7PM Sunday // 8AM - 5PM Learn more about this cafe here! Found by search and read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. The roaster's locations page lists four cafés (Northeast, East Lake, St. Paul, Grand), each card its name, address, phone, then hours; East Lake by street address. Closes before 20:00 every day: leaves the late map. OSM had 06:30-20:00 every day."
+}

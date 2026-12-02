@@ -1,0 +1,54 @@
+{
+ "id": "n14176949249",
+ "name": "85°C Bakery Cafe",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 10:00-20:00",
+ "src": "brand",
+ "source": "https://www.85cbakerycafe.com/location/?wpsl_search=Blaine%2C+MN",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 10:00-20:00",
+ "note": "Agrees with OpenStreetMap. Read: 85°C BLAINE, MN 301 Northtown Dr NE, Blaine MN 55434 MORE INFO; the locator's data for this store (store '85°C Blaine, MN', phone 763-264-6020): Monday 10:00 AM - 8:00 PM ... Sunday 10:00 AM - 8:00 PM Read with tools/harvest_browser.mjs on 2026-12-01. The chain's own store locator, searched for 'Blaine, MN' with its own search parameter (wpsl_search), lists the store by OSM's street address. Its data (the locator's store_search answer) gives OSM's phone and the same hours every day; they are not in the page's visible text as read. Taken because they equal OpenStreetMap's hours. The locator's line of states still leaves out Minnesota."
+}

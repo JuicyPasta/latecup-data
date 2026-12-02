@@ -1,0 +1,164 @@
+[
+ {
+  "id": "n11845489358",
+  "name": "Boba & Tea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with 827 Maryland Ave E, Saint Paul; the name with 'Saint Paul MN Maryland Avenue bubble tea order online') found only listings: a bubble-tea directory, map and review sites, delivery-app category pages. No site, ordering page, Instagram or Facebook of its own."
+ },
+ {
+  "id": "n12774406646",
+  "name": "Capitol Cafe",
+  "status": "skipped",
+  "reason": "only an ordering vendor's demo page",
+  "page": "https://site.zingmyorder.com/domain/20631",
+  "found": "search: Capitol Cafe 2417 East Franklin Ave Minneapolis",
+  "note": "Read with tools/harvest.py and curl on 2026-12-01. The only page the two searches found besides listings is a Zingmyorder site whose title and footer say 'Capitol Cafe & Catering - Demo' (description 'American Restaurant', 'Powered by Zingmyorder'). It gives 2417 East Franklin Avenue, 612-895-5598 and 'Opening Hours Monday 7:00 AM - 11:00 PM' through Sunday, OSM's 07:00-23:00 every day. A vendor's demo is not plainly the shop's own page, so it was not taken. Its template text speaks of a kitchen with 'African, American, Mediterranean Cuisine' and reservations by phone."
+ },
+ {
+  "id": "n13991578596",
+  "name": "Nur House Cafe",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with 515 S 4th St, Minneapolis; the name with 'website hours') found listings, articles and its Instagram (@nurhousecafe, also OSM's instagram tag), and no website or ordering page of its own. Instagram was not opened."
+ },
+ {
+  "id": "n14107443362",
+  "name": "Mudan Coffee",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with 309 West Lake St, Minneapolis; the name with the city) found nothing under this name, not even a listing."
+ },
+ {
+  "id": "n14385005801",
+  "name": "The Morning Batch",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with 345 Wabasha Street North, Saint Paul; the name with 'St Paul coffee') found nothing under this name, not even a listing."
+ },
+ {
+  "id": "n3649475707",
+  "name": "Lost Fox",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.toasttab.com/local/order/lost-fox-213-4th-st-e-100-st-paul-mn-55101",
+  "found": "search: Lost Fox 213 E 4th St Saint Paul",
+  "note": "Two searches on 2026-12-01 found no website of its own, only its Toast ordering page (the URL names 213 4th St E #100, St Paul, MN 55101). tools/harvest.py got HTTP 403 and tools/harvest_browser.mjs a bot check (HTTP 403) the same day: not read. Search results (not a source) describe coffee by day and a restaurant with cocktails at night, so a reading would also have to settle café or restaurant."
+ },
+ {
+  "id": "n3649638622",
+  "name": "Caffetto",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with 708 W 22nd St, Minneapolis; the name with 612-872-0911, the phone listings give) found only listings, directories, a gift-card seller and articles; no site or ordering page of its own."
+ },
+ {
+  "id": "n5739829596",
+  "name": "Niko Niko Boba",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://nikoniko.order.tryperdiem.com/locations",
+  "found": "search: Niko Niko Boba Mall of America 392 North Garden Bloomington",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01. The shop's own ordering site (Per Diem) answers 404 for /locations, and its front page leads to /order: 'Online ordering is paused ... Call (612) 354-3727'. No store list and no hours. The search snippet of that locator (not a source) put its Mall of America shop at 'Level 1 (N123) - 60 E Broadway', not OSM's 392 North Garden; the chain has several shops in the mall, so a reading would need the branch matched as well. No other site of its own found."
+ },
+ {
+  "id": "w403118289",
+  "name": "Dogwood Coffee",
+  "status": "confirmed",
+  "source": "https://www.dogwoodcoffee.com/pages/locations",
+  "evidence": "EAST LAKE 4021 East Lake Street Minneapolis, MN 55406 612-886-1585 Monday - Friday // 7AM - 7PM Saturday // 8AM - 7PM Sunday // 8AM - 5PM Learn more about this cafe here!",
+  "hours": "Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-17:00",
+  "src": "shop",
+  "late": false,
+  "found": "search: Dogwood Coffee 4021 East Lake St Minneapolis",
+  "note": "Found by search and read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. The roaster's locations page lists four cafés (Northeast, East Lake, St. Paul, Grand), each card its name, address, phone, then hours; East Lake by street address. Closes before 20:00 every day: leaves the late map. OSM had 06:30-20:00 every day."
+ },
+ {
+  "id": "n11062673395",
+  "name": "Cosmi Coffee",
+  "status": "confirmed_second_look",
+  "source": "https://cosmiccoffeemn.com/",
+  "evidence": "Hours & Location: Tuesday: 6am - 12pm Wednesday: 6am - 12pm Thursday: 6am - 12pm Friday: 6am - 12pm Saturday: 8am - 12pm Closed Sundays and Mondays See instagram for hour and menu changes, and events! @cosmiccoffeemn 651-387-2675 ... 3301 Central Ave NE, Minneapolis MN 55418",
+  "hours": "Mo off; Tu-Fr 06:00-12:00; Sa 08:00-12:00; Su off",
+  "src": "shop",
+  "late": false,
+  "addr": "3301 Central Ave NE",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01; read again with curl the same day, unchanged. Tied by OSM's phone and by the address, which is on Central Avenue NE, the pin's street (the pin's house number is 3301 too). The page calls the shop 'Cosmic Coffee'; OSM's name lacks the c. Closes at noon every day: leaves the late map. OSM also had Tuesday to Thursday 17:00-20:00 and Sunday 08:00-12:00; the page has neither."
+ },
+ {
+  "id": "n11346512226",
+  "name": "Athens Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with OSM's phone 763-504-0757; the name with 4080 West Broadway, Robbinsdale, and 'menu') found only listings and deal sites. They tie the phone to 4080 W Broadway Ave, Robbinsdale, and describe a Greek restaurant (gyros, falafel); OSM tags it cuisine=greek. Nothing of its own to read."
+ },
+ {
+  "id": "n12017377226",
+  "name": "Feng Cha",
+  "status": "skipped",
+  "reason": "branch not on the chain's pages",
+  "page": "https://fengchausa.com/contact-us/",
+  "found": "search: Feng Cha 2929 University Ave SE Minneapolis",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01. The chain's site ('over 80 locations') has no store list on the front or contact page, and the contact form's store picker lists 13 states (California, Colorado, Georgia, Indiana, Kansas, Louisiana, Michigan, Missouri, North Carolina, Oklahoma, South Carolina, Texas, Washington), not Minnesota. Nothing for the pin on University Avenue SE. Listings (not a source) call a boba shop at 2929 University Ave SE 'Fan Cha'."
+ },
+ {
+  "id": "n12046781948",
+  "name": "Tea Boba",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (the name with White Bear Ave, Maplewood; the name with 2950 White Bear Ave, the address a listing gives) found only listings and delivery-app category pages; no site or ordering page of its own."
+ },
+ {
+  "id": "n1972365782",
+  "name": "Wise Owl Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://dineoncampus.com/UMN",
+  "found": "search: Wise Owl Cafe Walter Library University of Minnesota hours",
+  "note": "OSM's link (www.dining.umn.edu/CampusRestaurants/CoffeeCafes.aspx) now answers 404 on dining.tc.umn.edu, so the reader took the front page of M Food Co., the university's dining service, instead. Its 'Hours & Locations' link, dineoncampus.com/UMN, gave HTTP 403, a bot check, in tools/harvest_browser.mjs on 2026-12-01. The Walter Library hours page found by search (lib.umn.edu/spaces/walter/hours; the pin is Walter Library, 117 Pleasant St SE) gives only this week's hours of the library and its Toaster space, nothing for the café."
+ },
+ {
+  "id": "n566760230",
+  "name": "Keys Cafe",
+  "status": "not_a_cafe",
+  "source": "https://keyscafe.com/restaurants/st-paul-robert/",
+  "evidence": "Minnesota's Most Awarded Family Owned Cafe and Bakery Keys Cafe St. Paul Robert 504 Robert St N, St Paul, MN 55101 651-222-4083 ... Download Menu Box Lunch Form ... Join the Extended Keys Family and stay in touch to learn about what's new at your favorite family restaurant",
+  "note": "Read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. A family restaurant by its own page: the site files its eight places under 'Restaurants' (this page is /restaurants/st-paul-robert/), calls itself 'your favorite family restaurant' and offers box lunches, catering and a meeting room; it also calls itself a 'Cafe and Bakery'. Tied by OSM's phone and an address on Robert Street North, the pin's street. Its hours there ('M-F 7:00am - 8:00pm Sa-Su 8:00am - 8:00pm', under 'Please call to confirm hours of operation.') equal OSM's and were not taken."
+ },
+ {
+  "id": "n1000471061",
+  "name": "Treats Cereal Bar & Boba",
+  "status": "skipped",
+  "reason": "only today's status",
+  "page": "https://www.treatsmn.com/s/store-locator",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01 (the front page, the store locator and the contact page). The locator still shows today's status only ('Treats Grand 770 Grand Ave Saint Paul, MN 55105-3306 +1 651-478-4385 Open next Wednesday 12/2 11:00 am', read Tuesday evening); the contact page has a form and no hours. Its Square data (not visible) holds pickup hours (11:15-21:30, weekends from 10:15), delivery hours and Square business hours (Su 10:00-21:00, Mo-Th 11:00-21:00, Fr 11:00-22:00, Sa 10:00-22:00); none equals OSM's (Mo-Fr 11:00-22:00, Sa-Su 10:00-22:00)."
+ },
+ {
+  "id": "n14176949249",
+  "name": "85°C Bakery Cafe",
+  "status": "confirmed",
+  "source": "https://www.85cbakerycafe.com/location/?wpsl_search=Blaine%2C+MN",
+  "evidence": "85°C BLAINE, MN 301 Northtown Dr NE, Blaine MN 55434 MORE INFO; the locator's data for this store (store '85°C Blaine, MN', phone 763-264-6020): Monday 10:00 AM - 8:00 PM ... Sunday 10:00 AM - 8:00 PM",
+  "hours": "Mo-Su 10:00-20:00",
+  "src": "brand",
+  "late": true,
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01. The chain's own store locator, searched for 'Blaine, MN' with its own search parameter (wpsl_search), lists the store by OSM's street address. Its data (the locator's store_search answer) gives OSM's phone and the same hours every day; they are not in the page's visible text as read. Taken because they equal OpenStreetMap's hours. The locator's line of states still leaves out Minnesota."
+ },
+ {
+  "id": "w97256455",
+  "name": "Sovereign Grounds",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://sovereigngrounds.com/",
+  "note": "SSLError in the harvest and net::ERR_CERT_AUTHORITY_INVALID in tools/harvest_browser.mjs again on 2026-12-01. The server's certificate is self-signed for another name ('ubuntu-vitracoat-sfo3'), and plain http answers '403 Forbidden' from Apache. A search (the name with 813 E 48th St, Minneapolis) found only listings and blog posts, no other site of its own. Not proof it closed."
+ }
+]
