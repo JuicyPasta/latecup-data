@@ -1,0 +1,9 @@
+{
+ "id": "n6564125585",
+ "name": "Chateau Cafe",
+ "exclude": true,
+ "source": "https://www.chateaucafe.net/chateau-caf%C3%A9-new-orleans",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 06:45-21:00",
+ "note": "Found by search (the domain chateaucafe.net, named in the results) and read with curl on 2026-12-01: the home page, this shop's location page and the breakfast menu. A no_address place: the location page's map (page data) gives 139 Allen Toussaint Blvd, New Orleans, LA 70124, on the street OSM's pin names, its pin 8 m from OSM's; the visible text has the name, Lakeview and the phone, with an empty address line. A restaurant by its own pages: breakfast, lunch and dinner, 'the same quality and attention to detail found in our restaurants', a 'main dining room', 'reservations or takeout'; the breakfast menu is omelets, waffles, pancakes and biscuits with no coffee list. Its hours would be Mo-Su 06:45-20:00 (OSM had 21:00); a second shop is in Kenner. Read: Restaurant Menus Restaurant Breakfast Menu Restaurant Lunch & Dinner Menu ... Main Phone: (504) 229-5530 ... Mon - Sun 6:45 am - 8:00 pm ... Chateau Café provides breakfast, lunch, dinner, and catering at two locations in the New Orleans, LA, area. ... Hamburgers Salads Specialty Sandwiches"
+}

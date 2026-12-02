@@ -1,0 +1,9 @@
+{
+ "id": "n3354874770",
+ "name": "Ernst Cafe",
+ "exclude": true,
+ "source": "https://ernstcafe.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-We 11:00-22:00;Th-Sa 11:00-02:00",
+ "note": "Found by search (the domain ernstcafe.com, named in the results for the phone) and read with curl on 2026-12-01: the place's own site, address and phone matched. A bar by its own words: the site's description is 'Warehouse District Bar and Private Event Space'; beer specials, po'boys, private parties; the footer names Creole Cuisine Restaurant Concepts. OSM has cuisine cajun. Its hours would be Sunday through Thursday 11:00 am - 1:00 am, Friday and Saturday 11:00 am - 3:00 am. The first search (the name with 600 South Peters St New Orleans) found only listings; ernstcafe.net, which the first turn tried by name, is another domain. Read: 600 South Peters Street, New Orleans, LA, 70130 | 504.525.8544 ... A New Orleans' institution in the Warehouse District. Unbeatable beer specials. Catch the game. Grab a po'boy. Stay for the next round. ... We have delicious food and the best beer specials in the Warehouse District!"
+}

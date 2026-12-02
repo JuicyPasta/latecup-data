@@ -16,25 +16,27 @@
   "id": "n12752476871",
   "name": "Victoria's Bakery",
   "status": "skipped",
-  "reason": "not searched: search budget used up",
+  "reason": "no site of its own found",
   "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up before New Orleans' searches, so rule 1a could not be followed. OSM has no website, phone or social account. Nothing read; worth the next pass."
+  "note": "Searched on 2026-12-01 (the name with 833 Iberville St New Orleans; the name with Iberville Street and the French Quarter): only magazine roundups of New Orleans bakeries and directories, none naming the shop; nothing of its own. OSM has no website, phone or social account, and 08:00-20:00 with no days."
  },
  {
   "id": "n3354874770",
   "name": "Ernst Cafe",
-  "status": "skipped",
-  "reason": "not searched: search budget used up",
-  "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up. ernstcafe.net, a domain known by name and not from a search, answered Cloudflare's 'error code: 522' (www) and an empty HTTP 404 (bare) on 2026-12-01: nothing read, nothing tied to the place. OSM has its phone (+1 504-525-8544), cuisine cajun and closes to 02:00 Thursday to Saturday."
+  "status": "not_a_cafe",
+  "source": "https://ernstcafe.com/",
+  "evidence": "600 South Peters Street, New Orleans, LA, 70130 | 504.525.8544 ... A New Orleans' institution in the Warehouse District. Unbeatable beer specials. Catch the game. Grab a po'boy. Stay for the next round. ... We have delicious food and the best beer specials in the Warehouse District!",
+  "checked": "2026-12-01",
+  "found": "search: \"504-525-8544\" Ernst Cafe",
+  "note": "Found by search (the domain ernstcafe.com, named in the results for the phone) and read with curl on 2026-12-01: the place's own site, address and phone matched. A bar by its own words: the site's description is 'Warehouse District Bar and Private Event Space'; beer specials, po'boys, private parties; the footer names Creole Cuisine Restaurant Concepts. OSM has cuisine cajun. Its hours would be Sunday through Thursday 11:00 am - 1:00 am, Friday and Saturday 11:00 am - 3:00 am. The first search (the name with 600 South Peters St New Orleans) found only listings; ernstcafe.net, which the first turn tried by name, is another domain."
  },
  {
   "id": "n4109052490",
   "name": "Who Dat Coffee Cafe",
   "status": "skipped",
-  "reason": "not searched: search budget used up",
+  "reason": "no site of its own found",
   "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a could not be followed. OSM has no address, website, phone or social account (2403 Burgundy St is the candidate file's address). Nothing read; worth the next pass."
+  "note": "Searched on 2026-12-01 (the name with 2403 Burgundy St New Orleans; the phone 504-872-0360 that listings give, with the name): listings placing it at 2401 Burgundy St, press on a second shop in Chalmette, and two sites that are not its own: whodatcoffee.com, named by a listing, redirects to HugeDomains (domain for sale); who-dat-coffee-cafe-nola.pages.dev ends 'Preview website concept by BASE32 Studio - sent to wdcc2010@me.com', a web studio's pitch built from reviews, so its hours were not taken. OSM has no address, website or phone."
  },
  {
   "id": "n412971427",
@@ -53,25 +55,27 @@
   "id": "n9002866623",
   "name": "Morning Call",
   "status": "skipped",
-  "reason": "not searched: search budget used up",
+  "reason": "no site of its own found",
   "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up. morningcallcoffeestand.com, a domain known by name and not from a search, redirects to '/lander' and then to GoDaddy's for-sale page: not the shop's site now. Not proof it closed. OSM has no address, website or phone (5101 Canal Blvd is the candidate file's address)."
+  "note": "Searched on 2026-12-01 (the name with 5101 Canal Blvd New Orleans; Morning Call Coffee Stand with Canal Boulevard): news of its 2020 return to Canal Boulevard (WWL, WWNO, New Orleans Magazine), Wikipedia and listings; nothing of its own. morningcallcoffeestand.com redirected to GoDaddy's for-sale page when the first turn read it on 2026-12-01. Not proof it closed. OSM has no address, website or phone."
  },
  {
   "id": "w327616243",
   "name": "The Rook",
   "status": "skipped",
-  "reason": "not searched: search budget used up",
+  "reason": "no site of its own found",
   "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a could not be followed. OSM has no website, phone or social account; its description: 'The Rook serves delicious locally roasted coffee from New Orleans Coffee Exchange, and a variety of homemade soups and pastries.' Nothing read; worth the next pass."
+  "note": "Searched on 2026-12-01 (the name with 4516 Freret St New Orleans; The Rook Cafe with Freret Street): Airbnb and Foursquare listings, Roadtrippers and an Uptown Messenger article on its opening; nothing of its own. OSM has no website, phone or social account."
  },
  {
   "id": "n6564125585",
   "name": "Chateau Cafe",
-  "status": "skipped",
-  "reason": "not searched: search budget used up",
-  "page": null,
-  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a and 6a could not be followed. A no_address place (OSM: Allen Toussaint Boulevard, no house number) with no website, phone or social account. Nothing read; worth the next pass."
+  "status": "not_a_cafe",
+  "source": "https://www.chateaucafe.net/chateau-caf%C3%A9-new-orleans",
+  "evidence": "Restaurant Menus Restaurant Breakfast Menu Restaurant Lunch & Dinner Menu ... Main Phone: (504) 229-5530 ... Mon - Sun 6:45 am - 8:00 pm ... Chateau Café provides breakfast, lunch, dinner, and catering at two locations in the New Orleans, LA, area. ... Hamburgers Salads Specialty Sandwiches",
+  "checked": "2026-12-01",
+  "found": "search: Chateau Cafe Allen Toussaint Blvd New Orleans",
+  "note": "Found by search (the domain chateaucafe.net, named in the results) and read with curl on 2026-12-01: the home page, this shop's location page and the breakfast menu. A no_address place: the location page's map (page data) gives 139 Allen Toussaint Blvd, New Orleans, LA 70124, on the street OSM's pin names, its pin 8 m from OSM's; the visible text has the name, Lakeview and the phone, with an empty address line. A restaurant by its own pages: breakfast, lunch and dinner, 'the same quality and attention to detail found in our restaurants', a 'main dining room', 'reservations or takeout'; the breakfast menu is omelets, waffles, pancakes and biscuits with no coffee list. Its hours would be Mo-Su 06:45-20:00 (OSM had 21:00); a second shop is in Kenner."
  },
  {
   "id": "w317878465",
@@ -79,6 +83,6 @@
   "status": "skipped",
   "reason": "site gone",
   "page": "http://fairgrinds.com/",
-  "note": "Read with curl on 2026-12-01: HTTP 404 with Squarespace's 'Domain Not Claimed' page ('This domain has been mapped to Squarespace, but it has not yet been claimed by a website'); https://www.fairgrinds.com/ did not answer. The harvest and tools/harvest_browser.mjs read HTTP 404 the same evening, as on 2026-11-30. No search for another page of its own: the pass's search budget was used up. Not proof it closed."
+  "note": "Read again with curl on 2026-12-01: still HTTP 404 with Squarespace's 'Domain Not Claimed' page. Searched on 2026-12-01 (the name with 3133 Ponce De Leon St New Orleans; the phone 504-913-9072 with the name): listings, music-venue pages and old press (Gayot's page is titled 'THIS RESTAURANT IS CLOSED': a listing, not proof); nothing of its own. Not proof it closed."
  }
 ]
