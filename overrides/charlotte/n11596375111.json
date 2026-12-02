@@ -1,0 +1,41 @@
+{
+ "id": "n11596375111",
+ "name": "VisArt Cafe",
+ "addr": "3104 Eastway Dr",
+ "hours": [
+  [],
+  [],
+  [],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    540,
+    1200
+   ]
+  ],
+  [
+   [
+    720,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We off; Th-Sa 09:00-20:00; Su 12:00-18:00",
+ "src": "shop",
+ "source": "https://visartvideo.org/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 07:30-19:30; Sa 08:00-20:00; Su 12:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:30-19:30; Sa 08:00-20:00; Su 12:00-18:00\"; the shop's own source wins. Address from the shop's page: 3104 Eastway Dr (OpenStreetMap has 3102 Eastway Dr). Read: Beyond the realm of cinema, our establishment houses a cozy coffee shop ... CAFE INFO VisArt Cafe, 3104 Eastway Dr, Charlotte, NC 28205 Mon - Wed: Closed Thurs - Sat: 9a - 8p Sun: 12p - 6p The cafe also remains Open during events on any day. Found by search and read with tools/harvest.py and curl on 2026-12-01 (the reader's snippets missed the '9a - 8p' lines): the site of VisArt Video, the nonprofit video store and microcinema that houses the cafe. Tied by name and street: the footer's 'CAFE INFO' block gives VisArt Cafe at 3104 Eastway Dr, 28205; OSM has 3102 on the same street and ZIP, and no phone, so the page's address is written. The store's own block gives the same week. Events can open the cafe on other days; not taken. OSM had Monday to Friday 07:30-19:30 and Saturday 08:00-20:00; its Sunday is the page's. Publish guard: read again with tools/harvest_browser.mjs on 2026-12-01 (visible text), it stands. Held by the publish guard (open days differ from OpenStreetMap's: Mo,Tu,We); read a second time on 2026-12-01.",
+ "second_look": "2026-12-01"
+}

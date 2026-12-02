@@ -1,0 +1,86 @@
+[
+ {
+  "id": "n11596375111",
+  "name": "VisArt Cafe",
+  "status": "confirmed_second_look",
+  "source": "https://visartvideo.org/",
+  "evidence": "Beyond the realm of cinema, our establishment houses a cozy coffee shop ... CAFE INFO VisArt Cafe, 3104 Eastway Dr, Charlotte, NC 28205 Mon - Wed: Closed Thurs - Sat: 9a - 8p Sun: 12p - 6p The cafe also remains Open during events on any day.",
+  "hours": "Mo-We off; Th-Sa 09:00-20:00; Su 12:00-18:00",
+  "src": "shop",
+  "late": true,
+  "addr": "3104 Eastway Dr",
+  "checked": "2026-12-01",
+  "guard": "open days differ from OpenStreetMap's: Mo,Tu,We",
+  "second_look": "2026-12-01",
+  "found": "search: VisArt Cafe 3102 Eastway Dr Charlotte (the results named visartvideo.org)",
+  "note": "Found by search and read with tools/harvest.py and curl on 2026-12-01 (the reader's snippets missed the '9a - 8p' lines): the site of VisArt Video, the nonprofit video store and microcinema that houses the cafe. Tied by name and street: the footer's 'CAFE INFO' block gives VisArt Cafe at 3104 Eastway Dr, 28205; OSM has 3102 on the same street and ZIP, and no phone, so the page's address is written. The store's own block gives the same week. Events can open the cafe on other days; not taken. OSM had Monday to Friday 07:30-19:30 and Saturday 08:00-20:00; its Sunday is the page's. Publish guard: read again with tools/harvest_browser.mjs on 2026-12-01 (visible text), it stands."
+ },
+ {
+  "id": "n11633438736",
+  "name": "Undercurrent Coffee",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Undercurrent Coffee 1115 North Brevard St Charlotte'; 'Undercurrent Coffee Optimist Hall Charlotte stall 7') found only listings, guides and news pieces (its stall in the Optimist Hall food hall): no site or ordering page of its own in the results. OSM has no phone or website."
+ },
+ {
+  "id": "n12193549347",
+  "name": "Ricko’s Churro Bar",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Ricko's Churro Bar 3100 North Davidson St Charlotte'; '\"Ricko's Churro Bar\" Charlotte official website order online') found only listings, Axios pieces and delivery apps (DoorDash's order.online, Uber Eats, Postmates); the one Toast page in the results is another shop's (La Churreria). OSM has no phone or website. A churro shop (OSM: dessert)."
+ },
+ {
+  "id": "n14086608263",
+  "name": "Cafe Audire",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Cafe Audire 4090 Raleigh St Charlotte'; 'Café Audire Charlotte vinyl listening lounge coffee Raleigh St') found only Axios pieces on its opening (June 2026) and unrelated listings: no site of its own. OSM has no phone or website. The news piece (not a source) speaks of a cocktail lounge planned for the evenings, which may be OSM's 18:00-24:00 spans."
+ },
+ {
+  "id": "n14297250701",
+  "name": "Cocobean Cafe",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Cocobean Cafe 9335 Center Lake Dr Charlotte'; '\"980-207-0462\" Cocobean Coffee and Boba', OSM's phone) found only listings (MapQuest, which calls it CocoBean Coffee and marks it 'Closed'), Uber Eats and a gift-card site: no site of its own. OSM names its Instagram account (cocobeancoffeeandboba), not opened in this pass. Not proof it closed."
+ },
+ {
+  "id": "n5794491272",
+  "name": "Breezeway Coffee",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Breezeway Coffee 7416 Waverly Walk Ave Charlotte'; 'Breezeway Coffee Roasters Charlotte Waverly formerly Cafe Moka') found only listings, guides and DoorDash's order.online ('Breezeway Coffee Roasters (Formerly Cafe Moka)', a delivery app, not read): no site of its own. OSM has no phone or website."
+ },
+ {
+  "id": "w323192201",
+  "name": "Rosie's Coffee & Wine Garden",
+  "status": "confirmed",
+  "source": "https://www.rosieswinegarden.com/hours",
+  "evidence": "Hours Monday | 8:00am - 10:00pm Tuesday | 8:00am - 10:00Pm Wednesday | 8:00am - 10:00pm Thursday | 8:00am - 10:00pm Friday | 8:00am - 11:00pm Saturday | 8:00am - 11:00pm Sunday | 8:00am - 10:00pm ... Contact 704.604.8975 ... 940 N Davidson St. Charlotte, NC 28206",
+  "hours": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01: the site's Hours page, linked from the home page, which the pass's reader read alone (in a browser its text is only the menu). One shop; address and phone matched, and the footer's 'Sunday - Thursday 8am - 10pm, Friday - Saturday 8am - 11pm' says the same. Coffee and wine under one set of hours (the site calls it a coffee shop and wine bar in the McGill Rose Garden), taken whole. The page's schema.org and site data ('Rosie's Wine Garden': Monday closed, Tuesday to Friday from 16:00, weekends from 12:00, Sunday to 20:00) are not visible text and disagree; the visible text wins. Weddings change the hours on some days (mostly May, June, September, October): a linked special-hours page, not used. Equal to OSM."
+ },
+ {
+  "id": "w698009185",
+  "name": "Catawba Coffee Co.",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Catawba Coffee Co 104 West Charlotte Ave Mount Holly'; '\"Catawba Coffee\" Mount Holly NC official website hours') found only listings (MapQuest, Wanderlog, the county's tourism site, Charlotte's Got A Lot), Uber Eats and other shops' Toast pages: no site of its own. OSM has no phone or website. In Mount Holly."
+ },
+ {
+  "id": "w882035308",
+  "name": "Forest Trail Coffee House",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://foresttrailcoffee.com/",
+  "note": "Still unreadable on 2026-12-01: an SSL error in tools/harvest.py and net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH in tools/harvest_browser.mjs, and over plain http curl got HTTP 409 'error code: 1001' (Cloudflare) from a Shopify address. Two searches ('Forest Trail Coffee House 7201 Matthews-Mint Hill Rd Mint Hill'; '\"704-496-9288\" Forest Trail House Mint Hill', OSM's phone) found only listings, joe.coffee, a newsletter and Axios, under the name Forest Trail House: no other site of its own. Not proof it closed."
+ }
+]

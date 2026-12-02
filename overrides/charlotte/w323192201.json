@@ -1,0 +1,54 @@
+{
+ "id": "w323192201",
+ "name": "Rosie's Coffee & Wine Garden",
+ "hours": [
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1380
+   ]
+  ],
+  [
+   [
+    480,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+ "src": "shop",
+ "source": "https://www.rosieswinegarden.com/hours",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 08:00-22:00; Fr-Sa 08:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Hours Monday | 8:00am - 10:00pm Tuesday | 8:00am - 10:00Pm Wednesday | 8:00am - 10:00pm Thursday | 8:00am - 10:00pm Friday | 8:00am - 11:00pm Saturday | 8:00am - 11:00pm Sunday | 8:00am - 10:00pm ... Contact 704.604.8975 ... 940 N Davidson St. Charlotte, NC 28206 Read with tools/harvest.py on 2026-12-01: the site's Hours page, linked from the home page, which the pass's reader read alone (in a browser its text is only the menu). One shop; address and phone matched, and the footer's 'Sunday - Thursday 8am - 10pm, Friday - Saturday 8am - 11pm' says the same. Coffee and wine under one set of hours (the site calls it a coffee shop and wine bar in the McGill Rose Garden), taken whole. The page's schema.org and site data ('Rosie's Wine Garden': Monday closed, Tuesday to Friday from 16:00, weekends from 12:00, Sunday to 20:00) are not visible text and disagree; the visible text wins. Weddings change the hours on some days (mostly May, June, September, October): a linked special-hours page, not used. Equal to OSM."
+}
