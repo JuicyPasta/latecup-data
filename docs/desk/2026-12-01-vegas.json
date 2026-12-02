@@ -18,8 +18,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: INU Matcha & Brew 671 N Nellis Blvd Las Vegas",
-  "note": "One search on 2026-12-01: blog lists, Toast's city guide, Uber Eats and DoorDash's order.online, nothing of the shop's own. The search's summary named a Toast ordering page titled 'Inu Matcha & Brew 671 South Nellis Boulevard', but no link to it was among the results, so it was not read. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+  "found": "search: INU Matcha & Brew 671 N Nellis Blvd Las Vegas; search: Inu Matcha & Brew 671 S Nellis Blvd Las Vegas toasttab",
+  "note": "Second search on 2026-12-01: Toast ordering pages of other Las Vegas shops, Toast's city guide and a third-party list (benable.com) whose entry is titled 'Inu Matcha & Brew 671 South Nellis Boulevard | Toast'; the shop's own Toast page was not among the results, so nothing was read. The first turn's search found blog lists, Uber Eats and DoorDash's order.online. OSM has 671 North Nellis Boulevard (that title says South), no phone and no site."
  },
  {
   "id": "n13946720401",
@@ -27,8 +27,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: True Matcha 4731 Spring Mountain Rd Las Vegas",
-  "note": "One search on 2026-12-01: only listing and review sites (MapQuest, Franki, Crema, Atly) and news pieces, nothing of the shop's own. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+  "found": "search: True Matcha 4731 Spring Mountain Rd Las Vegas; search: \"True Matcha\" Las Vegas Spring Mountain matcha cafe official site",
+  "note": "Second search on 2026-12-01: again only listings (MapQuest, Franki, Atly, Crema) and news pieces, nothing of the shop's own. Franki gives an Instagram reel as its website (not opened). OSM has no phone or site."
  },
  {
   "id": "w660061426",
@@ -43,10 +43,10 @@
   "id": "n10742479334",
   "name": "Anime Boba Cafe",
   "status": "skipped",
-  "reason": "no site of its own found",
-  "page": null,
-  "found": "search: Anime Boba Cafe Henderson NV Sunset Rd",
-  "note": "OSM's link (animebobacafe.com) does not resolve (a connection error in the harvest, net::ERR_NAME_NOT_RESOLVED in the browser, and curl the same on 2026-12-01). One search on 2026-12-01 found only listings (joe.coffee's directory, Atly, Yahoo Local) and DoorDash's order.online, nothing of the shop's own. The second search (by phone) could not be made: the session's search budget was used up. No address written."
+  "reason": "only today's hours",
+  "page": "https://animebobacafehenderson.cloveronline.com/menu/all",
+  "found": "search: Anime Boba Cafe Henderson NV Sunset Rd; search: \"(702) 272-0665\"",
+  "note": "The page is OSM's website:menu link (not in the candidates file), the shop's own Clover ordering page, read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01 (a Tuesday): 'ANIME BOBA CAFE 1680 W SUNSET RD, HENDERSON, NV, 89014, US (702) 272-0665 Open today 11:00 AM - 8:00 PM PST' and no week; it 'isn't accepting online orders right now'. Tied by OSM's phone; the address is on the pin's road. Today's hours agree with OSM's (11:00-20:00 every day). With hours, the address would be 1680 W Sunset Rd. OSM's website (animebobacafe.com) still does not resolve (curl, 2026-12-01). The phone search found nothing of the shop's."
  },
  {
   "id": "n11483998013",
@@ -54,17 +54,22 @@
   "status": "skipped",
   "reason": "only Instagram or Facebook",
   "page": null,
-  "found": "search: Landmark Tea Spring Mountain Rd Las Vegas",
-  "note": "One search on 2026-12-01: listings (MapQuest, Franki, Atly) and DoorDash's order.online, nothing of the shop's own site. Its only presence of its own is the Instagram account OSM names (landmarktea_official), not opened in this pass. The second search (by phone) could not be made: the session's search budget was used up. No address written."
+  "found": "search: Landmark Tea Spring Mountain Rd Las Vegas; search: \"(702) 463-8949\"",
+  "note": "Second search (OSM's phone) on 2026-12-01 found nothing of the shop's; the first found listings and DoorDash's order.online. Its only presence of its own is the Instagram (landmarktea_official) and Facebook accounts OSM names, not opened in this pass. No address written."
  },
  {
   "id": "n11510316457",
   "name": "Tea Maison",
-  "status": "skipped",
-  "reason": "no site of its own found",
-  "page": null,
-  "found": "search: Tea Maison 4284 Spring Mountain Rd Las Vegas",
-  "note": "One search on 2026-12-01: only listing sites (MapQuest, Franki, Crema, Atly, Giftly, Wanderlog) and news pieces about a second shop, nothing of the shop's own. The second search could not be made: the session's search budget was used up. OSM has no phone or site. No address written."
+  "status": "confirmed",
+  "source": "https://www.theteamaison.com/",
+  "evidence": "Location & Hours Tea Maison-Shanghai Plaza 4284 Spring Mountain Rd Las Vegas, Nevada 89102 Monday 11:00 am - 11:00 pm Tuesday 11:00 am - 8:00 pm Wednesday 11:00 am - 11:00 pm Thursday 11:00 am - 11:00 pm Friday 11:00 am - 11:00 pm Saturday 11:00 am - 11:00 pm Sunday 11:00 am - 11:00 pm",
+  "hours": "Mo 11:00-23:00; Tu 11:00-20:00; We-Su 11:00-23:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "addr": "4284 Spring Mountain Rd",
+  "found": "search: Tea Maison 4284 Spring Mountain Rd Las Vegas; search: \"Tea Maison\" Las Vegas Spring Mountain Rd tea shop website",
+  "note": "Found by search (a directory in the results gives theteamaison.com as its website) and read with tools/harvest_browser.mjs on 2026-12-01; tools/harvest.py saw only Square's template placeholder. The Square Online site names two shops (also 9770 S Maryland Pkwy); its Location & Hours block is the Shanghai Plaza shop, on Spring Mountain Rd, the pin's road, with the name (OSM has no address or phone). The site's Square store data (not visible text) closes at 22:30, Tuesday at 19:00, likely the online-ordering window; the visible text wins. OSM had 23:00 every day."
  },
  {
   "id": "n12505733880",
@@ -72,7 +77,8 @@
   "status": "skipped",
   "reason": "bot check",
   "page": "https://order.snackpass.co/eightturncrepelv",
-  "note": "Read again on 2026-12-01: OSM's link, the shop's Snackpass ordering page, answered HTTP 429 with Vercel's 'Security Checkpoint ... We're verifying your browser' to curl and HTTP 429 to tools/harvest_browser.mjs (both readers had 429 on 2026-11-30 too); not gone through. No search for another site of its own (rule 1a) could be made: the session's search budget was used up."
+  "found": "search: Eight Turn Crepe 6520 Losee Rd North Las Vegas; search: \"(702) 780-5720\"",
+  "note": "Read again with curl on 2026-12-01: OSM's link, the shop's Snackpass ordering page, still answers HTTP 429 with Vercel's 'Security Checkpoint ... We're verifying your browser' (as on 2026-11-30 and earlier on 2026-12-01); not gone through. Two searches on 2026-12-01 found only listings (joe.coffee, Franki, DoorDash, the Las Vegas chamber's directory, Foursquare), nothing of the shop's own; the phone search found nothing at all."
  },
  {
   "id": "n12776527319",
@@ -80,6 +86,7 @@
   "status": "skipped",
   "reason": "site answering 404",
   "page": "https://mrchibobateavegas.dine.online/",
-  "note": "Read again on 2026-12-01: OSM's link, an ordering page on dine.online, still shows 'We can't seem to find the page you're looking for. Error code: 404' in tools/harvest_browser.mjs; curl gets only the empty 'Order Online' app shell. Not proof it closed. No search for a site of its own (rule 1a) could be made: the session's search budget was used up."
+  "found": "search: Mi Chi Boba & Tea 4550 W Cactus Ave Las Vegas; search: \"Mr Chi Boba Tea\" Las Vegas Cactus Ave",
+  "note": "OSM's link, an ordering page on dine.online, showed 'Error code: 404' on 2026-11-30 and 2026-12-01. Two searches on 2026-12-01 (the second by the name the listings use, Mr Chi Boba Tea) found only listings (MapQuest, Franki, Atly), DoorDash's order.online and Uber Eats, nothing of the shop's own. Not proof it closed."
  }
 ]

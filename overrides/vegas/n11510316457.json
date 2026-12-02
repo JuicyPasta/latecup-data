@@ -1,0 +1,55 @@
+{
+ "id": "n11510316457",
+ "name": "Tea Maison",
+ "addr": "4284 Spring Mountain Rd",
+ "hours": [
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1200
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo 11:00-23:00; Tu 11:00-20:00; We-Su 11:00-23:00",
+ "src": "shop",
+ "source": "https://www.theteamaison.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 11:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Su 11:00-23:00\"; the shop's own source wins. Read: Location & Hours Tea Maison-Shanghai Plaza 4284 Spring Mountain Rd Las Vegas, Nevada 89102 Monday 11:00 am - 11:00 pm Tuesday 11:00 am - 8:00 pm Wednesday 11:00 am - 11:00 pm Thursday 11:00 am - 11:00 pm Friday 11:00 am - 11:00 pm Saturday 11:00 am - 11:00 pm Sunday 11:00 am - 11:00 pm Found by search (a directory in the results gives theteamaison.com as its website) and read with tools/harvest_browser.mjs on 2026-12-01; tools/harvest.py saw only Square's template placeholder. The Square Online site names two shops (also 9770 S Maryland Pkwy); its Location & Hours block is the Shanghai Plaza shop, on Spring Mountain Rd, the pin's road, with the name (OSM has no address or phone). The site's Square store data (not visible text) closes at 22:30, Tuesday at 19:00, likely the online-ordering window; the visible text wins. OSM had 23:00 every day."
+}
