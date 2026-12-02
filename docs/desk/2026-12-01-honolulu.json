@@ -1,0 +1,150 @@
+[
+ {
+  "id": "n1173278224",
+  "name": "Honolulu Coffee Company",
+  "status": "confirmed",
+  "source": "https://www.honolulucoffee.com/pages/cafe-locations",
+  "evidence": "Moana Surfrider 2365 Kalakaua Ave. Honolulu, HI 96815 Mon - Sun 5:30am - 8:00pm order online",
+  "hours": "Mo-Su 05:30-20:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. Each card gives name, address, hours, then an order link (no phones); the Moana Surfrider card is the only one at 2365 Kalakaua Ave, the map's address for this place (from the pipeline's address step: OSM's node has no address), and OSM's node has branch 'Moana Surfrider Store'. OSM had 06:00-23:00 every day. Honolulu Coffee lists seven cafes in Honolulu, one of them closing on Nov 25 (a chain by the 5-location rule; src as for its Ala Moana Cafe, n1739899081, on 2026-11-30)."
+ },
+ {
+  "id": "n8017399707",
+  "name": "Kai Coffee Hawaii",
+  "status": "confirmed",
+  "source": "https://kaicoffeehawaii.com/pages/locations",
+  "evidence": "Kai Coffee Hawaii @ Hyatt Regency Waikiki 2424 Kalakaua Avenue, #130 Honolulu, Hawaii 96815 in the Hyatt Regency Hotel, Waikiki (808) 923-1700 6:00AM - 9:00PM HST (UTC-10), 7 days a week Get Directions",
+  "hours": "Mo-Su 06:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01; the whole page read again with curl the same day to see each card. Five shops on the page, each card giving name, address, phone (all but one) and hours; this card matched by street address: 2424 Kalakaua Ave is the map's address for this place (from the pipeline's address step; OSM's node has no address or phone). The other Kai Coffee shops in Waikiki are other OSM places (n10189306221 at 2490, n4259274319 at 2250). Equal to OSM. Kai Coffee runs five shops in Honolulu (a chain by the 5-location rule; src as on 2026-11-30)."
+ },
+ {
+  "id": "n6618185585",
+  "name": "KONA Coffee Purveyors",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://konacoffeepurveyors.com/pages/visit-us",
+  "found": "search: KONA Coffee Purveyors Waikiki Kuhio Avenue (the results named konacoffeepurveyors.com)",
+  "note": "Found by search and read with tools/harvest.py and curl on 2026-12-01: the home, Visit Us and FAQ pages give 'International Marketplace Kuhio Mall Entrance 2330 Kalakaua Ave #160 Honolulu, Hawaii, 96815' and no hours. Its 'Order Online' link, the shop's Square site (https://konacoffeepurveyors.square.site/?location=AM2EY3R1692ZE), read with tools/harvest_browser.mjs (the plain fetch saw nothing), shows only 'Pickup from 2330 Kalakaua Ave Ste 160 Tomorrow at 9:00 AM'; its location data, not visible text, holds 07:00-16:00 and 07:00-15:30 every day, which differ from OSM's 06:00-22:00: not taken. A no_address place with no phone: the page's street address is on Kalakaua Ave, while OSM's pin is on Kuhio Avenue at the market's Kuhio entrance."
+ },
+ {
+  "id": "n6618176286",
+  "name": "Blue Hawaii Lifestyle",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Blue Hawaii Lifestyle Ala Moana Center 1450 Ala Moana Blvd Honolulu'; '\"Blue Hawaii Lifestyle\" cafe acai Honolulu') found only Ala Moana Center's own pages and listings (Sluurpy, Wanderlog, MapQuest), which call it an acai cafe on the center's second floor (one puts it at 1503 Kona St): no site of its own. OSM has no phone or website."
+ },
+ {
+  "id": "n9584388491",
+  "name": "Jejubing Dessert Cafe",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://toast.app/r/jejubing-dessert-cafe-1450-ala-moana-boulevard-suite-1201/order",
+  "found": "search: Jejubing Dessert Cafe Ala Moana Center Honolulu",
+  "note": "The shop's Toast ordering page (its address in the link: 1450 Ala Moana Boulevard, Suite 1201) answered HTTP 403 to tools/harvest.py and to tools/harvest_browser.mjs ('a bot check: not read'), and curl got Cloudflare's challenge, on 2026-12-01; not gone through. A second search ('\"Jejubing\" bingsu Honolulu official website hours') found only that page, listings and news: no site of its own. A Korean bingsu (shave ice) dessert cafe in Ala Moana Center."
+ },
+ {
+  "id": "n4198281389",
+  "name": "Holoholo Café & Market",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Holoholo Cafe & Market 2330 Kuhio Ave Honolulu'; 'Hilton Garden Inn Waikiki Beach Holoholo Cafe Market dining') found only listings and travel sites; the hotel's own page did not come up. Listings put it inside the Hilton Garden Inn Waikiki Beach (2330 Kuhio Ave) as the hotel's grab-and-go market with a coffee bar (sandwiches, sushi, draft beer, wine, souvenirs): possibly a hotel shop rather than a cafe. OSM has no phone or website."
+ },
+ {
+  "id": "n3740804349",
+  "name": "Rabbit Rabbit Tea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://rabbitrabbitteahi.com/",
+  "note": "Read again on 2026-12-01: tools/harvest.py (connection error), tools/harvest_browser.mjs (ERR_NAME_NOT_RESOLVED) and curl (could not resolve); host still shows mail records and no web address, as on 2026-11-30. Two searches ('Rabbit Rabbit Tea 2700 South King St Honolulu'; '\"Rabbit Rabbit Tea\" locations official site Hawaii King Street Aiea') found only listings, DoorDash, a mall directory, blogs and Honolulu Magazine, which names this domain and an Instagram account (rabbitrabbittea_hi), not opened: no other site of its own. Not proof it closed."
+ },
+ {
+  "id": "n14027886612",
+  "name": "Cat Cafe MOFF",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Cat Cafe MOFF Pearlridge 98-1005 Moanalua Rd Aiea'; '\"Cat Cafe MOFF\" Hawaii official site stores International Market Place Pearlridge') found only listings, cat cafe directories, a mall page and news: no site of the shop or of the chain. News in the results: MOFF is a Japanese cat cafe chain, and the Pearlridge shop opened in April 2024 as its third in Hawaii; listings give paid visits by the half hour with one drink. OSM has no phone or website."
+ },
+ {
+  "id": "n14027865099",
+  "name": "Boba Bliss",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Boba Bliss Pearlridge Center 98-1005 Moanalua Rd Aiea'; '\"Boba Bliss\" Aiea Hawaii boba tea') found nothing of the shop's own; no result names a Boba Bliss in Aiea (the address search found Pearlridge Center pages and a Boba Cha kiosk at the same address). OSM has no phone or website; its hours are the same as Cat Cafe MOFF's (n14027886612) at the same address."
+ },
+ {
+  "id": "n5678180906",
+  "name": "Hana Tea",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://www.hanatea808.com/visit",
+  "found": "search: Hana Tea 1160 Kuala St Pearl City (listings in the results named hanatea808.com)",
+  "note": "Read with curl on 2026-12-01 (home and Visit pages), the site the first pass read for the other Hana Tea (n7636912199) on 2026-11-30. It names only the Kaka'ako store (665 Halekauwila St #107, (808) 535-5585; Visit page: 'Tuesday -Sunday 11AM - 7:00PM Closed - Monday'); nothing at 1160 Kuala St or in Pearl City, and not the listings' Pearl City phone, (808) 600-5024 (OSM has none). A second search ('\"Hana Tea\" Pearl City \"600-5024\" order online') found only listings; its summary quotes reviews saying the shop moved to Halekauwila St. Not proof it closed."
+ },
+ {
+  "id": "n6440762390",
+  "name": "Nice To Meet You Tea House",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Nice To Meet You Tea House 1130 Nimitz Hwy Honolulu'; '\"808-200-0169\" OR \"(808) 200-0169\" tea Honolulu') found only a mall directory (Mall Gang, Nimitz Center) and listings of other tea shops; no result carries OSM's phone. No site of its own."
+ },
+ {
+  "id": "n7645438021",
+  "name": "Top Tea + Espresso",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches ('Top Tea + Espresso 1425 Liliha St Honolulu'; '\"Top Tea\" Liliha \"(808) 524-3888\" OR \"808-524-3888\"') found only listings (MapQuest, Franki, Atmosfy, Wanderlog, pulled.coffee) and Honolulu Magazine, which give OSM's phone and the shop's Instagram account (topteahawaii, also in OSM), not opened: no site of its own. Formerly Friend Cafe on Kapiolani Blvd (Honolulu Magazine)."
+ },
+ {
+  "id": "n9610108480",
+  "name": "Tea Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Tea Cafe 99-082 Kauhale St Aiea'; '\"808-488-8233\" OR \"(808) 488-8233\" Tea Cafe Aiea') found only listings (MapQuest, Atmosfy, Restaurantji, BBB) and Uber Eats: no site of its own. Listings put it at 99-082 Kauhale St, B11."
+ },
+ {
+  "id": "n9837578428",
+  "name": "Tea Home",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Tea Home 45-934 Kamehameha Hwy Kaneohe'; '\"Tea Home\" Kaneohe boba \"234-5888\"', a phone from a listing; OSM has none) found only listings (Mall Gang, Superpages, HappyCow, Restaurantji): no site of its own. Listings put it in the Kaneohe Shopping Center, suite C2."
+ },
+ {
+  "id": "n11428211593",
+  "name": "Tea Time Taiwan",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "https://www.teatimetaiwan.com/",
+  "found": "search: \"Tea Time Taiwan\" Hawaii official website locations Pearl City Kailua (a listing in the results named teatimetaiwan.com)",
+  "note": "Two searches ('Tea Time Taiwan 98-1238 Kaahumanu St Pearl City'; '\"Tea Time Taiwan\" Hawaii official website locations Pearl City Kailua') found listings, a SinglePlatform menu listing, a school paper and blogs; one listing names teatimetaiwan.com as its website. That domain does not exist (host: NXDOMAIN for it and www; a connection error in tools/harvest.py and curl on 2026-12-01). Not proof it closed. Listings put the shop at 98-1254 Kaahumanu St #172 (Times Square Shopping Center), phone (808) 488-8898; the map has 98-1238 (from the pipeline's address step) and OSM no phone."
+ },
+ {
+  "id": "n13670786420",
+  "name": "The Milktea Way",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches ('The Milktea Way 98-020 Kamehameha Hwy Aiea'; '\"Milktea Way\" \"808-888-0010\" OR \"(808) 888-0010\"') found only listings (MapQuest, iExit, Giftly), delivery apps and Honolulu Magazine: no site of its own. OSM names an Instagram account (themilkteaway_aiea_wahiawa), not opened. Listings put it in the Waimalu Shopping Center (suite 110), formerly S7 Icy Bubble, with a second shop in Wahiawa."
+ },
+ {
+  "id": "n5816894907",
+  "name": "Uala Leaf Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Uala Leaf Cafe Keaahala Road Kaneohe'; '\"Uala Leaf Cafe\" Windward Community College windward.hawaii.edu') found listings, Honolulu Magazine and the college's student paper (2015-2017): it is Windward Community College's teaching-kitchen cafeteria in Hale 'Akoakoa (45-720 Keaahala Rd in listings). The college's own Food on Campus page (https://windward.hawaii.edu/campus-life/food-on-campus/), read with tools/harvest.py and curl on 2026-12-01, names only The Hub (coffee) and vending machines: no 'Uala Leaf Cafe, no hours, not OSM's phone. Listings' reviews say it has been closed to the public since Covid; not proof. OSM's Mo-Fr 11:30-01:00 looks like a slip for a weekday lunch service."
+ }
+]

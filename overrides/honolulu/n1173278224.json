@@ -1,0 +1,54 @@
+{
+ "id": "n1173278224",
+ "name": "Honolulu Coffee Company",
+ "hours": [
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ],
+  [
+   [
+    330,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:30-20:00",
+ "src": "shop",
+ "source": "https://www.honolulucoffee.com/pages/cafe-locations",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 06:00-23:00",
+ "note": "OpenStreetMap said \"Mo-Su 06:00-23:00\"; the shop's own source wins. Read: Moana Surfrider 2365 Kalakaua Ave. Honolulu, HI 96815 Mon - Sun 5:30am - 8:00pm order online Read with tools/harvest.py on 2026-12-01; the page read again with curl the same day. Each card gives name, address, hours, then an order link (no phones); the Moana Surfrider card is the only one at 2365 Kalakaua Ave, the map's address for this place (from the pipeline's address step: OSM's node has no address), and OSM's node has branch 'Moana Surfrider Store'. OSM had 06:00-23:00 every day. Honolulu Coffee lists seven cafes in Honolulu, one of them closing on Nov 25 (a chain by the 5-location rule; src as for its Ala Moana Cafe, n1739899081, on 2026-11-30)."
+}
