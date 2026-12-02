@@ -1,0 +1,54 @@
+{
+ "id": "n6315050465",
+ "name": "Fifth Vessel",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ],
+  [
+   [
+    480,
+    1020
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 07:00-19:00; Sa-Su 08:00-17:00",
+ "src": "shop",
+ "source": "https://thefifthvessel.com/locate",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 07:00-19:00; Sa-Su 09:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Fr 07:00-19:00; Sa-Su 09:00-21:00\"; the shop's own source wins. Read: FIND US Cafe Space 104 Main St. Houston TX 77002 Trading Hours Monday-Friday 7am-7pm Saturday / Sunday 8am-5pm Read with tools/harvest.py on 2026-12-01. fifth.coffee leads to thefifthvessel.com (OSM's Instagram handle for the shop is thefifthvessel); its Locate page matched by street address (OSM has no phone). Closes before 20:00 every day: leaves the late map. OSM had Sa-Su 09:00-21:00."
+}

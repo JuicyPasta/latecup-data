@@ -1,0 +1,237 @@
+[
+ {
+  "id": "n12545733430",
+  "name": "Long Coffee",
+  "source": "https://www.longcoffeeus.com/",
+  "evidence": "Katy 832.321.3261 1321 N Westgreen Blvd. Suite 100, Katy, TX 77449 Mon - Sat: 7am - 9pm Sun: 7:45am - 9pm",
+  "hours": "Mo-Sa 07:00-21:00; Su 07:45-21:00",
+  "src": "shop",
+  "late": true,
+  "found": "docs/desk/2026-11-30-houston.json: the shop's own site, read there for Long Coffee Bellaire (n10582824875); the search (Long Coffee 1321 North Westgreen Blvd Katy) found only listings",
+  "note": "Read with tools/harvest.py on 2026-12-01. Two shops on the page; the Katy block matched by street address (OSM has no phone). The other set (Sun - Thurs 8am - 10pm, Fri - Sat 8am - 11pm) is Bellaire's. Equal to OSM.",
+  "status": "confirmed"
+ },
+ {
+  "id": "n13014709912",
+  "name": "Coco Crepes & Coffee",
+  "source": "https://cococrepes.getbento.com/locations/",
+  "evidence": "VINTAGE PARK 114 Vintage Park Blvd, Ste N, Houston, TX 77070 (281) 378-7600 Sunday - Thursday, 7:00 am - 10:00 pm Friday - Saturday, 7:00 am - 11:00 pm",
+  "hours": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-22:00",
+  "src": "brand",
+  "late": true,
+  "found": "search: Coco Crepes & Coffee 114 Vintage Park Blvd Houston",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01; the plain fetch found the same hours only in page data. The chain's locations page (its site on BentoBox) lists eleven Houston-area shops; this one matched by street address (OSM has no phone). Equal to OSM. Coco Crepes, Waffles & Coffee is a franchising chain (crepes, waffles and specialty coffee).",
+  "status": "confirmed"
+ },
+ {
+  "id": "n6315050465",
+  "name": "Fifth Vessel",
+  "source": "https://thefifthvessel.com/locate",
+  "evidence": "FIND US Cafe Space 104 Main St. Houston TX 77002 Trading Hours Monday-Friday 7am-7pm Saturday / Sunday 8am-5pm",
+  "hours": "Mo-Fr 07:00-19:00; Sa-Su 08:00-17:00",
+  "src": "shop",
+  "late": false,
+  "found": "search: Fifth Vessel 104 Main St Houston coffee (a listing in the results named fifth.coffee)",
+  "note": "Read with tools/harvest.py on 2026-12-01. fifth.coffee leads to thefifthvessel.com (OSM's Instagram handle for the shop is thefifthvessel); its Locate page matched by street address (OSM has no phone). Closes before 20:00 every day: leaves the late map. OSM had Sa-Su 09:00-21:00.",
+  "status": "confirmed"
+ },
+ {
+  "id": "w316353518",
+  "name": "Shipley Do-Nuts",
+  "source": "https://shipleydonuts.com/locations/5341-airline-dr-houston",
+  "evidence": "5341 airline dr houston, TX 77022 (713) 691-3491 Mon 05:00 AM - 07:00 PM Tue 05:00 AM - 07:00 PM Wed 05:00 AM - 07:00 PM Thu 05:00 AM - 07:00 PM Fri 05:00 AM - 07:00 PM Sat 05:00 AM - 07:00 PM Sun 05:00 AM - 07:00 PM",
+  "hours": "Mo-Su 05:00-19:00",
+  "src": "brand",
+  "late": false,
+  "found": "search: Shipley Do-Nuts 5341 Airline Dr Houston",
+  "note": "Read with tools/harvest.py on 2026-12-01. The chain's own store page; matched by street address (OSM has no phone). schema.org says the same. Closes before 20:00 every day: leaves the late map. OSM had 05:00-20:00. Shipley is a Houston donut and kolache chain.",
+  "status": "confirmed"
+ },
+ {
+  "id": "n7204956161",
+  "name": "Luce Coffee Roasters",
+  "source": "https://lucecoffeeroasters.com/",
+  "evidence": "ELLA Garden Oaks 1717 W 34th St Houston TX 77018 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM",
+  "hours": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "found": "search: Luce Coffee Roasters 1717 W 34th St Houston",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01: the site's store locator, which the plain fetch sees empty (as for Luce's Pearland and Cypress shops, n12583312501 and n13807142201, on 2026-11-30; src kept as theirs). Ten shops in the list; this one ('ELLA') matched by street address (OSM has no phone). OSM had Mo-Sa to 21:00. Luce Avenue runs ten cafes around Houston and sells franchises.",
+  "status": "confirmed"
+ },
+ {
+  "id": "n11506874151",
+  "name": "Uni Uni",
+  "source": "https://uniuni.us/locations/uni-uni-h-e-b-plus-katy/",
+  "evidence": "Uni Uni H-E-B! Plus, Katy 6711 S Fry Rd, Katy, TX 77494 PHONE (281) 939-5830 Weekly hours MONDAY 11:30 AM - 7:30 PM TUESDAY 11:30 AM - 7:30 PM WEDNESDAY - THURSDAY 11:30 AM - 6:00 PM FRIDAY 11:30 AM - 8:30 PM SATURDAY 11:30 AM - 8:30 PM SUNDAY 11:30 AM - 7:30 PM",
+  "hours": "Mo-Tu 11:30-19:30; Th 11:30-18:00; Fr-Sa 11:30-20:30; Su 11:30-19:30",
+  "src": "brand",
+  "late": true,
+  "found": "search: \"Uni Uni\" bubble tea Katy (281) 939-5830 (a listing in the results named uniuni.us)",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01: the chain's store page, reached from its locations page (which shows only today's hours); matched by street address and phone. Wednesday shows '-' (closed), as in OSM; the page's schema.org has Wednesday as 00:00-00:00, visible text wins. OSM had Thursday to 19:30. Inside an H-E-B Plus (a grocery store); Uni Uni is a bubble tea chain (about 25 shops).",
+  "status": "confirmed"
+ },
+ {
+  "id": "n12729973713",
+  "name": "85°C",
+  "source": "https://www.85cbakerycafe.com/location/",
+  "evidence": "Locator data for '85°C Sugar Land, TX', 13509 University Blvd. #A200, Sugar Land TX 77479, (281) 207-6493: Monday to Thursday 8:00 AM - 8:00 PM, Friday and Saturday 8:00 AM - 9:00 PM, Sunday 8:00 AM - 8:00 PM",
+  "hours": "Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 08:00-20:00",
+  "src": "brand",
+  "late": true,
+  "found": "the chain's own locator, as read in docs/desk/2026-11-30-austin.json and docs/desk/2026-11-30-slc.json; two searches (name with street and city; the phone) found only listings and DoorDash",
+  "note": "Read with curl on 2026-12-01: the store search of the chain's own locator at the shop's coordinates (wp-admin/admin-ajax.php?action=store_search), the data its 'Find a Location' page loads after a search. Matched by street address and phone. Not visible text: taken because it equals OSM's hours. A chain (bakery cafe).",
+  "status": "confirmed"
+ },
+ {
+  "id": "n3235574907",
+  "name": "CoCos Crepes",
+  "status": "skipped",
+  "reason": "branch not on the chain's page",
+  "page": "https://cococrepes.getbento.com/locations/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01. The chain's locations page lists eleven Houston-area shops with addresses and hours (Elyson, Katy, Greenway, Midtown, Rice Village, Vintage Park, Fulshear, Sugar Land, Kingwood, The Woodlands, Cypress/Towne Lake) and two coming soon (Memorial, Bellaire); none at 5555 Washington Ave. Not proof it closed.",
+  "found": "search: CoCos Crepes 5555 Washington Ave Houston found only listings; the chain's site is the one found for Coco Crepes Vintage Park (n13014709912)"
+ },
+ {
+  "id": "n12595594702",
+  "name": "Eden Plant Co.",
+  "status": "skipped",
+  "reason": "no hours on the shop's own pages",
+  "page": "https://edenplant.co/",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01 (home and About pages). The site ('Houston's Plant Nursery, Coffee Shop & Community Space', in the Warehouse District) gives no street address and no hours, so it is not tied to 401 Franklin St either. The search also showed a Toast ordering page for Eden at 1123 Providence St, another address; not read.",
+  "found": "search: Eden Plant Co. 401 Franklin St Houston"
+ },
+ {
+  "id": "n12540809538",
+  "name": "R&B Tea",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://www.rbteausa.com/locations",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01. The chain's locations page lists 'R&B Tea Houston (Chinatown) 9938 Bellaire Blvd, Ste J, Houston, TX 77036' with only 'Open till 11:00 pm' (today, a Tuesday; OSM has 23:00 that day). No weekly hours on the page, as in the Los Angeles browser pass of 2026-11-27. A chain (would be src brand).",
+  "found": "search: R&B Tea Houston Chinatown Bellaire location rbteausa (a listing in the results named rbteausa.com/locations.php)"
+ },
+ {
+  "id": "w1330306434",
+  "name": "Qamaria Yemeni Coffee Co.",
+  "status": "skipped",
+  "reason": "only locator data, differs from OSM",
+  "page": "https://www.qamariacoffee.com/cafes",
+  "note": "OSM's link (qamariacoffee.com, no www) still has a certificate for another name. The chain's cafe locator at www.qamariacoffee.com/cafes, read with curl and tools/harvest_browser.mjs on 2026-12-01, drew no cafes in the browser, as in the other areas. The locator's own data (the Storepoint list the page loads, read once with curl) has 'Richmond, TX', 4828 Waterview Town Center Dr. Suite 1000, (281) 762-2116: Monday to Thursday 8am - 11pm, Friday and Saturday 8am - 12am, Sunday 9am - 11pm. OSM has Sunday from 08:00, so it is not taken. A franchise chain (would be src brand).",
+  "found": "OSM's link with www: the chain's cafe locator, as in the other areas' passes; one search (name with street and city) found only listings"
+ },
+ {
+  "id": "n12752987473",
+  "name": "Haraz Coffee",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://www.toasttab.com/local/order/haraz-coffee-sugarland-tx-13582-university-blvd-suite-100/r-03c5ff9f-ab9f-47aa-b48e-9a8bf9d7e7d9",
+  "note": "OSM's link is the shop's Toast ordering page; it answered HTTP 403 with a bot check ('Just a moment...') to both readers and to curl on 2026-12-01, not gone through. The chain's Texas page (harazcoffeehouse.com/pages/texas-locations, read with curl) lists 'Sugar Land 13582 University Blvd Ste 100, Sugar Land, TX 77479' with a 'Details' link and no hours, as in the other areas. One search (name with street and city) found only listings and the same Toast page."
+ },
+ {
+  "id": "w1380050084",
+  "name": "Mazajj Organic Coffee",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://texas.mazajjorganiccoffee.com/",
+  "note": "HTTP 429 with a 'Vercel Security Checkpoint' page to tools/harvest.py, tools/harvest_browser.mjs and curl on 2026-12-01 (mazajjorganiccoffee.com answers the same); not gone through. Not proof it closed. The night's search budget ran out before a search for another page of the shop's own."
+ },
+ {
+  "id": "n10582824886",
+  "name": "Teaholic",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; the phone) found only listings and a 2019 magazine piece; one listing puts another tea shop (The Bep Teahouse) at 10613 Bellaire Blvd.",
+  "found": "search: Teaholic 10613 Bellaire Blvd Houston; search: Teaholic Houston (832) 243-6902"
+ },
+ {
+  "id": "n12327190784",
+  "name": "Java Owl Coffee House",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; the phone) found only listings and local news.",
+  "found": "search: Java Owl Coffee House 1354 East NASA Pkwy Nassau Bay; search: \"Java Owl\" coffee (281) 957-9814"
+ },
+ {
+  "id": "n14384351008",
+  "name": "Boba Club",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; the phone) found nothing for it.",
+  "found": "search: Boba Club 9315 Spencer Hwy La Porte; search: \"Boba Club\" La Porte TX (346) 233-3000"
+ },
+ {
+  "id": "n6452907429",
+  "name": "Hurts Donut Co",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches found only news and listings; Community Impact reported in 2020 that the shop left 9555 Spring Green Blvd for 5801 Memorial Dr. Not proof it closed. hurtsdonut.com, the chain's domain, could not be reached from here; not read. OSM has 24/7.",
+  "found": "search: Hurts Donut Co 9555 Spring Green Blvd Katy; search: Hurts Donut Company locations Texas Katy hurtsdonut.com"
+ },
+ {
+  "id": "n7680900722",
+  "name": "Aldine Nutrition",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; name with Houston and Airline) found nothing for it.",
+  "found": "search: Aldine Nutrition 11150 Airline Dr Houston; search: \"Aldine Nutrition\" Houston shakes teas Airline"
+ },
+ {
+  "id": "w1384494553",
+  "name": "Black Hole Coffee House",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; the phone a listing gives, 713-528-0653) found only listings and press.",
+  "found": "search: Black Hole Coffee House 4504 Graustark St Houston; search: Black Hole Coffee House Houston 713-528-0653"
+ },
+ {
+  "id": "w834041971",
+  "name": "Bubble Tea House",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with street and city; the phone a listing gives) found only listings; one listing gives another shop (Kozy Bear Bubble Tea House) at 1560 Eldridge Pkwy.",
+  "found": "search: Bubble Tea House 1560 Eldridge Pkwy Houston; search: Bubble Tea House Houston (281) 752-7338"
+ },
+ {
+  "id": "n12056048852",
+  "name": "Bobo Tea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches (name with the pin's street; with the street address listings give) found only listings and DoorDash's order.online (not a source). No address from the shop's own page.",
+  "found": "search: Bobo Tea North Dairy Ashford Road Houston 77079; search: Bobo Tea 1003 Dairy Ashford Rd Suite B Houston"
+ },
+ {
+  "id": "n9970744789",
+  "name": "Mucho Mexico Cafe & Bakery",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches found only listings, which call it Taqueria y Panaderia Mucho Mexico (a taqueria and bakery) on N Wayside Dr. No address from the shop's own page.",
+  "found": "search: Mucho Mexico Cafe & Bakery North Wayside Drive Houston; search: Mucho Mexico 1318 N Wayside Dr Houston"
+ },
+ {
+  "id": "n10312225975",
+  "name": "CANA Tea & Coffee",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "OSM's link is Toast's bare ordering domain (order.toasttab.com, no restaurant page): HTTP 403 with a bot check again to curl on 2026-12-01. Two searches (name with street and city; the phone) found only listings and delivery apps.",
+  "found": "search: CANA Tea & Coffee 16801 El Camino Real Houston; search: CANA Tea & Coffee (832) 224-9823"
+ },
+ {
+  "id": "n4040988397",
+  "name": "Chatter's Cafe & Bistro",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "OSM's link (www.chatterscafe.com) still does not resolve (ConnectionError and ERR_NAME_NOT_RESOLVED on 2026-12-01). One search (name with street and city) found only listings, two of which call it closed (Houstonia, MapQuest); not proof it closed. The night's search budget ran out before a second search.",
+  "found": "search: Chatter's Cafe & Bistro 140 South Heights Blvd Houston"
+ }
+]

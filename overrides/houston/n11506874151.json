@@ -1,0 +1,49 @@
+{
+ "id": "n11506874151",
+ "name": "Uni Uni",
+ "hours": [
+  [
+   [
+    690,
+    1170
+   ]
+  ],
+  [
+   [
+    690,
+    1170
+   ]
+  ],
+  [],
+  [
+   [
+    690,
+    1080
+   ]
+  ],
+  [
+   [
+    690,
+    1230
+   ]
+  ],
+  [
+   [
+    690,
+    1230
+   ]
+  ],
+  [
+   [
+    690,
+    1170
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 11:30-19:30; Th 11:30-18:00; Fr-Sa 11:30-20:30; Su 11:30-19:30",
+ "src": "brand",
+ "source": "https://uniuni.us/locations/uni-uni-h-e-b-plus-katy/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Tu,Th,Su 11:30-19:30, Fr-Sa 11:30-20:30",
+ "note": "OpenStreetMap said \"Mo-Tu,Th,Su 11:30-19:30, Fr-Sa 11:30-20:30\"; the shop's own source wins. Read: Uni Uni H-E-B! Plus, Katy 6711 S Fry Rd, Katy, TX 77494 PHONE (281) 939-5830 Weekly hours MONDAY 11:30 AM - 7:30 PM TUESDAY 11:30 AM - 7:30 PM WEDNESDAY - THURSDAY 11:30 AM - 6:00 PM FRIDAY 11:30 AM - 8:30 PM SATURDAY 11:30 AM - 8:30 PM SUNDAY 11:30 AM - 7:30 PM Read with tools/harvest_browser.mjs on 2026-12-01: the chain's store page, reached from its locations page (which shows only today's hours); matched by street address and phone. Wednesday shows '-' (closed), as in OSM; the page's schema.org has Wednesday as 00:00-00:00, visible text wins. OSM had Thursday to 19:30. Inside an H-E-B Plus (a grocery store); Uni Uni is a bubble tea chain (about 25 shops)."
+}

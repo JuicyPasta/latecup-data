@@ -1,0 +1,54 @@
+{
+ "id": "n12729973713",
+ "name": "85°C",
+ "hours": [
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1260
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 08:00-20:00",
+ "src": "brand",
+ "source": "https://www.85cbakerycafe.com/location/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th,Su 08:00-20:00; Fr-Sa 08:00-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Locator data for '85°C Sugar Land, TX', 13509 University Blvd. #A200, Sugar Land TX 77479, (281) 207-6493: Monday to Thursday 8:00 AM - 8:00 PM, Friday and Saturday 8:00 AM - 9:00 PM, Sunday 8:00 AM - 8:00 PM Read with curl on 2026-12-01: the store search of the chain's own locator at the shop's coordinates (wp-admin/admin-ajax.php?action=store_search), the data its 'Find a Location' page loads after a search. Matched by street address and phone. Not visible text: taken because it equals OSM's hours. A chain (bakery cafe)."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n13014709912",
+ "name": "Coco Crepes & Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1380
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 07:00-22:00; Fr-Sa 07:00-23:00; Su 07:00-22:00",
+ "src": "brand",
+ "source": "https://cococrepes.getbento.com/locations/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 07:00-22:00; Fr,Sa 07:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: VINTAGE PARK 114 Vintage Park Blvd, Ste N, Houston, TX 77070 (281) 378-7600 Sunday - Thursday, 7:00 am - 10:00 pm Friday - Saturday, 7:00 am - 11:00 pm Read with tools/harvest_browser.mjs on 2026-12-01; the plain fetch found the same hours only in page data. The chain's locations page (its site on BentoBox) lists eleven Houston-area shops; this one matched by street address (OSM has no phone). Equal to OSM. Coco Crepes, Waffles & Coffee is a franchising chain (crepes, waffles and specialty coffee)."
+}

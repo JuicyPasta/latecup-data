@@ -1,0 +1,54 @@
+{
+ "id": "n7204956161",
+ "name": "Luce Coffee Roasters",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 06:30-20:00; Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://lucecoffeeroasters.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Sa 06:30-21:00; Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 06:30-21:00; Su 07:00-20:00\"; the shop's own source wins. Read: ELLA Garden Oaks 1717 W 34th St Houston TX 77018 United States Mon-Sat 6:30 AM - 8:00 PM Sun 7:00 AM - 8:00 PM Read with tools/harvest_browser.mjs on 2026-12-01: the site's store locator, which the plain fetch sees empty (as for Luce's Pearland and Cypress shops, n12583312501 and n13807142201, on 2026-11-30; src kept as theirs). Ten shops in the list; this one ('ELLA') matched by street address (OSM has no phone). OSM had Mo-Sa to 21:00. Luce Avenue runs ten cafes around Houston and sells franchises."
+}

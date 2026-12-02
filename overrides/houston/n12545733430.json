@@ -1,0 +1,54 @@
+{
+ "id": "n12545733430",
+ "name": "Long Coffee",
+ "hours": [
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    465,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Sa 07:00-21:00; Su 07:45-21:00",
+ "src": "shop",
+ "source": "https://www.longcoffeeus.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Sa 07:00-21:00; Su 07:45-21:00",
+ "note": "Agrees with OpenStreetMap. Read: Katy 832.321.3261 1321 N Westgreen Blvd. Suite 100, Katy, TX 77449 Mon - Sat: 7am - 9pm Sun: 7:45am - 9pm Read with tools/harvest.py on 2026-12-01. Two shops on the page; the Katy block matched by street address (OSM has no phone). The other set (Sun - Thurs 8am - 10pm, Fri - Sat 8am - 11pm) is Bellaire's. Equal to OSM."
+}
