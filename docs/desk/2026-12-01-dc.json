@@ -1,0 +1,240 @@
+[
+ {
+  "id": "n11054948489",
+  "name": "eTea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 49 District Square SW; the phone 202-290-1830): only The Wharf's tenant page (the landlord's), DoorDash's order.online and listings; nothing of the shop's own. OSM has no website or Instagram."
+ },
+ {
+  "id": "n11901452070",
+  "name": "Bon Bon's Café",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://toast.app/r/bonbon-cafe/order",
+  "found": "search: \"703-268-0281\" Bon Bon's cafe",
+  "note": "Searched on 2026-12-01 (the name with 9534 Lee Hwy; the phone): Uber Eats and DoorDash listings, and a Toast ordering page under the slug bonbon-cafe that may be the shop's (not tied: it could not be read). It answers HTTP 403 with a bot check in curl and in tools/harvest_browser.mjs. OSM has no website."
+ },
+ {
+  "id": "n11952785669",
+  "name": "Tea-do",
+  "status": "confirmed",
+  "source": "https://www.teadonova.com/",
+  "evidence": "Locations & Hours Store Hours Annandale Location Sunday- Thursday 12:00pm - 12:00am Friday and Saturday 12:00pm - 1:00am 7031 Little River Turnpike Annandale, VA 22003",
+  "hours": "Mo-Th 12:00-24:00; Fr-Sa 12:00-01:00; Su 12:00-24:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01, and again with curl the same day to see the whole page. Three shops on the page (Annandale, Fairfax, Falls Church), each block with its address; the Annandale block matched by street address (OSM has no phone). Equal to OSM."
+ },
+ {
+  "id": "n12230463346",
+  "name": "HRC By Emissary",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 3210 Grace Street NW; Emissary with HRC, Georgetown and Grace Street): the Georgetown BID's news item, PoPville, DC alcohol-board notices and listings; no site of its own. OSM names an Instagram account (hrc_emissary), not opened in this pass."
+ },
+ {
+  "id": "n13110831100",
+  "name": "LaPluma Coffee and Wine",
+  "status": "confirmed",
+  "source": "https://www.laplumacoffeewine.com/contact",
+  "evidence": "LaPluma Coffee & Wine 1000 Cameron Street, Alexandria, Virginia 22314 ... OPENING HOURS Monday to Thursday 7:00 AM - 8:30 PM Friday to Saturday 7:00 AM - 9:30 PM Sunday 7:00 AM - 6:00PM WHERE WE ARE 1000 Cameron St, Alexandria, VA 22314 (571) 319-0685",
+  "hours": "Mo-Th 07:00-20:30; Fr-Sa 07:00-21:30; Su 07:00-18:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01 (the site's Contact page), and the Contact and home pages again with curl the same day. One shop; address matched (OSM has no phone). Coffee and wine with Guatemalan and Salvadoran plates ('From morning coffee and house-made horchata to comforting home-style plates and evening wine'); taken as a cafe by its name and those words. OSM had Monday to Thursday to 21:30."
+ },
+ {
+  "id": "n14427759080",
+  "name": "Shotted Specialty Coffee",
+  "status": "skipped",
+  "reason": "no hours on the chain's own pages",
+  "page": "https://www.shottedcoffee.com/locations",
+  "note": "Read with tools/harvest.py on 2026-12-01 and the locations page again with curl the same day: it lists 'Montgomery Mall (Westfield) Next to Chick-Fil-A 7101 Democracy Blvd, Bethesda, MD 20817' among eight shops, addresses only, no hours. The chain's Square ordering site (shottedcoffee.square.site, read with tools/harvest_browser.mjs the same day) does not list this store, and its about page's 'till 11 PM during the weekdays' is the brand's, not this mall store's. A small chain (Tysons, Dulles, Annapolis, Woodbridge, Gainesville, Falls Church)."
+ },
+ {
+  "id": "n3454990805",
+  "name": "Barnes & Noble Cafe",
+  "status": "confirmed_second_look",
+  "source": "https://www.nvcc.edu/academics/bookstore/index.html",
+  "evidence": "Fall 2026 bookstore hours Starting Aug. 31, 2026 ... Alexandria, Annandale, Loudoun, Manassas, Woodbridge Monday-Thursday: 9 a.m.-4 p.m.* Friday-Sunday: Closed ... *Note: Bookstore cafés close at 2 p.m. ... Annandale ... CA Building, 2nd Floor 8333 Little River Turnpike Annandale, VA 22003",
+  "hours": "Mo-Th 09:00-14:00",
+  "src": "shop",
+  "late": false,
+  "checked": "2026-12-01",
+  "addr": "8333 Little River Turnpike",
+  "guard": "open days differ from OpenStreetMap's: Fr, Sa",
+  "second_look": "2026-12-01",
+  "found": "search: Barnes & Noble cafe NOVA Annandale campus bookstore hours",
+  "note": "Found by search and read with curl on 2026-12-01, and read again with curl the same day for the publish guard: the same. The cafe of NOVA's Annandale campus bookstore, which Barnes & Noble runs: OSM's node has operator Barnes & Noble and NOVA's Annandale facilities page as its source, and no address or phone (the feed's 8410 Center Dr is the geocoder's; the page's campus address is written instead). The page gives the bookstores' Fall 2026 hours (from 2026-08-31, no end date) and, under the asterisk on the Monday-Thursday line, that the cafes close at 2 p.m.; the cafe taken as those days from the 9 a.m. opening to 2 p.m. Closes before 20:00: leaves the late map. OSM had Monday to Thursday to 20:00, Friday and Saturday open."
+ },
+ {
+  "id": "n3778088364",
+  "name": "Le Caprice DC Café Bakery",
+  "status": "skipped",
+  "reason": "two spots on the site disagree",
+  "page": "https://lecapricedc.com/contact/",
+  "found": "search: Le Caprice DC Café Bakery 3460 14th Street NW",
+  "note": "Found by search and read with curl on 2026-12-01: the shop's own site (phone (202) 290-3109 on both pages; 3460 14th St NW on the contact page). The home page's 'Business Hours' say Monday - Saturday 7:00 am - 4:00 pm, Sunday 8:00 am - 4:00 pm; the footer of the contact page says M-F: 7am-7pm, Sat: 8am-7pm, Sun: 8am-6pm. Both close before 20:00 every day, so either would take it off the late map; OSM has 07:00-20:00 every day."
+ },
+ {
+  "id": "n5193851821",
+  "name": "Woodburn Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 3299 Woodburn Rd Annandale; \"Woodburn Cafe\" Annandale Virginia coffee): only listings, one naming Sunny's Deli at the same address; nothing of the shop's own. OSM has no website or phone, and Saturday and Sunday as 00:00-24:00."
+ },
+ {
+  "id": "n5744147021",
+  "name": "Bump ‘n Grind",
+  "status": "skipped",
+  "reason": "branch not on the page",
+  "page": "https://bumpngrind.co/pages/where-to-find-us",
+  "found": "search: Bump 'n Grind 8030 Georgia Ave Silver Spring coffee",
+  "note": "Found by search and read with curl on 2026-12-01: the shop's own site (coffee shop, record store and roaster). Its find-us page and footer list the Kensington roastery (4120 Howard Ave., weekends 9am - 2:30pm) and 923 Gist Avenue, Silver Spring (Thu - Sun 9am - 4pm); OSM's 8030 Georgia Avenue is not on it. Not proof it closed."
+ },
+ {
+  "id": "n5752189964",
+  "name": "Tian Cha",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 6920 Braddock Rd Annandale; the phone 571-331-5843): one aggregator listing and other shops of the same center; nothing of the shop's own. OSM has no website."
+ },
+ {
+  "id": "n6141051000",
+  "name": "Verre",
+  "status": "not_a_cafe",
+  "source": "https://verrewinebar.com/pages/about-us",
+  "evidence": "Verre Wine Bar ... 2415 Wilson Boulevard Arlington, VA 22201 ... MONDAY to FRIDAY Lunch: 11:30am-3:00pm Dinner: 4pm-10pm SATURDAY + SUNDAY Brunch: 11:30am-3:00pm Dinner: 4pm-10pm ... Our mission is to match fantastic wines with dishes that are thoughtfully prepared from scratch in our own kitchen.",
+  "found": "search: Verre 2401 Wilson Blvd Arlington",
+  "note": "Found by search and read with curl on 2026-12-01 (the contact link leads to the About Us page; the home page read too). A wine bar and restaurant by its own words (lunch, brunch and dinner; 'Reservations are recommended'). OSM's node has only the name Verre and the hours (no address, website or phone; the feed's 2401 Wilson Blvd is the geocoder's): tied by the name and the street (the page's 2415 Wilson Boulevard), and the page's lunch and dinner hours equal OSM's table (11:30-15:00 and 16:00-22:00 every day)."
+ },
+ {
+  "id": "n6157510768",
+  "name": "Boba with Mi",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 6647 Arlington Blvd Falls Church; the name with order online): magazine roundups, an aggregator, Yelp's menu and Caviar; nothing of the shop's own. OSM has no website or phone."
+ },
+ {
+  "id": "n6171696817",
+  "name": "Gute Leute",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with 800 North Glebe Rd; the name with Arlington and official site): OpenTable's reservation pages, DoorDash's order.online, a gift-card seller and press; no site of its own for the US shop. OSM names an Instagram account (gute_leute_usa), not opened in this pass."
+ },
+ {
+  "id": "n6234257111",
+  "name": "Milk Bar",
+  "status": "confirmed",
+  "source": "https://milkbarstore.com/pages/logan-circle-flagship",
+  "evidence": "Milk Bar Flagship At Logan Circle Location 1525 15th St NW @ Church St Washington DC, 20005 Get Directions Hours Mon - Sun: 11am - 11pm",
+  "hours": "Mo-Su 11:00-23:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "search: Milk Bar 1525 15th Street NW Washington DC Logan Circle",
+  "note": "Found by search and read with curl on 2026-12-01: the chain's own page for this store; address matched (OSM has no website or phone). A dessert bakery flagship by its own words ('more than just a bakery or an epic cake shop': cakes, cookies, pie, Cereal Milk soft serve, a classroom); OSM tags it a cafe. OSM had 09:00 opens, Friday and Saturday to midnight and Sunday to 22:00."
+ },
+ {
+  "id": "n11660061155",
+  "name": "Bubble Tea Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched on 2026-12-01 (the name with Rollins Avenue Rockville; the phone the listings give, 301-770-1688): only listings and delivery apps (SinglePlatform, Restaurantji, Foursquare, Uber Eats); nothing of the shop's own. OSM has no address, website or phone."
+ },
+ {
+  "id": "n13894343502",
+  "name": "Others Coffee",
+  "status": "confirmed",
+  "source": "https://others.coffee/pages/others-cafe",
+  "evidence": "1722 Florida Ave, NW | 7:30am - 3:30pm Tuesday- Fri | 9am - 4pm Sat & Sun ... A POP UP THAT'S NOT A POP UP? Yes, we started as a pop up, signed a long-term lease, but still operate largely as a pop up. Our hours are limited compared to what they will be",
+  "hours": "Tu-Fr 07:30-15:30; Sa-Su 09:00-16:00",
+  "src": "shop",
+  "late": false,
+  "checked": "2026-12-01",
+  "addr": "1722 Florida Ave NW",
+  "found": "search: Others Coffee Florida Avenue NW Washington DC",
+  "note": "Found by search (the domain others.coffee, from a result's link) and read with curl on 2026-12-01: the shop's own site, whose banner on every page gives the address and the week. A no_address place: tied by the name and the address on Florida Avenue NW, the street OSM's pin names. Closed Monday, as OSM has it. Closes before 20:00 every day: leaves the late map. OSM had 00:00-24:00 Tuesday to Sunday. The site's calendar lists evening events (a screening, a painting night in November), not regular hours."
+ },
+ {
+  "id": "n3235276384",
+  "name": "Sweet Leaf Community Cafe",
+  "status": "not_a_cafe",
+  "source": "https://sweetleafcafe.com/individual-store/ballston-virginia-square/",
+  "evidence": "Ballston 650 N Quincy St Arlington, VA 22203 ... Restaurant Hours MONDAY: 8am - 9pm ... SUNDAY: 8am - 9pm Situated in the heart of Ballston, this location is the perfect spot to dine ... we offer a little bit of everything – breakfast, bowls, sammies, smoothies, and shakes.",
+  "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01 (OSM's link: the brand's home and locations pages, no hours), and with curl the same day the Ballston store page linked from the locations page. A fast-casual restaurant by its own words: the locations page calls it 'a local, family-owned restaurant', the store page gives 'Restaurant Hours' (salads, bowls, sandwiches, smoothies, breakfast and coffee). A no_address place, tied by the store page's 650 N Quincy St, on North Quincy Street, the street OSM's pin names, with the name; its hours (8am - 9pm every day) equal OSM's. Six shops in Arlington, McLean, Reston, Vienna and DC."
+ },
+ {
+  "id": "n13954843011",
+  "name": "Godfrey’s Bakery Café",
+  "status": "confirmed",
+  "source": "https://godfreysbakerycafe.com/",
+  "evidence": "Godfrey’s Bakery Café Located at Meeting House Hotel 421 W Broad Street, Falls Church, VA 22046 ... Hours Sun 7:00 AM - 8:00 PM Mon 7:00 AM - 8:00 PM Tue 7:00 AM - 9:00 PM Wed 7:00 AM - 9:00 PM Thu 7:00 AM - 9:00 PM Fri 7:00 AM - 10:00 PM Sat 7:00 AM - 10:00 PM",
+  "hours": "Mo 07:00-20:00; Tu-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-20:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "note": "Read with tools/harvest.py on 2026-12-01, and again with curl the same day. On 2026-11-29 the page showed only Thanksgiving week's 'Holiday Hours'; it now shows the regular week under 'Hours'. 'A European café' by its own words, in the Meeting House Hotel. One shop; address matched (the page's phone, 571-378-1143, is the hotel's; OSM has 571-378-1144). Equal to OSM."
+ },
+ {
+  "id": "n4408193376",
+  "name": "TeaDM Mini",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://www.toasttab.com/teadmmini/v3",
+  "found": "search: TeaDM Mini 142 Maple Avenue West Vienna VA",
+  "note": "OSM's site teadmcoffee.com still does not resolve on 2026-12-01 (ConnectionError in tools/harvest.py; net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs). Found by search the shop's Toast ordering page (it leads to order.toasttab.com/online/teadmmini): HTTP 403 with a bot check in curl and in tools/harvest_browser.mjs. Not proof it closed."
+ },
+ {
+  "id": "n5210340423",
+  "name": "Beanetics Coffee Roasters",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "OSM's site beanetics.com still does not resolve on 2026-12-01 (ConnectionError in tools/harvest.py; net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs). One search (the name with 7028 Columbia Pike Annandale) found only listings and press (MapQuest, Wanderlog, Restaurantji, the Annandale chamber, Annandale Today). A second search was not run: the session's web search budget was used up. Not proof it closed."
+ },
+ {
+  "id": "n739339877",
+  "name": "Kramerbooks & Afterwords Café",
+  "status": "not_a_cafe",
+  "source": "https://kramers.com/",
+  "evidence": "Kramers is an iconic independent bookstore, versatile events space, award winning restaurant, and illustrious bar - all in one. ... All Day by Kramers is largely inspired by modern American cuisine ... serving Breakfast All Day ... Kramers 1517 Connecticut Ave NW ... 202-387-1400",
+  "found": "OSM's link, bookshop.org/shop/kramers: 'Check out our main website at kramers.com'",
+  "note": "OSM's link, the bookshop's storefront on bookshop.org (read with tools/harvest.py on 2026-12-01, no longer a bot check), points to its main website, kramers.com, read with tools/harvest_browser.mjs the same day (the plain fetch sees an empty script page). A bookstore with a restaurant ('All Day') and a bar by its own words; no cafe on the site. Address and phone matched. Its Contact & Hours page gives the store's hours (Monday to Saturday 8:00 AM - 10:00 PM, Sunday 8:00 AM - 9:00 PM, equal to OSM), with separate phones for the bookstore and the 'All Day' restaurant."
+ },
+ {
+  "id": "w152774457",
+  "name": "Cafe Hive",
+  "status": "skipped",
+  "reason": "bot check (HTTP 403)",
+  "page": "https://flavorhive.toast.site/order/flavor-hive-annandale-4260-john-marr-drive",
+  "note": "OSM's link, the Toast ordering page (named Flavor Hive): HTTP 404 in tools/harvest.py, HTTP 403 with a bot check in tools/harvest_browser.mjs and in curl on 2026-12-01. One search (Flavor Hive with 4260 John Marr Drive) found only press: Flavor Hive opened here in July 2025 as a fast-casual bowl restaurant in a former Wells Fargo bank (OSM's brand tag); not its own page, so not taken. A second search was not run: the session's web search budget was used up."
+ },
+ {
+  "id": "w204626105",
+  "name": "Grape + Bean",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.grapeandbean.com/",
+  "note": "The site's TLS certificate is still out of date on 2026-12-01 (SSLError in tools/harvest.py; net::ERR_CERT_DATE_INVALID in tools/harvest_browser.mjs; http:// answers 301 to https://). One search (the name with 118 South Royal St) found only press and listings; a 2019 review among them says the space became Brut, a champagne and wine bar (not the shop's page, so not used). A second search was not run: the session's web search budget was used up. Not proof it closed."
+ },
+ {
+  "id": "w362131646",
+  "name": "Rosemont Cellar",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.grapeandbean.com/",
+  "found": "search: Rosemont Cellar 2 East Walnut St Alexandria",
+  "note": "OSM's link is Grape + Bean's site, whose TLS certificate is still out of date on 2026-12-01 (SSLError; net::ERR_CERT_DATE_INVALID). One search found a Toast ordering page under the slug grape-bean (toasttab.com/local/order/grape-bean/r-d9e42c19-...), not tied to this shop: HTTP 403 with a bot check in curl and in tools/harvest_browser.mjs. A second search was not run: the session's web search budget was used up. Not proof it closed."
+ }
+]

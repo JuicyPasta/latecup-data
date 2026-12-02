@@ -1,0 +1,41 @@
+{
+ "id": "n3454990805",
+ "name": "Barnes & Noble Cafe",
+ "addr": "8333 Little River Turnpike",
+ "hours": [
+  [
+   [
+    540,
+    840
+   ]
+  ],
+  [
+   [
+    540,
+    840
+   ]
+  ],
+  [
+   [
+    540,
+    840
+   ]
+  ],
+  [
+   [
+    540,
+    840
+   ]
+  ],
+  [],
+  [],
+  []
+ ],
+ "hours_text": "Mo-Th 09:00-14:00",
+ "src": "shop",
+ "source": "https://www.nvcc.edu/academics/bookstore/index.html",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th 08:00-20:00; Fr 08:00-18:00; Sa 09:00-17:00",
+ "note": "OpenStreetMap said \"Mo-Th 08:00-20:00; Fr 08:00-18:00; Sa 09:00-17:00\"; the shop's own source wins. Read: Fall 2026 bookstore hours Starting Aug. 31, 2026 ... Alexandria, Annandale, Loudoun, Manassas, Woodbridge Monday-Thursday: 9 a.m.-4 p.m.* Friday-Sunday: Closed ... *Note: Bookstore cafés close at 2 p.m. ... Annandale ... CA Building, 2nd Floor 8333 Little River Turnpike Annandale, VA 22003 Found by search and read with curl on 2026-12-01, and read again with curl the same day for the publish guard: the same. The cafe of NOVA's Annandale campus bookstore, which Barnes & Noble runs: OSM's node has operator Barnes & Noble and NOVA's Annandale facilities page as its source, and no address or phone (the feed's 8410 Center Dr is the geocoder's; the page's campus address is written instead). The page gives the bookstores' Fall 2026 hours (from 2026-08-31, no end date) and, under the asterisk on the Monday-Thursday line, that the cafes close at 2 p.m.; the cafe taken as those days from the 9 a.m. opening to 2 p.m. Closes before 20:00: leaves the late map. OSM had Monday to Thursday to 20:00, Friday and Saturday open. Held by the publish guard (open days differ from OpenStreetMap's: Fr, Sa); read a second time on 2026-12-01.",
+ "second_look": "2026-12-01"
+}

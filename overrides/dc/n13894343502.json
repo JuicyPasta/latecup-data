@@ -1,0 +1,50 @@
+{
+ "id": "n13894343502",
+ "name": "Others Coffee",
+ "addr": "1722 Florida Ave NW",
+ "hours": [
+  [],
+  [
+   [
+    450,
+    930
+   ]
+  ],
+  [
+   [
+    450,
+    930
+   ]
+  ],
+  [
+   [
+    450,
+    930
+   ]
+  ],
+  [
+   [
+    450,
+    930
+   ]
+  ],
+  [
+   [
+    540,
+    960
+   ]
+  ],
+  [
+   [
+    540,
+    960
+   ]
+  ]
+ ],
+ "hours_text": "Tu-Fr 07:30-15:30; Sa-Su 09:00-16:00",
+ "src": "shop",
+ "source": "https://others.coffee/pages/others-cafe",
+ "checked": "2026-12-01",
+ "osm_hours": "Tu-Su 00:00-24:00",
+ "note": "OpenStreetMap said \"Tu-Su 00:00-24:00\"; the shop's own source wins. Read: 1722 Florida Ave, NW | 7:30am - 3:30pm Tuesday- Fri | 9am - 4pm Sat & Sun ... A POP UP THAT'S NOT A POP UP? Yes, we started as a pop up, signed a long-term lease, but still operate largely as a pop up. Our hours are limited compared to what they will be Found by search (the domain others.coffee, from a result's link) and read with curl on 2026-12-01: the shop's own site, whose banner on every page gives the address and the week. A no_address place: tied by the name and the address on Florida Avenue NW, the street OSM's pin names. Closed Monday, as OSM has it. Closes before 20:00 every day: leaves the late map. OSM had 00:00-24:00 Tuesday to Sunday. The site's calendar lists evening events (a screening, a painting night in November), not regular hours."
+}

@@ -1,0 +1,9 @@
+{
+ "id": "n739339877",
+ "name": "Kramerbooks & Afterwords Café",
+ "exclude": true,
+ "source": "https://kramers.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Sa 08:00-22:00; Su 08:00-21:00",
+ "note": "OSM's link, the bookshop's storefront on bookshop.org (read with tools/harvest.py on 2026-12-01, no longer a bot check), points to its main website, kramers.com, read with tools/harvest_browser.mjs the same day (the plain fetch sees an empty script page). A bookstore with a restaurant ('All Day') and a bar by its own words; no cafe on the site. Address and phone matched. Its Contact & Hours page gives the store's hours (Monday to Saturday 8:00 AM - 10:00 PM, Sunday 8:00 AM - 9:00 PM, equal to OSM), with separate phones for the bookstore and the 'All Day' restaurant. Read: Kramers is an iconic independent bookstore, versatile events space, award winning restaurant, and illustrious bar - all in one. ... All Day by Kramers is largely inspired by modern American cuisine ... serving Breakfast All Day ... Kramers 1517 Connecticut Ave NW ... 202-387-1400"
+}

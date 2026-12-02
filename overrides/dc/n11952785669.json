@@ -1,0 +1,54 @@
+{
+ "id": "n11952785669",
+ "name": "Tea-do",
+ "hours": [
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ],
+  [
+   [
+    720,
+    1500
+   ]
+  ],
+  [
+   [
+    720,
+    1500
+   ]
+  ],
+  [
+   [
+    720,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 12:00-24:00; Fr-Sa 12:00-01:00; Su 12:00-24:00",
+ "src": "shop",
+ "source": "https://www.teadonova.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 12:00-00:00; Fr-Sa 12:00-01:00",
+ "note": "Agrees with OpenStreetMap. Read: Locations & Hours Store Hours Annandale Location Sunday- Thursday 12:00pm - 12:00am Friday and Saturday 12:00pm - 1:00am 7031 Little River Turnpike Annandale, VA 22003 Read with tools/harvest.py on 2026-12-01, and again with curl the same day to see the whole page. Three shops on the page (Annandale, Fairfax, Falls Church), each block with its address; the Annandale block matched by street address (OSM has no phone). Equal to OSM."
+}

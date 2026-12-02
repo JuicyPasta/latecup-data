@@ -1,0 +1,9 @@
+{
+ "id": "n3235276384",
+ "name": "Sweet Leaf Community Cafe",
+ "exclude": true,
+ "source": "https://sweetleafcafe.com/individual-store/ballston-virginia-square/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 08:00-21:00",
+ "note": "Read with tools/harvest.py and tools/harvest_browser.mjs on 2026-12-01 (OSM's link: the brand's home and locations pages, no hours), and with curl the same day the Ballston store page linked from the locations page. A fast-casual restaurant by its own words: the locations page calls it 'a local, family-owned restaurant', the store page gives 'Restaurant Hours' (salads, bowls, sandwiches, smoothies, breakfast and coffee). A no_address place, tied by the store page's 650 N Quincy St, on North Quincy Street, the street OSM's pin names, with the name; its hours (8am - 9pm every day) equal OSM's. Six shops in Arlington, McLean, Reston, Vienna and DC. Read: Ballston 650 N Quincy St Arlington, VA 22203 ... Restaurant Hours MONDAY: 8am - 9pm ... SUNDAY: 8am - 9pm Situated in the heart of Ballston, this location is the perfect spot to dine ... we offer a little bit of everything – breakfast, bowls, sammies, smoothies, and shakes."
+}

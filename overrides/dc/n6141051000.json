@@ -1,0 +1,9 @@
+{
+ "id": "n6141051000",
+ "name": "Verre",
+ "exclude": true,
+ "source": "https://verrewinebar.com/pages/about-us",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 11:30-15:00, 16:00-22:00",
+ "note": "Found by search and read with curl on 2026-12-01 (the contact link leads to the About Us page; the home page read too). A wine bar and restaurant by its own words (lunch, brunch and dinner; 'Reservations are recommended'). OSM's node has only the name Verre and the hours (no address, website or phone; the feed's 2401 Wilson Blvd is the geocoder's): tied by the name and the street (the page's 2415 Wilson Boulevard), and the page's lunch and dinner hours equal OSM's table (11:30-15:00 and 16:00-22:00 every day). Read: Verre Wine Bar ... 2415 Wilson Boulevard Arlington, VA 22201 ... MONDAY to FRIDAY Lunch: 11:30am-3:00pm Dinner: 4pm-10pm SATURDAY + SUNDAY Brunch: 11:30am-3:00pm Dinner: 4pm-10pm ... Our mission is to match fantastic wines with dishes that are thoughtfully prepared from scratch in our own kitchen."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "n13954843011",
+ "name": "Godfrey’s Bakery Café",
+ "hours": [
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1260
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1320
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo 07:00-20:00; Tu-Th 07:00-21:00; Fr-Sa 07:00-22:00; Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://godfreysbakerycafe.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Mo 07:00-20:00; Tu-Th 07:00-21:00; Fr-Sa 07:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: Godfrey’s Bakery Café Located at Meeting House Hotel 421 W Broad Street, Falls Church, VA 22046 ... Hours Sun 7:00 AM - 8:00 PM Mon 7:00 AM - 8:00 PM Tue 7:00 AM - 9:00 PM Wed 7:00 AM - 9:00 PM Thu 7:00 AM - 9:00 PM Fri 7:00 AM - 10:00 PM Sat 7:00 AM - 10:00 PM Read with tools/harvest.py on 2026-12-01, and again with curl the same day. On 2026-11-29 the page showed only Thanksgiving week's 'Holiday Hours'; it now shows the regular week under 'Hours'. 'A European café' by its own words, in the Meeting House Hotel. One shop; address matched (the page's phone, 571-378-1143, is the hotel's; OSM has 571-378-1144). Equal to OSM."
+}

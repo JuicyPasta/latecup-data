@@ -1,0 +1,54 @@
+{
+ "id": "n6234257111",
+ "name": "Milk Bar",
+ "hours": [
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-23:00",
+ "src": "brand",
+ "source": "https://milkbarstore.com/pages/logan-circle-flagship",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th 09:00-23:00; Fr, Sa 09:00-00:00; Su 09:00-22:00",
+ "note": "OpenStreetMap said \"Mo-Th 09:00-23:00; Fr, Sa 09:00-00:00; Su 09:00-22:00\"; the shop's own source wins. Read: Milk Bar Flagship At Logan Circle Location 1525 15th St NW @ Church St Washington DC, 20005 Get Directions Hours Mon - Sun: 11am - 11pm Found by search and read with curl on 2026-12-01: the chain's own page for this store; address matched (OSM has no website or phone). A dessert bakery flagship by its own words ('more than just a bakery or an epic cake shop': cakes, cookies, pie, Cereal Milk soft serve, a classroom); OSM tags it a cafe. OSM had 09:00 opens, Friday and Saturday to midnight and Sunday to 22:00."
+}
