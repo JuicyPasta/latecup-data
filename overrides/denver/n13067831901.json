@@ -1,0 +1,54 @@
+{
+ "id": "n13067831901",
+ "name": "teahee",
+ "hours": [
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ],
+  [
+   [
+    600,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    600,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 09:00-21:00; Su 10:00-20:00",
+ "src": "shop",
+ "source": "https://teahee.co/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 10:00-20:00; Fr 10:00-22:00; Sa 09:00-22:00",
+ "note": "OpenStreetMap said \"Su-Th 10:00-20:00; Fr 10:00-22:00; Sa 09:00-22:00\"; the shop's own source wins. Read: LOCATION Hours: 10 AM - 8 PM (Sunday - Thursday) 10 AM - 9PM (Friday) 9 AM - 9PM (Saturday) Address: 333 S. Federal Blvd. #130, Denver, Colorado, 80219 CONTACT ... Phone: +1 303-775-5168 Found by search (a Westword result names teahee.co) and read with tools/harvest.py on 2026-12-01, and again with curl the same day to see the whole page. One shop; address matched (OSM has no phone). A tea and boba shop ('a cozy den ... A third space for the Denver community'). OSM had Friday and Saturday to 22:00."
+}

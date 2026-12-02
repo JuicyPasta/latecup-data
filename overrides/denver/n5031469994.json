@@ -1,0 +1,9 @@
+{
+ "id": "n5031469994",
+ "name": "Native Foods Cafe",
+ "exclude": true,
+ "source": "https://nativefoods.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 11:00-22:00",
+ "note": "Read with curl on 2026-12-01. OSM's link (www.nativefoods.com) still fails: its certificate is for nativefoods.com only. The same domain without www is the shop's own site, with OSM's address and phone; the old location page is a 404. The national chain closed in 2023 and its former managers bought the Glendale and Palm Springs shops. A vegan restaurant by its own words. Its schema.org hours (Mo-Fr 11:00-21:00, Sa-Su 09:00-21:00) were not used. Read: every cruelty-free plate we serve in our sister restaurants. ... Both of our restaurants have a unique vibe that is specific to its location and community. ... Salads, bowls, sandwiches dripping with savory goodness ... Native Foods 680 Colorado Boulevard, Glendale, CO 80246 (303) 758-3440"
+}

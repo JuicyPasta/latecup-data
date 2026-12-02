@@ -1,0 +1,187 @@
+[
+ {
+  "id": "n10032439917",
+  "name": "Wonder Tea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; name with OSM's phone) found only listings and delivery apps, no site or ordering page of its own. The listings put 'Wonder Tea Cafe' with OSM's phone at 12303 E Mississippi Ave Unit 141, Aurora: OSM's house number 141 looks like the unit. Not read."
+ },
+ {
+  "id": "n11179628438",
+  "name": "Artemis Tea Coffee",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; name with city) found only listings. One result was joe.coffee's page for it, read once with curl: a directory page (reviews 'from Google & Yelp', nearby shops, no ordering), not the shop's own, so not used. OSM has no phone."
+ },
+ {
+  "id": "n12076904669",
+  "name": "Milk T Boba House",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; OSM's phone) found only a map listing; the phone search found nothing. OSM's tags have house number 902 and no street (the candidate file gives 900 Federal Blvd)."
+ },
+ {
+  "id": "n12629237402",
+  "name": "TropiTai Delights",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": "https://www.instagram.com/tropitai/",
+  "note": "Two searches on 2026-12-01 found no site of its own: news (Westword, which sends readers to its Instagram for hours), listings and its DoorDash storefront (order.online, a delivery app). Its Instagram account (tropitai, also in OSM) was not opened in this pass."
+ },
+ {
+  "id": "n12918220205",
+  "name": "Boba And Crepes",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; name with menu and hours) found only listings and a Grubhub-powered menu page, no site or ordering page of its own. OSM has no phone."
+ },
+ {
+  "id": "n13067831901",
+  "name": "teahee",
+  "status": "confirmed",
+  "source": "https://teahee.co/",
+  "evidence": "LOCATION Hours: 10 AM - 8 PM (Sunday - Thursday) 10 AM - 9PM (Friday) 9 AM - 9PM (Saturday) Address: 333 S. Federal Blvd. #130, Denver, Colorado, 80219 CONTACT ... Phone: +1 303-775-5168",
+  "hours": "Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 09:00-21:00; Su 10:00-20:00",
+  "src": "shop",
+  "late": true,
+  "found": "search: teahee 333 S Federal Blvd Denver",
+  "note": "Found by search (a Westword result names teahee.co) and read with tools/harvest.py on 2026-12-01, and again with curl the same day to see the whole page. One shop; address matched (OSM has no phone). A tea and boba shop ('a cozy den ... A third space for the Denver community'). OSM had Friday and Saturday to 22:00."
+ },
+ {
+  "id": "n13461448101",
+  "name": "Churreria Dulce Luna",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street; OSM's phone) found one directory listing and nothing of its own; the phone search found nothing."
+ },
+ {
+  "id": "n13563171401",
+  "name": "latea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; 'Latea Bubble Tea' with city and OSM's phone) found only property listings, directories, news and delivery apps, no site or ordering page of its own. A listing says it used to be Like Tea."
+ },
+ {
+  "id": "n13765562965",
+  "name": "Milk Tea People",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; its announced new name ONOMMA) found only news and listings. Westword reports the shop is to be renamed ONOMMA and move to 16th Street, with no opening date; not proof the Market St shop closed. OSM has no phone."
+ },
+ {
+  "id": "n2362017236",
+  "name": "Prosper Oats",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; name with city) found nothing about the shop: only office-building listings for 8001 Arista Pl and unrelated pages. OSM describes it as 'Deli and Ice cream place' and has no phone."
+ },
+ {
+  "id": "n3023251620",
+  "name": "Habit Doughnut Dispensary",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://order.toasttab.com/online/habit-doughnut-dispensary-and-carbon-cafe-bar",
+  "found": "search: \"Habit Doughnut Dispensary\" 1549 Platte St Denver",
+  "note": "Search on 2026-12-01 found its own Toast ordering page ('Habit Doughnut Dispensary and Carbon Cafe & Bar Platte Street'): HTTP 403 with a bot check in tools/harvest.py and tools/harvest_browser.mjs the same day, not gone through. Two domains named in the results are no longer the shop's: carbondenver.com leads to a HugeDomains sale page and habitcarbon.com does not answer. The results put it at 1553 Platte St #130 (OSM 1549); some listings call it closed. Not proof."
+ },
+ {
+  "id": "n3401632116",
+  "name": "Roostercat Coffee House",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": "https://www.facebook.com/RoostercatcoffeehouseCO/",
+  "note": "OSM's website is the shop's Facebook page, not opened in this pass. Two searches on 2026-12-01 (name with street and city; OSM's phone) found only listings and news (a 2018 reopening under a new owner), no site of its own; the phone search found nothing."
+ },
+ {
+  "id": "n4168570277",
+  "name": "The Donut House",
+  "status": "confirmed",
+  "source": "https://thedonuthouse.com/contact/",
+  "evidence": "Our Original Location Address 3124 S Parker Rd, Aurora, CO 80014 Phone 303-337-2771 hours 05am – 09pm OPEN 7 DAYS A WEEK",
+  "hours": "Mo-Su 05:00-21:00",
+  "src": "shop",
+  "late": true,
+  "found": "search: \"303-337-2771\" donut",
+  "note": "Found by search (a donut-shop roundup gives this address and phone with thedonuthouse.com) and read with tools/harvest.py on 2026-12-01 (it followed the home page to the contact page), and the contact page again with curl the same day. Six shops on the page, each with address, phone and hours; this block matched by street address and phone. A family-owned donut shop. OSM had Saturday and Sunday from 06:00."
+ },
+ {
+  "id": "n4714694686",
+  "name": "Teatulia Tea Bar",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; name with Zuni St and the brand's domain) found only listings and old articles; the brand's own site was not among the results. The results put it at 2900 Zuni St (Zuni at 29th); one listing marks it permanently closed. Not proof. OSM's Sunday 08:00-03:00 looks like a typo for 15:00."
+ },
+ {
+  "id": "n7141526695",
+  "name": "Colorado Boba Zone",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": "https://www.facebook.com/cobobazone",
+  "note": "OSM's website is the shop's Facebook page, not opened in this pass. Two searches on 2026-12-01 (name with street and city; OSM's phone) found only listings and delivery apps (they give 5005 S Kipling Pkwy, Littleton), no site of its own; the phone search found nothing."
+ },
+ {
+  "id": "n9968349718",
+  "name": "Kutea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": "http://www.drinkmoreboba.com/",
+  "note": "OSM's domain still does not resolve (curl on 2026-12-01; a connection error and net::ERR_NAME_NOT_RESOLVED in the harvest). Two searches the same day (name with street and city; name with 'website') found only listings, which put KUTEA at 1147 S Federal Blvd. Not proof it closed. OSM has no phone."
+ },
+ {
+  "id": "w188686327",
+  "name": "Coffee Mountain Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 (name with street and city; OSM's phone) found only listings; the phone search found nothing. Several listings put another shop, Winston's Coffee, at 7465 E Arapahoe Rd (a joe.coffee directory page and a DoorDash storefront, not used): OSM's name may be out of date."
+ },
+ {
+  "id": "n11451540816",
+  "name": "Mocha",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": "https://www.mochausa.com/",
+  "note": "OSM's site still answers HTTP 404 (curl on 2026-12-01): Wix's 'ConnectYourDomain Error' page, the domain is not tied to a site. Two searches the same day (name with street and city; OSM's phone) found only listings and directory pages (one gives another phone, (720) 979-3388). Not proof it closed."
+ },
+ {
+  "id": "n12631236001",
+  "name": "lil Coffea Shop",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://lilcoffeashop6thave.toast.site/order/little-coffea-6th-ave-300-east-6th-avenue-5",
+  "note": "lilcoffeashop.com still answers HTTP 403 with a bot check (curl on 2026-12-01). OSM's menu link, the shop's own Toast site, was read with tools/harvest.py the same day: 'lil Coffea Shop - 6th Ave. (720) 519-1279 300 East 6th Ave., 5, Denver, CO 80203 Open now • Closes at 3:45AM' and an 'All hours' button, no week in the visible text. Its location data (04:00 to 03:45 overnight, every day) is the ordering window and differs from OSM's 24/7, so it does not count on its own. A second curl and tools/harvest_browser.mjs met a bot check (HTTP 403)."
+ },
+ {
+  "id": "n5031469994",
+  "name": "Native Foods Cafe",
+  "status": "not_a_cafe",
+  "source": "https://nativefoods.com/",
+  "evidence": "every cruelty-free plate we serve in our sister restaurants. ... Both of our restaurants have a unique vibe that is specific to its location and community. ... Salads, bowls, sandwiches dripping with savory goodness ... Native Foods 680 Colorado Boulevard, Glendale, CO 80246 (303) 758-3440",
+  "note": "Read with curl on 2026-12-01. OSM's link (www.nativefoods.com) still fails: its certificate is for nativefoods.com only. The same domain without www is the shop's own site, with OSM's address and phone; the old location page is a 404. The national chain closed in 2023 and its former managers bought the Glendale and Palm Springs shops. A vegan restaurant by its own words. Its schema.org hours (Mo-Fr 11:00-21:00, Sa-Su 09:00-21:00) were not used."
+ },
+ {
+  "id": "n5031469996",
+  "name": "Platform T",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": "https://www.platformt.com/",
+  "note": "platformt.com now leads to a domain-sale page (domains.atom.com/lpd/name/PlatformT.com, behind a bot check) in curl on 2026-12-01: no longer the shop's. Two searches the same day (name with street and city; OSM's phone) found only 2015-2016 news and listings, no site of its own; the phone search found nothing. Not proof it closed."
+ },
+ {
+  "id": "n10814688313",
+  "name": "Wee Tea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "no_address. Two searches on 2026-12-01 (name with street, city and OSM's phone; 'WeeTea' with 'official website') found only listings, news and a DoorDash storefront for another WeeTea shop (S Sheridan Blvd, Denver): no site or ordering page of its own to tie by phone or address. Listings put WeeTea Aurora at 13700 E Colfax Ave Unit N, on the pin's street; not used, as it is not the shop's own page."
+ }
+]

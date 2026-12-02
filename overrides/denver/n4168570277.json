@@ -1,0 +1,54 @@
+{
+ "id": "n4168570277",
+ "name": "The Donut House",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-21:00",
+ "src": "shop",
+ "source": "https://thedonuthouse.com/contact/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 05:00-21:00, Sa-Su 06:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Fr 05:00-21:00, Sa-Su 06:00-21:00\"; the shop's own source wins. Read: Our Original Location Address 3124 S Parker Rd, Aurora, CO 80014 Phone 303-337-2771 hours 05am – 09pm OPEN 7 DAYS A WEEK Found by search (a donut-shop roundup gives this address and phone with thedonuthouse.com) and read with tools/harvest.py on 2026-12-01 (it followed the home page to the contact page), and the contact page again with curl the same day. Six shops on the page, each with address, phone and hours; this block matched by street address and phone. A family-owned donut shop. OSM had Saturday and Sunday from 06:00."
+}
