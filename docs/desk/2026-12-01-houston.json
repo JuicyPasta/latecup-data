@@ -133,7 +133,7 @@
   "status": "skipped",
   "reason": "bot check",
   "page": "https://texas.mazajjorganiccoffee.com/",
-  "note": "HTTP 429 with a 'Vercel Security Checkpoint' page to tools/harvest.py, tools/harvest_browser.mjs and curl on 2026-12-01 (mazajjorganiccoffee.com answers the same); not gone through. Not proof it closed. The night's search budget ran out before a search for another page of the shop's own."
+  "note": "Read again on 2026-12-01: HTTP 429 in tools/harvest.py and in tools/harvest_browser.mjs (the first turn saw a 'Vercel Security Checkpoint' page behind it); not gone through. Searched on 2026-12-01 (the name with 5549 Richmond Ave Houston; the phone 832-804-8693 with the name): listings (Zabihah, Crema, joe.coffee, MapQuest, Forkgrade), a gift-card seller and press (Fox 26, Community Impact); the phone search found nothing of the shop. No ordering page or other page of its own. Not proof it closed."
  },
  {
   "id": "n10582824886",
@@ -231,7 +231,6 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "OSM's link (www.chatterscafe.com) still does not resolve (ConnectionError and ERR_NAME_NOT_RESOLVED on 2026-12-01). One search (name with street and city) found only listings, two of which call it closed (Houstonia, MapQuest); not proof it closed. The night's search budget ran out before a second search.",
-  "found": "search: Chatter's Cafe & Bistro 140 South Heights Blvd Houston"
+  "note": "OSM's link (www.chatterscafe.com) still does not resolve on 2026-12-01 (curl: could not resolve host, for www and the bare domain). Searched on 2026-12-01 (the name with 140 South Heights Blvd Houston, in the first turn; the phone 713-864-8080 with the name, in this one): only listings and press; Houstonia titles it 'Closed' and MapQuest calls it permanently closed (listings, not proof it closed). OSM's check date is 2022-05-20."
  }
 ]

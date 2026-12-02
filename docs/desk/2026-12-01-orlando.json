@@ -72,7 +72,8 @@
   "status": "skipped",
   "reason": "site unreachable",
   "page": "https://www.springteafl.com/",
-  "note": "Connection timeouts again on 2026-12-01: the harvest (ConnectTimeout) and tools/harvest_browser.mjs ('Timeout 30000ms exceeded.'), then curl over https and http (20 s each); the name resolves (54.236.120.111) but nothing answers. No search for another page of its own: the pass's search budget was used up. Not proof it closed."
+  "found": "search: SpringTea 8457 S John Young Pkwy Orlando; search: \"(407) 413-5335\"",
+  "note": "Read again with curl over https and http on 2026-12-01: connection timeouts (20 s each), as in every reader on 2026-11-30 and earlier on 2026-12-01; the name still resolves (54.236.120.111) but nothing answers. Two searches on 2026-12-01 found only listings (Atly, MapQuest, Malls in America, pos.do, Sirved, Yellow Pages), nothing of the shop's own; the phone search found nothing at all. Not proof it closed."
  },
  {
   "id": "n3456763131",

@@ -31,6 +31,7 @@
   "status": "skipped",
   "reason": "site refused the reader",
   "page": "https://www.eastparkdonutsandcoffee.com/",
-  "note": "OSM's link answered HTTP 403 ('Oops! You don't have permission to access this page.') to tools/harvest.py, tools/harvest_browser.mjs and curl on 2026-12-01; not read. No search for another page of its own (rule 1a) could be made: the session's search budget was used up. No address written."
+  "found": "search: East Park Donuts & Coffee S 7th St Nashville; search: \"(629) 702-6939\"",
+  "note": "Read again with curl on 2026-12-01: OSM's link (it redirects to eastparkdonutsandcoffee.com) still answers HTTP 403 from Cloudflare ('Oops! You don't have permission to access this page.'), as it did to all three readers earlier that day; not read. Two searches on 2026-12-01 found only listings and articles (Nashville Guru, MapQuest, Airbnb, Only In Your State, The Knot, WeddingWire), no other page of the shop's own; the phone search found nothing at all. Listings give 700 Main St; not used. No address written."
  }
 ]

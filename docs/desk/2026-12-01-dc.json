@@ -201,7 +201,7 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "OSM's site beanetics.com still does not resolve on 2026-12-01 (ConnectionError in tools/harvest.py; net::ERR_NAME_NOT_RESOLVED in tools/harvest_browser.mjs). One search (the name with 7028 Columbia Pike Annandale) found only listings and press (MapQuest, Wanderlog, Restaurantji, the Annandale chamber, Annandale Today). A second search was not run: the session's web search budget was used up. Not proof it closed."
+  "note": "OSM's site beanetics.com does not resolve on 2026-12-01 (NXDOMAIN; curl could not resolve host). Searched on 2026-12-01 (the name with 7028 Columbia Pike Annandale, in the first turn; the phone 703-941-4506 with the name, in this one): a 2007 Falls Church News-Press review, the Annandale chamber's listing (which still names beanetics.com) and a MarketSpread vendor profile; nothing of its own. Not proof it closed."
  },
  {
   "id": "n739339877",
@@ -218,7 +218,7 @@
   "status": "skipped",
   "reason": "bot check (HTTP 403)",
   "page": "https://flavorhive.toast.site/order/flavor-hive-annandale-4260-john-marr-drive",
-  "note": "OSM's link, the Toast ordering page (named Flavor Hive): HTTP 404 in tools/harvest.py, HTTP 403 with a bot check in tools/harvest_browser.mjs and in curl on 2026-12-01. One search (Flavor Hive with 4260 John Marr Drive) found only press: Flavor Hive opened here in July 2025 as a fast-casual bowl restaurant in a former Wells Fargo bank (OSM's brand tag); not its own page, so not taken. A second search was not run: the session's web search budget was used up."
+  "note": "OSM's link, the Toast ordering page named Flavor Hive, read again with tools/harvest_browser.mjs on 2026-12-01: HTTP 403 with a bot check, not gone through. Searched on 2026-12-01 (Flavor Hive with 4260 John Marr Drive, in the first turn; Cafe Hive with 4260 John Marr Dr Annandale, in this one): Zabihah's listing of a 'Café Hive' at this address, MapQuest, and press on Flavor Hive's July 2025 opening here (Northern Virginia Magazine, Annandale Today); nothing else of its own."
  },
  {
   "id": "w204626105",
@@ -226,7 +226,7 @@
   "status": "skipped",
   "reason": "site unreachable",
   "page": "https://www.grapeandbean.com/",
-  "note": "The site's TLS certificate is still out of date on 2026-12-01 (SSLError in tools/harvest.py; net::ERR_CERT_DATE_INVALID in tools/harvest_browser.mjs; http:// answers 301 to https://). One search (the name with 118 South Royal St) found only press and listings; a 2019 review among them says the space became Brut, a champagne and wine bar (not the shop's page, so not used). A second search was not run: the session's web search budget was used up. Not proof it closed."
+  "note": "The site's TLS certificate is still expired on 2026-12-01 (curl: 'certificate has expired'); not read around it. Searched on 2026-12-01 (the name with 118 South Royal St, in the first turn; the phone 703-664-0214 with the name, in this one): press from 2008 to 2013, listings, and the Toast ordering page under the slug grape-bean, which answered HTTP 403 with a bot check in tools/harvest_browser.mjs the same evening and is not tied to this shop. Not proof it closed."
  },
  {
   "id": "w362131646",
@@ -234,7 +234,6 @@
   "status": "skipped",
   "reason": "site unreachable",
   "page": "https://www.grapeandbean.com/",
-  "found": "search: Rosemont Cellar 2 East Walnut St Alexandria",
-  "note": "OSM's link is Grape + Bean's site, whose TLS certificate is still out of date on 2026-12-01 (SSLError; net::ERR_CERT_DATE_INVALID). One search found a Toast ordering page under the slug grape-bean (toasttab.com/local/order/grape-bean/r-d9e42c19-...), not tied to this shop: HTTP 403 with a bot check in curl and in tools/harvest_browser.mjs. A second search was not run: the session's web search budget was used up. Not proof it closed."
+  "note": "OSM's link is Grape + Bean's site, whose TLS certificate is still expired on 2026-12-01 (curl: 'certificate has expired'). Searched on 2026-12-01 (the name with 2 East Walnut St Alexandria, in the first turn; the phone 703-888-0709 with the name, in this one): Visit Alexandria's listing, other directories and unrelated wineries named Rosemont; nothing of its own. The Toast ordering page under the slug grape-bean, found by the first turn, answered HTTP 403 with a bot check in tools/harvest_browser.mjs on 2026-12-01. Listings call it Grape + Bean's Rosemont shop under a new name since 2024; not read on a page of its own. Not proof it closed."
  }
 ]

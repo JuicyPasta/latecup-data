@@ -5,8 +5,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: Tealicious 5238 De Zavala Rd San Antonio",
-  "note": "One search on 2026-12-01: listing and delivery sites only (MapQuest, DoorDash and its order.online, a mall directory) and news pieces, nothing of the shop's own. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+  "found": "search: Tealicious 5238 De Zavala Rd San Antonio; search: Tealicious boba tea San Antonio De Zavala order online",
+  "note": "Second search on 2026-12-01: DoorDash and its order.online (Tealicious Cafe, De Zavala and Potranco Rd), Uber Eats, MapQuest and a city guide, nothing of the shop's own. OSM has no phone or site."
  },
  {
   "id": "n13191483313",
@@ -14,8 +14,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: La Vida Coffee & Drinks 106 Jefferson St San Antonio",
-  "note": "One search on 2026-12-01: listing sites only (MapQuest, Crema, pos.do, Pulled, Atly) and city guides. One result, garciacoffee.com/la-vida-coffee/, was read once with curl to check it: a review directory ('Read HONEST La Vida Coffee REVIEWS', '[insert contact number]'), not the shop's own; not used. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+  "found": "search: La Vida Coffee & Drinks 106 Jefferson St San Antonio; search: \"La Vida Coffee\" San Antonio Jefferson St official website",
+  "note": "Second search on 2026-12-01: again listings only (MapQuest, Eventective, Crema, pos.do, Pulled, Atly) and the review directory garciacoffee.com that the first turn checked (not the shop's), nothing of the shop's own. OSM has no phone or site."
  },
  {
   "id": "n3303450157",
@@ -53,8 +53,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: Mila Coffee San Antonio downtown Avenue B",
-  "note": "One search on 2026-12-01: listings (joe.coffee's company page, MapQuest, Crema, pos.do), news pieces and a page at sa-mockups.pages.dev/mila-coffee/, read once with curl to check it: a designer's 'Concept mockup ... built in a day' with a 555 phone number, not the shop's site; not used. The second search could not be made: the session's search budget was used up. OSM has no address, phone or site. No address written."
+  "found": "search: Mila Coffee San Antonio downtown Avenue B; search: \"Mila Coffee\" San Antonio TX official website",
+  "note": "Second search on 2026-12-01: listings (joe.coffee, pos.do, MapQuest, Crema, Pulled, Airbnb), the review directory garciacoffee.com, a state licensing record and the designer's mockup at sa-mockups.pages.dev that the first turn checked (not the shop's), nothing of the shop's own. OSM has no address, phone or site. No address written."
  },
  {
   "id": "n11177905143",
@@ -62,7 +62,7 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "found": "search: Boba Tea 3850 S New Braunfels Ave San Antonio",
-  "note": "OSM's link, a page on Google's retired business.site builder, still fails on 2026-12-01 (curl: the TLS certificate does not fit the name), as on 2026-11-30. One search on 2026-12-01: listings only (MapQuest, Atly, Pulled, Wanderlog, DoorDash), nothing of the shop's own. The second search (by phone) could not be made: the session's search budget was used up. Not proof it closed."
+  "found": "search: Boba Tea 3850 S New Braunfels Ave San Antonio; search: Boba Tea 210-532-2999 San Antonio",
+  "note": "OSM's link, a page on Google's retired business.site builder, failed on 2026-11-30 and 2026-12-01 (the TLS certificate does not fit the name). Second search (OSM's phone with the name) on 2026-12-01: MapQuest, pos.do, Wanderlog, DoorDash, a news piece and a city guide, nothing of the shop's own and no page with its phone. Not proof it closed."
  }
 ]

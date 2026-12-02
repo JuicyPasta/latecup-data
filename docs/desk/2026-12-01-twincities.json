@@ -122,9 +122,8 @@
   "name": "Wise Owl Cafe",
   "status": "skipped",
   "reason": "a bot check",
-  "page": "https://dineoncampus.com/UMN",
-  "found": "search: Wise Owl Cafe Walter Library University of Minnesota hours",
-  "note": "OSM's link (www.dining.umn.edu/CampusRestaurants/CoffeeCafes.aspx) now answers 404 on dining.tc.umn.edu, so the reader took the front page of M Food Co., the university's dining service, instead. Its 'Hours & Locations' link, dineoncampus.com/UMN, gave HTTP 403, a bot check, in tools/harvest_browser.mjs on 2026-12-01. The Walter Library hours page found by search (lib.umn.edu/spaces/walter/hours; the pin is Walter Library, 117 Pleasant St SE) gives only this week's hours of the library and its Toaster space, nothing for the café."
+  "page": "https://dineoncampus.com/UMN/hours-of-operation",
+  "note": "Searched on 2026-12-01 (Wise Owl Cafe with Walter Library, in the first turn; the name with 117 Pleasant St SE Minneapolis, in this one): listings; one gives lib.umn.edu/cafe, which answers HTTP 404. Read with curl on 2026-12-01, the Walter Library page (https://www.lib.umn.edu/spaces/walter; 117 Pleasant St SE, the pin's address) lists a 'Coffee shop' in the basement and says 'Search Dine on Campus UMN for current hours and details'. Dine on Campus's hours page answered HTTP 403, a bot check, in tools/harvest_browser.mjs the same evening; not gone through."
  },
  {
   "id": "n566760230",
