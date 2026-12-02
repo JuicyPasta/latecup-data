@@ -1,0 +1,49 @@
+{
+ "id": "w652915537",
+ "name": "Caliber Coffee",
+ "hours": [
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    360,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su off",
+ "src": "shop",
+ "source": "https://www.calibercoffeeco.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Sa 06:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Sa 06:00-20:00\"; the shop's own source wins. Read: We're open: Monday- Friday 6am-8pm Saturday 7am-8pm Caliber Rewards Caliber Coffee Co. engaging our community, one shot at a time 2513 Lebanon Pike Nashville, TN 37214 615-679-9013 Found by search (the results named calibercoffeeco.com and its Toast ordering page) and read with tools/harvest.py on 2026-12-01, and again with curl the same day. One shop; address matched (OSM has no phone). Sunday is not listed: read as closed, as OSM has it. The page's Wix business data (not visible text) has Saturday from 08:00; the visible text wins. OSM had Saturday from 06:00."
+}

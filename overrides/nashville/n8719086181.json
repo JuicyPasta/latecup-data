@@ -1,0 +1,54 @@
+{
+ "id": "n8719086181",
+ "name": "Living Waters Brewing",
+ "hours": [
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1140
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Tu 07:00-19:00; We-Sa 07:00-20:00; Su 07:00-19:00",
+ "src": "shop",
+ "source": "https://www.livingwatersbrewing.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Tu 08:00-20:00; We-Sa 08:00-21:00",
+ "note": "OpenStreetMap said \"Su-Tu 08:00-20:00; We-Sa 08:00-21:00\"; the shop's own source wins. Read: The Barrel Vault 1056 East Trinity Lane, Nashville, TN 37216 The Garden 4909 Indiana Ave, Nashville, TN 37209 SUN-TUES: 7am-8pm WEDS-SAT: 7am–9pm Beer is sold all day MON - SAT and after 10AM SUN Coffee is sold until 1 hour before close (615) 669-3543 Found by search (the results named livingwatersbrewing.com) and read with tools/harvest.py on 2026-12-01, and again with curl the same day. The page names two shops (The Barrel Vault on East Trinity Lane; The Garden, 4909 Indiana Ave) with one set of hours beside them; The Garden matched by street address (OSM has no phone). A brewery with a coffee bar ('small batch beer and coffee experiences'): the cafe's hours are taken, coffee being sold until 1 hour before close (19:00 Sunday to Tuesday, 20:00 Wednesday to Saturday); the doors close at 20:00 and 21:00. OSM had 08:00 opens and the doors' closes. Kept as a cafe (OSM tags it one); left for the coordinator."
+}
