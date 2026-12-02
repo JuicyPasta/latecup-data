@@ -1,0 +1,85 @@
+[
+ {
+  "id": "n12196421447",
+  "name": "Rooted Grounds",
+  "status": "confirmed",
+  "source": "https://www.marriott.com/en-us/hotels/mcoap-marriott-orlando-airport-lakeside/dining/",
+  "evidence": "Marriott Orlando Airport Lakeside ... +1 407-851-9000 ... AT THIS HOTEL ... Rooted Grounds Coffee Company | Coffee House | Rooted Grounds offers a variety of specialty coffees, beverages, and grab-and-go options near Orlando Airport. | Everyday | 5:00 AM-9:00 PM ... 7499 AUGUSTA NATIONAL DRIVE",
+  "hours": "Mo-Su 05:00-21:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "search: \"Rooted Grounds\" coffee Orlando Airport Marriott Lakeside",
+  "note": "Found by search and read with tools/harvest_browser.mjs on 2026-12-01 (curl got the hotel site's 'Access Denied'). The hotel's own dining page: Rooted Grounds Coffee Company is its coffee house, one of five outlets, each card a name, a line, then days and hours; the hotel's phone on the page is OSM's, and its address (7499 Augusta National Drive) the candidate's (OSM has no address). The page's schema.org says the same (Rooted Grounds Coffee Company, 05:00-21:00 every day). The first search led only to rgcoffee.com, the roaster's site (it sells its coffee to hotels), which names no cafe, address or phone: not this place's page. OSM had 06:00 opens."
+ },
+ {
+  "id": "n14339615810",
+  "name": "Arome Art Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Arome Art Cafe 2869 Wilshire Dr Orlando'; '\"Arome Art Cafe\" Orlando official website') found only listing and map sites, joe.coffee and DoorDash's order.online: no site of its own. OSM has no phone or website. Listings call it the Wilshire shop of Achilles Art Cafe under new owners; Achilles' own site (read on 2026-11-30) names only its Hiawassee Road shop."
+ },
+ {
+  "id": "n6572697485",
+  "name": "Greyhound Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Greyhound Cafe 555 John Young Pkwy Orlando'; '\"Greyhound\" cafe Orlando bus station 555 N John Young Parkway food counter') found only Greyhound's own pages for its Orlando bus station, which name no cafe, and travel sites: no site of the cafe's own. OSM has no phone or website."
+ },
+ {
+  "id": "n7292018585",
+  "name": "Craft & Common",
+  "status": "confirmed",
+  "source": "https://craftandcommon.com/location/downtown-orlando/",
+  "evidence": "Downtown Orlando 47 E. Robinson St., Ste. 100 Orlando, FL 32801 407-723-8078 hello@craftandcommon.com Hours (Daily) 7:00 AM – 6:00 PM Show Menu Order Online",
+  "hours": "Mo-Su 07:00-18:00",
+  "src": "shop",
+  "late": false,
+  "addr": "47 E. Robinson St., Ste. 100",
+  "checked": "2026-12-01",
+  "found": "search: \"Craft & Common\" Orlando coffee shop website hours craftandcommon",
+  "note": "Found by search and read with curl on 2026-12-01: the shop's own site (home, its Location page, then the Downtown Orlando page; the others are Lake Mary and Oviedo/UCF). The Downtown block matched by street address; OSM has no phone, and its '47 Robinson Street' lacks the 'E.'. The first search found only its Toast ordering page, not read. Closes before 20:00 every day: leaves the late map. OSM had 20:00 closes every day."
+ },
+ {
+  "id": "n9368232490",
+  "name": "Boba Queen",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches ('Boba Queen 5600 West Colonial Dr Orlando'; '\"407-930-0277\" Boba Queen') found only listing sites and DoorDash (order.online, page-service.doordash.com): no site of its own. OSM names its Facebook account (facebook.com/bobaqueenfl), not opened in this pass. OSM has Wednesday closed."
+ },
+ {
+  "id": "n14165235972",
+  "name": "White Rabbit Dessert Experience",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('White Rabbit Dessert Experience Waterford Lakes Parkway Orlando'; '\"White Rabbit Dessert Experience\" official site locations hours Orlando Alafaya') found news pieces, listing and map sites, a mall directory and DoorDash: no site of its own. A no_address place with no phone in OSM; nothing to tie or read."
+ },
+ {
+  "id": "n6894250166",
+  "name": "Barcelona Lounge",
+  "status": "skipped",
+  "reason": "site refused the reader",
+  "page": "https://disneyworld.disney.go.com/dining/coronado-springs-resort/barcelona-lounge/",
+  "note": "Disney's own page for the lounge (Coronado Springs Resort). The harvest of 2026-12-01 timed out (ReadTimeout), tools/harvest_browser.mjs got net::ERR_HTTP2_PROTOCOL_ERROR, and curl got an HTTP/2 stream error twice the same night: nothing read. A no_address place with no phone: a reading would also need a street address on Avenida del Centro on the page (rule 6a)."
+ },
+ {
+  "id": "n10798187535",
+  "name": "SpringTea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.springteafl.com/",
+  "note": "Connection timeouts again on 2026-12-01: the harvest (ConnectTimeout) and tools/harvest_browser.mjs ('Timeout 30000ms exceeded.'), then curl over https and http (20 s each); the name resolves (54.236.120.111) but nothing answers. No search for another page of its own: the pass's search budget was used up. Not proof it closed."
+ },
+ {
+  "id": "n3456763131",
+  "name": "Barnie's Coffee & Tea Co.",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://ucf.mydininghub.com/en/location/barnies-coffee-and-tea-company",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01 (this pass's readers saw only UCF's list: '12701 Pegasus Dr ... Opens on 12/2 at 8:00AM'). The shop's own page on UCF's dining site (Aramark) again shows 'Today (Dec 1) All Day 8:00AM-10:00PM' and a closed 'This Week's Hours' panel: no regular week in visible text (the reader's second page was the sign-in page; nothing entered). Its page data, read with curl the same night, holds a 'Standard' schedule (Mo-Th 08:00-22:00; Fr 08:00-17:00; Sa-Su 12:00-16:00) and exceptions up to Thanksgiving; not visible text, and it differs from OSM's (07:30 opens, Sa 11:00-16:30, Su 12:00-21:30), so it is not taken. A campus cafe whose hours follow the semester."
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "id": "n12196421447",
+ "name": "Rooted Grounds",
+ "hours": [
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ],
+  [
+   [
+    300,
+    1260
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 05:00-21:00",
+ "src": "shop",
+ "source": "https://www.marriott.com/en-us/hotels/mcoap-marriott-orlando-airport-lakeside/dining/",
+ "checked": "2026-12-01",
+ "osm_hours": "06:00-21:00",
+ "note": "OpenStreetMap said \"06:00-21:00\"; the shop's own source wins. Read: Marriott Orlando Airport Lakeside ... +1 407-851-9000 ... AT THIS HOTEL ... Rooted Grounds Coffee Company | Coffee House | Rooted Grounds offers a variety of specialty coffees, beverages, and grab-and-go options near Orlando Airport. | Everyday | 5:00 AM-9:00 PM ... 7499 AUGUSTA NATIONAL DRIVE Found by search and read with tools/harvest_browser.mjs on 2026-12-01 (curl got the hotel site's 'Access Denied'). The hotel's own dining page: Rooted Grounds Coffee Company is its coffee house, one of five outlets, each card a name, a line, then days and hours; the hotel's phone on the page is OSM's, and its address (7499 Augusta National Drive) the candidate's (OSM has no address). The page's schema.org says the same (Rooted Grounds Coffee Company, 05:00-21:00 every day). The first search led only to rgcoffee.com, the roaster's site (it sells its coffee to hotels), which names no cafe, address or phone: not this place's page. OSM had 06:00 opens."
+}

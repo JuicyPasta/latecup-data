@@ -1,0 +1,55 @@
+{
+ "id": "n7292018585",
+ "name": "Craft & Common",
+ "addr": "47 E. Robinson St., Ste. 100",
+ "hours": [
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ],
+  [
+   [
+    420,
+    1080
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 07:00-18:00",
+ "src": "shop",
+ "source": "https://craftandcommon.com/location/downtown-orlando/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 07:00-20:00",
+ "note": "OpenStreetMap said \"Mo-Su 07:00-20:00\"; the shop's own source wins. Address from the shop's page: 47 E. Robinson St., Ste. 100 (OpenStreetMap has 47 Robinson St). Read: Downtown Orlando 47 E. Robinson St., Ste. 100 Orlando, FL 32801 407-723-8078 hello@craftandcommon.com Hours (Daily) 7:00 AM – 6:00 PM Show Menu Order Online Found by search and read with curl on 2026-12-01: the shop's own site (home, its Location page, then the Downtown Orlando page; the others are Lake Mary and Oviedo/UCF). The Downtown block matched by street address; OSM has no phone, and its '47 Robinson Street' lacks the 'E.'. The first search found only its Toast ordering page, not read. Closes before 20:00 every day: leaves the late map. OSM had 20:00 closes every day."
+}
