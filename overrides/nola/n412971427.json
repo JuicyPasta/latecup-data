@@ -1,0 +1,54 @@
+{
+ "id": "n412971427",
+ "name": "The Bean Gallery",
+ "hours": [
+  [
+   [
+    390,
+    1440
+   ]
+  ],
+  [
+   [
+    390,
+    1440
+   ]
+  ],
+  [
+   [
+    390,
+    1440
+   ]
+  ],
+  [
+   [
+    390,
+    1440
+   ]
+  ],
+  [
+   [
+    390,
+    1320
+   ]
+  ],
+  [
+   [
+    390,
+    1320
+   ]
+  ],
+  [
+   [
+    390,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 06:30-24:00; Fr-Sa 06:30-22:00; Su 06:30-24:00",
+ "src": "shop",
+ "source": "http://www.cafeenvie.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 06:30-24:00, Fr,Sa 06:30-21:00",
+ "note": "OpenStreetMap said \"Su-Th 06:30-24:00, Fr,Sa 06:30-21:00\"; the shop's own source wins. Read: Phone (504) 324-8176 Location 637 N.Carrollton Ave. New Orleans, LA 70119 Hours Su-Th 6.30a-12a F-Sa 6.30a-10p. Its map (page data): 'the bean gallery', 637 N Carrollton Ave, New Orleans, LA, 70119. Read with curl on 2026-12-01. The site of Envie Espresso Bar & Cafe (1241 Decatur St) lists two more cafes, each a phone, location and hours, with a map beside each; this block matched by street address (OSM has no phone). The page names the shop only in its map's label (page data, not visible text), 'the bean gallery', with the pin at OSM's; the photos are named 'envie-bean'. OSM had 21:00 closes on Friday and Saturday."
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "id": "n1254389422",
+  "name": "CC's Community Coffee House",
+  "status": "confirmed",
+  "source": "https://www.ccscoffee.com/locations/royal-st",
+  "evidence": "Royal St 941 Royal St New Orleans, LA 70116 504-581-6996 ... Store Hours ... Sunday 7:00am – 8:00pm Monday 6:00am – 8:00pm ... Friday 6:00am – 8:00pm Saturday 7:00am – 8:00pm",
+  "hours": "Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "no search (the pass's search budget was used up): the chain's own locator, https://www.ccscoffee.com/locations ('Find a CC's')",
+  "note": "Read with curl on 2026-12-01. The chain's own store page (CC's Coffee House, Community Coffee's cafes), reached from its locator; address and phone matched. Every day of the week listed (Monday to Friday 6:00am - 8:00pm, Saturday and Sunday 7:00am - 8:00pm) under today's status ('Closed / open tomorrow at 6:00am'). Equal to OSM."
+ },
+ {
+  "id": "n12752476871",
+  "name": "Victoria's Bakery",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up before New Orleans' searches, so rule 1a could not be followed. OSM has no website, phone or social account. Nothing read; worth the next pass."
+ },
+ {
+  "id": "n3354874770",
+  "name": "Ernst Cafe",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up. ernstcafe.net, a domain known by name and not from a search, answered Cloudflare's 'error code: 522' (www) and an empty HTTP 404 (bare) on 2026-12-01: nothing read, nothing tied to the place. OSM has its phone (+1 504-525-8544), cuisine cajun and closes to 02:00 Thursday to Saturday."
+ },
+ {
+  "id": "n4109052490",
+  "name": "Who Dat Coffee Cafe",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a could not be followed. OSM has no address, website, phone or social account (2403 Burgundy St is the candidate file's address). Nothing read; worth the next pass."
+ },
+ {
+  "id": "n412971427",
+  "name": "The Bean Gallery",
+  "status": "confirmed",
+  "source": "http://www.cafeenvie.com/",
+  "evidence": "Phone (504) 324-8176 Location 637 N.Carrollton Ave. New Orleans, LA 70119 Hours Su-Th 6.30a-12a F-Sa 6.30a-10p. Its map (page data): 'the bean gallery', 637 N Carrollton Ave, New Orleans, LA, 70119.",
+  "hours": "Mo-Th 06:30-24:00; Fr-Sa 06:30-22:00; Su 06:30-24:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "no search (the pass's search budget was used up): docs/desk/2026-11-30-nola.json, whose EnVie entry names 637 N. Carrollton Ave on cafeenvie.com",
+  "note": "Read with curl on 2026-12-01. The site of Envie Espresso Bar & Cafe (1241 Decatur St) lists two more cafes, each a phone, location and hours, with a map beside each; this block matched by street address (OSM has no phone). The page names the shop only in its map's label (page data, not visible text), 'the bean gallery', with the pin at OSM's; the photos are named 'envie-bean'. OSM had 21:00 closes on Friday and Saturday."
+ },
+ {
+  "id": "n9002866623",
+  "name": "Morning Call",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up. morningcallcoffeestand.com, a domain known by name and not from a search, redirects to '/lander' and then to GoDaddy's for-sale page: not the shop's site now. Not proof it closed. OSM has no address, website or phone (5101 Canal Blvd is the candidate file's address)."
+ },
+ {
+  "id": "w327616243",
+  "name": "The Rook",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a could not be followed. OSM has no website, phone or social account; its description: 'The Rook serves delicious locally roasted coffee from New Orleans Coffee Exchange, and a variety of homemade soups and pastries.' Nothing read; worth the next pass."
+ },
+ {
+  "id": "n6564125585",
+  "name": "Chateau Cafe",
+  "status": "skipped",
+  "reason": "not searched: search budget used up",
+  "page": null,
+  "note": "Not searched on 2026-12-01: the WebSearch budget this pass's readers share was used up, so rule 1a and 6a could not be followed. A no_address place (OSM: Allen Toussaint Boulevard, no house number) with no website, phone or social account. Nothing read; worth the next pass."
+ },
+ {
+  "id": "w317878465",
+  "name": "Fair Grinds Coffeehouse",
+  "status": "skipped",
+  "reason": "site gone",
+  "page": "http://fairgrinds.com/",
+  "note": "Read with curl on 2026-12-01: HTTP 404 with Squarespace's 'Domain Not Claimed' page ('This domain has been mapped to Squarespace, but it has not yet been claimed by a website'); https://www.fairgrinds.com/ did not answer. The harvest and tools/harvest_browser.mjs read HTTP 404 the same evening, as on 2026-11-30. No search for another page of its own: the pass's search budget was used up. Not proof it closed."
+ }
+]
