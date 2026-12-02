@@ -1,0 +1,54 @@
+{
+ "id": "n5862273354",
+ "name": "Lestat's on Park",
+ "hours": [
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ],
+  [
+   [
+    0,
+    1440
+   ]
+  ]
+ ],
+ "hours_text": "24/7",
+ "src": "shop",
+ "source": "https://www.lestats.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "24/7",
+ "note": "Agrees with OpenStreetMap. Read: lestat's on park INDoor and OutDoor Patio Seating! OPEN 24 HOURS A DAY, 7 DAYS A WEEK 4496 Park Boulevard San Diego, CA 92116 619-501-6638 Read with tools/harvest.py on 2026-12-01. The shop's own site, a three-shop page; the Park block matched by street address and phone. Equal to OSM. As the first pass noted, the page says © 2018 and its Hillcrest shop has two sets that disagree, so it may be out of date."
+}

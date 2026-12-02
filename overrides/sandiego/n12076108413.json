@@ -1,0 +1,55 @@
+{
+ "id": "n12076108413",
+ "name": "Desserts by Clement",
+ "hours": [
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ],
+  [
+   [
+    480,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 08:00-20:00",
+ "src": "shop",
+ "source": "https://www.dessertsbyclement.com/pages/events",
+ "checked": "2026-12-01",
+ "osm_hours": "Tu-Th 08:00-18:00; Fr-Su 08:00-20:00",
+ "note": "OpenStreetMap said \"Tu-Th 08:00-18:00; Fr-Su 08:00-20:00\"; the shop's own source wins. Read: Pacific Beach 1380 Garnet Avenue San Diego, CA 92109 Open daily from : 8am to 8pm (858) 203-7070 Del Mar 1555 Camino Del Mar ... Open daily from : 9:30am to 9pm Found by search (the results name the shop's domain) and read with tools/harvest.py on 2026-12-01: the site's Inquiry / Event page lists its three shops (Pacific Beach, Del Mar, Vista); the Pacific Beach block matched by street address (OSM has no phone). Read again with curl the same day for the publish guard: the same. OSM had Monday closed and Tuesday to Thursday to 18:00. A French pastry and dessert shop (its menu: French pastries, desserts, ice cream, macarons, cakes); the page names no coffee. The site's About page answers 404. Held by the publish guard (open days differ from OpenStreetMap's: Mo); read a second time on 2026-12-01.",
+ "second_look": "2026-12-01"
+}

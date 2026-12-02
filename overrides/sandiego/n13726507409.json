@@ -1,0 +1,54 @@
+{
+ "id": "n13726507409",
+ "name": "Möge Tee",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.mogeteeusa.com/store-locations-1/ca",
+ "checked": "2026-12-01",
+ "osm_hours": "11:00-22:00",
+ "note": "Agrees with OpenStreetMap. Read: California ... Moge Tee San Diego 5664 Mission Center Rd suite 406, San Diego, CA 92108, USA (619) 228-9136 Open Hours> Mon-Sun: 11:00AM - 10:00PM Read with tools/harvest.py and again with curl on 2026-12-01. Three California shops on the list (Garden Grove, Hermosa Beach, San Diego); this one matched by street address and suite 406 (OSM has no phone). Equal to OSM. A franchise chain."
+}

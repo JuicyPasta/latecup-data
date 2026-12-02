@@ -1,0 +1,54 @@
+{
+ "id": "n7143027647",
+ "name": "Cafe Hue",
+ "hours": [
+  [
+   [
+    690,
+    1290
+   ]
+  ],
+  [
+   [
+    690,
+    1290
+   ]
+  ],
+  [
+   [
+    690,
+    1290
+   ]
+  ],
+  [
+   [
+    690,
+    1290
+   ]
+  ],
+  [
+   [
+    660,
+    1350
+   ]
+  ],
+  [
+   [
+    660,
+    1350
+   ]
+  ],
+  [
+   [
+    690,
+    1290
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:30-21:30; Fr-Sa 11:00-22:30; Su 11:30-21:30",
+ "src": "shop",
+ "source": "https://cafe-hue.vercel.app/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th 11:30-21:30; Fr-Sa 11:00-22:30; Su 11:30-21:30",
+ "note": "Agrees with OpenStreetMap. Read: Find your new dessert spot. 3860 Convoy St Ste 106, San Diego, CA 92111 (858) 571-7947 Sunday–Thursday 11:30 AM–9:30 PM Friday–Saturday 11:00 AM–10:30 PM Hours can change on holidays. Found by search and read with tools/harvest.py and curl on 2026-12-01. The shop's own site at a vercel.app address: written as the shop (gelato 'we make in house', in-store prices, '© 2026 Café Hue'), street address and phone matched, the same Instagram (cafehue) as OSM. It names cafe-hue.com as its home, a domain registered 2026-06-01 on Vercel's name servers that answered Vercel's DEPLOYMENT_NOT_FOUND (HTTP 404) on 2026-12-01. Equal to OSM. Vietnamese coffee, crepes, waffles, gelato and boba."
+}

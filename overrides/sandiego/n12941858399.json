@@ -1,0 +1,55 @@
+{
+ "id": "n12941858399",
+ "name": "Matcha Cafe Maiko",
+ "addr": "8072 Clairemont Mesa Blvd",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-We 11:00-22:00; Th-Sa 11:00-23:00; Su 11:00-22:00",
+ "src": "shop",
+ "source": "https://www.matchasd.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-We, Su 11:00-22:00; Th-Sa 11:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Clairemont Location & Hours Matcha Cafe Maiko San Diego 8072 Clairemont Mesa Blvd San Diego, California 92111 (858) 262-3970 ... Monday 11:00 am - 10:00 pm ... Wednesday 11:00 am - 10:00 pm Thursday 11:00 am - 11:00 pm ... Saturday 11:00 am - 11:00 pm Sunday 11:00 am - 10:00 pm Read with tools/harvest_browser.mjs on 2026-12-01 (the plain fetch saw only page data: Square's sample office, flagged, and the Mira Mesa set). The San Diego franchisee's own site (Matcha Cafe Maiko is a chain); three shops on the page (Clairemont, Escondido, Mira Mesa). The Clairemont block matched by name and house number: OSM has only the number 8072, no street (the candidate file had 8072 Mercury St); the page's about text calls it the flagship store in the Convoy district on Clairemont Mesa Blvd. Its online-order data (closes 21:30 to 22:30), not visible text, is the pickup window. Equal to OSM."
+}

@@ -1,0 +1,306 @@
+[
+ {
+  "id": "n10835670554",
+  "name": "Urban Matcha",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches ('Urban Matcha 4698 Convoy St San Diego'; '\"Urban Matcha\" San Diego 858-256-0709') found nothing of the shop's own; no result names it. OSM names an Instagram account (urbanmatcha.sandiego), not opened. urbanmatchastore.com (reached from matchalv.com, OSM's website for Urban Matcha in Las Vegas, w1386013307), read with tools/harvest.py and curl on 2026-12-01, lists only its two Las Vegas shops (3400 S Jones Blvd, 7795 S Rainbow Blvd): not tied to this place. OSM's start_date 2026-05-11."
+ },
+ {
+  "id": "n11640066369",
+  "name": "Cafe Europe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Cafe Europe 6784 El Cajon Blvd San Diego'; '\"Cafe Europe\" San Diego (619) 667-2222') found only listings (pos.do, joe.coffee, OpenTable). The search summaries describe hookah, omelets, gyros and panini: not the shop's own words, not used; worth a look if a site of its own turns up."
+ },
+ {
+  "id": "n12125745580",
+  "name": "Yuki Yuki",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Two searches ('Yuki Yuki 3904 Convoy St San Diego'; '\"Yuki Yuki\" San Diego Convoy ice cream boba') found nothing of the shop's own; no result names it (the address search found other shops at 3904 Convoy St). OSM names an Instagram and a TikTok account (YukiYukiSD), not opened."
+ },
+ {
+  "id": "n12431912305",
+  "name": "DaYung's Tea",
+  "status": "skipped",
+  "reason": "no hours on the shop's own site",
+  "page": "https://www.dayungsteasd.com/",
+  "found": "search: DaYung's Tea 9870 Hibert St San Diego",
+  "note": "Found by search and read with tools/harvest.py and curl on 2026-12-01: the shop's own site (Google Sites) lists two shops, Convoy (4235 Convoy Street, (858) 430-6031) and Scripps Ranch (9870 Hibert St, D6, (858) 265-6513, matched by street address and phone), with no hours. Its 'Online Order' link for Scripps Ranch, a Snackpass ordering page, answered HTTP 429 with Vercel's security checkpoint to tools/harvest_browser.mjs and curl: a bot check, not gone through (and an ordering page's hours would be its pickup window)."
+ },
+ {
+  "id": "n12941858399",
+  "name": "Matcha Cafe Maiko",
+  "status": "confirmed",
+  "source": "https://www.matchasd.com/",
+  "evidence": "Clairemont Location & Hours Matcha Cafe Maiko San Diego 8072 Clairemont Mesa Blvd San Diego, California 92111 (858) 262-3970 ... Monday 11:00 am - 10:00 pm ... Wednesday 11:00 am - 10:00 pm Thursday 11:00 am - 11:00 pm ... Saturday 11:00 am - 11:00 pm Sunday 11:00 am - 10:00 pm",
+  "hours": "Mo-We 11:00-22:00; Th-Sa 11:00-23:00; Su 11:00-22:00",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "addr": "8072 Clairemont Mesa Blvd",
+  "found": "matchasd.com: OSM's website for Matcha Cafe Maiko Mira Mesa (n6117157306), read by the first pass on 2026-11-29; also named in the answer to the search 'Matcha Cafe Maiko San Diego Kearny Mesa Clairemont Mesa Blvd location hours'",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01 (the plain fetch saw only page data: Square's sample office, flagged, and the Mira Mesa set). The San Diego franchisee's own site (Matcha Cafe Maiko is a chain); three shops on the page (Clairemont, Escondido, Mira Mesa). The Clairemont block matched by name and house number: OSM has only the number 8072, no street (the candidate file had 8072 Mercury St); the page's about text calls it the flagship store in the Convoy district on Clairemont Mesa Blvd. Its online-order data (closes 21:30 to 22:30), not visible text, is the pickup window. Equal to OSM."
+ },
+ {
+  "id": "n13726507409",
+  "name": "Möge Tee",
+  "status": "confirmed",
+  "source": "https://www.mogeteeusa.com/store-locations-1/ca",
+  "evidence": "California ... Moge Tee San Diego 5664 Mission Center Rd suite 406, San Diego, CA 92108, USA (619) 228-9136 Open Hours> Mon-Sun: 11:00AM - 10:00PM",
+  "hours": "Mo-Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "the chain's own California store list (store-locations-1/<state>, the page the desk read for Möge Tee in New York, Austin, Detroit and Orlando); the searches 'Möge Tee 5664 Mission Center Rd San Diego' and 'Möge Tee Mission Valley San Diego Mission Center Rd store' found only listings, delivery apps and news",
+  "note": "Read with tools/harvest.py and again with curl on 2026-12-01. Three California shops on the list (Garden Grove, Hermosa Beach, San Diego); this one matched by street address and suite 406 (OSM has no phone). Equal to OSM. A franchise chain."
+ },
+ {
+  "id": "n13905983287",
+  "name": "Fan-Fan",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "One search only ('Fan-Fan 9625 Scholars Drive North La Jolla UC San Diego'): the session's web-search budget ran out before the second. Its results: UC San Diego's news article on new campus restaurants (today.ucsd.edu, not the shop's own page; the search's summary of it calls Fan-Fan a Chinese restaurant in the North Torrey Pines Living and Learning Neighborhood), a listing, and staff profiles. OSM has only the suite number 0125."
+ },
+ {
+  "id": "n14176037797",
+  "name": "Kafe-lum",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Kafe-lum 1324 3rd Ave Chula Vista'; 'Kafelum Chula Vista coffee Third Avenue') found nothing of the shop's own. The only mention is on Toast's page for another café (Yaqui Coffee House), which lists 'Kafelum 1324 3rd Avenue Suite 8' among nearby places; a Toast page of Kafelum's own, if it has one, was not in the results (Toast has answered bot checks to the desk's readers)."
+ },
+ {
+  "id": "n1727146721",
+  "name": "Bei Yuan Tea & Boba",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Bei Yuan Tea & Boba 7305 Clairemont Mesa Blvd San Diego'; '\"Bei Yuan\" tea boba San Diego (858) 268-8198') found only listings (the San Diego Tourism Authority's member page, Franki, atly), Uber Eats, DoorDash's order.online and food blogs. They put it at 7315 Clairemont Mesa Blvd with OSM's phone (OSM has 7305). OSM's old_name: Tea Station. A second shop on Mira Mesa Blvd (n12176047039)."
+ },
+ {
+  "id": "n5862273354",
+  "name": "Lestat's on Park",
+  "status": "confirmed",
+  "source": "https://www.lestats.com/",
+  "evidence": "lestat's on park INDoor and OutDoor Patio Seating! OPEN 24 HOURS A DAY, 7 DAYS A WEEK 4496 Park Boulevard San Diego, CA 92116 619-501-6638",
+  "hours": "24/7",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "lestats.com: OSM's website for the other two Lestat's (n1337466853 on Adams Ave, n6193798833 on University Ave), read by the first pass on 2026-11-29; the searches 'Lestat's on Park 4496 Park Blvd San Diego' and 'Lestat's Coffee House on Park University Heights hours official site' found only listings",
+  "note": "Read with tools/harvest.py on 2026-12-01. The shop's own site, a three-shop page; the Park block matched by street address and phone. Equal to OSM. As the first pass noted, the page says © 2018 and its Hillcrest shop has two sets that disagree, so it may be out of date."
+ },
+ {
+  "id": "n7143027647",
+  "name": "Cafe Hue",
+  "status": "confirmed",
+  "source": "https://cafe-hue.vercel.app/",
+  "evidence": "Find your new dessert spot. 3860 Convoy St Ste 106, San Diego, CA 92111 (858) 571-7947 Sunday–Thursday 11:30 AM–9:30 PM Friday–Saturday 11:00 AM–10:30 PM Hours can change on holidays.",
+  "hours": "Mo-Th 11:30-21:30; Fr-Sa 11:00-22:30; Su 11:30-21:30",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "search: Cafe Hue 3860 Convoy St San Diego",
+  "note": "Found by search and read with tools/harvest.py and curl on 2026-12-01. The shop's own site at a vercel.app address: written as the shop (gelato 'we make in house', in-store prices, '© 2026 Café Hue'), street address and phone matched, the same Instagram (cafehue) as OSM. It names cafe-hue.com as its home, a domain registered 2026-06-01 on Vercel's name servers that answered Vercel's DEPLOYMENT_NOT_FOUND (HTTP 404) on 2026-12-01. Equal to OSM. Vietnamese coffee, crepes, waffles, gelato and boba."
+ },
+ {
+  "id": "n7838546319",
+  "name": "Heytea",
+  "status": "skipped",
+  "reason": "no US store on the brand's page",
+  "page": "https://www.heytea.com/stores",
+  "note": "Two searches ('Heytea 12925 El Camino Real San Diego'; 'Heytea Del Mar Highlands San Diego store hours heytea') found none of the chain's own pages for this shop, only listings and delivery apps. Read heytea.com/stores (OSM's website for other Heyteas) with tools/harvest_browser.mjs on 2026-12-01: four flagship stores in Hong Kong, Guangzhou and Shanghai, no store list, nothing for 12925 El Camino Real or any US store, as the Seattle and New York passes found. Would be src brand."
+ },
+ {
+  "id": "n9414338728",
+  "name": "Luxe Boba & TeaCo",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches ('Luxe Boba & TeaCo 3755 Murphy Canyon Rd San Diego'; '\"Luxe Boba\" TeaCo San Diego (858) 277-8424') found only listings (SinglePlatform, Wanderlog, atly, Giftly) and DoorDash."
+ },
+ {
+  "id": "n12146940550",
+  "name": "Batch & Box",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "One search only ('Batch & Box Del Mar Highlands San Diego'): the session's web-search budget ran out before the second. Its results: news items (whatnow.com, theresandiego.com), landlords' directories (Westfield UTC, SDSU's concessions page, mallscenters.com), listings and Uber Eats; none of the shop's own. OSM tags it amenity=restaurant, cuisine=dessert, 'Cookie shop', with no address and no phone, and the pin (Del Mar Highlands, 92014) names no street, so a page could not be tied to it by rule 6a."
+ },
+ {
+  "id": "n3385340434",
+  "name": "TEC Cafe",
+  "status": "skipped",
+  "reason": "no café hours on the shop's own site",
+  "page": "https://recreation.ucsd.edu/facilities/",
+  "found": "search: TEC Cafe UC San Diego Ridge Walk",
+  "note": "One search only: the session's web-search budget ran out before the second. It led to UC San Diego Recreation's site, which runs the café in its Triton Esports Center (a staff page about the TEC Cafe). Read with tools/harvest.py and curl on 2026-12-01: the facilities page gives the esports center's fall hours (Sept 20 to Dec 4, 2026: 'Triton Esports Center (TEC) M-F, 1:00pm-10:00pm Sa-Su, CLOSED', under RIMAC Annex), nothing for the café, and no street address or phone to tie it to the pin (Ridge Walk)."
+ },
+ {
+  "id": "n8490176851",
+  "name": "Little Nap Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "One search only ('Little Nap Cafe University Ave Hillcrest San Diego'): the session's web-search budget ran out before the phone search. Its results were listings only (pos.do, tryperdiem, atly, spinach.guide, Airbnb). OSM's phone +1 619-677-2117; the pin is on University Avenue, Hillcrest."
+ },
+ {
+  "id": "n12787310206",
+  "name": "Royal Pearl Tea",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://www.royalpearltea.com/",
+  "note": "Again on 2026-12-01: SSLError in tools/harvest.py and net::ERR_HTTP2_PROTOCOL_ERROR in tools/harvest_browser.mjs; with curl the TLS handshake succeeds (Let's Encrypt certificate for *.royalpearltea.com, issued 2026-09-04) but the server sends an empty reply over HTTP/1.1. Nothing read. One search ('Royal Pearl Tea 6939 Federal Blvd Lemon Grove') found only listings, no other page of the shop's. Not proof it closed."
+ },
+ {
+  "id": "n10984529875",
+  "name": "Presotea",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Presotea 17090 Bernardo Center Dr San Diego'; 'Presotea Rancho Bernardo bubble tea'): DoorDash's storefront pages and order.online, Uber Eats, listings and news; no page of the shop's or the brand's own. Presotea is a chain (a Taiwanese brand). OSM has no phone or website."
+ },
+ {
+  "id": "n12076108413",
+  "name": "Desserts by Clement",
+  "status": "confirmed_second_look",
+  "source": "https://www.dessertsbyclement.com/pages/events",
+  "evidence": "Pacific Beach 1380 Garnet Avenue San Diego, CA 92109 Open daily from : 8am to 8pm (858) 203-7070 Del Mar 1555 Camino Del Mar ... Open daily from : 9:30am to 9pm",
+  "hours": "Mo-Su 08:00-20:00",
+  "src": "shop",
+  "late": true,
+  "found": "search: Desserts by Clement 1380 Garnet Ave San Diego",
+  "note": "Found by search (the results name the shop's domain) and read with tools/harvest.py on 2026-12-01: the site's Inquiry / Event page lists its three shops (Pacific Beach, Del Mar, Vista); the Pacific Beach block matched by street address (OSM has no phone). Read again with curl the same day for the publish guard: the same. OSM had Monday closed and Tuesday to Thursday to 18:00. A French pastry and dessert shop (its menu: French pastries, desserts, ice cream, macarons, cakes); the page names no coffee. The site's About page answers 404.",
+  "guard": "open days differ from OpenStreetMap's: Mo",
+  "second_look": "2026-12-01"
+ },
+ {
+  "id": "n12176047039",
+  "name": "Bei Yuan Tea & Boba",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Two searches on 2026-12-01 ('Bei Yuan Tea & Boba 9003 Mira Mesa Blvd San Diego'; OSM's phone, '858-527-1888'): Uber Eats, DoorDash's order.online, the tourism board's member listing and other listings; the phone found nothing. Bei Yuan has another shop on Clairemont Mesa Blvd."
+ },
+ {
+  "id": "n12787340456",
+  "name": "HINAR Dessert Bar & Café",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'HINAR Dessert Bar & Café 454 13th St San Diego' on 2026-12-01: listings and magazine pages only. The second search (OSM's phone) was refused: the session's shared search budget was used up. Two shops (also 10755 Scripps Poway Pkwy)."
+ },
+ {
+  "id": "n13352392777",
+  "name": "@Spacebar Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched '@Spacebar Cafe 7454 University Ave La Mesa' on 2026-12-01: OpenTable, Uber Eats, a joe.coffee page (an order-ahead marketplace, not taken as the shop's own), local magazine articles and listings. The results call it 'Spacebar Cafe and Wine Bistro'. A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n13765513605",
+  "name": "Bobalicious",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Searched 'Bobalicious 8155 Mira Mesa Blvd San Diego' on 2026-12-01: listings, Uber Eats pages and a directory that names bobalicious.com, which does not resolve (no address from public DNS; a connection error in tools/harvest.py). OSM names an Instagram account (bobalicious858), not read in this pass. A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n14013700418",
+  "name": "Castelli & Pizarro Family Vineyards & Winery",
+  "status": "skipped",
+  "reason": "two spots on the page disagree",
+  "page": "https://www.cpfwinery.com/",
+  "note": "Read with tools/harvest_browser.mjs on 2026-12-01 (the pass's plain fetch read only page data and Square's template placeholder). The home page ('Coffee shop & wine bar in Carmel Valley, Torrey Highlands, Park Village') shows 'MERGE HOURS Monday - CLOSED Tuesday - 7:30am - 1pm Wednesday - 7:30am - 8pm ... Sunday - 8am - 8pm' and, lower down, its location block (Castelli & Pizarro Coffee Shop - Wine Bar, 8220 Merge Ave, (619) 951-7449) with 'TUESDAY CLOSED'. The locations page says Tuesday 7:30 am - 1:00 pm. The other days agree: We-Th 07:30-20:00, Fr 07:30-21:00, Sa 08:00-21:00, Su 08:00-20:00, as OSM (which has Tuesday 07:30-13:00); late either way. The site's store data (Mon-Fri 09:00-17:00) looks like Square's default. A coffee shop and wine tasting room under one set of hours ('OPEN DAILY for ESPRESSO & WINE TASTING'). The page gives 8220 Merge Ave (OSM: 8220, no street; the candidates file: 8221 Merge Ave)."
+ },
+ {
+  "id": "n1459148835",
+  "name": "TP Tea",
+  "status": "skipped",
+  "reason": "a bot check",
+  "page": "https://www.toasttab.com/local/order/tptea-sandiego",
+  "found": "search: TP Tea 4711 Clairemont Dr San Diego",
+  "note": "Found by search: the shop's Toast ordering page and the brand's site (en.tp-tea.com). The Toast page answered HTTP 403 to tools/harvest.py and HTTP 403 with a bot check to tools/harvest_browser.mjs on 2026-12-01; not gone through. The brand's California store list (https://en.tp-tea.com/store/?index_m_id=12, read with curl the same day) has 'San Diego Clairemont +1 619-821-5306 4711 Clairemont Dr #42, San Diego, CA 92117' with no hours. TP Tea is a chain."
+ },
+ {
+  "id": "n4806675077",
+  "name": "BCB Coffee Company",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'BCB Coffee Company 1 Campanile Mall San Diego' on 2026-12-01: listings of BCB Cafe (Big City Bagels) shops, among them SDSU spots at 5500 Campanile Dr, a joe.coffee page, and the chain's Toast ordering page for its airport café; nothing of this place's own. OSM has no address, phone or website (the candidates file gives 1 Campanile Mall, SDSU). A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n596685302",
+  "name": "HINAR Dessert Bar & Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'HINAR Dessert Bar Cafe 10755 Scripps Poway Pkwy San Diego' on 2026-12-01: listings, a joe.coffee page (an order-ahead marketplace, not taken as the shop's own) and the shopping center owner's blog post on its opening. The second search (OSM's phone) was refused: the session's shared search budget was used up. Two shops (also 454 13th St)."
+ },
+ {
+  "id": "n7474555424",
+  "name": "Tea Amo",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "note": "Searched 'Tea Amo 727 West San Marcos Blvd San Marcos' on 2026-12-01: listings, DoorDash's order.online, a joe.coffee page and a directory that names teaandamo.com, which does not resolve (no address from public DNS; a connection error in tools/harvest.py). OSM names an Instagram account (homeofteaamo), not read in this pass. The search's summary of a 2025 student-paper result (not opened) says another shop, Macchiato, opened in the same suite (#108): worth a look, not proof of anything. A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n9316839896",
+  "name": "Wahine Kai Shave Ice",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'Wahine Kai Shave Ice 10545 Scripps Poway Pkwy' on 2026-12-01: listings, a food blog and a joe.coffee page (not taken as the shop's own), which call it 'Wahine Kai Shave ice, Kona Coffee and Tea Station'. OSM gives a Gmail address and no website. A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n9968736668",
+  "name": "Boba Joy",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'Boba Joy 9261 Mission Gorge Rd Santee' on 2026-12-01: listings, Uber Eats pages and a gift-card marketplace (Giftly); nothing of the shop's own. A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n13028169002",
+  "name": "Daboba",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "note": "Searched 'Daboba Kearny Mesa Convoy San Diego' on 2026-12-01: nothing about the shop (Wikipedia and city pages on the Convoy District). OSM has no phone, website or address, and the pin's road is the Cabrillo Freeway (SR 163), so a page could be tied only by a phone (rule 6a). A second search was not made: the session's shared search budget was used up."
+ },
+ {
+  "id": "n6656081468",
+  "name": "Vanitea",
+  "status": "skipped",
+  "reason": "only today's hours",
+  "page": "https://vanitea-cafe-chula-vista.cloveronline.com/menu/all",
+  "found": "search: Vanitea Telegraph Canyon Road Chula Vista",
+  "note": "Found by search: a result (ma.to, an events listing) names the shop's site, vaniteacafe.com. Its locations page, read with curl on 2026-12-01, gives 'Chula Vista 525 Telegraph Canyon Road Chula Vista, CA – 91910 (619) 421-BOBA' (on the pin's road) and no hours; the home page has none either. Its own Clover ordering page, linked from the site and read with tools/harvest_browser.mjs on 2026-12-01 (a Tuesday), shows 'VANITEA CAFE 525 Telegraph Canyon Road, Chula Vista ... (619) 421-2622 Open today 11:00 AM - 9:30 PM PST' and no week (OSM: Tuesday 10:30-22:00); it 'isn't accepting online orders right now'. With hours, the address would be 525 Telegraph Canyon Road. Two shops (also Rancho San Diego)."
+ },
+ {
+  "id": "w1290074917",
+  "name": "La Colombe Coffee Roasters",
+  "status": "skipped",
+  "reason": "branch not matched",
+  "page": "https://www.lacolombe.com/pages/cafes",
+  "found": "search: La Colombe Coffee Roasters Westfield UTC San Diego La Jolla Village Dr",
+  "note": "Found by search (the brand's domain, lacolombe.com, among the results) and read with curl on 2026-12-01: the chain's cafés page lists one San Diego café, 'La Jolla 4545 La Jolla Village Drive E, #2025 San Diego, CA 92122 Phone: (858)-731-9360 8:00am-7:00pm Monday-Saturday 8:00am-6:00pm Sunday'. The pin's road is The Pointe, a way inside Westfield UTC (OSM puts the mall's other shops at 4545 La Jolla Village Drive); the page's address is on another street and OSM has no phone, so rule 6a does not tie it. If the coordinator takes it: Mo-Sa 08:00-19:00; Su 08:00-18:00 (src brand), addr '4545 La Jolla Village Drive E, #2025', closing before 20:00 every day (OSM: Mo-Sa 09:00-20:00, Su 10:00-19:00). A chain."
+ },
+ {
+  "id": "n7732654449",
+  "name": "Gotcha",
+  "status": "skipped",
+  "reason": "site unreachable",
+  "page": "https://gotchateausa.com/",
+  "note": "Read again with tools/harvest.py on 2026-12-01: an SSL error, as on 2026-11-29 (the pass's browser reading: net::ERR_CERT_COMMON_NAME_INVALID); the site could not be reached from here. No search for another site of the shop's: the session's shared search budget was used up. Not proof it closed."
+ }
+]
