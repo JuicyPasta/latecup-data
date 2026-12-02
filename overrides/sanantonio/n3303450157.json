@@ -1,0 +1,54 @@
+{
+ "id": "n3303450157",
+ "name": "Local Coffee",
+ "hours": [
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    390,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ],
+  [
+   [
+    420,
+    1200
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Fr 06:30-20:00; Sa-Su 07:00-20:00",
+ "src": "shop",
+ "source": "https://www.localcoffee.com/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Th 06:30-20:00, Fr 06:30-22:00, Sa 07:00-22:00, Su 07:00-18:00",
+ "note": "OpenStreetMap said \"Mo-Th 06:30-20:00, Fr 06:30-22:00, Sa 07:00-22:00, Su 07:00-18:00\"; the shop's own source wins. Read: Saturday–Sunday 7:00am–8pm Holiday hours - Check Instagram Contact Us: (210) 530-1004 Monday–Friday 6:30am–8pm 302 Pearl Parkway, Ste 118 San Antonio, TX 78215 Read with tools/harvest.py on 2026-12-01, and again with curl the same day. OSM's link (www.localcoffeesa.com) leads to www.localcoffee.com, the site of Local Coffee Founders: the founders sold the company in 2020 but kept the Pearl shop and the name. One shop; address matched (OSM has no phone or address). Holiday hours are on its Instagram (not read); the regular hours are taken. OSM had Friday and Saturday to 22:00 and Sunday to 18:00."
+}
