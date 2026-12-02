@@ -62,10 +62,11 @@
  {
   "id": "n13905983287",
   "name": "Fan-Fan",
-  "status": "skipped",
-  "reason": "no site of its own found",
-  "page": null,
-  "note": "One search only ('Fan-Fan 9625 Scholars Drive North La Jolla UC San Diego'): the session's web-search budget ran out before the second. Its results: UC San Diego's news article on new campus restaurants (today.ucsd.edu, not the shop's own page; the search's summary of it calls Fan-Fan a Chinese restaurant in the North Torrey Pines Living and Learning Neighborhood), a listing, and staff profiles. OSM has only the suite number 0125."
+  "status": "not_a_cafe",
+  "source": "https://fanfangroup.com/about/",
+  "evidence": "Fan-Fan Authentic Chinese Food at UCSD ... mainly offers various cuisines, drinks, milk teas, snacks, and more ... a brother alliance enterprise with famous San Diego Chinese restaurant “Taste of Hunan” ... a different daily mystery dish ... Address: 9625 Scholars Dr N #0125, La Jolla, CA 92093",
+  "found": "search: Fan-Fan UC San Diego North Torrey Pines hours dining",
+  "note": "Found by the second search: UC San Diego's news story on new campus restaurants, among the results, links 'the Fan-Fan website' (fanfangroup.com); the story was read once with curl only for that link. The shop's own site (home and About pages, curl on 2026-12-01): a Chinese restaurant ('Authentic Chinese Food at UCSD', allied with the Chinese restaurant Taste of Hunan) that also sells drinks and milk teas, set as the Los Angeles pass set Liu's Cafe. Address matched (OSM has only the unit 0125 and no phone). Its footer hours ('Mon — Thur: 10:30 am — 11:00 pm', 'Fri - Sun: 11:00 am - 8 pm', 'Sat: Closed') were not taken; an older block hidden in the page's code (Mon-Fri 10:30-8:30, Sun 11-8) is OSM's."
  },
  {
   "id": "n14176037797",
@@ -131,16 +132,16 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "One search only ('Batch & Box Del Mar Highlands San Diego'): the session's web-search budget ran out before the second. Its results: news items (whatnow.com, theresandiego.com), landlords' directories (Westfield UTC, SDSU's concessions page, mallscenters.com), listings and Uber Eats; none of the shop's own. OSM tags it amenity=restaurant, cuisine=dessert, 'Cookie shop', with no address and no phone, and the pin (Del Mar Highlands, 92014) names no street, so a page could not be tied to it by rule 6a."
+  "note": "Nothing new on 2026-12-01: the second search was not made, since no page could be tied to this place (rule 6a): OSM has no phone and no address, and the pin (Del Mar Highlands, 92014) names no street. The first turn's one search ('Batch & Box Del Mar Highlands San Diego') found news items, landlords' directories, listings and Uber Eats, none of the shop's own. OSM tags it a restaurant (cuisine=dessert, 'Cookie shop')."
  },
  {
   "id": "n3385340434",
   "name": "TEC Cafe",
   "status": "skipped",
   "reason": "no café hours on the shop's own site",
-  "page": "https://recreation.ucsd.edu/facilities/",
-  "found": "search: TEC Cafe UC San Diego Ridge Walk",
-  "note": "One search only: the session's web-search budget ran out before the second. It led to UC San Diego Recreation's site, which runs the café in its Triton Esports Center (a staff page about the TEC Cafe). Read with tools/harvest.py and curl on 2026-12-01: the facilities page gives the esports center's fall hours (Sept 20 to Dec 4, 2026: 'Triton Esports Center (TEC) M-F, 1:00pm-10:00pm Sa-Su, CLOSED', under RIMAC Annex), nothing for the café, and no street address or phone to tie it to the pin (Ridge Walk)."
+  "page": "https://recreation.ucsd.edu/tec-faq/",
+  "found": "search: TEC Cafe UC San Diego Ridge Walk; search: \"TEC Cafe\" Triton Esports Center UCSD hours",
+  "note": "Read with curl on 2026-12-01: UC San Diego Recreation's TEC page (the original TEC 'is located in the RIMAC Annex ... Nestled inside is the TEC Cafe, where you can find coffee, tea, and pastries') and its FAQ ('TEC and the TEC Cafe have regular open hours every weekday which can be found on our facility hours page'). That facility hours page, read by the first turn the same day, gives the TEC's fall hours (M-F 1:00pm-10:00pm, Sa-Su closed, until Dec 4) and TEC 2's, nothing for the café. No street address or phone on these pages to tie one to the pin (Ridge Walk; OSM has neither). TEC 2 (opened 2026-04-03) is in Marshall College, next to Goody's Market."
  },
  {
   "id": "n8490176851",
@@ -148,15 +149,17 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "One search only ('Little Nap Cafe University Ave Hillcrest San Diego'): the session's web-search budget ran out before the phone search. Its results were listings only (pos.do, tryperdiem, atly, spinach.guide, Airbnb). OSM's phone +1 619-677-2117; the pin is on University Avenue, Hillcrest."
+  "found": "search: \"619-677-2117\"",
+  "note": "Two searches in all: the first turn's ('Little Nap Cafe University Ave Hillcrest San Diego': listings only) and, on 2026-12-01, OSM's phone, which found no page with the number (government and veterinary clinic pages). OSM has no website or address; the pin is on University Avenue, Hillcrest."
  },
  {
   "id": "n12787310206",
   "name": "Royal Pearl Tea",
   "status": "skipped",
-  "reason": "site unreachable",
+  "reason": "no site of its own found",
   "page": "https://www.royalpearltea.com/",
-  "note": "Again on 2026-12-01: SSLError in tools/harvest.py and net::ERR_HTTP2_PROTOCOL_ERROR in tools/harvest_browser.mjs; with curl the TLS handshake succeeds (Let's Encrypt certificate for *.royalpearltea.com, issued 2026-09-04) but the server sends an empty reply over HTTP/1.1. Nothing read. One search ('Royal Pearl Tea 6939 Federal Blvd Lemon Grove') found only listings, no other page of the shop's. Not proof it closed."
+  "found": "search: \"Royal Pearl Tea\" Lemon Grove boba",
+  "note": "OSM's site still sends nothing (curl on 2026-12-01: an HTTP/2 stream error, then an empty reply over HTTP/1.1 and over plain HTTP). Its name servers are ParkLogic's (NS1.653.PARKLOGIC.COM), a domain parking service, and its address is on ParkLogic's network (whois): it looks no longer the shop's. The second search found listings only (Frankiapp, MapQuest, Restaurantji, Atly), no site of its own; the first turn's (name with street and city) found the same. Not proof it closed. OSM has no phone."
  },
  {
   "id": "n10984529875",
@@ -194,15 +197,23 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "Searched 'HINAR Dessert Bar & Café 454 13th St San Diego' on 2026-12-01: listings and magazine pages only. The second search (OSM's phone) was refused: the session's shared search budget was used up. Two shops (also 10755 Scripps Poway Pkwy)."
+  "found": "search: \"619-669-8706\" HINAR",
+  "note": "Two searches in all: the first turn's ('HINAR Dessert Bar & Café 454 13th St San Diego': listings and magazine pages) and, on 2026-12-01, OSM's phone with the name, which found no page with the number (veterinary clinics' pages, a business journal). Two shops (also 10755 Scripps Poway Pkwy, n596685302, whose phone search found nothing either)."
  },
  {
   "id": "n13352392777",
   "name": "@Spacebar Cafe",
-  "status": "skipped",
-  "reason": "no site of its own found",
-  "page": null,
-  "note": "Searched '@Spacebar Cafe 7454 University Ave La Mesa' on 2026-12-01: OpenTable, Uber Eats, a joe.coffee page (an order-ahead marketplace, not taken as the shop's own), local magazine articles and listings. The results call it 'Spacebar Cafe and Wine Bistro'. A second search was not made: the session's shared search budget was used up."
+  "status": "confirmed_second_look",
+  "source": "https://atspacebar.com/contact-us",
+  "evidence": "SPACEBAR 7454 University Ave, Suite A La Mesa, CA 91942 ... Cafe Hours of Operation: Monday 9 AM - 5 PM ... Tuesday 9 AM - 9 PM Wednesday 9 AM - 9 PM ... Thursday 9 AM - 10 PM ... Friday 9 AM - 9 PM ... Saturday: 9 AM - 2 PM & 5:30 PM - 9 PM ... Sunday: (Sunday Brunch Reservation Only)",
+  "hours": "Mo 09:00-17:00; Tu-We 09:00-21:00; Th 09:00-22:00; Fr 09:00-21:00; Sa 09:00-14:00,17:30-21:00; Su off",
+  "src": "shop",
+  "late": true,
+  "checked": "2026-12-01",
+  "guard": "open days differ from OpenStreetMap's: Su",
+  "second_look": "2026-12-01",
+  "found": "search: \"Spacebar Cafe\" Wine Bistro La Mesa University Ave website",
+  "note": "Found by search (its summary of East County Magazine notices gives the shop's email at atspacebar.com) and read with curl on 2026-12-01: the shop's own site (GoDaddy), home and Contact Us pages; address matched (OSM has no phone; the page's is (619) 461-7100). 'SPACEBAR Cafe & Wine Bistro': coffee, teas, smoothies, pastries, breakfast and lunch, with dinner, wine and live music in the evenings; the page calls these the cafe's hours, taken whole (Thursday's span holds a reservation-only supper club). Sunday has only a reservation-only brunch and evening: read as closed. The page adds 'Hours of Operation may change according to event bookings.' Its 'Open today 09:00 am – 05:00 pm' line comes from the builder's hours data (Mon-Fri 09:00-17:00, weekend closed; read in the site's script), which the owner's list contradicts: not taken. Read a second time with curl the same day for the publish guard: the same. OSM had 09:00-21:00 every day."
  },
  {
   "id": "n13765513605",
@@ -210,7 +221,8 @@
   "status": "skipped",
   "reason": "only Instagram or Facebook",
   "page": null,
-  "note": "Searched 'Bobalicious 8155 Mira Mesa Blvd San Diego' on 2026-12-01: listings, Uber Eats pages and a directory that names bobalicious.com, which does not resolve (no address from public DNS; a connection error in tools/harvest.py). OSM names an Instagram account (bobalicious858), not read in this pass. A second search was not made: the session's shared search budget was used up."
+  "found": "search: Bobalicious boba Mira Mesa San Diego order online menu",
+  "note": "Two searches in all: the first turn's ('Bobalicious 8155 Mira Mesa Blvd San Diego') and, on 2026-12-01, one for an ordering page of its own: listings (Frankiapp, MapQuest) that name bobalicious.com/menu, and other shops' ordering pages; none of its own. bobalicious.com still has no address in public DNS (dig on 2026-12-01). OSM names an Instagram account (bobalicious858), not read in this pass."
  },
  {
   "id": "n14013700418",
@@ -233,9 +245,10 @@
   "id": "n4806675077",
   "name": "BCB Coffee Company",
   "status": "skipped",
-  "reason": "no site of its own found",
-  "page": null,
-  "note": "Searched 'BCB Coffee Company 1 Campanile Mall San Diego' on 2026-12-01: listings of BCB Cafe (Big City Bagels) shops, among them SDSU spots at 5500 Campanile Dr, a joe.coffee page, and the chain's Toast ordering page for its airport café; nothing of this place's own. OSM has no address, phone or website (the candidates file gives 1 Campanile Mall, SDSU). A second search was not made: the session's shared search budget was used up."
+  "reason": "branch not matched",
+  "page": "https://www.bcbcafesd.com/location/sdsu-coffee-carts-bagels-smoothies/",
+  "found": "search: \"BCB Coffee Company\" SDSU hours",
+  "note": "Found by search (its summary names the chain's page, bcbcafesd.com/location/sdsu-coffee-carts) and read with curl on 2026-12-01. Big City Bagel Cafe's SDSU page lists seven coffee kiosks by building, each with hours, under one campus address (5500 Campanille Dr): Peterson Gym; Education / Student Services; Music / Campanile Walkway (Mo-Th 7:30am-5pm, Fr 7:30am-3pm); Gateway / Extended Studies Center; Love Library 24 hour Section; Engineering & Interdisciplinary Studies; Huaxyacac Residence Hall (the only one open past 17:00: 7am-9pm weekdays, 8am-9pm weekends). OSM has no address or phone (the candidates file's 1 Campanile Mall is not on the page), so no kiosk can be tied; OSM's hours (Mo-Th 07:30-19:00; Fr 07:30-14:00; Su 11:00-23:00) match none of them."
  },
  {
   "id": "n596685302",
@@ -243,7 +256,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "Searched 'HINAR Dessert Bar Cafe 10755 Scripps Poway Pkwy San Diego' on 2026-12-01: listings, a joe.coffee page (an order-ahead marketplace, not taken as the shop's own) and the shopping center owner's blog post on its opening. The second search (OSM's phone) was refused: the session's shared search budget was used up. Two shops (also 454 13th St)."
+  "found": "search: \"858-425-4556\"",
+  "note": "Two searches in all: the first turn's ('HINAR Dessert Bar Cafe 10755 Scripps Poway Pkwy San Diego': listings, a joe.coffee page and the shopping center owner's blog post) and, on 2026-12-01, OSM's phone, which found no page with the number. Two shops (also 454 13th St, n12787340456)."
  },
  {
   "id": "n7474555424",
@@ -251,7 +265,8 @@
   "status": "skipped",
   "reason": "only Instagram or Facebook",
   "page": null,
-  "note": "Searched 'Tea Amo 727 West San Marcos Blvd San Marcos' on 2026-12-01: listings, DoorDash's order.online, a joe.coffee page and a directory that names teaandamo.com, which does not resolve (no address from public DNS; a connection error in tools/harvest.py). OSM names an Instagram account (homeofteaamo), not read in this pass. The search's summary of a 2025 student-paper result (not opened) says another shop, Macchiato, opened in the same suite (#108): worth a look, not proof of anything. A second search was not made: the session's shared search budget was used up."
+  "found": "search: Tea Amo San Marcos \"760-290-3189\"",
+  "note": "Two searches in all: the first turn's ('Tea Amo 727 West San Marcos Blvd San Marcos') and, on 2026-12-01, the name with OSM's phone: listings (Frankiapp, MapQuest, Yellow Pages, pos.do, Atly) and DoorDash's order.online, which give 727 W San Marcos Blvd Ste 108 and the phone; no site of its own. teaandamo.com, named by a directory, still has no address in public DNS (dig on 2026-12-01). OSM names an Instagram account (homeofteaamo), not read in this pass."
  },
  {
   "id": "n9316839896",
@@ -259,7 +274,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "Searched 'Wahine Kai Shave Ice 10545 Scripps Poway Pkwy' on 2026-12-01: listings, a food blog and a joe.coffee page (not taken as the shop's own), which call it 'Wahine Kai Shave ice, Kona Coffee and Tea Station'. OSM gives a Gmail address and no website. A second search was not made: the session's shared search budget was used up."
+  "found": "search: Wahine Kai \"858-831-0903\"",
+  "note": "Two searches in all: the first turn's ('Wahine Kai Shave Ice 10545 Scripps Poway Pkwy') and, on 2026-12-01, the name with OSM's phone: a joe.coffee page, a food blog, a Foursquare link and unrelated Hawaii pages; no page with the number and nothing of the shop's own. OSM gives a Gmail address and no website."
  },
  {
   "id": "n9968736668",
@@ -267,7 +283,8 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "Searched 'Boba Joy 9261 Mission Gorge Rd Santee' on 2026-12-01: listings, Uber Eats pages and a gift-card marketplace (Giftly); nothing of the shop's own. A second search was not made: the session's shared search budget was used up."
+  "found": "search: Boba Joy Santee \"619-312-1384\"",
+  "note": "Two searches in all: the first turn's ('Boba Joy 9261 Mission Gorge Rd Santee') and, on 2026-12-01, the name with OSM's phone: listings (Frankiapp, MapQuest, pos.do, San Diego Lineup), Uber Eats, a gift-card marketplace and a Patch article; nothing of the shop's own."
  },
  {
   "id": "n13028169002",
@@ -275,7 +292,7 @@
   "status": "skipped",
   "reason": "no site of its own found",
   "page": null,
-  "note": "Searched 'Daboba Kearny Mesa Convoy San Diego' on 2026-12-01: nothing about the shop (Wikipedia and city pages on the Convoy District). OSM has no phone, website or address, and the pin's road is the Cabrillo Freeway (SR 163), so a page could be tied only by a phone (rule 6a). A second search was not made: the session's shared search budget was used up."
+  "note": "Nothing new on 2026-12-01: the second search was not made, since no page could be tied to this place (rule 6a): OSM has no phone or address, and the pin's road is the Cabrillo Freeway (SR 163). Other searches of this turn met listings for other Daboba shops (Mira Mesa Blvd; Carlton Hills Blvd, Santee): Daboba is a chain, so even a page of its own would need OSM's phone to tie, and OSM has none. The first turn's search ('Daboba Kearny Mesa Convoy San Diego') found nothing about the shop."
  },
  {
   "id": "n6656081468",
@@ -299,8 +316,9 @@
   "id": "n7732654449",
   "name": "Gotcha",
   "status": "skipped",
-  "reason": "site unreachable",
+  "reason": "no site of its own found",
   "page": "https://gotchateausa.com/",
-  "note": "Read again with tools/harvest.py on 2026-12-01: an SSL error, as on 2026-11-29 (the pass's browser reading: net::ERR_CERT_COMMON_NAME_INVALID); the site could not be reached from here. No search for another site of the shop's: the session's shared search budget was used up. Not proof it closed."
+  "found": "search: Gotcha tea 5375 Kearny Villa Rd San Diego; search: \"858-430-6679\"",
+  "note": "Read again with curl on 2026-12-01: the site could not be reached from here (the SSL error of 2026-11-29 and of the first turn). Public DNS gives an address on Confluence Networks' network, and whois lists the name servers NS1/NS2.PENDINGRENEWALDELETION.COM: the domain has lapsed and is no longer the shop's. Two searches the same day (name with street and city; OSM's phone) found only listings (MapQuest, Frankiapp, Crema, Atly), one with a farewell review and one marked 'Closed'; the phone search found nothing. Not proof it closed."
  }
 ]

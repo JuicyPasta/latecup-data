@@ -1,0 +1,54 @@
+{
+ "id": "n13352392777",
+ "name": "@Spacebar Cafe",
+ "hours": [
+  [
+   [
+    540,
+    1020
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    1320
+   ]
+  ],
+  [
+   [
+    540,
+    1260
+   ]
+  ],
+  [
+   [
+    540,
+    840
+   ],
+   [
+    1050,
+    1260
+   ]
+  ],
+  []
+ ],
+ "hours_text": "Mo 09:00-17:00; Tu-We 09:00-21:00; Th 09:00-22:00; Fr 09:00-21:00; Sa 09:00-14:00,17:30-21:00; Su off",
+ "src": "shop",
+ "source": "https://atspacebar.com/contact-us",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Su 09:00-21:00",
+ "note": "OpenStreetMap said \"Mo-Su 09:00-21:00\"; the shop's own source wins. Read: SPACEBAR 7454 University Ave, Suite A La Mesa, CA 91942 ... Cafe Hours of Operation: Monday 9 AM - 5 PM ... Tuesday 9 AM - 9 PM Wednesday 9 AM - 9 PM ... Thursday 9 AM - 10 PM ... Friday 9 AM - 9 PM ... Saturday: 9 AM - 2 PM & 5:30 PM - 9 PM ... Sunday: (Sunday Brunch Reservation Only) Found by search (its summary of East County Magazine notices gives the shop's email at atspacebar.com) and read with curl on 2026-12-01: the shop's own site (GoDaddy), home and Contact Us pages; address matched (OSM has no phone; the page's is (619) 461-7100). 'SPACEBAR Cafe & Wine Bistro': coffee, teas, smoothies, pastries, breakfast and lunch, with dinner, wine and live music in the evenings; the page calls these the cafe's hours, taken whole (Thursday's span holds a reservation-only supper club). Sunday has only a reservation-only brunch and evening: read as closed. The page adds 'Hours of Operation may change according to event bookings.' Its 'Open today 09:00 am – 05:00 pm' line comes from the builder's hours data (Mon-Fri 09:00-17:00, weekend closed; read in the site's script), which the owner's list contradicts: not taken. Read a second time with curl the same day for the publish guard: the same. OSM had 09:00-21:00 every day. Held by the publish guard (open days differ from OpenStreetMap's: Su); read a second time on 2026-12-01.",
+ "second_look": "2026-12-01"
+}

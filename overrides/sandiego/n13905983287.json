@@ -1,0 +1,9 @@
+{
+ "id": "n13905983287",
+ "name": "Fan-Fan",
+ "exclude": true,
+ "source": "https://fanfangroup.com/about/",
+ "checked": "2026-12-01",
+ "osm_hours": "Mo-Fr 10:30-20:30; Su 11:00-20:00",
+ "note": "Found by the second search: UC San Diego's news story on new campus restaurants, among the results, links 'the Fan-Fan website' (fanfangroup.com); the story was read once with curl only for that link. The shop's own site (home and About pages, curl on 2026-12-01): a Chinese restaurant ('Authentic Chinese Food at UCSD', allied with the Chinese restaurant Taste of Hunan) that also sells drinks and milk teas, set as the Los Angeles pass set Liu's Cafe. Address matched (OSM has only the unit 0125 and no phone). Its footer hours ('Mon — Thur: 10:30 am — 11:00 pm', 'Fri - Sun: 11:00 am - 8 pm', 'Sat: Closed') were not taken; an older block hidden in the page's code (Mon-Fri 10:30-8:30, Sun 11-8) is OSM's. Read: Fan-Fan Authentic Chinese Food at UCSD ... mainly offers various cuisines, drinks, milk teas, snacks, and more ... a brother alliance enterprise with famous San Diego Chinese restaurant “Taste of Hunan” ... a different daily mystery dish ... Address: 9625 Scholars Dr N #0125, La Jolla, CA 92093"
+}
