@@ -1,0 +1,85 @@
+[
+ {
+  "id": "n13159184977",
+  "name": "It's Boba Time",
+  "status": "confirmed",
+  "source": "https://www.itsbobatime.com/location-load.php?lat=36.05821&lng=-115.24358&keyword=&status=",
+  "evidence": "Las Vegas (0.01 mi) 7155 South Rainbow Boulevard #115, Las Vegas, NV 89118 Open hours : Mon 11:00 AM ~ 10:00 PM Tue 11:00 AM ~ 10:00 PM Wed 11:00 AM ~ 10:00 PM Thu 11:00 AM ~ 10:00 PM Fri 11:00 AM ~ 11:00 PM Sat 11:00 AM ~ 11:00 PM Sun 11:00 AM ~ 10:00 PM Call : (702) 844-8875",
+  "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+  "src": "brand",
+  "late": true,
+  "checked": "2026-12-01",
+  "found": "search: It's Boba Time 7155 S Rainbow Blvd Las Vegas",
+  "note": "Found by search (the results named itsbobatime.com, the chain's own site) and read with curl on 2026-12-01. The plain reader saw the home and Locations pages empty: the Locations page (https://www.itsbobatime.com/locations) loads its store list from location-load.php for the visitor's position; that list was read once at the shop's pin. Matched by street address and phone. Equal to OSM. It's Boba Time is a boba chain with franchised shops (src brand)."
+ },
+ {
+  "id": "n13781686401",
+  "name": "INU Matcha & Brew",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "found": "search: INU Matcha & Brew 671 N Nellis Blvd Las Vegas",
+  "note": "One search on 2026-12-01: blog lists, Toast's city guide, Uber Eats and DoorDash's order.online, nothing of the shop's own. The search's summary named a Toast ordering page titled 'Inu Matcha & Brew 671 South Nellis Boulevard', but no link to it was among the results, so it was not read. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+ },
+ {
+  "id": "n13946720401",
+  "name": "True Matcha",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "found": "search: True Matcha 4731 Spring Mountain Rd Las Vegas",
+  "note": "One search on 2026-12-01: only listing and review sites (MapQuest, Franki, Crema, Atly) and news pieces, nothing of the shop's own. The second search could not be made: the session's search budget was used up. OSM has no phone or site."
+ },
+ {
+  "id": "w660061426",
+  "name": "Grouchy John's Coffee",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://www.grouchyjohns.com/",
+  "found": "search: Grouchy John's Coffee 8520 S Maryland Pkwy Las Vegas",
+  "note": "The search's results named grouchyjohns.com as the shop's site. On 2026-12-01 it answered HTTP 403 with Cloudflare's 'Just a moment...' check to tools/harvest.py, tools/harvest_browser.mjs and curl; not gone through, so nothing was read or tied to the place. OSM has 24/7, no phone and no site."
+ },
+ {
+  "id": "n10742479334",
+  "name": "Anime Boba Cafe",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "found": "search: Anime Boba Cafe Henderson NV Sunset Rd",
+  "note": "OSM's link (animebobacafe.com) does not resolve (a connection error in the harvest, net::ERR_NAME_NOT_RESOLVED in the browser, and curl the same on 2026-12-01). One search on 2026-12-01 found only listings (joe.coffee's directory, Atly, Yahoo Local) and DoorDash's order.online, nothing of the shop's own. The second search (by phone) could not be made: the session's search budget was used up. No address written."
+ },
+ {
+  "id": "n11483998013",
+  "name": "Landmark Tea",
+  "status": "skipped",
+  "reason": "only Instagram or Facebook",
+  "page": null,
+  "found": "search: Landmark Tea Spring Mountain Rd Las Vegas",
+  "note": "One search on 2026-12-01: listings (MapQuest, Franki, Atly) and DoorDash's order.online, nothing of the shop's own site. Its only presence of its own is the Instagram account OSM names (landmarktea_official), not opened in this pass. The second search (by phone) could not be made: the session's search budget was used up. No address written."
+ },
+ {
+  "id": "n11510316457",
+  "name": "Tea Maison",
+  "status": "skipped",
+  "reason": "no site of its own found",
+  "page": null,
+  "found": "search: Tea Maison 4284 Spring Mountain Rd Las Vegas",
+  "note": "One search on 2026-12-01: only listing sites (MapQuest, Franki, Crema, Atly, Giftly, Wanderlog) and news pieces about a second shop, nothing of the shop's own. The second search could not be made: the session's search budget was used up. OSM has no phone or site. No address written."
+ },
+ {
+  "id": "n12505733880",
+  "name": "Eight Turn Crepe",
+  "status": "skipped",
+  "reason": "bot check",
+  "page": "https://order.snackpass.co/eightturncrepelv",
+  "note": "Read again on 2026-12-01: OSM's link, the shop's Snackpass ordering page, answered HTTP 429 with Vercel's 'Security Checkpoint ... We're verifying your browser' to curl and HTTP 429 to tools/harvest_browser.mjs (both readers had 429 on 2026-11-30 too); not gone through. No search for another site of its own (rule 1a) could be made: the session's search budget was used up."
+ },
+ {
+  "id": "n12776527319",
+  "name": "Mi Chi Boba & Tea",
+  "status": "skipped",
+  "reason": "site answering 404",
+  "page": "https://mrchibobateavegas.dine.online/",
+  "note": "Read again on 2026-12-01: OSM's link, an ordering page on dine.online, still shows 'We can't seem to find the page you're looking for. Error code: 404' in tools/harvest_browser.mjs; curl gets only the empty 'Order Online' app shell. Not proof it closed. No search for a site of its own (rule 1a) could be made: the session's search budget was used up."
+ }
+]

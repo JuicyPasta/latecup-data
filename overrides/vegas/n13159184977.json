@@ -1,0 +1,54 @@
+{
+ "id": "n13159184977",
+ "name": "It's Boba Time",
+ "hours": [
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1380
+   ]
+  ],
+  [
+   [
+    660,
+    1320
+   ]
+  ]
+ ],
+ "hours_text": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+ "src": "brand",
+ "source": "https://www.itsbobatime.com/location-load.php?lat=36.05821&lng=-115.24358&keyword=&status=",
+ "checked": "2026-12-01",
+ "osm_hours": "Su-Th 11:00-22:00,Fr-Sa 11:00-23:00",
+ "note": "Agrees with OpenStreetMap. Read: Las Vegas (0.01 mi) 7155 South Rainbow Boulevard #115, Las Vegas, NV 89118 Open hours : Mon 11:00 AM ~ 10:00 PM Tue 11:00 AM ~ 10:00 PM Wed 11:00 AM ~ 10:00 PM Thu 11:00 AM ~ 10:00 PM Fri 11:00 AM ~ 11:00 PM Sat 11:00 AM ~ 11:00 PM Sun 11:00 AM ~ 10:00 PM Call : (702) 844-8875 Found by search (the results named itsbobatime.com, the chain's own site) and read with curl on 2026-12-01. The plain reader saw the home and Locations pages empty: the Locations page (https://www.itsbobatime.com/locations) loads its store list from location-load.php for the visitor's position; that list was read once at the shop's pin. Matched by street address and phone. Equal to OSM. It's Boba Time is a boba chain with franchised shops (src brand)."
+}
