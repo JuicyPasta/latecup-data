@@ -4,7 +4,6 @@ Rows go through the real count (votes.tally); install ids are made up and
 nothing is posted anywhere."""
 import json
 import re
-from pathlib import Path
 
 import pytest
 
