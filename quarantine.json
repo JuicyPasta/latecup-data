@@ -1,7 +1,8 @@
 {
-  "about": "Votes and reports that must never be counted. A row is dropped when its platform matches a rule and its New York date is from `from` through `until` (both included; `until` null = still running). To end a rule, set `until` to its last day: never delete it, or the rows of that period would count again.",
+  "about": "Votes and reports that must never be counted. A row is dropped when its platform matches a rule and its New York date is from `from` on, through `until` when that is a date (both days included), or strictly before `until` when that is an instant with its zone (2026-12-08T14:00:00Z); `until` null = still running. A rule with `ends_on_sale` (an App Store id) ends by itself: while its `until` is null, the hourly votes job asks the App Store's public lookup for that id, and the first run that finds the app sets `until` to the start of that UTC hour and commits it here. To end a rule by hand, set `until`: never delete a rule, or the rows of that period would count again.",
   "rules": [
     {"platform": "android", "from": "2026-11-24", "until": null, "why": "Google Play closed test with paid testers"},
-    {"platform": "ios", "from": "2026-11-30", "until": null, "why": "App Review of 1.1.0 (4), submitted 2026-11-30: a reviewer who presses Send writes a real fix, add, confirmation or rating, and no iOS version is public yet. End it (until = the day before) on the day 1.1 goes on sale"}
+    {"platform": "ios", "from": "2026-11-24", "until": "2026-11-29", "why": "TestFlight builds 1 to 3, App Review of 1.0.0 and our release checks, before any iOS version was public"},
+    {"platform": "ios", "from": "2026-11-30", "until": null, "why": "App Review of 1.1.0 (4), submitted 2026-11-30: a reviewer who presses Send writes a real fix, add, confirmation or rating, and no iOS version is public yet. Ends by itself: while until is null the hourly votes job asks the App Store's public lookup for ends_on_sale, and the first run that finds Latecup on sale sets until to the start of that UTC hour (rows before it stay out, iPhone rows from it on count) and commits it here", "ends_on_sale": "6839014629"}
   ]
 }

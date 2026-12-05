@@ -30,3 +30,16 @@ def default_state(monkeypatch):
             return {}, []
         return _load_visitors(folder, area)
     monkeypatch.setattr(B, "load_visitors", load_visitors)
+
+
+@pytest.fixture(autouse=True)
+def no_app_store_lookup(monkeypatch):
+    """No test asks the App Store whether Latecup is on sale: the hourly
+    count does when a quarantine rule says `ends_on_sale`, and the shipped
+    quarantine.json has such a rule. A test that wants an answer stubs
+    onsale.lookup itself."""
+    from latecup_data import onsale
+
+    def lookup(app_id):
+        raise IOError("no network in tests")
+    monkeypatch.setattr(onsale, "lookup", lookup)

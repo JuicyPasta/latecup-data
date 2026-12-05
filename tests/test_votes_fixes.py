@@ -610,7 +610,7 @@ def test_no_install_id_in_any_output_file(site, repo, tmp_path, monkeypatch, cap
     monkeypatch.setattr(votes, "load_quarantine", lambda path=None: [])
     assert votes.main(["--site", str(site), "--repo", str(repo), "--plan", str(plan)]) == 0
     said = capsys.readouterr()
-    assert out.read_text() == "changed=true\nledger=true\nproblem=false\n"
+    assert out.read_text() == "changed=true\nledger=true\nproblem=false\nquarantine=false\n"
     assert json.loads(plan.read_text()) == [{"path": "visitors/chicago/n1001.json",
                                              "message": V.message({"record": V.record("n1001", EARLIER, 2, "2026-12-04"),
                                                                    "kind": "new", "was": OSM, "src": "osm", "name": "Loop Owl"},
@@ -759,7 +759,7 @@ def test_a_failure_in_the_rules_for_visitors_hours_never_stops_the_other_counts(
     monkeypatch.setattr(votes.http, "get", lambda url, **_: csv(*rows).encode())
     monkeypatch.setattr(V, "assess", boom)
     assert votes.main(["--site", str(site), "--repo", str(repo)]) == 0
-    assert out.read_text().endswith("ledger=false\nproblem=true\n")
+    assert out.read_text().endswith("ledger=false\nproblem=true\nquarantine=false\n")
     said = capsys.readouterr()
     assert "::error::visitors' hours, chicago: KeyError" in said.out and not UUID.search(said.out + said.err)
 
@@ -829,7 +829,7 @@ def test_25_records_in_one_run_are_written_and_26_are_not(site, repo, tmp_path, 
     monkeypatch.setattr(votes, "now_iso", lambda: "2026-12-10T19:00:00Z")
     monkeypatch.setattr(votes, "allows", allows_of(site))
     assert votes.main(["--site", str(site), "--repo", str(repo), "--plan", str(tmp_path / "plan.json")]) == 0
-    assert out.read_text() == "changed=false\nledger=false\nproblem=true\n" and read(tmp_path / "plan.json") == []
+    assert out.read_text() == "changed=false\nledger=false\nproblem=true\nquarantine=false\n" and read(tmp_path / "plan.json") == []
     assert "::error::visitors' records: 26 records in one run" in capsys.readouterr().out
 
     # 25: every one of them is written

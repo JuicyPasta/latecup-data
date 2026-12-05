@@ -10,12 +10,17 @@ name: votes
 # record, and starts `refresh`, which builds them into the feed. A push made
 # with this job's own token does not start other workflows; a
 # workflow_dispatch does.
+#
+# A quarantine rule with `ends_on_sale` (quarantine.json) ends by itself: the
+# first run that finds the app in the App Store's public lookup counts with
+# `until` = the start of its UTC hour, and commits that `until` to main.
 on:
   schedule:
     - cron: "37 * * * *"
   workflow_dispatch:
 
-# contents: the votes files on gh-pages and the visitors/ records on main.
+# contents: the votes files on gh-pages, the visitors/ records and the end of
+# a quarantine rule (quarantine.json) on main.
 # actions: starting `refresh`. Nothing else.
 permissions:
   contents: write
@@ -50,7 +55,9 @@ jobs:
         id: count
         env:
           REPORTS_CSV_URL: ${{ secrets.REPORTS_CSV_URL }}
-        run: python -m latecup_data.votes --site site --repo . --plan "$RUNNER_TEMP/ledger.json"
+        run: >-
+          python -m latecup_data.votes --site site --repo . --plan "$RUNNER_TEMP/ledger.json"
+          --quarantine-plan "$RUNNER_TEMP/quarantine-plan.json"
 
       - name: Publish (single-commit gh-pages)
         if: steps.count.outputs.changed == 'true'
@@ -87,6 +94,16 @@ jobs:
           done
           echo "::error::the records are on main but refresh could not be started; the next daily run builds them"
           exit 1
+
+      # The app is on sale: the Count step already counted with the rule's new
+      # end; this writes it into quarantine.json on main, so later runs read it
+      # from the file. One commit touching quarantine.json alone, built on
+      # whatever main has now (fetch, commit, push, and again when someone was
+      # faster; never forced). Only from main, like the records above, and
+      # whether or not a step between here and the count failed.
+      - name: End the quarantine rule on main
+        if: ${{ !cancelled() && steps.count.outputs.quarantine == 'true' && github.ref == 'refs/heads/main' }}
+        run: python -m latecup_data.onsale "$RUNNER_TEMP/quarantine-plan.json" --branch main
 
       # Two things end here, after everything above was published. Something
       # in the rules for visitors' hours failed, and the count went on

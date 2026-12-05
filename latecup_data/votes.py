@@ -68,6 +68,55 @@ _FILE = re.compile(r"^[a-z0-9-]+\.json$")
 PLATFORMS = ("ios", "android", "web")
 
 
+_DAY = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
+_APP_ID = re.compile(r"^[0-9]{1,20}$")
+
+
+def _end(value):
+    """A rule's `until`: None (still running), a date (through that New York
+    day) or an aware UTC datetime (rows strictly before that instant)."""
+    if value is None:
+        return None
+    if not isinstance(value, str):
+        raise TypeError("until")
+    if _DAY.match(value):
+        return date.fromisoformat(value)
+    t = datetime.fromisoformat(value)
+    if t.tzinfo is None:
+        raise ValueError("an instant needs its zone")
+    return t.astimezone(timezone.utc)
+
+
+def parse_quarantine(doc):
+    """quarantine.json's content (parsed JSON) -> its rules, checked. Raises
+    ValueError for anything that is not a valid rule."""
+    try:
+        rules = doc["rules"]
+    except (KeyError, TypeError):
+        raise ValueError("quarantine.json is not {\"rules\": [...]}") from None
+    if not isinstance(rules, list):
+        raise ValueError("quarantine.json: rules must be a list")
+    days = ZoneInfo(A.first().tz)            # a rule's dates are days of the report sheet's zone, New York's
+    out = []
+    for r in rules:
+        try:
+            start = date.fromisoformat(r["from"])
+            end = _end(r.get("until"))
+            sale = r.get("ends_on_sale")
+            ok = r["platform"] in PLATFORMS and isinstance(r["why"], str) and r["why"].strip() \
+                and (sale is None or (isinstance(sale, str) and _APP_ID.match(sale) is not None)) \
+                and (end is None or (end > datetime.combine(start, datetime.min.time(), days) if isinstance(end, datetime)
+                                     else end >= start))
+        except (KeyError, TypeError, ValueError, AttributeError):
+            ok = False
+        if not ok:
+            raise ValueError(f"quarantine.json: bad rule {r!r} (platform ios|android|web, from YYYY-MM-DD, "
+                             f"until YYYY-MM-DD, an instant with its zone or null, why, optional ends_on_sale: "
+                             f"an App Store id)")
+        out.append({"platform": r["platform"], "from": start, "until": end, "why": r["why"], "ends_on_sale": sale})
+    return out
+
+
 def load_quarantine(path=None):
     """The rules of quarantine.json, checked. A broken file stops the run:
     counting rows that should have been dropped is worse than counting none."""
@@ -75,36 +124,28 @@ def load_quarantine(path=None):
     if not path.exists():
         return []
     try:
-        rules = json.loads(path.read_text())["rules"]
-    except (ValueError, KeyError, TypeError):
+        doc = json.loads(path.read_text())
+    except ValueError:
         raise ValueError("quarantine.json is not {\"rules\": [...]}") from None
-    if not isinstance(rules, list):
-        raise ValueError("quarantine.json: rules must be a list")
-    out = []
-    for r in rules:
-        try:
-            start = date.fromisoformat(r["from"])
-            end = date.fromisoformat(r["until"]) if r.get("until") is not None else None
-            ok = r["platform"] in PLATFORMS and isinstance(r["why"], str) and r["why"].strip() \
-                and (end is None or end >= start)
-        except (KeyError, TypeError, ValueError, AttributeError):
-            ok = False
-        if not ok:
-            raise ValueError(f"quarantine.json: bad rule {r!r} (platform ios|android|web, from YYYY-MM-DD, "
-                             f"until YYYY-MM-DD or null, why)")
-        out.append({"platform": r["platform"], "from": start, "until": end, "why": r["why"]})
-    return out
+    return parse_quarantine(doc)
 
 
 def quarantined(row, rules, tz):
-    """True when a row falls under a rule: its platform, and its day in the
-    city's time zone inside the rule's window (both ends included)."""
+    """True when a row falls under a rule: its platform, its day in the
+    report sheet's zone from the rule's first day on, and before its end:
+    through the last day when `until` is a date, strictly before the instant
+    when it is one."""
     when, platform = row[0], row[4]
     if not platform:
         return False
     day = when.astimezone(tz).date()
-    return any(r["platform"] == platform and r["from"] <= day and (r["until"] is None or day <= r["until"])
-               for r in rules)
+    for r in rules:
+        if r["platform"] != platform or day < r["from"]:
+            continue
+        end = r["until"]
+        if end is None or (when < end if isinstance(end, datetime) else day <= end):
+            return True
+    return False
 
 
 def parse_time(text, tz):
@@ -662,6 +703,9 @@ def main(argv=None):
                                    "ledger of hours visitors changed; without it no record is read or written")
     ap.add_argument("--plan", help="write the ledger files this run wrote, with their commit messages, to this "
                                    "JSON file (python -m latecup_data.ledger commits them)")
+    ap.add_argument("--quarantine-plan", help="when a quarantine rule ended this run because its app is on sale, "
+                                              "write the new ends to this JSON file (python -m latecup_data.onsale "
+                                              "commits them to quarantine.json)")
     args = ap.parse_args(argv)
     url = (os.environ.get("REPORTS_CSV_URL") or "").strip()
     text = ""
@@ -681,19 +725,27 @@ def main(argv=None):
             print("::warning::the checkout has no history: a visitors' record that a person removed could be "
                   "written again from the same rows (fetch-depth: 0 gives the history)")
         removed = ledger.removed(args.repo)
+    from . import onsale
+    now = now_iso()
     try:
-        result = tally(args.site, text, repo=args.repo, removed=removed)
+        rules = load_quarantine()
+        # a rule that ends when its app is on sale: the run that first finds it there counts with the new end
+        ended = onsale.check(rules, now)
+        result = tally(args.site, text, now=now, repo=args.repo, removed=removed, rules=rules)
     except (ValueError, validate.Invalid) as e:
         print(f"::error::votes not published: {e}", file=sys.stderr)
         return 1
     if args.plan:
         Path(args.plan).write_text(json.dumps([{"path": w["path"], "message": w["message"]} for w in result.writes]))
+    if args.quarantine_plan and ended:
+        Path(args.quarantine_plan).write_text(json.dumps(ended))
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as f:
             f.write(f"changed={'true' if result.changed else 'false'}\n")
             f.write(f"ledger={'true' if result.writes and args.repo else 'false'}\n")
             f.write(f"problem={'true' if result.problems else 'false'}\n")
+            f.write(f"quarantine={'true' if ended and args.quarantine_plan else 'false'}\n")
     print("changed" if result.changed else "unchanged")
     for w in result.writes:
         print(w["message"].splitlines()[0])
