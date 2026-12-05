@@ -17,6 +17,25 @@ from latecup_data import hours as H, onsale, votes
 NY = ZoneInfo("America/New_York")
 UTC = timezone.utc
 SHIPPED = votes.ROOT / "quarantine.json"
+
+
+def before_sale():
+    """quarantine.json as it is until the job ends the App Review rule: the
+    shipped file with `until` null again on every rule that ends on sale.
+    The day the job commits the end, the shipped file changes; these tests
+    (and `refresh`, which runs them before it publishes) must not care."""
+    from latecup_data import onsale as O
+    doc = json.loads(SHIPPED.read_text())
+    for r in doc["rules"]:
+        if r.get("ends_on_sale"):
+            r["until"] = None
+    return O.dump(doc)
+
+
+def presale_rules(tmp_path):
+    path = tmp_path / "quarantine-before-sale.json"
+    path.write_text(before_sale())
+    return votes.load_quarantine(path)
 APP = "6839014629"
 FOUND = {"resultCount": 1, "results": [{"kind": "software", "trackId": 6839014629, "trackName": "Latecup"}]}
 NOT_FOUND = {"resultCount": 0, "results": []}
@@ -88,7 +107,7 @@ def test_the_shipped_rules_drop_the_test_devices_rows_and_keep_android_quarantin
     # the New York test ratings: an iOS build-3 install at 01:44 ET on 2026-11-25 and a TestFlight device at
     # 05:15 ET on 2026-11-26, both before the App Review rule of 2026-11-30; and every iOS row from 2026-11-24 on
     for when in ("2026-11-24 00:00:00", "2026-11-25 01:44:00", "2026-11-26 05:15:00", "2026-11-29 23:59:59",
-                 "2026-11-30 00:00:00", "2026-12-05 09:00:00"):
+                 "2026-11-30 00:00:00", "2026-12-05 09:00:00"):      # (the earliest it can end: this run's day)
         assert votes.quarantined(row(votes.parse_time(when, NY), "ios"), rules, NY), when
     assert not votes.quarantined(row(votes.parse_time("2026-11-23 23:59:59", NY), "ios"), rules, NY)
     # Android: the Play closed test, from 2026-11-24 and still running
@@ -96,9 +115,11 @@ def test_the_shipped_rules_drop_the_test_devices_rows_and_keep_android_quarantin
     assert [r for r in rules if r["platform"] == "android"] == [
         {"platform": "android", "from": date(2026, 11, 24), "until": None,
          "why": "Google Play closed test with paid testers", "ends_on_sale": None}]
-    # the App Review rule runs until the App Store has the app
+    # the App Review rule runs until the App Store has the app, and then ends at an instant (the job writes it)
     review = [r for r in rules if r["platform"] == "ios" and r["from"] == date(2026, 11, 30)]
-    assert len(review) == 1 and review[0]["until"] is None and review[0]["ends_on_sale"] == APP
+    assert len(review) == 1 and review[0]["ends_on_sale"] == APP
+    assert review[0]["until"] is None or (isinstance(review[0]["until"], datetime)
+                                          and review[0]["until"] >= datetime(2026, 12, 5, 15, 0, tzinfo=UTC))
     assert "on sale" in review[0]["why"] and "until" in review[0]["why"]
     # the web is never held back
     assert not votes.quarantined(row(votes.parse_time("2026-11-25 01:44:00", NY), "web"), rules, NY)
@@ -142,8 +163,8 @@ def test_the_four_new_york_test_ratings_leave_the_votes_file(tmp_path):
 
 # ---------------------------------------------------------------- the lookup
 
-def test_the_first_run_that_finds_the_app_on_sale_ends_the_rule_at_the_start_of_its_hour():
-    rules = votes.load_quarantine()
+def test_the_first_run_that_finds_the_app_on_sale_ends_the_rule_at_the_start_of_its_hour(tmp_path):
+    rules = presale_rules(tmp_path)
     asked, lines = [], []
 
     def fetch(app_id):
@@ -177,8 +198,8 @@ def _raises(error):
     _raises(TimeoutError("timed out")),
     _raises(ValueError("not JSON")),
 ])
-def test_a_lookup_that_fails_or_finds_nothing_keeps_the_rule_running(fetch):
-    rules = votes.load_quarantine()
+def test_a_lookup_that_fails_or_finds_nothing_keeps_the_rule_running(fetch, tmp_path):
+    rules = presale_rules(tmp_path)
     lines = []
     assert onsale.check(rules, "2026-12-08T14:37:12Z", fetch=fetch, log=lines.append) == []
     assert all(r["until"] is None for r in rules if r["platform"] == "ios" and r["from"] == date(2026, 11, 30))
@@ -231,6 +252,9 @@ def hourly(tmp_path, monkeypatch, fetch, now="2026-12-08T14:37:12Z"):
     monkeypatch.setattr(votes.http, "get", lambda url, **_: ROWS.encode())
     monkeypatch.setattr(onsale, "lookup", fetch)
     monkeypatch.setattr(votes, "now_iso", lambda: now)
+    presale, load = tmp_path / "quarantine-before-sale.json", votes.load_quarantine
+    presale.write_text(before_sale())
+    monkeypatch.setattr(votes, "load_quarantine", lambda path=None: load(presale))
     site = tmp_path / "site"
     assert votes.main(["--site", str(site), "--quarantine-plan", str(plan)]) == 0
     outputs = dict(line.split("=", 1) for line in out.read_text().splitlines())
@@ -278,7 +302,7 @@ def world(tmp_path, monkeypatch):
     subprocess.run(["git", "init", "--quiet", "--bare", "--initial-branch=main", str(origin)], check=True)
     subprocess.run(["git", "clone", "--quiet", str(origin), str(desk)], check=True, capture_output=True)
     git(desk, "checkout", "--quiet", "-b", "main")
-    (desk / "quarantine.json").write_text(SHIPPED.read_text())
+    (desk / "quarantine.json").write_text(before_sale())
     (desk / "overrides").mkdir()
     (desk / "overrides" / "n1.json").write_text('{"id": "n1"}\n')
     git(desk, "add", ".")
@@ -313,7 +337,7 @@ def test_the_end_is_one_commit_on_main_touching_quarantine_json_alone(world, tmp
         "latecup-data pipeline <actions@users.noreply.github.com>"
     text = git(origin, "show", "main:quarantine.json")
     # one line changed: the rule's until, and nothing else in the file
-    old, new = SHIPPED.read_text().splitlines(), text.splitlines()
+    old, new = before_sale().splitlines(), text.splitlines()
     assert len(old) == len(new) and sum(a != b for a, b in zip(old, new)) == 1
     target = tmp_path / "after.json"
     target.write_text(text)
