@@ -74,7 +74,9 @@ python tools/override.py n1234567890 "Mo-Th 08:00-24:00; Fr-Sa 08:00-02:00; Su 0
 git add overrides/ && git commit -m "Confirm Example Coffee House" && git push
 ```
 
-**Quarantined votes.** [`quarantine.json`](quarantine.json) lists periods whose votes and reports must never be counted: `{"platform": "android", "from": "2026-11-24", "until": null, "why": "…"}`. The hourly `votes` step drops every row of that platform whose New York date is from `from` through `until` (both included; `null` = still running) before it counts anything, and its log line says how many it dropped. The platform comes from the reports CSV's optional fifth column (`ios`, `android`, `web` or blank). **To end a rule, set `until` to its last day. Never delete a rule:** the rows of that period would be counted again.
+**Quarantined votes.** [`quarantine.json`](quarantine.json) lists periods whose votes and reports must never be counted: `{"platform": "android", "from": "2026-11-24", "until": null, "why": "…"}`. The hourly `votes` step drops every row of that platform whose New York date is `from` or later and that is before the rule's end, before it counts anything, and its log line says how many it dropped. The end is `until`: a date means through that New York day, an instant with its zone (`"2026-12-08T14:00:00Z"`) means strictly before that moment, and `null` means still running. The platform comes from the reports CSV's optional fifth column (`ios`, `android`, `web` or blank). **To end a rule, set `until`. Never delete a rule:** the rows of that period would be counted again.
+
+A rule can end by itself the hour an app goes on sale: `"ends_on_sale": "6839014629"` (the App Store id). While its `until` is `null`, every `votes` run asks the App Store's public lookup (`https://itunes.apple.com/lookup?id=6839014629&country=us`). The first run that finds the app sets `until` to the start of its own UTC hour, counts with it straight away, and commits that `until` to `quarantine.json` on `main`: one commit that touches nothing else, built on whatever `main` has then, never forced (`latecup_data/onsale.py`). App Review's taps come before the approval and the lookup trails the release by about an hour, so nothing a reviewer sent gets through. A lookup that fails, times out or finds nothing keeps the rule running. If the commit doesn't land, the next run finds the app again and commits its own hour. An end somebody wrote by hand in the meantime stands. iOS has two rules: 2026-11-24 to 2026-11-29 (TestFlight, App Review of 1.0.0 and our release checks, which had left four test ratings on New York cafés) and the App Review of 1.1.0 from 2026-11-30, which ends on sale.
 
 **The publish guard.** Confirmed hours that leave a place closed four or more days a week, or open on other days than OpenStreetMap has, are not published as confirmed on the first reading: the place keeps its OpenStreetMap hours and appears under `recheck` in `ops/to-confirm.json`. Look at the source again, then add `--second-look YYYY-MM-DD` to the command (or `"second_look": "YYYY-MM-DD"` to the record).
 
@@ -180,6 +182,44 @@ and under it the place, the table before and after, the count and the date. A ch
 | `ops/proposals.json` (another area's in `ops/<area id>/`) | Every place with hours from visitors that are not published: the tables, how many app installs agree on each, how many flags came from the web, the newest date, and what it is waiting for. That is `1 more install`, `2 more installs`, `the next build` (the record is written) or `the desk`, with the reason: the hours are the shop's own, the publish guard, two groups that disagree, an area that does not publish visitors' hours, the daily limit, a run that would have written too many. What only the desk can settle comes first, and `off_map` marks hours that would take the place off the late map. Five tables a place at most (`more_tables`: how many more there are) |
 | `ops/recheck.json` | As before, with the places a visitor sent hours for at the top (`fix`: how many installs agree on the leading table) |
 | `ops/adds.json` | The cafés visitors would add, grouped within about 50 m: where, which area, the category, the tables, how many app installs (`n`) and how many others (`web`), the newest date, and the places we already have within 50 m (`near`). No names, because the report sheet does not pass them on. Never published as places: a café goes into `additions/` once someone has found it on its own page. The 500 most asked-for (`more`: how many the list leaves out) |
+| `ops/reports.json` | The counts file, written every run. Latecup has no analytics, so what people send through the report form is the product analytics and the support inbox, and this is the count of it. Below |
+
+**The counts file.** `https://juicypasta.github.io/latecup-data/ops/reports.json`:
+
+```json
+{
+ "format": 1,
+ "generated": "2026-12-05T14:37:12Z",
+ "about": "…",
+ "window_days": 60,
+ "kinds": ["attest","rate","hours","closed","fix","add","notcafe","other","city"],
+ "platforms": ["ios","android","web"],
+ "days": [{"day": "2026-12-05", "metro": "nyc", "kind": "attest", "ios": 1, "android": 0, "web": 2}],
+ "waiting": {
+  "recheck": {"n": 6, "oldest": "2026-11-26", "metros": {"austin": 2, "nyc": 4}},
+  "proposals": {"n": 0, "oldest": null, "metros": {}},
+  "adds": {"n": 0, "oldest": null, "metros": {}},
+  "notcafe": {"n": 0, "oldest": null, "metros": {}},
+  "other": {"n": 0, "oldest": null, "metros": {}},
+  "city": {"n": 0, "oldest": null, "metros": {}}
+ },
+ "handled": {"notcafe": "2026-12-01T10:33:00Z", "other": "2026-12-01T10:33:00Z", "city": "2026-12-01T10:33:00Z"}
+}
+```
+
+- `generated` is the run's time (UTC). The file goes out with every run, so an old `generated` means the job stopped, not that nobody wrote.
+- `days` has one row per day, area and kind with anything in it, for the last 60 days, sorted by day, then area (`null` last), then kind in the order of `kinds`. Every platform key is there, 0 included. `day` is the area's own date; `metro` is the area's id, or `null` for a city request, a row whose note doesn't parse, and a row whose place is in no area (those are dated in the report sheet's zone, New York's).
+- A row counts when its time reads, its type is one of the nine, its platform is `ios`, `android` or `web`, it isn't a test row (place id `test`) and it isn't quarantined. It counts before the 30-a-day limit and the one-per-install rule of the votes files, so the number is what was sent. A row with a blank platform (a client that is neither the app nor the web map, like a test with curl) is left out: it can't be split.
+- `waiting` is what waits for the desk. `recheck`: the places on `ops/recheck.json` (a report or a visitor's hours since the last check), dated by the oldest report that still counts. `proposals`: the entries of the proposals lists whose `waiting` is `the desk`, dated by their oldest table. `adds`: every café on `ops/adds.json` (they all wait for the desk), dated by its newest row, `more` included in `n`. `notcafe`, `other` and `city`: the rows newer than the desk's mark for that kind. `oldest` is the earliest of those dates, `null` when nothing waits; `metros` counts by area and leaves out what has none, so `city` has none.
+- Counts only: no rows, notes, install ids, café names or city names. The report sheet never passes free text on anyway.
+
+**The desk's marks.** [`handled.json`](handled.json), on `main`, written by hand whenever the desk has read the report sheet:
+
+```json
+{"about": "…", "handled": {"notcafe": "2026-12-01T10:33:00Z", "other": "2026-12-01T10:33:00Z", "city": "2026-12-01T10:33:00Z"}}
+```
+
+Each mark is an instant with its zone. A `notcafe`, `other` or `city` row newer than its kind's mark waits for the desk. Without the file, or with a mark that doesn't read, every row of that kind waits and the run says so in its log; the job doesn't fail for it. The counts file copies the marks (in UTC) to `handled`.
 
 **Off by default.** No area publishes visitors' hours unless its file says `"visitors": true`, because the platform of a row is whatever the sender writes, so "two installs" can be two scripted posts. That holds until reports carry proof that they come from the real app on a real device.
 
@@ -196,7 +236,7 @@ With it off, everything else goes on as described: a fix flags the place, the le
 | Workflow | When | What |
 |---|---|---|
 | [`refresh`](.github/workflows/refresh.yml) | Daily at 09:17 UTC, on a push that changes the data or the pipeline, or by hand | Tests → OSM pull (Overpass) → classify → hours → overrides and additions → validate → publish as one commit on `gh-pages`. **Refuses to publish** a feed that fails validation, that lost more than 20 % of its places, or that would go back to older OpenStreetMap data; the job fails and the last good feed stays up |
-| [`votes`](.github/workflows/votes.yml) | Hourly at :37, or by hand | Counts visitor confirmations, ratings, "hours wrong" reports and visitors' own hours from the report form (CSV at the URL in the secret `REPORTS_CSV_URL`) into each area's votes file (`v1/nyc-votes.json`). No OSM pull. Publishes only when something changed. With no secret it writes an empty, valid file. Only counts and tables are published: no rows, no install ids. When visitors' hours have earned it, it commits the records to `visitors/` on `main` (on top of whatever was pushed in the meantime, never forced) and starts `refresh` |
+| [`votes`](.github/workflows/votes.yml) | Hourly at :37, or by hand | Counts visitor confirmations, ratings, "hours wrong" reports and visitors' own hours from the report form (CSV at the URL in the secret `REPORTS_CSV_URL`) into each area's votes file (`v1/nyc-votes.json`), and writes the counts file (`ops/reports.json`). No OSM pull. Publishes every run, because the counts file carries the run's time. With no secret it writes an empty, valid file. Only counts and tables are published: no rows, no install ids. When visitors' hours have earned it, it commits the records to `visitors/` on `main` (on top of whatever was pushed in the meantime, never forced) and starts `refresh`. The run that first finds an app on sale commits the end of its quarantine rule to `quarantine.json` on `main` the same way |
 | [`brand`](.github/workflows/brand.yml) | Mondays 07:07 UTC, or by hand | Reads the chains' own store locators again (Dunkin' store pages, Starbucks' locator data) and commits the hours to `overrides/` as `brand`. Starbucks' locator shows the next seven days, so that pass skips any week with a holiday in it |
 | [`staleness`](.github/workflows/staleness.yml) | Every 6 hours | Fails if the published feed is older than 36 hours, does not match its manifest's hash, or no longer validates |
 | [`tests`](.github/workflows/tests.yml) | On every push | `pytest`: the hours parser, the classifier, the validator, the build rules |
@@ -301,10 +341,11 @@ tools/publish.sh work/site                                                      
 | `latecup_data/validate.py` | The format-1 contract as code |
 | `latecup_data/run.py`, `monitor.py`, `report.py` | One pipeline run; the staleness check; the coverage report |
 | `latecup_data/votes.py` | The hourly count of visitor confirmations, ratings, wrong-hours reports and visitors' own hours |
+| `latecup_data/counts.py`, `onsale.py` | The counts file (`ops/reports.json`); the quarantine rule that ends the hour an app is on sale |
 | `latecup_data/visitors.py`, `ledger.py` | The rules for visitors' hours; the commit and push of `visitors/` |
 | `latecup_data/confirm.py`, `tools/` | Reading a shop's own site for its hours; hand tools; `tools/audit_chain_layer.py` |
 | `overrides/`, `additions/` | Hours we confirmed; places we added (New York's in the folder, another area's in `<area id>/`) |
 | `visitors/` | Hours that visitors agreed on, written by the hourly job and by nothing else (the folder appears with the first record) |
-| `quarantine.json`, `report.json` | Vote periods that are never counted; the manifest's report endpoint |
+| `quarantine.json`, `report.json`, `handled.json` | Vote periods that are never counted; the manifest's report endpoint; when the desk last read the report sheet |
 | `data/` | Neighbourhood polygons; the cache of looked-up street addresses |
 | `styles/` | The dark and light MapLibre styles |
