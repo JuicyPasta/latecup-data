@@ -24,7 +24,12 @@ outside 1-5 or a duplicate key skips the row; nothing in a row is fatal.
 Quarantine (quarantine.json in the repository root): rows from a platform in a
 date window are dropped before anything is counted, so they reach neither the
 totals nor the recheck list. Used for periods when the taps are not real
-visits (a store's closed test with paid testers).
+visits (a store's closed test with paid testers, App Review). A rule's end is
+a New York day or an instant; a rule with `ends_on_sale` ends by itself the
+hour its app is on sale (onsale.py).
+
+The counts file (counts.py, ops/reports.json): every run, how many rows of
+each kind came in per day, area and platform, and what waits for the desk.
 
 Visitors' own hours (SPEC, "1.1: every US city"; the rules are in visitors.py):
 a `fix` row is a week of hours for a place, an `add` row a café the feed does
@@ -166,6 +171,10 @@ def parse_time(text, tz):
                 continue
         if t is None:
             return None
+    # the form's own clock writes the time, but the field is read as hostile like the rest: a time at either end
+    # of the calendar is no time (a zone conversion further on would fail on it)
+    if not 2 <= t.year <= 9998:
+        return None
     if t.tzinfo is None:
         t = t.replace(tzinfo=tz)
     return t.astimezone(timezone.utc)
@@ -211,21 +220,21 @@ def parse_add(note):
     return {"iid": iid, "lat": lat, "lon": lon, "cat": m.group(4), "table": table}
 
 
-def read_rows(text, tz):
-    """CSV text -> list of (time, type, place_id, fields, platform). Bad rows
-    are skipped. Columns are found by header name; `platform` (ios, android,
-    web or blank) is optional: older exports have four columns."""
+def csv_rows(text, tz):
+    """CSV text -> (time or None, type, place_id, note, platform) for each
+    row, nothing checked but the columns. Columns are found by header name;
+    `platform` (ios, android, web, else blank) is optional: older exports
+    have four columns."""
     reader = csv.reader(io.StringIO(text))
     try:
         header = [h.strip().lower() for h in next(reader)]
     except StopIteration:
-        return []
+        return
     try:
         col = {name: header.index(name) for name in ("timestamp", "type", "place_id", "note")}
     except ValueError:
         raise ValueError("the reports CSV needs the columns timestamp, type, place_id, note") from None
     pcol = header.index("platform") if "platform" in header else None
-    rows = []
     for n, row in enumerate(reader):
         if n >= MAX_ROWS:
             break
@@ -236,39 +245,51 @@ def read_rows(text, tz):
             note = row[col["note"]] if col["note"] < len(row) else ""
         except IndexError:
             continue
+        platform = row[pcol].strip().lower() if pcol is not None and pcol < len(row) else ""
+        yield when, kind, pid, note, platform if platform in PLATFORMS else ""
+
+
+def parse_fields(kind, pid, note):
+    """What a row of one of the counted types carries -> its fields ({} for
+    `hours` and `closed`), or None when the row is malformed, a test row, or
+    of a type the votes files do not read."""
+    if kind in ("hours", "closed"):
+        return {}
+    if kind in ("attest", "rate"):
+        f = parse_note(note)
+        if f is None:
+            return None
+        f["iid"] = f.get("iid", "").lower()          # iOS writes UUIDs in capitals
+        if not _UUID.match(f["iid"]):
+            return None
+        if kind == "attest":
+            # `onsite=0|1` was part of the first form of the note; it is accepted and ignored
+            if not _HH.match(f.get("hh", "")) or f.get("onsite", "0") not in ("0", "1") or \
+                    set(f) - {"onsite"} != {"v", "iid", "hh"}:
+                return None
+        elif f.get("stars") not in ("1", "2", "3", "4", "5") or set(f) != {"v", "iid", "stars"}:
+            return None
+        return f
+    if kind == "fix":
+        # a test row (place id `test`) is skipped here, so it reaches nothing
+        return parse_fix(note) if pid and pid != "test" else None
+    if kind == "add":
+        # an add names no place. A test row has `test` there: skipped, like anything else that names one
+        return parse_add(note) if not pid else None
+    return None
+
+
+def read_rows(text, tz):
+    """CSV text -> list of (time, type, place_id, fields, platform). Bad rows
+    are skipped. Columns are found by header name; `platform` (ios, android,
+    web or blank) is optional: older exports have four columns."""
+    rows = []
+    for when, kind, pid, note, platform in csv_rows(text, tz):
         if when is None or len(pid) > 80:
             continue
-        platform = row[pcol].strip().lower() if pcol is not None and pcol < len(row) else ""
-        if platform not in PLATFORMS:
-            platform = ""
-        if kind in ("hours", "closed"):
-            rows.append((when, kind, pid, {}, platform))
-        elif kind in ("attest", "rate"):
-            f = parse_note(note)
-            if f is None:
-                continue
-            f["iid"] = f.get("iid", "").lower()          # iOS writes UUIDs in capitals
-            if not _UUID.match(f["iid"]):
-                continue
-            if kind == "attest":
-                # `onsite=0|1` was part of the first form of the note; it is accepted and ignored
-                if not _HH.match(f.get("hh", "")) or f.get("onsite", "0") not in ("0", "1") or \
-                        set(f) - {"onsite"} != {"v", "iid", "hh"}:
-                    continue
-            else:
-                if f.get("stars") not in ("1", "2", "3", "4", "5") or set(f) != {"v", "iid", "stars"}:
-                    continue
+        f = parse_fields(kind, pid, note)
+        if f is not None:
             rows.append((when, kind, pid, f, platform))
-        elif kind == "fix":
-            # a test row (place id `test`) is skipped here, so it reaches nothing
-            f = parse_fix(note) if pid and pid != "test" else None
-            if f is not None:
-                rows.append((when, kind, pid, f, platform))
-        elif kind == "add":
-            # an add names no place. A test row has `test` there: skipped, like anything else that names one
-            f = parse_add(note) if not pid else None
-            if f is not None:
-                rows.append((when, kind, pid, f, platform))
     return rows
 
 
@@ -284,7 +305,7 @@ def flooding(rows, now, tz):
     return {iid for (iid, _day), n in per_day.items() if n > MAX_VOTES_A_DAY}
 
 
-def count(rows, places, hh_since, now, tz, dropped=None, flags=None, props=None):
+def count(rows, places, hh_since, now, tz, dropped=None, flags=None, props=None, first=None):
     """-> {place id: {"ok": [...], "bad": [...], "stars": [...], "prop": {...}}} (only places with any).
 
     places: {id: place record}; hh_since: {id: [hh, UTC time the hours last changed]};
@@ -293,6 +314,8 @@ def count(rows, places, hh_since, now, tz, dropped=None, flags=None, props=None)
     flags: {id: [time of each open fix]}, counted in `bad` with the reports;
     props: {id: {"hours", "n", "date"}}, each place's `prop` (both from
     visitors.assess; `fix` and `add` rows themselves are not read here).
+    first: a dict this fills with {id: the day of its oldest report or open
+    fix that `bad` counts}: since when the place has waited for a re-check.
     """
     flooders = flooding(rows, now, tz) if dropped is None else dropped
     rows = [r for r in rows if r[0] <= now + timedelta(minutes=10)]      # nothing from the future
@@ -332,6 +355,8 @@ def count(rows, places, hh_since, now, tz, dropped=None, flags=None, props=None)
             v["ok"] = [len(got), max(got).astimezone(tz).date().isoformat()]
         if bad.get(pid):
             v["bad"] = [len(bad[pid]), max(bad[pid]).astimezone(tz).date().isoformat()]
+            if first is not None:
+                first[pid] = min(bad[pid]).astimezone(tz).date().isoformat()
         if stars.get(pid):
             s = list(stars[pid].values())
             v["stars"] = [round(sum(s) / len(s) + 1e-9, 1), len(s)]
@@ -494,11 +519,11 @@ def _desk_list(path, key, items, now, more=0):
     return True
 
 
-Result = namedtuple("Result", "changed writes problems", defaults=((),))
+Result = namedtuple("Result", "changed writes problems reports", defaults=((), False))
 
 
 def tally(site, csv_text, now=None, tz_name=None, log=print, rules=None, repo=None, removed=None, allow=None,
-          cap=visitors.MAX_A_DAY, breaker=visitors.MAX_A_RUN):
+          cap=visitors.MAX_A_DAY, breaker=visitors.MAX_A_RUN, reports=False, handled=None):
     """Rebuild every area's votes file and the desk's lists in `site`, and
     write the visitors' records the rows have earned.
 
@@ -514,10 +539,15 @@ def tally(site, csv_text, now=None, tz_name=None, log=print, rules=None, repo=No
     breaker: visitors' records written in one run, all areas together. One
         more and the run writes none of them: they stay on the desk's lists
         with the reason, and the run reports a problem (None: no breaker).
+    reports: also write the counts file, ops/reports.json (counts.py), with
+        this run's time in it: the hourly job publishes it every run.
+    handled: the desk's marks for the counts file (default: handled.json in
+        the repository root).
 
-    -> Result(changed: something in `site` changed and wants publishing,
+    -> Result(changed: a votes file or a desk's list changed and wants publishing,
               writes: [{"path", "message", ...}], the ledger files written,
-              problems: what went wrong in the rules for visitors' hours)
+              problems: what went wrong in the rules for visitors' hours or the counts file,
+              reports: the counts file was written)
 
     The rules for visitors' hours are new and read what anybody can send.
     Whatever goes wrong in them must not stop the counts that were there
@@ -611,7 +641,8 @@ def tally(site, csv_text, now=None, tz_name=None, log=print, rules=None, repo=No
     writes = []
     for a in areas:
         area_id, tz, places, ops, hh_since, fx = a["id"], a["tz"], a["places"], a["ops"], a["hh_since"], a["fx"]
-        votes = count(rows, places, hh_since, when, tz, dropped, fx and fx["flags"], fx and fx["props"])
+        a["first"] = {}
+        votes = count(rows, places, hh_since, when, tz, dropped, fx and fx["flags"], fx and fx["props"], a["first"])
         doc = {"format": FORMAT, "city": area_id, "generated": now, "votes": votes}
         try:
             validate.votes_file(doc, area_id, set(places), set(a["known"]) - set(places) if fx else None)
@@ -620,7 +651,8 @@ def tally(site, csv_text, now=None, tz_name=None, log=print, rules=None, repo=No
                 raise
             fx = None                                   # what the new rules added does not validate: go without it
             trouble(f"visitors' hours, {area_id}", e)
-            votes = count(rows, places, hh_since, when, tz, dropped)
+            a["first"] = {}
+            votes = count(rows, places, hh_since, when, tz, dropped, first=a["first"])
             doc = {"format": FORMAT, "city": area_id, "generated": now, "votes": votes}
             validate.votes_file(doc, area_id, set(places))
         path = v1 / a["votes"]
@@ -686,7 +718,28 @@ def tally(site, csv_text, now=None, tz_name=None, log=print, rules=None, repo=No
                 log(f"{len(cafes)} café(s) visitors would add, on the desk's list")
         except Exception as e:      # noqa: BLE001
             trouble("the cafés visitors would add", e)
-    return Result(changed, writes, tuple(problems))
+
+    # what came in, per day, area, kind and platform, and what waits for the desk: published every run
+    written = False
+    if reports:
+        try:
+            from . import counts
+            came = [r for r in counts.read(csv_text, sheet_tz) if not quarantined(r, rules, sheet_tz)] if csv_text else []
+            doc = counts.build(came, areas, _help_ids(v1, areas), now=when, sheet_tz=sheet_tz,
+                               marks=counts.load_handled(handled, log=log),
+                               recheck={a["id"]: a["first"] for a in areas}, listed=counts.listed(site, [a["id"] for a in areas]))
+            (site / "ops").mkdir(parents=True, exist_ok=True)
+            (site / "ops" / "reports.json").write_bytes(_dump(doc))
+            written = True
+        except Exception as e:      # noqa: BLE001
+            trouble("the counts file", e)
+    return Result(changed, writes, tuple(problems), written)
+
+
+def _help_ids(v1, areas):
+    """{area id: the ids of its help file's cafés}."""
+    return {a["id"]: {p["id"] for p in _help(v1, a["help"]) if isinstance(p, dict) and isinstance(p.get("id"), str)}
+            for a in areas}
 
 
 def make(site, csv_text, now=None, tz_name=None, log=print, rules=None, **more):
@@ -731,7 +784,7 @@ def main(argv=None):
         rules = load_quarantine()
         # a rule that ends when its app is on sale: the run that first finds it there counts with the new end
         ended = onsale.check(rules, now)
-        result = tally(args.site, text, now=now, repo=args.repo, removed=removed, rules=rules)
+        result = tally(args.site, text, now=now, repo=args.repo, removed=removed, rules=rules, reports=True)
     except (ValueError, validate.Invalid) as e:
         print(f"::error::votes not published: {e}", file=sys.stderr)
         return 1
@@ -742,11 +795,14 @@ def main(argv=None):
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as f:
-            f.write(f"changed={'true' if result.changed else 'false'}\n")
+            # the counts file carries this run's time and is published every run
+            f.write(f"changed={'true' if result.changed or result.reports else 'false'}\n")
             f.write(f"ledger={'true' if result.writes and args.repo else 'false'}\n")
             f.write(f"problem={'true' if result.problems else 'false'}\n")
             f.write(f"quarantine={'true' if ended and args.quarantine_plan else 'false'}\n")
     print("changed" if result.changed else "unchanged")
+    if result.reports:
+        print("the counts file (ops/reports.json) is written, with this run's time")
     for w in result.writes:
         print(w["message"].splitlines()[0])
     return 0
