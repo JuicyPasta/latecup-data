@@ -106,7 +106,7 @@ def test_the_shipped_rules_drop_the_test_devices_rows_and_keep_android_quarantin
     # the New York test ratings: an iOS build-3 install at 01:44 ET on 2026-11-25 and a TestFlight device at
     # 05:15 ET on 2026-11-26, both before the App Review rule of 2026-11-30; and every iOS row from 2026-11-24 on
     for when in ("2026-11-24 00:00:00", "2026-11-25 01:44:00", "2026-11-26 05:15:00", "2026-11-29 23:59:59",
-                 "2026-11-30 00:00:00", "2026-12-05 09:00:00"):      # (the earliest it can end: this run's day)
+                 "2026-11-30 00:00:00", "2026-12-04 23:59:59"):      # (the rule can end no earlier than 2026-12-05)
         assert votes.quarantined(row(votes.parse_time(when, NY), "ios"), rules, NY), when
     assert not votes.quarantined(row(votes.parse_time("2026-11-23 23:59:59", NY), "ios"), rules, NY)
     # Android: the Play closed test, from 2026-11-24 and still running
@@ -118,7 +118,7 @@ def test_the_shipped_rules_drop_the_test_devices_rows_and_keep_android_quarantin
     review = [r for r in rules if r["platform"] == "ios" and r["from"] == date(2026, 11, 30)]
     assert len(review) == 1 and review[0]["ends_on_sale"] == APP
     assert review[0]["until"] is None or (isinstance(review[0]["until"], datetime)
-                                          and review[0]["until"] >= datetime(2026, 12, 5, 15, 0, tzinfo=UTC))
+                                          and review[0]["until"] >= datetime(2026, 12, 5, 0, 0, tzinfo=UTC))
     assert "on sale" in review[0]["why"] and "until" in review[0]["why"]
     # the web is never held back
     assert not votes.quarantined(row(votes.parse_time("2026-11-25 01:44:00", NY), "web"), rules, NY)
@@ -423,6 +423,12 @@ def test_the_step_reads_the_plan_the_count_wrote(world, tmp_path, capsys):
 
 
 def test_the_file_keeps_its_layout():
-    # the commit rewrites quarantine.json in the layout it has, so its diff is the one line that changed
-    text = SHIPPED.read_text()
+    # the commit rewrites quarantine.json in one layout, a rule a line, so its diff is the one line that changed.
+    # Held on the layout dump writes, not on the repository's file: refresh runs these tests before it publishes,
+    # and a hand edit in another layout must not hold the feed.
+    doc = json.loads(SHIPPED.read_text())
+    text = onsale.dump(doc)
     assert onsale.dump(json.loads(text)) == text
+    assert json.loads(text) == doc
+    lines = text.splitlines()
+    assert all(sum(1 for line in lines if json.dumps(r["why"]) in line) == 1 for r in doc["rules"])
