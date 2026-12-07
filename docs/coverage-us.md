@@ -1,6 +1,6 @@
 # Latecup feed coverage, every area
 
-Feed of 2026-12-07T09:44:14Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
+Feed of 2026-12-07T15:42:15Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
 
 Every place closes at 20:00 or later on at least one day. Independent and chain are the feed's `chain` field: a brand with 5 or more locations in the area is a chain there. The closing columns are the latest closing of the week; "24 h" is open all week.
 
@@ -10,7 +10,7 @@ Every place closes at 20:00 or later on at least one day. Independent and chain 
 | New York City | 1,213 | 321 | 892 | 136 | 772 | 0 | 305 | 305 | 452 | 203 | 92 | 91 | 70 | 493,138 |
 | Dallas-Fort Worth | 677 | 86 | 591 | 34 | 543 | 0 | 100 | 211 | 226 | 137 | 85 | 18 | 0 | 263,166 |
 | SF Bay Area | 672 | 176 | 496 | 43 | 374 | 0 | 255 | 223 | 257 | 115 | 50 | 24 | 3 | 261,764 |
-| Chicago | 616 | 68 | 548 | 29 | 431 | 0 | 156 | 196 | 228 | 65 | 16 | 20 | 91 | 249,069 |
+| Chicago | 616 | 68 | 548 | 29 | 431 | 0 | 156 | 196 | 228 | 65 | 16 | 20 | 91 | 249,077 |
 | Phoenix | 460 | 46 | 414 | 25 | 393 | 0 | 42 | 123 | 208 | 38 | 73 | 16 | 2 | 186,274 |
 | Houston | 448 | 55 | 393 | 31 | 370 | 0 | 47 | 128 | 147 | 108 | 52 | 12 | 1 | 179,304 |
 | Atlanta | 358 | 61 | 297 | 22 | 265 | 0 | 71 | 160 | 96 | 51 | 29 | 13 | 9 | 144,625 |
@@ -38,9 +38,9 @@ Every place closes at 20:00 or later on at least one day. Independent and chain 
 | Honolulu | 91 | 32 | 59 | 15 | 50 | 0 | 26 | 40 | 39 | 9 | 1 | 2 | 0 | 35,249 |
 | Pittsburgh | 80 | 21 | 59 | 12 | 51 | 0 | 17 | 37 | 32 | 5 | 5 | 1 | 0 | 32,251 |
 | New Orleans | 60 | 12 | 48 | 6 | 40 | 0 | 14 | 13 | 28 | 6 | 4 | 7 | 2 | 24,215 |
-| **All 32** | 10,659 | 1,985 | 8,674 | 813 | 7,570 | 0 | 2,276 | 3,594 | 3,754 | 1,587 | 1,023 | 457 | 244 | 4,260,067 |
+| **All 32** | 10,659 | 1,985 | 8,674 | 813 | 7,570 | 0 | 2,276 | 3,594 | 3,754 | 1,587 | 1,023 | 457 | 244 | 4,260,075 |
 
-The manifest is 20,127 bytes; the places files together are 4,260,067 bytes (as served they are gzip-compressed by GitHub Pages).
+The manifest is 20,127 bytes; the places files together are 4,260,075 bytes (as served they are gzip-compressed by GitHub Pages).
 
 ## Independents, and the cafés that need help
 
