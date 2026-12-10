@@ -3,6 +3,6 @@
   "rules": [
     {"platform": "android", "from": "2026-11-24", "until": null, "why": "Google Play closed test with paid testers"},
     {"platform": "ios", "from": "2026-11-24", "until": "2026-11-29", "why": "TestFlight builds 1 to 3, App Review of 1.0.0 and our release checks, before any iOS version was public"},
-    {"platform": "ios", "from": "2026-11-30", "until": null, "why": "App Review of 1.1.0 (4), submitted 2026-11-30: a reviewer who presses Send writes a real fix, add, confirmation or rating, and no iOS version is public yet. Ends by itself: while until is null the hourly votes job asks the App Store's public lookup for ends_on_sale, and the first run that finds Latecup on sale sets until to the start of that UTC hour (rows before it stay out, iPhone rows from it on count) and commits it here", "ends_on_sale": "6839014629"}
+    {"platform": "ios", "from": "2026-11-30", "until": "2026-12-10T01:00:00Z", "why": "App Review of 1.1.0 (4), submitted 2026-11-30: a reviewer who presses Send writes a real fix, add, confirmation or rating, and no iOS version is public yet. Ends by itself: while until is null the hourly votes job asks the App Store's public lookup for ends_on_sale, and the first run that finds Latecup on sale sets until to the start of that UTC hour (rows before it stay out, iPhone rows from it on count) and commits it here", "ends_on_sale": "6839014629"}
   ]
 }
