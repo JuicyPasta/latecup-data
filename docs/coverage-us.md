@@ -1,6 +1,6 @@
 # Latecup feed coverage, every area
 
-Feed of 2026-12-21T09:35:20Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
+Feed of 2026-12-21T15:34:01Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
 
 Every place closes at 20:00 or later on at least one day. Independent and chain are the feed's `chain` field: a brand with 5 or more locations in the area is a chain there. The closing columns are the latest closing of the week; "24 h" is open all week.
 
@@ -54,14 +54,14 @@ The manifest's own numbers. Late independents are the places with no chain (`ind
 | Seattle + Eastside | 135 | 54 | 752 | 333 | 419 | 188,240 |
 | Dallas-Fort Worth | 87 | 34 | 350 | 234 | 116 | 69,705 |
 | Chicago | 72 | 28 | 706 | 508 | 198 | 155,961 |
-| Washington DC | 70 | 37 | 398 | 250 | 148 | 92,121 |
+| Washington DC | 70 | 37 | 399 | 251 | 148 | 92,297 |
 | Portland | 69 | 27 | 530 | 314 | 216 | 123,745 |
 | San Diego | 69 | 39 | 376 | 273 | 103 | 73,178 |
 | Denver | 68 | 35 | 289 | 151 | 138 | 69,689 |
 | Atlanta | 62 | 22 | 219 | 128 | 91 | 48,494 |
 | Houston | 57 | 31 | 265 | 213 | 52 | 46,613 |
 | Boston | 55 | 21 | 343 | 184 | 159 | 78,804 |
-| Austin | 48 | 25 | 215 | 129 | 86 | 46,493 |
+| Austin | 48 | 25 | 216 | 129 | 87 | 46,862 |
 | Detroit + Dearborn + Ann Arbor | 48 | 16 | 244 | 158 | 86 | 50,050 |
 | Phoenix | 46 | 25 | 313 | 181 | 132 | 71,955 |
 | Minneapolis-St. Paul | 45 | 23 | 248 | 107 | 141 | 63,251 |
@@ -80,7 +80,7 @@ The manifest's own numbers. Late independents are the places with no chain (`ind
 | New Orleans | 12 | 6 | 119 | 91 | 28 | 20,722 |
 | San Antonio | 9 | 3 | 98 | 70 | 28 | 19,465 |
 | Nashville | 4 | 3 | 103 | 80 | 23 | 20,018 |
-| **All 32** | 2,001 | 811 | 11,377 | 7,060 | 4,317 | 2,497,289 |
+| **All 32** | 2,001 | 811 | 11,379 | 7,061 | 4,318 | 2,497,834 |
 
 ## What the chain layer did
 
