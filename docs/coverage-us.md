@@ -1,6 +1,6 @@
 # Latecup feed coverage, every area
 
-Feed of 2026-12-28T09:30:34Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
+Feed of 2026-12-28T15:22:31Z, 32 areas. Written by `python -m latecup_data.report <site> --us docs/coverage-us.md`.
 
 Every place closes at 20:00 or later on at least one day. Independent and chain are the feed's `chain` field: a brand with 5 or more locations in the area is a chain there. The closing columns are the latest closing of the week; "24 h" is open all week.
 
@@ -26,7 +26,7 @@ Every place closes at 20:00 or later on at least one day. Independent and chain 
 | Orlando | 245 | 30 | 215 | 16 | 185 | 0 | 44 | 63 | 115 | 31 | 28 | 4 | 4 | 97,982 |
 | Portland | 223 | 70 | 153 | 27 | 120 | 0 | 76 | 76 | 78 | 19 | 35 | 9 | 6 | 90,718 |
 | Tampa-St. Pete | 204 | 22 | 182 | 5 | 168 | 0 | 31 | 83 | 80 | 15 | 11 | 12 | 3 | 82,762 |
-| Minneapolis-St. Paul | 188 | 43 | 145 | 23 | 132 | 0 | 33 | 110 | 54 | 10 | 8 | 6 | 0 | 74,790 |
+| Minneapolis-St. Paul | 189 | 44 | 145 | 23 | 132 | 0 | 34 | 110 | 54 | 10 | 8 | 7 | 0 | 75,136 |
 | Austin | 183 | 48 | 135 | 25 | 123 | 0 | 35 | 49 | 66 | 32 | 26 | 7 | 3 | 72,623 |
 | San Antonio | 174 | 9 | 165 | 3 | 154 | 0 | 17 | 42 | 62 | 25 | 42 | 1 | 2 | 70,626 |
 | Sacramento | 169 | 19 | 150 | 3 | 141 | 0 | 25 | 66 | 42 | 17 | 29 | 13 | 2 | 68,369 |
@@ -38,9 +38,9 @@ Every place closes at 20:00 or later on at least one day. Independent and chain 
 | Honolulu | 90 | 32 | 58 | 15 | 50 | 0 | 25 | 39 | 39 | 9 | 1 | 2 | 0 | 34,942 |
 | Pittsburgh | 81 | 22 | 59 | 12 | 51 | 0 | 18 | 37 | 32 | 6 | 5 | 1 | 0 | 32,542 |
 | New Orleans | 59 | 11 | 48 | 6 | 40 | 0 | 13 | 13 | 28 | 5 | 4 | 7 | 2 | 23,859 |
-| **All 32** | 10,683 | 2,009 | 8,674 | 810 | 7,567 | 0 | 2,306 | 3,591 | 3,762 | 1,600 | 1,027 | 451 | 252 | 4,266,832 |
+| **All 32** | 10,684 | 2,010 | 8,674 | 810 | 7,567 | 0 | 2,307 | 3,591 | 3,762 | 1,600 | 1,027 | 452 | 252 | 4,267,178 |
 
-The manifest is 20,098 bytes; the places files together are 4,266,832 bytes (as served they are gzip-compressed by GitHub Pages).
+The manifest is 20,099 bytes; the places files together are 4,267,178 bytes (as served they are gzip-compressed by GitHub Pages).
 
 ## Independents, and the cafés that need help
 
@@ -64,7 +64,7 @@ The manifest's own numbers. Late independents are the places with no chain (`ind
 | Austin | 48 | 25 | 216 | 129 | 87 | 46,902 |
 | Detroit + Dearborn + Ann Arbor | 48 | 16 | 246 | 159 | 87 | 50,479 |
 | Phoenix | 46 | 25 | 315 | 183 | 132 | 72,215 |
-| Minneapolis-St. Paul | 43 | 23 | 254 | 113 | 141 | 63,927 |
+| Minneapolis-St. Paul | 44 | 23 | 256 | 115 | 141 | 64,243 |
 | Salt Lake City | 40 | 12 | 157 | 60 | 97 | 40,716 |
 | Miami-Fort Lauderdale | 36 | 13 | 212 | 150 | 62 | 41,702 |
 | Philadelphia | 36 | 7 | 272 | 134 | 138 | 66,581 |
@@ -80,7 +80,7 @@ The manifest's own numbers. Late independents are the places with no chain (`ind
 | New Orleans | 11 | 6 | 120 | 91 | 29 | 21,047 |
 | San Antonio | 9 | 3 | 98 | 70 | 28 | 19,465 |
 | Nashville | 4 | 3 | 103 | 80 | 23 | 20,018 |
-| **All 32** | 2,009 | 810 | 11,402 | 7,076 | 4,326 | 2,503,067 |
+| **All 32** | 2,010 | 810 | 11,404 | 7,078 | 4,326 | 2,503,383 |
 
 ## What the chain layer did
 
@@ -102,7 +102,7 @@ Stores are the chains' own locator records inside the area (All The Places). A s
 | Atlanta | 363 | 204 | 183 | 0 | 107 | 9 | 10 |
 | Las Vegas | 348 | 140 | 135 | 0 | 125 | 8 | 30 |
 | Detroit + Dearborn + Ann Arbor | 345 | 161 | 154 | 0 | 125 | 2 | 8 |
-| Minneapolis-St. Paul | 315 | 179 | 177 | 0 | 53 | 2 | 32 |
+| Minneapolis-St. Paul | 315 | 180 | 178 | 0 | 53 | 2 | 32 |
 | San Diego | 310 | 174 | 169 | 0 | 81 | 5 | 9 |
 | Tampa-St. Pete | 280 | 164 | 157 | 0 | 80 | 3 | 5 |
 | Denver | 279 | 173 | 173 | 0 | 54 | 0 | 5 |
@@ -120,7 +120,7 @@ Stores are the chains' own locator records inside the area (All The Places). A s
 | Honolulu | 85 | 46 | 45 | 0 | 17 | 1 | 13 |
 | New Orleans | 83 | 28 | 26 | 0 | 21 | 1 | 1 |
 | Pittsburgh | 80 | 48 | 47 | 0 | 19 | 2 | 6 |
-| **All 32** | 11,881 | 6,536 | 6,131 | 37 | 3,078 | 158 | 690 |
+| **All 32** | 11,881 | 6,537 | 6,132 | 37 | 3,078 | 158 | 690 |
 
 | Spider | Run | Collected | Used |
 |---|---|---|---|
